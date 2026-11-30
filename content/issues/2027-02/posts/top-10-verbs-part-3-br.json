@@ -73,13 +73,13 @@
       "printable": true,
       "listId": "top10",
       "csvName": "top-10-verbs-part-3-br",
-      "listTitle": "The full list",
+      "listTitle": "Ar roll klok",
       "headers": [
         "#",
         "Verb",
-        "What it is for",
-        "Example",
-        "Useful phrases"
+        "Da betra",
+        "Skouer",
+        "Frazennoù talvoudus"
       ],
       "rows": [
         [
@@ -278,7 +278,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "📚 Further reading",
+      "text": "📚 Lennadurioù ouzhpenn",
       "webOnly": true,
       "listId": "refs"
     },

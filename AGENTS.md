@@ -200,6 +200,14 @@ changes; the JPEGs are committed and used by `og:image`.
 - `tests/blog_i18n_script_validation.spec.ts` renders every non-English page and
   asserts no untranslated English UI strings. Its brand allowlist is for legitimate
   external brand names only — never widen it to silence a real leak.
+- Localized post table headers, `listTitle` values and section headings are content,
+  not chrome: they must be written in the post language. English labels such as
+  `Verb`, `What it is for`, `Useful phrases` and `The full list` are leaks even when
+  the rest of the article is translated.
+- Chuvash copy uses the Cyrillic letters `ӑ ӗ ҫ ӳ`, never the Latin `ă ĕ ç ÿ`.
+  The Latin forms are an old transliteration and break search, fonts and spellcheck.
+- Italian and Greek are A0–B2 article tracks, so their post `level` values must not
+  exceed B2. English, French and Russian are the only A0–C2 tracks.
 - French post copy carries non-breaking spaces before `: ? ! ;` and inside guillemets.
   Without them the flipbook and the printed PDF break `« préparation »` across a line
   and start the next one with a stray `»`.

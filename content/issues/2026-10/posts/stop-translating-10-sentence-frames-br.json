@@ -58,12 +58,12 @@
       "printable": true,
       "listId": "top10",
       "csvName": "stop-translating-10-sentence-frames-br",
-      "listTitle": "The full list",
+      "listTitle": "Ar roll klok",
       "headers": [
         "#",
-        "Structure",
-        "Example",
-        "To describe"
+        "Struktur",
+        "Skouer",
+        "Da zeskrivañ"
       ],
       "rows": [
         [
@@ -183,7 +183,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "📚 Further reading",
+      "text": "📚 Lennadurioù ouzhpenn",
       "webOnly": true,
       "listId": "refs"
     },
