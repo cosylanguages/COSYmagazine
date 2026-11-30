@@ -206,6 +206,10 @@ changes; the JPEGs are committed and used by `og:image`.
   the rest of the article is translated.
 - Chuvash copy uses the Cyrillic letters `ӑ ӗ ҫ ӳ`, never the Latin `ă ĕ ç ÿ`.
   The Latin forms are an old transliteration and break search, fonts and spellcheck.
+- Interface dictionaries exist only for `en`, `fr`, `it`, `ru`, `el`. For every
+  other content language, `build-blog.js` now falls back to the post's own
+  `issue.title` instead of the English `blog.issue_<month>_title`; keep that
+  source title localized when editing those tracks.
 - Italian and Greek are A0–B2 article tracks, so their post `level` values must not
   exceed B2. English, French and Russian are the only A0–C2 tracks.
 - French post copy carries non-breaking spaces before `: ? ! ;` and inside guillemets.

@@ -42,4 +42,8 @@ function tStrict(dict, key, lang) {
   return val;
 }
 
-module.exports = { getTranslationsForLang, tStrict };
+function hasTranslationsForLang(lang) {
+  return fs.existsSync(path.join(I18N_DIR, `${lang}.json`));
+}
+
+module.exports = { getTranslationsForLang, hasTranslationsForLang, tStrict };

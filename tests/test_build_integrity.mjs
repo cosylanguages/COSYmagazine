@@ -349,3 +349,23 @@ test('non-English pages do not leak raw English issue labels', () => {
     }
   }
 });
+
+
+test('article-track pages without an interface dictionary use their source issue title', () => {
+  for (const post of sourcePosts.values()) {
+    if (post.draft) continue;
+    const lang = post.language || 'en';
+    if (fs.existsSync(path.join(ROOT, 'js', 'i18n', `${lang}.json`))) continue;
+    const htmlPath = path.join(ROOT, `${post.slug}.html`);
+    if (!fs.existsSync(htmlPath)) continue;
+    const html = fs.readFileSync(htmlPath, 'utf-8');
+    const label = (html.match(/data-issue-label="([^"]*)"/) || [])[1];
+    const decoded = String(label || '')
+      .replace(/&amp;/g, '&')
+      .replace(/&#39;/g, "'")
+      .replace(/&quot;/g, '"')
+      .replace(/&lt;/g, '<')
+      .replace(/&gt;/g, '>');
+    assert.equal(decoded, post.issue?.title || '', `${post.slug} (${lang}) should keep its localized source issue title`);
+  }
+});

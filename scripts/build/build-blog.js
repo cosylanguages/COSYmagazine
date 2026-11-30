@@ -13,7 +13,7 @@ const path = require('path');
 const { validatePostSchema } = require('./validate-blog-schema.js');
 const { generatePodcastRss } = require('./generate-podcast-rss.js');
 const { escapeHtml } = require('./lib/text.js');
-const { getTranslationsForLang, tStrict } = require('./lib/i18n.js');
+const { getTranslationsForLang, hasTranslationsForLang, tStrict } = require('./lib/i18n.js');
 const { renderBlockToHtml } = require('./lib/blocks.js');
 const {
   resolveAudioUrl,
@@ -192,7 +192,7 @@ async function buildBlog() {
       : null;
     const issueTitleKey = issueMonthName ? `blog.issue_${issueMonthName}_title` : null;
 
-    const issueTitle = (issueTitleKey && langDict.blog && langDict.blog[`issue_${issueMonthName}_title`] !== undefined)
+    const issueTitle = (issueTitleKey && hasTranslationsForLang(lang) && langDict.blog && langDict.blog[`issue_${issueMonthName}_title`] !== undefined)
       ? tStrict(langDict, issueTitleKey, lang)
       : (post.issue?.title || 'COSY Editorial');
 
