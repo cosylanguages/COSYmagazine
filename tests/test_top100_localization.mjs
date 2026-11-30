@@ -23,7 +23,7 @@ const ENGLISH_ONLY_LABELS = [
 
 test('non-English Top 100 variants do not ship English metadata or chrome', () => {
   const variants = top100Variants();
-  assert.equal(variants.length, 12);
+  assert.equal(variants.length, 13);
   for (const post of variants) {
     assert.doesNotMatch(post.title, /Top 100|Master Guide|Native A1/i, post.slug);
     assert.doesNotMatch(post.kicker, /MASTER LIST/i, post.slug);

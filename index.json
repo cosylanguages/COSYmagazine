@@ -1,8 +1,8 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-11-30T18:33:27.149Z",
+  "generatedAt": "2026-11-30T19:03:26.067Z",
   "stats": {
-    "totalPosts": 125,
+    "totalPosts": 126,
     "totalDesks": 13,
     "totalIssues": 7
   },
@@ -3790,6 +3790,48 @@
         "layout": "magazine-spread",
         "motif": "editorial-stars",
         "seed": "top-100-a0-a1-breton",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 120
+    },
+    {
+      "id": "guide-top-100-a0-a1-chuvash",
+      "slug": "top-100-a0-a1-chuvash",
+      "language": "cv",
+      "translationOf": "top-100-a0-a1",
+      "desk": "Long Reads",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A0–A1 / A2",
+      "issue": {
+        "number": "Vol. 2026.08",
+        "title": "Get ready for school"
+      },
+      "date": "2026-09-01",
+      "title": "Чӑваш чӗлхин 100 тӗп сӑмахӗ (A0–A1)",
+      "kicker": "ЧӐВАШ A0–A1 СӐМАХ ЙЫШӖ",
+      "dek": "A1 шайӗнчи тӗп ятсем, глаголсем, паллӑ ятсем тата пурнӑҫ валли сӑмах майлашӗвӗсем — чӑваш чӗлхинче пӗр чӗлхеллӗ ӑнлантарнисемпе.",
+      "tags": [
+        "Чӑвашла",
+        "Сӑмахсар",
+        "A0-A1"
+      ],
+      "readingTime": 11,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e293b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Fraunces"
+        },
+        "layout": "magazine-spread",
+        "motif": "editorial-stars",
+        "seed": "top-100-a0-a1-chuvash",
         "coverOverride": null
       },
       "draft": false,
