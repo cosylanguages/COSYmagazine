@@ -22,6 +22,25 @@ const FULLLIST_LABELS = {
   pt: { list: 'A lista completa', print: '🖨 Imprimir', pdf: '📄 Guardar como PDF', csv: '⬇ Tabela (CSV)' }
 };
 
+// Default mistake-card labels. Posts may still override any label through
+// block.labels; this map is only the fallback when a translation omits them.
+const QUIZ_LABELS = {
+  en: { wrong: 'Not quite', right: 'Say this', why: 'Why it happens', rule: 'The COSY rule', examples: 'More examples', turn: 'Your turn' },
+  fr: { wrong: 'Pas tout à fait', right: 'Dites plutôt', why: 'Pourquoi cette erreur', rule: 'La règle COSYlanguages', examples: 'Plus d’exemples', turn: 'À vous de jouer' },
+  it: { wrong: 'Non proprio', right: 'Meglio dire', why: 'Perché si sbaglia', rule: 'La regola COSYlanguages', examples: 'Altri esempi', turn: 'Tocca a te' },
+  ru: { wrong: 'Не совсем так', right: 'Лучше сказать', why: 'Почему возникает ошибка', rule: 'Правило COSYlanguages', examples: 'Ещё примеры', turn: 'Ваш ход' },
+  el: { wrong: 'Όχι ακριβώς', right: 'Πείτε το έτσι', why: 'Γιατί συμβαίνει', rule: 'Ο κανόνας COSYlanguages', examples: 'Περισσότερα παραδείγματα', turn: 'Η σειρά σας' },
+  es: { wrong: 'No del todo', right: 'Mejor decir', why: 'Por qué ocurre', rule: 'La regla COSYlanguages', examples: 'Más ejemplos', turn: 'Te toca' },
+  de: { wrong: 'Nicht ganz', right: 'Besser so', why: 'Warum der Fehler passiert', rule: 'Die COSYlanguages-Regel', examples: 'Weitere Beispiele', turn: 'Du bist dran' },
+  pt: { wrong: 'Ainda não', right: 'Melhor dizer', why: 'Porque acontece', rule: 'A regra COSYlanguages', examples: 'Mais exemplos', turn: 'A sua vez' },
+  hy: { wrong: 'Այնքան էլ չէ', right: 'Ասա՛ այսպես', why: 'Ինչու է այդպես լինում', rule: 'COSYlanguages-ի կանոնը', examples: 'Ավելի օրինակներ', turn: 'Ձեր հերթն է' },
+  ka: { wrong: 'მთლად ასე არ არის', right: 'ასე თქვი', why: 'რატომ ხდება ასე', rule: 'COSYlanguages-ის წესი', examples: 'მეტი მაგალითი', turn: 'თქვენი ჯერია' },
+  tt: { wrong: 'Төгәл түгел', right: 'Менә шулай әйтегез', why: 'Ни өчен була', rule: 'COSYlanguages кагыйдәсе', examples: 'Күбрәк мисаллар', turn: 'Сезнең чират' },
+  ba: { wrong: 'Төгәл түгел', right: 'Ошолай әйтегеҙ', why: 'Ни өсөн була', rule: 'COSYlanguages ҡағиҙәһе', examples: 'Күберәк миҫалдар', turn: 'Һеҙҙең сират' },
+  br: { wrong: 'Ket penn-da-benn', right: 'Lavaret evel-hen', why: 'Perak e c’hoarvez', rule: 'Reolenn COSYlanguages', examples: 'Muioc’h a skouerioù', turn: 'Ho tro' },
+  cv: { wrong: 'Тӗрӗс мар', right: 'Ҫапла кала', why: 'Мӗншӗн пулать', rule: 'COSYlanguages правили', examples: 'Ытларах тӗслӗхсем', turn: 'Сирӗн черет' }
+};
+
 // Crossword chrome. The puzzle itself is authored in the post; only these three words
 // are interface copy, so they follow the edition language like the rest of the page.
 const CROSSWORD_LABELS = {
@@ -245,7 +264,7 @@ ${tr}
     }
     case 'mistake-card': {
       // Reusable "Saturday Mistakes" card: wrong / right / why / rule / examples / interactive quiz
-      const L = Object.assign({ wrong: 'Not quite', right: 'Say this', why: 'Why it happens', rule: 'The COSY rule', examples: 'More examples', turn: 'Your turn' }, block.labels || {});
+      const L = Object.assign({}, QUIZ_LABELS.en, QUIZ_LABELS[state.lang] || {}, block.labels || {});
       const num = block.number !== undefined && block.number !== null && block.number !== '' ? String(block.number).padStart(2, '0') : '';
       const examplesHtml = Array.isArray(block.examples) && block.examples.length
         ? `<div class="mc-more"><span class="mc-more-label">${escapeHtml(L.examples)}</span><ul>${block.examples.map((e) => `<li>${parseFormattedText(e)}</li>`).join('')}</ul></div>`

@@ -75,3 +75,15 @@ test('renderBlockToHtml only applies the drop cap to the first paragraph', () =>
   assert.match(first, /gazette-drop-cap/);
   assert.doesNotMatch(second, /gazette-drop-cap/);
 });
+
+test('mistake-card labels follow the page language and still allow post overrides', () => {
+  const card = { type: 'mistake-card', title: 'Test', wrong: 'x', right: 'y', why: 'z', rule: 'r' };
+  const state = { isFirstParagraph: true, slug: 's', lang: 'el' };
+  const greek = renderBlockToHtml(card, state);
+  assert.match(greek, /Ο κανόνας COSYlanguages/);
+  assert.doesNotMatch(greek, /The COSY rule/);
+
+  const overridden = renderBlockToHtml({ ...card, labels: { rule: 'Custom rule' } }, state);
+  assert.match(overridden, /Custom rule/);
+  assert.doesNotMatch(overridden, /Ο κανόνας COSYlanguages/);
+});
