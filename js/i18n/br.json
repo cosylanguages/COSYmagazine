@@ -1,0 +1,72 @@
+{
+  "nav": {
+    "courses": "Kursoù",
+    "practice": "Pleustriñ",
+    "magazine": "Kelaouenn",
+    "issue_catalog": "Katalog an niverennoù",
+    "tools": "Ostilhoù",
+    "games": "C'hoarioù",
+    "events": "Darvoù",
+    "podcast": "Podcast",
+    "placement_quiz": "Prouad live"
+  },
+  "footer": {
+    "tagline": "Lennadurioù berr ha komz-plijus evit an dud a zesk yezhoù: gerioù, yezhadur tomm hag ur podcast.",
+    "explore": "Ergerzhout",
+    "reference_tools": "Ostilhoù dave",
+    "cosylanguages": "COSYlanguages",
+    "contact": "Darempred",
+    "privacy": "Prevezded ha surentez 🛡️",
+    "allRightsReserved": "© 2026 COSYlanguages — Pep gwir miret"
+  },
+  "button": {
+    "tryFreePractice": "Pleustriñ digoust →"
+  },
+  "blog": {
+    "back_to_hub": "← Distreiñ d'ar blog ha d'an hub embann",
+    "script_mode": "📜 Mod skeulenn",
+    "stage_mode": "📺 Mod leurenn",
+    "written_by": "Skrivet gant",
+    "min_read": "mun da lenn",
+    "return_to_index": "← Distreiñ da roll ar blog",
+    "episode": "EPISOD",
+    "founder_deck_title": "🎙️ Sal embann an diazezer hag ar colofon",
+    "expand_deck": "Astenn ar panel ▼",
+    "teleprompter_script_view_mode": "📜 Gwel skeulenn teleprompter",
+    "stage_view_mode": "📺 Gwel leurenn 16:9",
+    "page_x_of_y": "Pajenn {current} war {total}",
+    "read_in": "Lenn e:",
+    "script_teleprompter": "📜 Teleprompter ar skrid",
+    "stage_view": "📺 Gwel leurenn",
+    "issue_august_title": "Prest evit ar skol",
+    "issue_september_title": "Me a-enep an uhelenn etre",
+    "issue_october_title": "Deiz-ha-bloaz JY DM hag e re muiañ-karet",
+    "issue_november_title": "Akademiezh miz Du",
+    "issue_december_title": "Yezhadur ar goañv hag ar verboù alies",
+    "issue_february_title": "Yezhadur miz C'hwevrer hag ar verboù alies"
+  },
+  "desk": {
+    "front_page": "Golo",
+    "saturday_mistakes": "Fazioù Sadorn",
+    "thursday_stories": "Istorioù Yaou",
+    "cosytalks": "COSYtalks",
+    "grammar": "Yezhadur",
+    "grammar_by_cosy": "Yezhadur gant COSY",
+    "words": "Gerioù",
+    "words_by_cosy": "Gerioù gant COSY",
+    "grammar_made_cosy": "Yezhadur tomm",
+    "say_it": "Lavar anezhañ",
+    "culture_quotes": "Sevenadur ha menegoù",
+    "long_reads": "Lennadurioù hir",
+    "cosy_events": "Darvoù tomm",
+    "the_podcast": "Ar podcast",
+    "back_issues": "Niverennoù kent",
+    "reflections": "Selloù"
+  },
+  "notFound": {
+    "titleTag": "Pajenn n'eo ket kavet | COSYmagazine",
+    "title": "Ar bajenn-mañ zo aet e-maez ar skrid.",
+    "lede": "N'emañ ket ar pennad a glaskit amañ. Kalz muioc'h zo er gelaouenn.",
+    "back": "Distreiñ d'ar gelaouenn"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "nav": {
+    "courses": "Cursos",
+    "practice": "Práctica",
+    "magazine": "Revista",
+    "issue_catalog": "Catálogo de números",
+    "tools": "Herramientas",
+    "games": "Juegos",
+    "events": "Eventos",
+    "podcast": "Podcast",
+    "placement_quiz": "Test de nivel"
+  },
+  "footer": {
+    "tagline": "Lecturas breves y conversacionales para quienes aprenden idiomas: palabras, gramática acogedora y un podcast.",
+    "explore": "Explorar",
+    "reference_tools": "Herramientas de referencia",
+    "cosylanguages": "COSYlanguages",
+    "contact": "Contacto",
+    "privacy": "Privacidad y seguridad 🛡️",
+    "allRightsReserved": "© 2026 COSYlanguages — Todos los derechos reservados"
+  },
+  "button": {
+    "tryFreePractice": "Probar práctica gratis →"
+  },
+  "blog": {
+    "back_to_hub": "← Volver al blog y al hub editorial",
+    "script_mode": "📜 Modo guion",
+    "stage_mode": "📺 Modo escenario",
+    "written_by": "Escrito por",
+    "min_read": "min de lectura",
+    "return_to_index": "← Volver al índice del blog",
+    "episode": "EPISODIO",
+    "founder_deck_title": "🎙️ Sala editorial del fundador y colofón",
+    "expand_deck": "Expandir panel ▼",
+    "teleprompter_script_view_mode": "📜 Vista de guion de teleprompter",
+    "stage_view_mode": "📺 Vista de escenario 16:9",
+    "page_x_of_y": "Página {current} de {total}",
+    "read_in": "Leer en:",
+    "script_teleprompter": "📜 Teleprompter de guion",
+    "stage_view": "📺 Vista de escenario",
+    "issue_august_title": "Prepárate para la escuela",
+    "issue_september_title": "Yo contra la meseta intermedia",
+    "issue_october_title": "El cumpleaños de JY DM y sus favoritos",
+    "issue_november_title": "Academia de noviembre",
+    "issue_december_title": "Gramática de invierno y verbos de alta frecuencia",
+    "issue_february_title": "Gramática de febrero y verbos de alta frecuencia"
+  },
+  "desk": {
+    "front_page": "Portada",
+    "saturday_mistakes": "Errores de sábado",
+    "thursday_stories": "Historias de jueves",
+    "cosytalks": "COSYtalks",
+    "grammar": "Gramática",
+    "grammar_by_cosy": "Gramática por COSY",
+    "words": "Palabras",
+    "words_by_cosy": "Palabras por COSY",
+    "grammar_made_cosy": "Gramática acogedora",
+    "say_it": "Dilo",
+    "culture_quotes": "Cultura y citas",
+    "long_reads": "Lecturas largas",
+    "cosy_events": "Eventos acogedores",
+    "the_podcast": "El podcast",
+    "back_issues": "Números anteriores",
+    "reflections": "Reflexiones"
+  },
+  "notFound": {
+    "titleTag": "Página no encontrada | COSYmagazine",
+    "title": "Esta página se salió del guion.",
+    "lede": "El artículo que buscas no está aquí. La revista tiene mucho más.",
+    "back": "Volver a la revista"
+  }
+}

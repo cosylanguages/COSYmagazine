@@ -1,0 +1,72 @@
+{
+  "nav": {
+    "courses": "კურსები",
+    "practice": "პრაქტიკა",
+    "magazine": "ჟურნალი",
+    "issue_catalog": "ნომრების კატალოგი",
+    "tools": "ხელსაწყოები",
+    "games": "თამაშები",
+    "events": "ღონისძიებები",
+    "podcast": "პოდკასტი",
+    "placement_quiz": "დონის ტესტი"
+  },
+  "footer": {
+    "tagline": "მოკლე, საუბრისკენ მიმართული წაკითხვები ენის მსწავლელებისთვის: სიტყვები, მყუდრო გრამატიკა და პოდკასტი.",
+    "explore": "გამოკვლევა",
+    "reference_tools": "საცნობარო ხელსაწყოები",
+    "cosylanguages": "COSYlanguages",
+    "contact": "კონტაქტი",
+    "privacy": "კონფიდენციალურობა და უსაფრთხოება 🛡️",
+    "allRightsReserved": "© 2026 COSYlanguages — ყველა უფლება დაცულია"
+  },
+  "button": {
+    "tryFreePractice": "უფასო პრაქტიკის ცდა →"
+  },
+  "blog": {
+    "back_to_hub": "← ბლოგსა და სარედაქციო ჰაბში დაბრუნება",
+    "script_mode": "📜 სცენარის რეჟიმი",
+    "stage_mode": "📺 სცენის რეჟიმი",
+    "written_by": "დაწერა",
+    "min_read": "წთ კითხვა",
+    "return_to_index": "← ბლოგის ინდექსში დაბრუნება",
+    "episode": "ეპიზოდი",
+    "founder_deck_title": "🎙️ დამფუძნებლის სარედაქციო ოთახი და კოლოფონი",
+    "expand_deck": "პანელის გაფართოება ▼",
+    "teleprompter_script_view_mode": "📜 ტელეპრომპტერის სცენარის ხედი",
+    "stage_view_mode": "📺 16:9 სცენის ხედი",
+    "page_x_of_y": "გვერდი {current} / {total}",
+    "read_in": "წაიკითხე ამ ენაზე:",
+    "script_teleprompter": "📜 სცენარის ტელეპრომპტერი",
+    "stage_view": "📺 სცენის ხედი",
+    "issue_august_title": "მოემზადეთ სკოლისთვის",
+    "issue_september_title": "მე საშუალო დონის წინააღმდეგ",
+    "issue_october_title": "JY DM-ის დაბადების დღე და მისი რჩეულები",
+    "issue_november_title": "ნოემბრის აკადემია",
+    "issue_december_title": "ზამთრის გრამატიკა და ხშირი ზმნები",
+    "issue_february_title": "თებერვლის გრამატიკა და ხშირი ზმნები"
+  },
+  "desk": {
+    "front_page": "მთავარი გვერდი",
+    "saturday_mistakes": "შაბათის შეცდომები",
+    "thursday_stories": "ხუთშაბათის ისტორიები",
+    "cosytalks": "COSYtalks",
+    "grammar": "გრამატიკა",
+    "grammar_by_cosy": "გრამატიკა COSY-სგან",
+    "words": "სიტყვები",
+    "words_by_cosy": "სიტყვები COSY-სგან",
+    "grammar_made_cosy": "მყუდრო გრამატიკა",
+    "say_it": "თქვი",
+    "culture_quotes": "კულტურა და ციტატები",
+    "long_reads": "გრძელი წაკითხვები",
+    "cosy_events": "მყუდრო ღონისძიებები",
+    "the_podcast": "პოდკასტი",
+    "back_issues": "წინა ნომრები",
+    "reflections": "რეფლექსიები"
+  },
+  "notFound": {
+    "titleTag": "გვერდი ვერ მოიძებნა | COSYmagazine",
+    "title": "ეს გვერდი სცენარიდან გავიდა.",
+    "lede": "თქვენ მიერ მოძებნილი სტატია აქ არ არის. ჟურნალში კიდევ ბევრი რამ არის.",
+    "back": "ჟურნალში დაბრუნება"
+  }
+}

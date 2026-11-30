@@ -194,6 +194,16 @@ changes; the JPEGs are committed and used by `og:image`.
   `issue.number` like `"Vol. 2026 — December Issue"`) must be normalized/localized
   before display, or English leaks onto non-English pages. `build-blog.js` normalizes
   issue numbers to `Vol. YYYY.MM` and derives issue titles from the month.
+- Nine article-track languages (`ba`, `br`, `cv`, `de`, `es`, `hy`, `ka`, `pt`, `tt`)
+  have **core post-page dictionaries**: navigation, footer, byline/folio chrome, desk
+  labels and issue titles. `getTranslationsForLang()` deep-merges them over `en.json`
+  so listing-only keys still resolve during the build. Do not treat these files as
+  complete interface dictionaries; add the remaining keys before offering the language
+  in a listing-page language selector.
+- `js/shell.js` applies `data-i18n` on article pages too (not only on `data-ui-lang="auto"`
+  listing pages), so the generated post text and the runtime navigation agree. The
+  dictionary fetch runs over HTTP; `file://` previews intentionally fall back to the
+  built English markup, which is why PDF assembly does not depend on the shell.
 - Top 100 variant `title`, `dek`, `kicker`, body category labels, section headings,
   item counts, cross-link banner and tags are localized. `scripts/content/localize_top100_body.py`
   holds the glossary and is idempotent; use it when adding a new Top 100 variant.

@@ -1,0 +1,72 @@
+{
+  "nav": {
+    "courses": "Cursos",
+    "practice": "Prática",
+    "magazine": "Revista",
+    "issue_catalog": "Catálogo de edições",
+    "tools": "Ferramentas",
+    "games": "Jogos",
+    "events": "Eventos",
+    "podcast": "Podcast",
+    "placement_quiz": "Teste de nível"
+  },
+  "footer": {
+    "tagline": "Leituras curtas e faladas para quem aprende línguas: palavras, gramática acolhedora e um podcast.",
+    "explore": "Explorar",
+    "reference_tools": "Ferramentas de referência",
+    "cosylanguages": "COSYlanguages",
+    "contact": "Contacto",
+    "privacy": "Privacidade e segurança 🛡️",
+    "allRightsReserved": "© 2026 COSYlanguages — Todos os direitos reservados"
+  },
+  "button": {
+    "tryFreePractice": "Experimentar prática gratuita →"
+  },
+  "blog": {
+    "back_to_hub": "← Voltar ao blog e ao hub editorial",
+    "script_mode": "📜 Modo guião",
+    "stage_mode": "📺 Modo palco",
+    "written_by": "Escrito por",
+    "min_read": "min de leitura",
+    "return_to_index": "← Voltar ao índice do blog",
+    "episode": "EPISÓDIO",
+    "founder_deck_title": "🎙️ Sala editorial do fundador e colofão",
+    "expand_deck": "Expandir painel ▼",
+    "teleprompter_script_view_mode": "📜 Vista de guião para teleprompter",
+    "stage_view_mode": "📺 Vista de palco 16:9",
+    "page_x_of_y": "Página {current} de {total}",
+    "read_in": "Ler em:",
+    "script_teleprompter": "📜 Teleprompter de guião",
+    "stage_view": "📺 Vista de palco",
+    "issue_august_title": "Prepare-se para a escola",
+    "issue_september_title": "Eu contra o platô intermediário",
+    "issue_october_title": "O aniversário do JY DM e seus favoritos",
+    "issue_november_title": "Academia de novembro",
+    "issue_december_title": "Gramática de inverno e verbos de alta frequência",
+    "issue_february_title": "Gramática de fevereiro e verbos de alta frequência"
+  },
+  "desk": {
+    "front_page": "Capa",
+    "saturday_mistakes": "Erros de sábado",
+    "thursday_stories": "Histórias de quinta",
+    "cosytalks": "COSYtalks",
+    "grammar": "Gramática",
+    "grammar_by_cosy": "Gramática por COSY",
+    "words": "Palavras",
+    "words_by_cosy": "Palavras por COSY",
+    "grammar_made_cosy": "Gramática acolhedora",
+    "say_it": "Diz",
+    "culture_quotes": "Cultura e citações",
+    "long_reads": "Leituras longas",
+    "cosy_events": "Eventos acolhedores",
+    "the_podcast": "O podcast",
+    "back_issues": "Edições anteriores",
+    "reflections": "Reflexões"
+  },
+  "notFound": {
+    "titleTag": "Página não encontrada | COSYmagazine",
+    "title": "Esta página saiu do guião.",
+    "lede": "O artigo que procura não está aqui. A revista tem muito mais.",
+    "back": "Voltar à revista"
+  }
+}

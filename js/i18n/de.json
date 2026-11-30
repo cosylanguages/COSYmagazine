@@ -1,0 +1,72 @@
+{
+  "nav": {
+    "courses": "Kurse",
+    "practice": "Üben",
+    "magazine": "Magazin",
+    "issue_catalog": "Ausgabenkatalog",
+    "tools": "Werkzeuge",
+    "games": "Spiele",
+    "events": "Veranstaltungen",
+    "podcast": "Podcast",
+    "placement_quiz": "Einstufungstest"
+  },
+  "footer": {
+    "tagline": "Kurze, sprechorientierte Texte für Sprachlernende: Wörter, Grammatik zum Wohlfühlen und ein Podcast.",
+    "explore": "Entdecken",
+    "reference_tools": "Nachschlagewerkzeuge",
+    "cosylanguages": "COSYlanguages",
+    "contact": "Kontakt",
+    "privacy": "Datenschutz & Sicherheit 🛡️",
+    "allRightsReserved": "© 2026 COSYlanguages — Alle Rechte vorbehalten"
+  },
+  "button": {
+    "tryFreePractice": "Kostenlos üben →"
+  },
+  "blog": {
+    "back_to_hub": "← Zurück zum Blog- & Redaktionshub",
+    "script_mode": "📜 Skriptmodus",
+    "stage_mode": "📺 Bühnenmodus",
+    "written_by": "Geschrieben von",
+    "min_read": "Min. Lesezeit",
+    "return_to_index": "← Zurück zum Blog-Index",
+    "episode": "FOLGE",
+    "founder_deck_title": "🎙️ Gründer-Redaktionsraum & Kolophon",
+    "expand_deck": "Deck erweitern ▼",
+    "teleprompter_script_view_mode": "📜 Teleprompter-Skriptansicht",
+    "stage_view_mode": "📺 16:9-Bühnenansicht",
+    "page_x_of_y": "Seite {current} von {total}",
+    "read_in": "Lesen auf:",
+    "script_teleprompter": "📜 Skript-Teleprompter",
+    "stage_view": "📺 Bühnenansicht",
+    "issue_august_title": "Mach dich bereit für die Schule",
+    "issue_september_title": "Ich gegen das Intermediate-Plateau",
+    "issue_october_title": "JY DMs Geburtstag & seine Favoriten",
+    "issue_november_title": "November-Akademie",
+    "issue_december_title": "Wintergrammatik & häufige Verben",
+    "issue_february_title": "Februargrammatik & häufige Verben"
+  },
+  "desk": {
+    "front_page": "Titelseite",
+    "saturday_mistakes": "Samstagsfehler",
+    "thursday_stories": "Donnerstagsgeschichten",
+    "cosytalks": "COSYtalks",
+    "grammar": "Grammatik",
+    "grammar_by_cosy": "Grammatik von COSY",
+    "words": "Wörter",
+    "words_by_cosy": "Wörter von COSY",
+    "grammar_made_cosy": "Grammatik zum Wohlfühlen",
+    "say_it": "Sag es",
+    "culture_quotes": "Kultur & Zitate",
+    "long_reads": "Lange Lektüren",
+    "cosy_events": "Gemütliche Events",
+    "the_podcast": "Der Podcast",
+    "back_issues": "Frühere Ausgaben",
+    "reflections": "Reflexionen"
+  },
+  "notFound": {
+    "titleTag": "Seite nicht gefunden | COSYmagazine",
+    "title": "Diese Seite ist vom Skript abgewichen.",
+    "lede": "Der gesuchte Artikel ist nicht hier. Das Magazin hat noch viel mehr.",
+    "back": "Zurück zum Magazin"
+  }
+}

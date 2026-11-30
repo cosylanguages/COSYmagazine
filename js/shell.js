@@ -56,7 +56,6 @@
   }
 
   function applyTranslations() {
-    if (!isListing) return;
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
       var v = dict[el.getAttribute('data-i18n')];
       if (!v) return;

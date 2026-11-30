@@ -1,0 +1,72 @@
+{
+  "nav": {
+    "courses": "Курссем",
+    "practice": "Практика",
+    "magazine": "Журнал",
+    "issue_catalog": "Кӑларӑмсен каталогӗ",
+    "tools": "Хатӗрсем",
+    "games": "Вӑйӑсем",
+    "events": "Пулӑмсем",
+    "podcast": "Подкаст",
+    "placement_quiz": "Шайне тӗрӗслев"
+  },
+  "footer": {
+    "tagline": "Чӗлхе вӗренекенсем валли кӗске, калаҫу ҫине тӗпленнӗ вулавсем: сӑмахсем, ҫемҫе грамматика тата подкаст.",
+    "explore": "Тӗпчелесси",
+    "reference_tools": "Хатӗр-хӗрес",
+    "cosylanguages": "COSYlanguages",
+    "contact": "Ҫыхӑну",
+    "privacy": "Хӗстӗрлӗх тата хӑрушсӑрлӑх 🛡️",
+    "allRightsReserved": "© 2026 COSYlanguages — Пур прависем сыхланнӑ"
+  },
+  "button": {
+    "tryFreePractice": "Практикӑна ирӗклӗн тӗрӗсле →"
+  },
+  "blog": {
+    "back_to_hub": "← Блогпа редакци хабне таврӑн",
+    "script_mode": "📜 Сценари режимӗ",
+    "stage_mode": "📺 Сцена режимӗ",
+    "written_by": "Ҫырнӑ",
+    "min_read": "мин вуламалли",
+    "return_to_index": "← Блог индексне таврӑн",
+    "episode": "ЭПИЗОД",
+    "founder_deck_title": "🎙️ Никӗслевҫӗн редакци пӳлӗмӗ тата колофон",
+    "expand_deck": "Панеле уҫ ▼",
+    "teleprompter_script_view_mode": "📜 Телесуфлер сценари курӑмӗ",
+    "stage_view_mode": "📺 16:9 сцена курӑмӗ",
+    "page_x_of_y": "{current} / {total} страница",
+    "read_in": "Ҫак чӗлхепе вула:",
+    "script_teleprompter": "📜 Сценари телесуфлерӗ",
+    "stage_view": "📺 Сцена курӑмӗ",
+    "issue_august_title": "Шкула хатӗрленӗр",
+    "issue_september_title": "Эпӗ вӑтам шай ҫине хирӗҫ",
+    "issue_october_title": "JY DM ҫуралнӑ кунӗ тата унӑн кӑмӑллӑ темӗсем",
+    "issue_november_title": "Чӳк уйӑхӗн академийӗ",
+    "issue_december_title": "Хӗллехи грамматика тата час тӗл пулакан глаголсем",
+    "issue_february_title": "Нарӑс уйӑхӗн грамматики тата час тӗл пулакан глаголсем"
+  },
+  "desk": {
+    "front_page": "Пӗрремӗш страница",
+    "saturday_mistakes": "Шӑматкун йӑнӑшӗсем",
+    "thursday_stories": "Кӗҫнерникун калавӗсем",
+    "cosytalks": "COSYtalks",
+    "grammar": "Грамматика",
+    "grammar_by_cosy": "COSY грамматики",
+    "words": "Сӑмахсем",
+    "words_by_cosy": "COSY сӑмахӗсем",
+    "grammar_made_cosy": "Ҫемҫе грамматика",
+    "say_it": "Калаҫҫӑр",
+    "culture_quotes": "Культура тата цитатӑсем",
+    "long_reads": "Вӑрӑм вулавсем",
+    "cosy_events": "Ҫемҫе пулӑмсем",
+    "the_podcast": "Подкаст",
+    "back_issues": "Умри кӑларӑмсем",
+    "reflections": "Шухӑшсем"
+  },
+  "notFound": {
+    "titleTag": "Страница тупӑнмарӗ | COSYmagazine",
+    "title": "Ку страница сценарирен тухса кайнӑ.",
+    "lede": "Эсир шыракан статья кунта ҫук. Журналта татах нумай материал пур.",
+    "back": "Журнала таврӑн"
+  }
+}

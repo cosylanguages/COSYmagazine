@@ -1,0 +1,72 @@
+{
+  "nav": {
+    "courses": "Դասընթացներ",
+    "practice": "Պրակտիկա",
+    "magazine": "Ամսագիր",
+    "issue_catalog": "Համարների ցանկ",
+    "tools": "Գործիքներ",
+    "games": "Խաղեր",
+    "events": "Միջոցառումներ",
+    "podcast": "Փոդքաստ",
+    "placement_quiz": "Մակարդակի թեստ"
+  },
+  "footer": {
+    "tagline": "Կարճ, խոսքային ընթերցումներ լեզու սովորողների համար՝ բառեր, հարմարավետ քերականություն և փոդքաստ։",
+    "explore": "Բացահայտել",
+    "reference_tools": "Տեղեկատու գործիքներ",
+    "cosylanguages": "COSYlanguages",
+    "contact": "Կապ",
+    "privacy": "Գաղտնիություն և անվտանգություն 🛡️",
+    "allRightsReserved": "© 2026 COSYlanguages — Բոլոր իրավունքները պաշտպանված են"
+  },
+  "button": {
+    "tryFreePractice": "Փորձել անվճար պրակտիկան →"
+  },
+  "blog": {
+    "back_to_hub": "← Վերադառնալ բլոգ և խմբագրական հաբ",
+    "script_mode": "📜 Սցենարի ռեժիմ",
+    "stage_mode": "📺 Բեմի ռեժիմ",
+    "written_by": "Գրել է",
+    "min_read": "րոպե ընթերցում",
+    "return_to_index": "← Վերադառնալ բլոգի ցանկ",
+    "episode": "ԷՊԻԶՈԴ",
+    "founder_deck_title": "🎙️ Հիմնադրի խմբագրական սենյակը և կոլոֆոնը",
+    "expand_deck": "Ընդլայնել վահանակը ▼",
+    "teleprompter_script_view_mode": "📜 Հեռահուշ սցենարի տեսք",
+    "stage_view_mode": "📺 16:9 բեմի տեսք",
+    "page_x_of_y": "Էջ {current} / {total}",
+    "read_in": "Կարդալ այս լեզվով՝",
+    "script_teleprompter": "📜 Սցենարի հեռահուշ",
+    "stage_view": "📺 Բեմի տեսք",
+    "issue_august_title": "Պատրաստվեք դպրոցին",
+    "issue_september_title": "Ես ընդդեմ միջին մակարդակի",
+    "issue_october_title": "JY DM-ի ծննդյան օրը և նրա սիրելիները",
+    "issue_november_title": "Նոյեմբերյան ակադեմիա",
+    "issue_december_title": "Ձմեռային քերականություն և հաճախակի բայեր",
+    "issue_february_title": "Փետրվարի քերականություն և հաճախակի բայեր"
+  },
+  "desk": {
+    "front_page": "Առաջին էջ",
+    "saturday_mistakes": "Շաբաթ օրվա սխալներ",
+    "thursday_stories": "Հինգշաբթի պատմություններ",
+    "cosytalks": "COSYtalks",
+    "grammar": "Քերականություն",
+    "grammar_by_cosy": "Քերականություն COSY-ից",
+    "words": "Բառեր",
+    "words_by_cosy": "Բառեր COSY-ից",
+    "grammar_made_cosy": "Հարմարավետ քերականություն",
+    "say_it": "Ասա՛",
+    "culture_quotes": "Մշակույթ և մեջբերումներ",
+    "long_reads": "Երկար ընթերցումներ",
+    "cosy_events": "Հարմարավետ միջոցառումներ",
+    "the_podcast": "Փոդքաստը",
+    "back_issues": "Նախորդ համարներ",
+    "reflections": "Մտորումներ"
+  },
+  "notFound": {
+    "titleTag": "Էջը չի գտնվել | COSYmagazine",
+    "title": "Այս էջը դուրս եկավ սցենարից։",
+    "lede": "Ձեր փնտրած հոդվածը այստեղ չէ։ Ամսագրում շատ ավելին կա։",
+    "back": "Վերադառնալ ամսագրին"
+  }
+}

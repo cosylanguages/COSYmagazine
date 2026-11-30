@@ -1,0 +1,72 @@
+{
+  "nav": {
+    "courses": "Курслар",
+    "practice": "Практика",
+    "magazine": "Журнал",
+    "issue_catalog": "Саннар каталогы",
+    "tools": "Кораллар",
+    "games": "Уеннар",
+    "events": "Чаралар",
+    "podcast": "Подкаст",
+    "placement_quiz": "Дәрәҗә сынавы"
+  },
+  "footer": {
+    "tagline": "Тел өйрәнүчеләр өчен кыска, сөйләшүгә нигезләнгән укулар: сүзләр, йомшак грамматика һәм подкаст.",
+    "explore": "Өйрәнү",
+    "reference_tools": "Белешмә кораллары",
+    "cosylanguages": "COSYlanguages",
+    "contact": "Бәйләнеш",
+    "privacy": "Хосусыйлык һәм куркынычсызлык 🛡️",
+    "allRightsReserved": "© 2026 COSYlanguages — Барлык хокуклар сакланган"
+  },
+  "button": {
+    "tryFreePractice": "Бушлай практиканы карау →"
+  },
+  "blog": {
+    "back_to_hub": "← Блог һәм редакция хабына кайту",
+    "script_mode": "📜 Сценарий режимы",
+    "stage_mode": "📺 Сәхнә режимы",
+    "written_by": "Язган",
+    "min_read": "мин уку",
+    "return_to_index": "← Блог индексына кайту",
+    "episode": "ЭПИЗОД",
+    "founder_deck_title": "🎙️ Нигез салучының редакция бүлмәсе һәм колофон",
+    "expand_deck": "Панельне ачу ▼",
+    "teleprompter_script_view_mode": "📜 Телесуфлер сценарий күренеше",
+    "stage_view_mode": "📺 16:9 сәхнә күренеше",
+    "page_x_of_y": "{current} / {total} бит",
+    "read_in": "Бу телдә уку:",
+    "script_teleprompter": "📜 Сценарий телесуфлеры",
+    "stage_view": "📺 Сәхнә күренеше",
+    "issue_august_title": "Мәктәпкә әзерләнегез",
+    "issue_september_title": "Мин урта дәрәҗәгә каршы",
+    "issue_october_title": "JY DMның туган көне һәм аның яратканнары",
+    "issue_november_title": "Ноябрь академиясе",
+    "issue_december_title": "Кышкы грамматика һәм еш очрый торган фигыльләр",
+    "issue_february_title": "Февраль грамматикасы һәм еш очрый торган фигыльләр"
+  },
+  "desk": {
+    "front_page": "Төп бит",
+    "saturday_mistakes": "Шимбә хаталары",
+    "thursday_stories": "Пәнҗешәмбе хикәяләре",
+    "cosytalks": "COSYtalks",
+    "grammar": "Грамматика",
+    "grammar_by_cosy": "COSY грамматикасы",
+    "words": "Сүзләр",
+    "words_by_cosy": "COSY сүзләре",
+    "grammar_made_cosy": "Йомшак грамматика",
+    "say_it": "Әйтегез",
+    "culture_quotes": "Мәдәният һәм цитаталар",
+    "long_reads": "Озын укулар",
+    "cosy_events": "Йомшак чаралар",
+    "the_podcast": "Подкаст",
+    "back_issues": "Элекке саннар",
+    "reflections": "Уйланулар"
+  },
+  "notFound": {
+    "titleTag": "Бит табылмады | COSYmagazine",
+    "title": "Бу бит сценарийдан чыгып киткән.",
+    "lede": "Сез эзләгән мәкалә монда юк. Журналда тагын күп материал бар.",
+    "back": "Журналга кайту"
+  }
+}

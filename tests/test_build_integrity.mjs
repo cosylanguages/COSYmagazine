@@ -351,21 +351,38 @@ test('non-English pages do not leak raw English issue labels', () => {
 });
 
 
-test('article-track pages without an interface dictionary use their source issue title', () => {
+test('article-track pages have localized chrome keys and issue labels', () => {
+  const partialLangs = new Set(['ba', 'br', 'cv', 'de', 'es', 'hy', 'ka', 'pt', 'tt']);
+  const flatten = (o, prefix = '', out = {}) => {
+    for (const k of Object.keys(o)) {
+      const key = prefix ? `${prefix}.${k}` : k;
+      if (o[k] && typeof o[k] === 'object') flatten(o[k], key, out);
+      else out[key] = o[k];
+    }
+    return out;
+  };
+
   for (const post of sourcePosts.values()) {
     if (post.draft) continue;
     const lang = post.language || 'en';
-    if (fs.existsSync(path.join(ROOT, 'js', 'i18n', `${lang}.json`))) continue;
+    if (lang === 'en') continue;
     const htmlPath = path.join(ROOT, `${post.slug}.html`);
     if (!fs.existsSync(htmlPath)) continue;
     const html = fs.readFileSync(htmlPath, 'utf-8');
     const label = (html.match(/data-issue-label="([^"]*)"/) || [])[1];
-    const decoded = String(label || '')
-      .replace(/&amp;/g, '&')
-      .replace(/&#39;/g, "'")
-      .replace(/&quot;/g, '"')
-      .replace(/&lt;/g, '<')
-      .replace(/&gt;/g, '>');
-    assert.equal(decoded, post.issue?.title || '', `${post.slug} (${lang}) should keep its localized source issue title`);
+    assert.ok(label && label.trim(), `${post.slug} (${lang}) needs an issue label`);
+    assert.ok(
+      !/—\s*(January|February|March|April|May|June|July|August|September|October|November|December)\s+Issue/.test(label),
+      `${post.slug} (${lang}) still has an English issue label`
+    );
+    if (!partialLangs.has(lang)) continue;
+    const dictPath = path.join(ROOT, 'js', 'i18n', `${lang}.json`);
+    assert.ok(fs.existsSync(dictPath), `${lang} needs a core post-page dictionary`);
+    const dict = flatten(JSON.parse(fs.readFileSync(dictPath, 'utf-8')));
+    for (const attr of ['data-i18n', 'data-i18n-title', 'data-i18n-aria-label']) {
+      for (const m of html.matchAll(new RegExp(`${attr}="([^"]+)"`, 'g'))) {
+        assert.ok(dict[m[1]], `${post.slug} (${lang}) uses ${m[1]}, missing from js/i18n/${lang}.json`);
+      }
+    }
   }
 });
