@@ -10,7 +10,8 @@ directly, so generated output is committed (see the note at the bottom of
 npm install
 npm run build        # content/**/posts/*.json -> <slug>.html, index.json, posts.json, og/, podcast.xml, sitemap.xml, content-manifest.json
 npm run build:og:jpg # after cover/post changes: 1200x630 social cards in og/
-npm run validate     # schema + i18n dictionaries
+npm run validate     # schema + i18n dictionaries + translation-family audit
+npm run validate:translations  # translationOf families only; short hubs are notes, stubs are errors
 npm test             # node --test tests/*.mjs  (CommonJS scripts; .mjs tests are ESM)
 npx playwright install chromium  # one-time browser install
 npx playwright test  # E2E specs in tests/*.spec.ts
@@ -40,6 +41,13 @@ changes; the JPEGs are committed and used by `og:image`.
   posts. Regenerate it with the build; do not hand-edit.
 - Discovery lives in one place: `scripts/build/lib/content-paths.js` (`listPostFiles()`).
   Add new content roots there rather than re-globbing the tree.
+- `readingTime` is recomputed at build from visible prose at 200 wpm. The value in a
+  post source is only a fallback; do not trust it on long list articles.
+- `artDirection.fonts` are normalized to faces the site actually loads
+  (`Fraunces`, `Commissioner`, `Caveat`, `Literata`) by `scripts/build/lib/fonts.js`.
+  Legacy names (`DM Sans`, `Fraunces Italic`) are aliases, not separate faces.
+- `selectEditionPosts()` prefers the longer same-language member of a `translationOf`
+  family. A short multilingual hub must not replace the full deep dive in a sold PDF.
 
 ## Architecture
 
@@ -59,6 +67,8 @@ changes; the JPEGs are committed and used by `og:image`.
   | `post-page.js` | the full `<slug>.html` document template |
   | `catalog.js` | `posts.json` and `index.json` |
   | `audio.js` | podcast embed resolution, `hasPlayer`, player box |
+  | `fonts.js` | resolves legacy font names to the faces `css/fonts.css` loads |
+  | `reading-time.js` | visible-prose word count and build-time reading time |
   | `content-paths.js` | where post sources live: `listPostFiles()`, `walkJson()` |
 
   `blocks.js` and `post-page.js` are pure: callers pass `{ isFirstParagraph, slug, lang }`
@@ -176,6 +186,9 @@ changes; the JPEGs are committed and used by `og:image`.
   `issue.number` like `"Vol. 2026 — December Issue"`) must be normalized/localized
   before display, or English leaks onto non-English pages. `build-blog.js` normalizes
   issue numbers to `Vol. YYYY.MM` and derives issue titles from the month.
+- Top 100 variant `title`, `dek`, `kicker`, body category labels, section headings,
+  item counts, cross-link banner and tags are localized. `scripts/content/localize_top100_body.py`
+  holds the glossary and is idempotent; use it when adding a new Top 100 variant.
 - `tests/blog_i18n_script_validation.spec.ts` renders every non-English page and
   asserts no untranslated English UI strings. Its brand allowlist is for legitimate
   external brand names only — never widen it to silence a real leak.

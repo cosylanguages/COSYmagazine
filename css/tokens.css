@@ -7,8 +7,8 @@
 /* Supporting Latin, Cyrillic (RU), and Greek (EL) character sets */
 :root {
   --blog-font-display: 'Fraunces', 'Lora', Georgia, 'Times New Roman', serif;
-  --blog-font-body: 'DM Sans', 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --blog-font-accent: 'Fraunces Italic', 'Lora', Georgia, serif;
+  --blog-font-body: 'Commissioner', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --blog-font-accent: 'Fraunces', 'Lora', Georgia, serif;
   --blog-font-mono: 'Courier New', Courier, monospace;
 
   /* Type Scale */

@@ -31,7 +31,7 @@ html[data-theme="dark"] {
   container-type: inline-size;
   box-sizing: border-box;
   margin: 1.5rem 0;
-  font-family: var(--blog-font-body, 'DM Sans', sans-serif);
+  font-family: var(--blog-font-body, 'Commissioner', sans-serif);
   color: var(--blog-ink-primary, #1c1917);
   break-inside: avoid;
   page-break-inside: avoid;
@@ -454,7 +454,7 @@ html[data-theme="dark"] .notebook-margin-line {
   border: 1px solid var(--blog-border-delicate, #e7e0d6);
   border-top: 4px solid var(--post-palette-accent, #0d9488);
   border-radius: var(--av-radius);
-  font-family: var(--blog-font-body, 'DM Sans', sans-serif);
+  font-family: var(--blog-font-body, 'Commissioner', sans-serif);
   color: var(--blog-ink-primary, #1c1917);
   break-inside: avoid;
   page-break-inside: avoid;

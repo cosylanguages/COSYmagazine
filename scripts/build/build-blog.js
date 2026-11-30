@@ -36,6 +36,8 @@ const {
 } = require('./lib/issues.js');
 
 const { listPostFiles } = require('./lib/content-paths.js');
+const { normalizeArtDirection, resolveFont } = require('./lib/fonts.js');
+const { estimateReadingTime } = require('./lib/reading-time.js');
 
 const BLOG_DIR = path.join(__dirname, '..', '..');
 const GUIDES_FILE = path.join(BLOG_DIR, 'guides.json');
@@ -97,6 +99,9 @@ async function buildBlog() {
       errors.push(`[${file}] JSON Parse Error: ${e.message}`);
       return;
     }
+
+    postData.artDirection = normalizeArtDirection(postData.artDirection);
+    postData.readingTime = estimateReadingTime(postData.blocks);
 
     const valErrors = validatePostSchema(postData, file);
     if (valErrors.length > 0) {
@@ -192,9 +197,9 @@ async function buildBlog() {
       : (post.issue?.title || 'COSY Editorial');
 
     const palette = post.artDirection?.palette || ['#0d9488', '#faf7f2', '#1e293b', '#d69e2e'];
-    const fontDisplay = post.artDirection?.fonts?.display || 'Fraunces';
-    const fontText = post.artDirection?.fonts?.text || 'DM Sans';
-    const fontAccent = post.artDirection?.fonts?.accent || 'Fraunces';
+    const fontDisplay = resolveFont(post.artDirection?.fonts?.display, 'Fraunces');
+    const fontText = resolveFont(post.artDirection?.fonts?.text, 'Commissioner');
+    const fontAccent = resolveFont(post.artDirection?.fonts?.accent, 'Fraunces');
 
     const playerReady = hasPlayer(post);
     if (post.podcast && !playerReady) {

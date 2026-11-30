@@ -9,9 +9,10 @@
     "build:issue:pdf": "node scripts/ops/build-issue-pdf.js",
     "publish:issue:pdf": "node scripts/ops/publish-issue-pdf.js",
     "upload:issue:pdf": "node scripts/ops/upload-pdf-to-supabase.js",
-    "validate": "node scripts/build/validate-blog-schema.js",
+    "validate": "node scripts/build/validate-blog-schema.js && node scripts/build/validate-translations.js",
     "test": "node --test tests/*.mjs",
-    "test-e2e": "playwright test"
+    "test-e2e": "playwright test",
+    "validate:translations": "node scripts/build/validate-translations.js"
   },
   "dependencies": {
     "@pdf-lib/fontkit": "^1.1.1",

@@ -20,7 +20,7 @@
 
 
 const SERIF = "Fraunces, 'Lora', Georgia, 'Times New Roman', serif";
-const SANS = "Commissioner, 'DM Sans', Helvetica, Arial, sans-serif";
+const SANS = "Commissioner, Helvetica, Arial, sans-serif";
 
 const MASTHEAD_TEXT = 'COSYMAGAZINE';
 

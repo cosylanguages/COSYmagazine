@@ -213,7 +213,7 @@ export function generateTicketStub({ width, height, palette, prng }) {
         <circle cx="${x + w}" cy="${y + h/2}" r="10" fill="${bg}" />
         <line x1="${x + 40}" y1="${y + 10}" x2="${x + 40}" y2="${y + h - 10}" stroke="${fillClr}" stroke-dasharray="3 3" stroke-width="1.5" opacity="0.6" />
         <text x="${x + 52}" y="${y + 35}" fill="${palette[0] || '#3B2338'}" font-family="Fraunces, serif" font-size="12" font-weight="bold">COSYMAGAZINE</text>
-        <text x="${x + 52}" y="${y + 55}" fill="${palette[0] || '#3B2338'}" font-family="DM Sans, sans-serif" font-size="10" opacity="0.75">ADMIT ONE • PASS</text>
+        <text x="${x + 52}" y="${y + 55}" fill="${palette[0] || '#3B2338'}" font-family="Commissioner, sans-serif" font-size="10" opacity="0.75">ADMIT ONE • PASS</text>
       </g>
     `;
   }
@@ -393,8 +393,8 @@ export function generatePostcardStamp({ width, height, palette, prng }) {
     <g class="airmail-stripes">${stripes}</g>
     <circle cx="${pmX}" cy="${pmY}" r="${pmR}" fill="none" stroke="${blue}" stroke-width="2" stroke-dasharray="5 3" opacity="0.35" />
     <circle cx="${pmX}" cy="${pmY}" r="${pmR * 0.8}" fill="none" stroke="${blue}" stroke-width="1" opacity="0.25" />
-    <text x="${pmX}" y="${pmY - 4}" fill="${palette[0] || '#2B3542'}" font-family="DM Sans, sans-serif" font-size="9" font-weight="bold" text-anchor="middle" opacity="0.5">COSY POST</text>
-    <text x="${pmX}" y="${pmY + 10}" fill="${palette[0] || '#2B3542'}" font-family="DM Sans, sans-serif" font-size="8" text-anchor="middle" opacity="0.4">AIR MAIL</text>
+    <text x="${pmX}" y="${pmY - 4}" fill="${palette[0] || '#2B3542'}" font-family="Commissioner, sans-serif" font-size="9" font-weight="bold" text-anchor="middle" opacity="0.5">COSY POST</text>
+    <text x="${pmX}" y="${pmY + 10}" fill="${palette[0] || '#2B3542'}" font-family="Commissioner, sans-serif" font-size="8" text-anchor="middle" opacity="0.4">AIR MAIL</text>
     ${postmarkLines}
   `;
 }
