@@ -397,7 +397,11 @@
     "blueprint_label": "Carta editoriale",
     "edition": "Edizione italiana",
     "volume_label": "Vol.",
-    "about_edition": "Informazioni su questa edizione"
+    "about_edition": "Informazioni su questa edizione",
+    "coverage_title": "Lingue e livelli",
+    "coverage_note": "Inglese, francese e russo coprono A0–C2. Italiano e greco coprono A0–B2. Le altre lingue sono A0–A1 / A2.",
+    "coverage_edition": "Edizione completa",
+    "coverage_articles": "Articoli"
   },
   "section": {
     "words_desk": "Angolo delle Parole",

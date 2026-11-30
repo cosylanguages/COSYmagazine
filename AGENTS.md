@@ -79,6 +79,9 @@ changes; the JPEGs are committed and used by `og:image`.
 - `js/art/generator.js` (ESM) draws covers/motifs and is imported by the build,
   `index.html`, `dev/art-contact-sheet.html`, and tests. `js/art/` has its own
   `package.json` with `"type": "module"` so Node does not warn about the ESM/CJS mix there.
+- `js/languages.js` is the UMD map of language names, flags, teaching ranges and
+  edition status. The newsstand loads it as `window.COSY_LANGUAGES`; the catalog build
+  `require`s it. Add a language there, not in per-page copies.
 - `js/` intentionally mixes ES modules (art, stage, flipbook, podcast-box, podcast-embed)
   with CommonJS files loaded by node tests (editor, studio-core, print-spec, …). The repo
   root must stay CommonJS because the `scripts/` files use `require`, and `js/` cannot be flipped
@@ -105,10 +108,15 @@ changes; the JPEGs are committed and used by `og:image`.
 
 ## Issues and editions
 
+- Language coverage lives in one map, `js/languages.js` (UMD: browser and build).
+  English, French and Russian run **A0–C2** and are the only full editions. Italian and
+  Greek run **A0–B2** as article tracks. `es`, `de`, `pt`, `hy`, `ka`, `tt`, `ba`, `br`
+  and `cv` are the teachers' **A0–A1 / A2** track. Per-article `level` remains the
+  authority for an individual piece; the map is the teaching range and edition policy.
 - An issue is published as one **edition per edition language**. Only `en`, `fr`, `ru`
   have editions (`EDITION_LANGS` in `scripts/build/generate-issues-catalog.js`). Other languages
-  (`es`, `de`, `pt`, `hy`, `ka`, `tt`, `ba`, `br`, `cv`) publish articles that live inside
-  the edition written in their own language — they are not separate issues.
+  publish articles that live inside the edition written in their own language — they are
+  not separate issues. Do not infer edition status from article count.
 - An article belongs to the edition matching its own `language`, so the English edition
   lists English articles only. The language pills on each catalog card still link every
   published variant, so nothing becomes unreachable.

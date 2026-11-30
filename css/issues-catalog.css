@@ -23,6 +23,54 @@
 .cat-nav-pill:hover { border-color: var(--cosy-color-primary, #3f6b4b); color: var(--cosy-color-primary, #3f6b4b); }
 .cat-summary { margin: 0 0 2rem; font-size: .9rem; color: var(--ink-muted, #5a5a50); }
 
+.cat-coverage {
+  margin: 0 0 2rem;
+  padding: 1.1rem 1.25rem 1.2rem;
+  border: 1px solid var(--border, rgba(74,107,80,.2));
+  border-radius: 16px;
+  background: var(--warm-white, #fffdf8);
+}
+.cat-coverage h2 {
+  margin: 0 0 .35rem;
+  font-family: var(--font-serif, Georgia, serif);
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+.cat-coverage-note {
+  margin: 0 0 .9rem;
+  color: var(--ink-muted, #5a5a50);
+  font-size: .88rem;
+  line-height: 1.5;
+}
+.cat-coverage-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: .45rem 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.cat-coverage-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .35rem .45rem;
+  font-size: .86rem;
+}
+.cat-coverage-flag { font-size: 1rem; line-height: 1; }
+.cat-coverage-name { font-weight: 700; }
+.cat-coverage-level {
+  color: var(--ink-muted, #5a5a50);
+  font-variant-numeric: tabular-nums;
+}
+.cat-coverage-kind {
+  margin-left: auto;
+  color: var(--ink-muted, #5a5a50);
+  font: 700 .68rem/1 var(--font-sans, system-ui);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
 .cat-issue {
   margin: 0 0 3rem;
   padding: 1.5rem clamp(1rem, 2.5vw, 2rem) 1.75rem;
@@ -132,6 +180,16 @@
   color: var(--ink, #2B2B2B);
 }
 .cat-edition-flag { font-size: 1.1rem; }
+.cat-edition-level {
+  padding: .15rem .45rem;
+  border: 1px solid var(--border, rgba(74,107,80,.22));
+  border-radius: 999px;
+  color: var(--ink-muted, #5a5a50);
+  font-family: 'Commissioner', system-ui, sans-serif;
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+}
 .cat-edition-count {
   font-family: 'Commissioner', system-ui, sans-serif;
   font-size: .78rem;
@@ -214,12 +272,17 @@
 .cat-lang-pill.is-base { border-color: var(--cosy-color-primary, #3f6b4b); }
 .cat-empty { color: var(--ink-muted, #5a5a50); }
 
-html[data-theme="dark"] .cat-issue { background: #1b251e; border-color: rgba(255,255,255,.12); }
+html[data-theme="dark"] .cat-issue,
+html[data-theme="dark"] .cat-coverage { background: #1b251e; border-color: rgba(255,255,255,.12); }
 html[data-theme="dark"] .cat-issue-head { border-bottom-color: rgba(255,255,255,.1); }
 html[data-theme="dark"] .cat-article { background: #243027; border-color: rgba(255,255,255,.1); }
 html[data-theme="dark"] .cat-issue-vibe,
 html[data-theme="dark"] .cat-article-dek,
 html[data-theme="dark"] .cat-issue-count,
+html[data-theme="dark"] .cat-coverage-note,
+html[data-theme="dark"] .cat-coverage-level,
+html[data-theme="dark"] .cat-coverage-kind,
+html[data-theme="dark"] .cat-edition-level,
 html[data-theme="dark"] .cat-summary { color: #a3b899; }
 html[data-theme="dark"] .cat-article-title { color: #FAF7F2; }
 html[data-theme="dark"] .cat-nav-pill { background: #1b251e; border-color: rgba(255,255,255,.14); color: #FAF7F2; }

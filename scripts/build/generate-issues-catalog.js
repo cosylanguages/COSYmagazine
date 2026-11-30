@@ -23,22 +23,15 @@ const BASE = 'https://cosylanguages.github.io/COSYmagazine/';
 
 const UI_LANGS = ['en', 'fr', 'it', 'ru', 'el'];
 
-// Languages that get a full monthly edition of their own. Other languages (es, de, pt,
-// hy, ka, tt, ba, br, cv) publish individual articles that live inside the edition whose
-// language they are written in — they are not separate issues.
-const EDITION_LANGS = ['en', 'fr', 'ru'];
+const LANGUAGES = require('../../js/languages.js');
 
-const LANG_NAMES = {
-  en: 'English', fr: 'Français', it: 'Italiano', ru: 'Русский', el: 'Ελληνικά',
-  es: 'Español', de: 'Deutsch', pt: 'Português', hy: 'Հայերեն', ka: 'ქართული',
-  tt: 'Татарча', ba: 'Башҡортса', br: 'Brezhoneg', cv: 'Чӑвашла'
-};
+// Full monthly editions are the A0–C2 languages. Italian and Greek publish A0–B2
+// article tracks; the remaining languages are the teachers' A0–A1 / A2 track.
+const EDITION_LANGS = Object.keys(LANGUAGES).filter((code) => LANGUAGES[code].edition);
 
-const LANG_FLAGS = {
-  en: '🇬🇧', fr: '🇫🇷', it: '🇮🇹', ru: '🇷🇺', el: '🇬🇷',
-  es: '🇪🇸', de: '🇩🇪', pt: '🇵🇹', hy: '🇦🇲', ka: '🇬🇪',
-  tt: '🌐', ba: '🌐', br: '🌐', cv: '🌐'
-};
+const LANG_NAMES = Object.fromEntries(Object.entries(LANGUAGES).map(([code, meta]) => [code, meta.name]));
+const LANG_FLAGS = Object.fromEntries(Object.entries(LANGUAGES).map(([code, meta]) => [code, meta.flag]));
+const LANG_LEVELS = Object.fromEntries(Object.entries(LANGUAGES).map(([code, meta]) => [code, meta.levels]));
 
 // Desk labels are localized in js/i18n/*.json under the `desk` object.
 const DESK_KEYS = {
@@ -101,7 +94,8 @@ function renderLanguagePills(article, readInLabel, allLanguagesLabel) {
   return hub + article.variants.map((v) => {
     const name = LANG_NAMES[v.language] || v.language.toUpperCase();
     const flag = LANG_FLAGS[v.language] || '🌐';
-    return `<a class="cat-lang-pill${v === article.base ? ' is-base' : ''}" href="${esc(v.slug)}.html" lang="${esc(v.language)}" hreflang="${esc(v.language)}" title="${esc(name)}">${flag} ${esc(v.language.toUpperCase())}<span class="visually-hidden"> — <span data-i18n="catalog.read_in">${esc(readInLabel)}</span> ${esc(name)}</span></a>`;
+    const title = [name, LANG_LEVELS[v.language]].filter(Boolean).join(' · ');
+    return `<a class="cat-lang-pill${v === article.base ? ' is-base' : ''}" href="${esc(v.slug)}.html" lang="${esc(v.language)}" hreflang="${esc(v.language)}" title="${esc(title)}">${flag} ${esc(v.language.toUpperCase())}<span class="visually-hidden"> — <span data-i18n="catalog.read_in">${esc(readInLabel)}</span> ${esc(name)}</span></a>`;
   }).join('');
 }
 
@@ -121,6 +115,24 @@ function renderArticle(article, display, readInLabel, allLanguagesLabel) {
           </div>
           <div class="cat-lang-pills" data-i18n-aria-label="catalog.read_in" aria-label="${esc(readInLabel)}">${renderLanguagePills(article, readInLabel, allLanguagesLabel)}</div>
         </li>`;
+}
+
+function renderCoverage(c) {
+  const rows = Object.entries(LANGUAGES).map(([code, meta]) => `
+        <li class="cat-coverage-item" lang="${esc(code)}">
+          <span class="cat-coverage-flag" aria-hidden="true">${meta.flag}</span>
+          <span class="cat-coverage-name">${esc(meta.name)}</span>
+          <span class="cat-coverage-level">${esc(meta.levels)}</span>
+          <span class="cat-coverage-kind" data-i18n="catalog.coverage_${meta.edition ? 'edition' : 'articles'}">${esc(c(meta.edition ? 'coverage_edition' : 'coverage_articles', meta.edition ? 'Full edition' : 'Articles'))}</span>
+        </li>`).join('');
+
+  return `
+    <section class="cat-coverage" aria-labelledby="cat-coverage-title">
+      <h2 id="cat-coverage-title" data-i18n="catalog.coverage_title">${esc(c('coverage_title', 'Languages and levels'))}</h2>
+      <p class="cat-coverage-note" data-i18n="catalog.coverage_note">${esc(c('coverage_note', 'English, French and Russian run A0–C2. Italian and Greek run A0–B2. All other languages are A0–A1 / A2.'))}</p>
+      <ul class="cat-coverage-list">${rows}
+      </ul>
+    </section>`;
 }
 
 function issueTitleFor(issue, dict) {
@@ -227,6 +239,7 @@ async function build() {
           <h3 class="cat-edition-head">
             <span class="cat-edition-flag" aria-hidden="true">${LANG_FLAGS[lang] || '🌐'}</span>
             <span class="cat-edition-lang">${esc(langName)}</span>
+            <span class="cat-edition-level">${esc(LANG_LEVELS[lang] || '')}</span>
             <span class="cat-edition-count"><span data-i18n-count="catalog.count_article" data-count="${editionArticles.length}">${editionArticles.length} articles</span></span>
             ${isPodcast(issue.number) ? '' : `<button type="button" class="cat-btn cat-btn-edition" data-action="download-issue-pdf" data-issue-id="${esc(issue.number)}" data-issue-number="${esc(issue.number)}" data-issue-language="${esc(lang)}" data-issue-title="${esc(heading)} (${esc(langName)})">📥 ${esc(langName)} PDF</button>`}
           </h3>
@@ -355,7 +368,9 @@ async function build() {
 
     <p class="cat-summary"><span data-i18n-count="catalog.count_article" data-count="${totalArticles}">${totalArticles} articles</span> · <span data-i18n-count="catalog.count_issue" data-count="${issues.length}">${issues.length} issues</span></p>
 
-    ${body}
+    ${renderCoverage(c)}
+
+${body}
   </main>
 
   <footer id="cosy-footer"></footer>

@@ -397,7 +397,11 @@
     "blueprint_label": "Charte éditoriale",
     "edition": "Édition française",
     "volume_label": "Vol.",
-    "about_edition": "À propos de cette édition"
+    "about_edition": "À propos de cette édition",
+    "coverage_title": "Langues et niveaux",
+    "coverage_note": "L’anglais, le français et le russe vont de A0 à C2. L’italien et le grec vont de A0 à B2. Les autres langues sont A0–A1 / A2.",
+    "coverage_edition": "Édition complète",
+    "coverage_articles": "Articles"
   },
   "section": {
     "words_desk": "Le Coin des Mots",

@@ -26,6 +26,14 @@ content/
 - `content-manifest.json` (generated) maps each slug to its source path so the studio
   in `editor.html` can load posts. Do not hand-edit it.
 
+## Language coverage
+
+The canonical map is `js/languages.js`. English, French and Russian are full
+A0–C2 editions. Italian and Greek are A0–B2 article tracks. Spanish, German,
+Portuguese, Armenian, Georgian, Tatar, Bashkir, Breton and Chuvash are the
+teachers' A0–A1 / A2 track. An individual post's `level` is still the authority
+for that piece; do not widen it just because its language has a wider edition.
+
 ## Adding a new issue
 
 Create `content/issues/<YYYY-MM>/posts/`, add the posts with a matching
