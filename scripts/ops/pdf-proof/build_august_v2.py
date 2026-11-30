@@ -18,7 +18,7 @@ DEPT = {
     'wonder_column': "I Couldn\u2019t Help But Wonder", 'founder_interview': 'In Conversation: Founder',
     'debatable_relatable': 'Debatable & Relatable', 'mind_matters': 'Mind Matters', 'words_desk': 'Words Desk',
     'if_you_were': 'If You Were', 'science_expander': 'Keeping Up with Science', 'life_with_without': 'My Life With & Without',
-    'idiom_detective': 'Idiom Detective', 'cosy_sightings': 'COSY Sightings', 'greatest_quotes': 'The Greatest Quotes',
+    'idiom_detective': 'Idiom Detective', 'cosy_sightings': 'COSYlanguages Sightings', 'greatest_quotes': 'The Greatest Quotes',
     'cultural_salon': "The Month\u2019s List", 'culinary_salon': 'Culinary Salon', 'thematic_crossword': 'The Thematic Crossword'}
 
 # which English post stands for each department (the near-duplicate "-en"/"-english" twins are not printed twice)
@@ -51,7 +51,7 @@ def header_flow(d, byline=None):
 def build_dept(path, first, d, qa=False, visual=None, byline=None, compact=True):
     """one department: optional full-page visual opener (left page), then header + two-column text"""
     z = dict(leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0)
-    section = DEPT.get(d['section'], 'COSY')
+    section = DEPT.get(d['section'], 'COSYlanguages')
     temps = [T_('first', 'first', bg_cream), T_('body', 'body', bg_cream)]
     story = []
     if visual:
@@ -120,13 +120,13 @@ def build_interlude2(path, first, quote, cap):
 
 # ---- cover (real departments, documented subtitle)
 def build_cover2(path):
-    c = rl_canvas.Canvas(path, pagesize=(W, H)); c.setTitle('COSY Magazine, Vol. 2026.08')
+    c = rl_canvas.Canvas(path, pagesize=(W, H)); c.setTitle('COSYmagazine, Vol. 2026.08')
     c.setFillColor(FIELD); c.rect(0, 0, W, H, stroke=0, fill=1); m = 30
     tracked(c, ISSUE + '  \u00b7  AUGUST 2026', m, H - 36, 'Jost-M', 6.8, 1.8, MINT)
     tracked(c, 'BACK TO SCHOOL ISSUE', W - m, H - 36, 'Jost-M', 6.8, 1.8, MINT, 'r')
-    target = W - 2 * m - 6; size = target / stringWidth('COSY', 'Bodoni-M', 1)
+    target = W - 2 * m - 6; size = target / stringWidth('COSYlanguages', 'Bodoni-M', 1)
     capH = cap_height('BodoniMasthead.ttf') * size; base = H - 62 - capH
-    c.setFillColor(CREAM); c.setFont('Bodoni-M', size); c.drawCentredString(W / 2, base, 'COSY')
+    c.setFillColor(CREAM); c.setFont('Bodoni-M', size); c.drawCentredString(W / 2, base, 'COSYlanguages')
     aw = 262; ax = (W - aw) / 2; atop = base + capH * 0.42; ay = 196
     draw_slot(c, 'arch', ax, ay, aw, atop - ay, 'cover')
     c.setFillColor(CREAM); c.setFont('Caveat', 22)
@@ -188,14 +188,14 @@ def build_credits2(path, first, slots):
     s += [P('<font name="Bodoni-M" size="13">Bodoni Moda</font> for the masthead and numerals. <font name="FrD" size="12">Fraunces</font> for headlines. EB Garamond for text. '
             '<font name="Jost-M" size="8.5">JOST</font> for labels and kickers. <font name="Caveat" size="14" color="%s">Caveat</font> for margin notes.' % ACC_HEX, b)]
     s += h('IMAGE CREDITS')
-    s += [P('This proof contains no photographs. Image slots are reserved for COSY\u2019s own photography or public-domain / openly licensed work. '
+    s += [P('This proof contains no photographs. Image slots are reserved for COSYlanguages\u2019s own photography or public-domain / openly licensed work. '
             'Each image added later is listed here with its source, licence and author.', b), Spacer(1, 8)]
     rows = [['Slot', 'Source / author', 'Licence', 'Page']] + [[n, '\u2014', '\u2014', str(p)] for n, p in slots]
     cs = S('tc', fontName='Jost', fontSize=8, leading=11)
     t = Table([[P(esc(x), S('th', fontName='Jost-M', fontSize=6.6, leading=9, textColor=ACC, charSpace=1.2) if i == 0 else cs) for x in r] for i, r in enumerate(rows)],
               colWidths=[130, FULLW - 270, 90, 50])
     t.setStyle(TableStyle([('LINEBELOW', (0, 0), (-1, -1), 0.5, RULE), ('LEFTPADDING', (0, 0), (-1, -1), 0), ('TOPPADDING', (0, 0), (-1, -1), 6), ('BOTTOMPADDING', (0, 0), (-1, -1), 6)]))
-    s += [t] + h('RIGHTS') + [P('\u00a9 2020\u20132026 COSY Languages. All rights reserved.', b)]
+    s += [t] + h('RIGHTS') + [P('\u00a9 2020\u20132026 COSYlanguages. All rights reserved.', b)]
     return run(path, first, 'Back of Book', s, [T_('cred', 'wide', bg_cream)])
 
 def build_notes(path, first):
@@ -242,7 +242,7 @@ def main():
     w = PdfWriter()
     for name in book:
         for pgo in PdfReader(p(name)).pages: w.add_page(pgo)
-    w.add_metadata({'/Title': 'COSY Magazine, Vol. 2026.08, Get ready for school (English edition, proof)', '/Author': 'COSY Languages'})
+    w.add_metadata({'/Title': 'COSYmagazine, Vol. 2026.08, Get ready for school (English edition, proof)', '/Author': 'COSYlanguages'})
     final = os.path.join(HERE, 'COSYmagazine_2026-08_Get-ready-for-school_EN_v2.pdf')
     with open(final, 'wb') as f: w.write(f)
     print('pages', len(w.pages), '->', final); print(pg)

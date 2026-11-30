@@ -7,7 +7,7 @@ This guide details all components, database structures, security policies, stora
 ## 1. Supabase Project Architecture Overview
 
 COSYmagazine operates as a static client application on GitHub Pages, tightly integrated with Supabase for:
-1. **Authentication & Identity**: User logins synchronized with the COSY ecosystem (`COSYlanguages/login.html`).
+1. **Authentication & Identity**: User logins synchronized with the COSYlanguages ecosystem (`COSYlanguages/login.html`).
 2. **Founder & Staff Privileges**: Studio editing rights in `editor.html` (`founder`, `admin`, `owner` roles).
 3. **Paywall Entitlement Verification**: Gating flipbook spreads (Page 4+) and subscriber-only features via `js/cms-auth.js` and `js/flipbook.js`.
 4. **Secure Asset Storage**: Private bucket `magazine-editions` for high-resolution printable PDFs, preventing public harvesting.

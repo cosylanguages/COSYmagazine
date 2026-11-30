@@ -4,7 +4,7 @@
 
 **Live:** https://cosylanguages.github.io/COSYmagazine/
 
-Part of the COSY ecosystem. Hub: [COSYlanguages](https://github.com/cosylanguages/COSYlanguages) · Practice: [COSYpractice](https://github.com/cosylanguages/COSYpractice) · Tools: [COSYtools](https://github.com/cosylanguages/COSYtools).
+Part of the COSYlanguages ecosystem. Hub: [COSYlanguages](https://github.com/cosylanguages/COSYlanguages) · Practice: [COSYpractice](https://github.com/cosylanguages/COSYpractice) · Tools: [COSYtools](https://github.com/cosylanguages/COSYtools).
 
 ## How it works
 Every article is one JSON file under `content/`, validated against `docs/reference/SCHEMA.md`. A build turns them into static pages. **Adding an article needs no code change.**
@@ -40,7 +40,7 @@ See [docs/publishing/MAGAZINE_PDF_UPLOAD.md](docs/publishing/MAGAZINE_PDF_UPLOAD
 | `scripts/content/` | Python scripts that rewrite `content/**/posts/*.json` in bulk |
 | `scripts/archive/` | One-off scripts kept for reference, not wired to any command |
 | `docs/` | [Authoring, issues, publishing and reference docs](docs/README.md) |
-| `css/`, `js/`, `fonts/` | Design layer (shared COSY tokens, self-hosted Fraunces, Literata, Commissioner), shell, stage mode, flipbook |
+| `css/`, `js/`, `fonts/` | Design layer (shared COSYlanguages tokens, self-hosted Fraunces, Literata, Commissioner), shell, stage mode, flipbook |
 | `js/i18n/*.json` | Interface strings for the newsstand and post chrome |
 | `dev/` | Dev-only pages (cover art contact sheet, stage demo) |
 
@@ -50,4 +50,4 @@ Append `?stage=1` (16:9 presentation) or `?script=1` (teleprompter) to any artic
 ## Audio
 Episodes are linked only when the file exists at `audio/<slug>.mp3` (or `podcast.audioUrl` is an absolute URL). Until then an article shows "recording in production" and is left out of `podcast.xml`.
 
-© 2020–2026 COSY Languages. All rights reserved.
+© 2020–2026 COSYlanguages. All rights reserved.

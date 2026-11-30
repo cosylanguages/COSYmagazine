@@ -43,8 +43,8 @@
 
   const DESKS = [
     'COSYtalks',
-    'Grammar by COSY',
-    'Words by COSY',
+    'Grammar by COSYlanguages',
+    'Words by COSYlanguages',
     'Saturday Mistakes',
     'Thursday Stories',
     'Words',
@@ -2236,7 +2236,7 @@
             <textarea class="form-control" data-field="why" rows="2">${escapeHtml(block.why || '')}</textarea>
           </div>
           <div class="form-group">
-            <label>The COSY Rule (memorable guideline)</label>
+            <label>The COSYlanguages Rule (memorable guideline)</label>
             <input type="text" class="form-control" data-field="rule" value="${escapeHtml(block.rule || '')}">
           </div>
           <div class="form-group">
@@ -2363,7 +2363,7 @@
 
         return `
           <div class="form-group">
-            <label>Quick-fill from the COSY ecosystem</label>
+            <label>Quick-fill from the COSYlanguages ecosystem</label>
             <select class="form-control studio-link-picker">${presetOpts}</select>
           </div>
           <div class="form-row">
@@ -2372,7 +2372,7 @@
               <select class="form-control" data-field="destination">
                 <option value="cosytools" ${block.destination === 'cosytools' ? 'selected' : ''}>COSYtools</option>
                 <option value="practice" ${block.destination === 'practice' ? 'selected' : ''}>COSYpractice</option>
-                <option value="ecosystem" ${block.destination === 'ecosystem' ? 'selected' : ''}>COSY Ecosystem</option>
+                <option value="ecosystem" ${block.destination === 'ecosystem' ? 'selected' : ''}>COSYlanguages Ecosystem</option>
                 <option value="external" ${block.destination === 'external' ? 'selected' : ''}>External Website</option>
               </select>
             </div>
@@ -2511,7 +2511,7 @@
 
     const isWebsiteStandalone = !currentPost.issue;
     const issueText = isWebsiteStandalone
-      ? '🌐 COSY Website / Standalone'
+      ? '🌐 COSYlanguages Website / Standalone'
       : `${currentPost.issue.number} • ${currentPost.issue.title}`;
 
     const sectionBadge = currentPost.section
@@ -3224,7 +3224,7 @@
         try {
           const postData = JSON.parse(event.target.result);
           if (!postData || typeof postData !== 'object' || Array.isArray(postData) || !Array.isArray(postData.blocks)) {
-            throw new Error('this does not look like a COSY article (no "blocks" list)');
+            throw new Error('this does not look like a COSYlanguages article (no "blocks" list)');
           }
           setCurrentPost(postData);
           setStatus(`Imported "${file.name}"`, 'success');

@@ -4,6 +4,21 @@ Static, speaking-first language-learning magazine. GitHub Pages serves the repo
 directly, so generated output is committed (see the note at the bottom of
 `.gitignore`). Do not hand-edit generated files.
 
+## Brand naming
+
+- The brand is **COSYlanguages** — one word, lowercase `l`. Never use
+  `COSY Languages` or standalone `COSY` as the company name.
+- Ecosystem products keep their camel-case names: `COSYmagazine`,
+  `COSYpractice`, `COSYtools`, `COSYtalks`, `COSYstudio`, `COSYevents`,
+  `COSYgames`, `COSYdata` and `COSYscience`.
+- `COSY` remains only in established editorial and method terms such as
+  `COSY rule`, `COSY journey`, `COSY Manner`, `Cosy` as a style adjective
+  (`Grammar Made Cosy`), and the artwork monogram. Do not mechanically expand
+  those; they are not company references.
+- `tests/test_brand_naming.mjs` guards the legacy spellings and page titles.
+  It deliberately excludes the vendored `js/studio-core.js`, whose comment is
+  pinned to the upstream `COSYstudio` copy.
+
 ## Build & test
 
 ```bash
@@ -143,7 +158,7 @@ changes; the JPEGs are committed and used by `og:image`.
   `if_you_were`, `science_expander`, `life_with_without`, `greatest_quotes`) are openers and
   outros, not standalone essays: each one carries the issue's theme in its own words, hands over
   to the piece it opens (founder conversation, student conversation, the desk, teacher
-  conversation, the word list, Idiom Detective and COSY Sightings), and carries one
+  conversation, the word list, Idiom Detective and COSYlanguages Sightings), and carries one
   "This could be a good research question" marginalia block. `greatest_quotes` closes the main
   discussion. Their position varies per issue — that is what `printOrder` is for.
 - A department must not print an orphan mast: the article mast lives inside `.article-head`,

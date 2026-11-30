@@ -1,5 +1,5 @@
 /* ─────────────────────────────────────────────────────────────────────────────
-   COSY BUTTON CLASS SYSTEM ARCHITECTURE
+   COSYlanguages BUTTON CLASS SYSTEM ARCHITECTURE
 
    Core Base Classes (tokens defined in css/tokens.css - DO NOT OVERRIDE):
    - .btn-primary   : Solid primary action button (Sage green theme background)
@@ -599,7 +599,7 @@ body.theme-dark #cosy-nav {
   padding-right: 1.5rem;
 }
 
-/* ── COSY Editorial Callout Boxes ────────────────── */
+/* ── COSYlanguages Editorial Callout Boxes ────────────────── */
 .cosy-callout {
   background: var(--blog-paper-card, var(--warm-white, #fdfbf7));
   border: 1px solid var(--blog-border-delicate, rgba(74, 107, 80, 0.18));

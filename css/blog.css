@@ -1426,7 +1426,7 @@ h1, h2, h3, h4, h5, h6 {
     padding-left: 1.2rem;
 }
 
-/* COSY PODCAST BOX COMPONENT STYLING */
+/* COSYlanguages PODCAST BOX COMPONENT STYLING */
 .cosy-podcast-box {
     background: var(--surface, #ffffff);
     border: 1px solid var(--border-color, #e2e8f0);

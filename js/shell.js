@@ -1,6 +1,6 @@
 /**
  * COSYmagazine shell: top bar, footer, theme toggle and (on listing pages) the interface language.
- * Plain script, no dependencies. Preferences use the same localStorage keys as the other COSY sites
+ * Plain script, no dependencies. Preferences use the same localStorage keys as the other COSYlanguages sites
  * (they share the cosylanguages.github.io origin), so theme and language follow the reader around.
  */
 (function () {
@@ -132,7 +132,7 @@
     host.innerHTML =
       '<div class="bn-inner">' +
         '<a class="bn-brand" href="' + ECO.hub + '"><img src="images/logo.png" alt="" width="30" height="30"><span>COSY<b>languages</b></span></a>' +
-        '<nav class="bn-links" aria-label="COSY sites">' +
+        '<nav class="bn-links" aria-label="COSYlanguages sites">' +
           '<a href="' + ECO.courses + '" data-i18n="nav.courses">Courses</a>' +
           '<a href="' + ECO.practice + '" data-i18n="nav.practice">Practice</a>' +
           '<a href="index.html" aria-current="page" data-i18n="nav.magazine">Magazine</a>' +

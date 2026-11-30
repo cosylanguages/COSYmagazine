@@ -19,7 +19,7 @@ This document specifies the canonical JSON/Object schema for blog posts within t
 | `level` | `string` | Yes | CEFR proficiency level targeted by the content. | `"A1"`, `"A2"`, `"B1"`, `"B2"`, `"C1"`, `"C2"`, `"A0–A1"`, `"A1–A2"`, `"B1–B2"`, `"C1–C2"`, `"A0–B2"` |
 | `issue` | `object` | Yes for issue articles, optional for `evergreen` and `podcast-companion` | Magazine issue volume & title metadata object. Omit it entirely for standalone blog articles (do not invent a fake issue). | `{ "number": "Vol. 2026.08", "title": "Get ready for school" }` |
 | `date` | `string` | Yes | Publication date in `YYYY-MM-DD` ISO format. | `"2026-09-10"` |
-| `title` | `string` | Yes | Full article headline title. | `"Welcome to the COSY Editorial & Learning Corner"` |
+| `title` | `string` | Yes | Full article headline title. | `"Welcome to the COSYlanguages Editorial & Learning Corner"` |
 | `kicker` | `string` | Yes | Uppercase editorial kicker tag line above title. | `"EDITORIAL ROOM"` |
 | `dek` | `string` | Yes | Subheadline / article deck / summary description. | `"Welcome to our editorial room! Explore personal journal notes..."` |
 | `tags` | `string[]` | Yes | Array of topic tags for filtering. | `["Welcome", "EcosystemUpdate", "LanguageLearning"]` |

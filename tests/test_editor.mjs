@@ -63,14 +63,14 @@ test('CosyEditorBlocks - All 5 canonical website article presets pass schema val
   assert.ok(cosytalks.blocks.some(b => b.type === 'pullquote'));
 
   const grammarByCosy = Blocks.ARTICLE_PRESETS.find(p => p.id === 'preset-grammar-by-cosy').create();
-  assert.equal(grammarByCosy.desk, 'Grammar by COSY');
-  assert.ok(grammarByCosy.blocks.some(b => b.text && b.text.includes('cosy-timeline')), 'Grammar by COSY must include timeline element');
-  assert.ok(grammarByCosy.blocks.some(b => b.text && b.text.includes('dtree')), 'Grammar by COSY must include decision tree element');
+  assert.equal(grammarByCosy.desk, 'Grammar by COSYlanguages');
+  assert.ok(grammarByCosy.blocks.some(b => b.text && b.text.includes('cosy-timeline')), 'Grammar by COSYlanguages must include timeline element');
+  assert.ok(grammarByCosy.blocks.some(b => b.text && b.text.includes('dtree')), 'Grammar by COSYlanguages must include decision tree element');
 
   const wordsByCosy = Blocks.ARTICLE_PRESETS.find(p => p.id === 'preset-words-by-cosy').create();
-  assert.equal(wordsByCosy.desk, 'Words by COSY');
+  assert.equal(wordsByCosy.desk, 'Words by COSYlanguages');
   const tables = wordsByCosy.blocks.filter(b => b.type === 'table');
-  assert.ok(tables.length >= 2, 'Words by COSY must feature Stop! and Top Words tables');
+  assert.ok(tables.length >= 2, 'Words by COSYlanguages must feature Stop! and Top Words tables');
 
   const satMistakes = Blocks.ARTICLE_PRESETS.find(p => p.id === 'preset-saturday-mistakes').create();
   assert.equal(satMistakes.desk, 'Saturday Mistakes');

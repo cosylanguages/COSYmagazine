@@ -84,7 +84,7 @@ export class PodcastBoxComponent {
 
         <div class="podcast-box-body">
           <div class="podcast-title-row">
-            <h3 class="podcast-box-title">🎙️ ${this.escapeHtml(this.post.title || 'COSY Podcast Episode')}</h3>
+            <h3 class="podcast-box-title">🎙️ ${this.escapeHtml(this.post.title || 'COSYlanguages Podcast Episode')}</h3>
             <p class="podcast-box-dek">${this.escapeHtml(this.post.dek || this.post.summary || '')}</p>
           </div>
 

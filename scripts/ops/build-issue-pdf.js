@@ -949,7 +949,7 @@ async function buildHtml(volume, lang) {
   <div class="colophon">
     COSYmagazine · ${escapeHtml(label)} · ${escapeHtml(title)}<br>
     ${articleCount} ${escapeHtml(countWord(articleCount, countArticles))} · ${totalWords.toLocaleString('en-US')} ${escapeHtml(wordsUnit)} ·
-    © ${escapeHtml(volume.slice(0, 4))} COSY Languages
+    © ${escapeHtml(volume.slice(0, 4))} COSYlanguages
   </div>
 </section>`);
 
@@ -1003,7 +1003,7 @@ async function buildHtml(volume, lang) {
   return `<!doctype html>
 <html lang="${escapeHtml(lang)}"><head><meta charset="utf-8">
 <title>${escapeHtml(`${title} — ${label}`)}</title>
-<meta name="author" content="COSYmagazine · COSY Languages">
+<meta name="author" content="COSYmagazine · COSYlanguages">
 <meta name="description" content="${escapeHtml(`${title}. ${label}. ${articleCount} ${countWord(articleCount, countArticles)}, ${totalWords} ${wordsUnit}.`)}">
 <meta name="keywords" content="${escapeHtml(`COSYmagazine, language learning, ${title}, ${label}`)}">
 <meta name="generator" content="COSYmagazine print edition">
@@ -1322,7 +1322,7 @@ async function buildPdf(volume, lang, outPath, keepHtml) {
   });
 
   merged.setTitle(`${title} — ${label}`);
-  merged.setAuthor('COSYmagazine · COSY Languages');
+  merged.setAuthor('COSYmagazine · COSYlanguages');
   merged.setSubject(`${title}. ${label}.`);
   merged.setKeywords(['COSYmagazine', 'language learning', title, label]);
   merged.setCreator('COSYmagazine print edition');

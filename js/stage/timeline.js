@@ -1,6 +1,6 @@
 /**
  * js/stage/timeline.js
- * Beat timeline playback engine for COSY Stage Mode.
+ * Beat timeline playback engine for COSYlanguages Stage Mode.
  *
  * Sequenced playback of beats defined in post blocks or auto-generated defaults.
  */

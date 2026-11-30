@@ -94,7 +94,7 @@ function renderStaticPodcastBoxHtml(post, langDict, lang, podcastEmbed) {
 
   <div class="podcast-box-body">
     <div class="podcast-title-row">
-      <h3 class="podcast-box-title">🎙️ ${escapeHtml(post.title || 'COSY Podcast Episode')}</h3>
+      <h3 class="podcast-box-title">🎙️ ${escapeHtml(post.title || 'COSYlanguages Podcast Episode')}</h3>
       <p class="podcast-box-dek">${escapeHtml(post.dek || post.summary || '')}</p>
     </div>
 

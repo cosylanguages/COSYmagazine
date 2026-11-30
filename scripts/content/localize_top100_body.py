@@ -166,18 +166,18 @@ HEADINGS = {
 }
 
 BANNER = {
-    'fr': ("🌍 Vous cherchez le guide maître des 14 langues\u00a0?", "Explorez l’arbre sémantique unifié des 100 chaînes A0–A1 dans les 14 langues cibles COSY, avec objectifs et liens directs vers COSYdata\u00a0!", "Voir le guide des 14 langues ➔"),
-    'es': ("🌍 ¿Buscas la guía maestra de los 14 idiomas?", "Explora el árbol semántico unificado de las 100 cadenas A0–A1 en los 14 idiomas meta de COSY, con objetivos y enlaces directos a COSYdata.", "Ver la guía de 14 idiomas ➔"),
-    'de': ("🌍 Suchst du den Meisterleitfaden für 14 Sprachen?", "Entdecke den einheitlichen semantischen Baum der 100 A0–A1-Ketten in allen 14 COSY-Zielsprachen – mit Meilensteinen und direkten COSYdata-Links.", "Zum 14-Sprachen-Leitfaden ➔"),
-    'it': ("🌍 Cerchi la guida maestra delle 14 lingue?", "Esplora l’albero semantico unificato delle 100 catene A0–A1 in tutte le 14 lingue target COSY, con obiettivi e collegamenti diretti a COSYdata.", "Vai alla guida delle 14 lingue ➔"),
-    'pt': ("🌍 Procura o guia mestre das 14 línguas?", "Explore a árvore semântica unificada das 100 cadeias A0–A1 nas 14 línguas-alvo COSY, com metas e ligações diretas ao COSYdata.", "Ver o guia das 14 línguas ➔"),
-    'ru': ("🌍 Ищете главный путеводитель по 14 языкам?", "Исследуйте единое семантическое древо из 100 цепочек A0–A1 на всех 14 целевых языках COSY — с целями и прямыми ссылками на COSYdata.", "Открыть путеводитель по 14 языкам ➔"),
-    'el': ("🌍 Ψάχνετε τον κύριο οδηγό των 14 γλωσσών;", "Εξερευνήστε το ενιαίο σημασιολογικό δέντρο των 100 αλυσίδων A0–A1 σε όλες τις 14 γλώσσες-στόχους COSY, με στόχους και άμεσους συνδέσμους στο COSYdata.", "Δείτε τον οδηγό των 14 γλωσσών ➔"),
-    'hy': ("🌍 Փնտրո՞ւմ եք 14 լեզուների գլխավոր ուղեցույցը։", "Բացահայտեք 100 շղթաների միասնական իմաստային ծառը A0–A1 մակարդակում՝ COSY-ի բոլոր 14 թիրախ լեզուներով, նպատակներով և ուղիղ հղումներով դեպի COSYdata։", "Դիտել 14 լեզուների ուղեցույցը ➔"),
-    'ka': ("🌍 ეძებთ 14 ენის მთავარ გზამკვლევს?", "აღმოაჩინეთ 100 ჯაჭვის ერთიანი სემანტიკური ხე A0–A1 დონეზე COSY-ის 14 სამიზნე ენაზე, ეტაპებითა და პირდაპირი ბმულებით COSYdata-ზე.", "14 ენის გზამკვლევის ნახვა ➔"),
-    'tt': ("🌍 14 телнең төп юл күрсәткечен эзлисезме?", "COSY-ның 14 максат телендә 100 чылбырлы A0–A1 бердәм семантик агачын карагыз: этаплар һәм COSYdata-га туры сылтамалар белән.", "14 тел юл күрсәткечен карау ➔"),
-    'ba': ("🌍 14 телдең төп юл күрһәткесен эҙләйһегеҙме?", "COSY-ның 14 маҡсат телендә 100 сылбырлы A0–A1 берҙәм семантик ағасын ҡарағыҙ: этаптар һәм COSYdata-ға тура һылтанмалар менән.", "14 тел юл күрһәткесен ҡарау ➔"),
-    'br': ("🌍 O klask levr-ren 14 yezh?", "Furchit gwezenn semantek unvan an 100 chadenn A0–A1 e 14 yezh pal COSY, gant palioù ha liammoù eeun da COSYdata.", "Gwelet levr-ren ar 14 yezh ➔"),
+    'fr': ("🌍 Vous cherchez le guide maître des 14 langues\u00a0?", "Explorez l’arbre sémantique unifié des 100 chaînes A0–A1 dans les 14 langues cibles COSYlanguages, avec objectifs et liens directs vers COSYdata\u00a0!", "Voir le guide des 14 langues ➔"),
+    'es': ("🌍 ¿Buscas la guía maestra de los 14 idiomas?", "Explora el árbol semántico unificado de las 100 cadenas A0–A1 en los 14 idiomas meta de COSYlanguages, con objetivos y enlaces directos a COSYdata.", "Ver la guía de 14 idiomas ➔"),
+    'de': ("🌍 Suchst du den Meisterleitfaden für 14 Sprachen?", "Entdecke den einheitlichen semantischen Baum der 100 A0–A1-Ketten in allen 14 COSYlanguages-Zielsprachen – mit Meilensteinen und direkten COSYdata-Links.", "Zum 14-Sprachen-Leitfaden ➔"),
+    'it': ("🌍 Cerchi la guida maestra delle 14 lingue?", "Esplora l’albero semantico unificato delle 100 catene A0–A1 in tutte le 14 lingue target COSYlanguages, con obiettivi e collegamenti diretti a COSYdata.", "Vai alla guida delle 14 lingue ➔"),
+    'pt': ("🌍 Procura o guia mestre das 14 línguas?", "Explore a árvore semântica unificada das 100 cadeias A0–A1 nas 14 línguas-alvo COSYlanguages, com metas e ligações diretas ao COSYdata.", "Ver o guia das 14 línguas ➔"),
+    'ru': ("🌍 Ищете главный путеводитель по 14 языкам?", "Исследуйте единое семантическое древо из 100 цепочек A0–A1 на всех 14 целевых языках COSYlanguages — с целями и прямыми ссылками на COSYdata.", "Открыть путеводитель по 14 языкам ➔"),
+    'el': ("🌍 Ψάχνετε τον κύριο οδηγό των 14 γλωσσών;", "Εξερευνήστε το ενιαίο σημασιολογικό δέντρο των 100 αλυσίδων A0–A1 σε όλες τις 14 γλώσσες-στόχους COSYlanguages, με στόχους και άμεσους συνδέσμους στο COSYdata.", "Δείτε τον οδηγό των 14 γλωσσών ➔"),
+    'hy': ("🌍 Փնտրո՞ւմ եք 14 լեզուների գլխավոր ուղեցույցը։", "Բացահայտեք 100 շղթաների միասնական իմաստային ծառը A0–A1 մակարդակում՝ COSYlanguages-ի բոլոր 14 թիրախ լեզուներով, նպատակներով և ուղիղ հղումներով դեպի COSYdata։", "Դիտել 14 լեզուների ուղեցույցը ➔"),
+    'ka': ("🌍 ეძებთ 14 ენის მთავარ გზამკვლევს?", "აღმოაჩინეთ 100 ჯაჭვის ერთიანი სემანტიკური ხე A0–A1 დონეზე COSYlanguages-ის 14 სამიზნე ენაზე, ეტაპებითა და პირდაპირი ბმულებით COSYdata-ზე.", "14 ენის გზამკვლევის ნახვა ➔"),
+    'tt': ("🌍 14 телнең төп юл күрсәткечен эзлисезме?", "COSYlanguages-ның 14 максат телендә 100 чылбырлы A0–A1 бердәм семантик агачын карагыз: этаплар һәм COSYdata-га туры сылтамалар белән.", "14 тел юл күрсәткечен карау ➔"),
+    'ba': ("🌍 14 телдең төп юл күрһәткесен эҙләйһегеҙме?", "COSYlanguages-ның 14 маҡсат телендә 100 сылбырлы A0–A1 берҙәм семантик ағасын ҡарағыҙ: этаптар һәм COSYdata-ға тура һылтанмалар менән.", "14 тел юл күрһәткесен ҡарау ➔"),
+    'br': ("🌍 O klask levr-ren 14 yezh?", "Furchit gwezenn semantek unvan an 100 chadenn A0–A1 e 14 yezh pal COSYlanguages, gant palioù ha liammoù eeun da COSYdata.", "Gwelet levr-ren ar 14 yezh ➔"),
 }
 
 SECTION_MARKS = [('Nouns', '🏛️ 1.'), ('Verbs', '⚡ 2.'), ('Adjectives', '🎨 3.'), ('Expressions & Phrases', '💬 4.')]
@@ -211,7 +211,7 @@ def localize(text, lang):
     )
     question, description, button = BANNER[lang]
     text = text.replace('🌍 Looking for the 14-Language Master Guide?', question)
-    text = text.replace('Explore the unified 100-chain A0–A1 Semantic Knowledge Tree across all 14 COSY target languages with milestone goals and COSYdata live linkage!', description)
+    text = text.replace('Explore the unified 100-chain A0–A1 Semantic Knowledge Tree across all 14 COSYlanguages target languages with milestone goals and COSYdata live linkage!', description)
     text = text.replace('View Master 14-Lang Guide ➔', button)
     return text
 

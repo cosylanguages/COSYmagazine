@@ -16,8 +16,8 @@ before the piece it opens — the openers are not boxed into front/well/back act
 | 7 | If You Were | `if_you_were` | Opens the teacher conversation |
 | 8 | In Conversation: The Teacher's Room | `in_conversation` | Staged in `drafts/` until he has read it |
 | 9 | Keeping Up with Science | `science_expander` | Opens the Top 100 block |
-| 10 | My Life With & Without | `life_with_without` | Opens Idiom Detective and COSY Sightings |
-| 11 | Idiom Detective / COSY Sightings | `idiom_detective`, `cosy_sightings` | The two pieces the ledger opens |
+| 10 | My Life With & Without | `life_with_without` | Opens Idiom Detective and COSYlanguages Sightings |
+| 11 | Idiom Detective / COSYlanguages Sightings | `idiom_detective`, `cosy_sightings` | The two pieces the ledger opens |
 | 12 | The Greatest Quotes | `greatest_quotes` | The outro; closes the main discussion |
 | 13 | The Month's List | `cultural_salon` | One film, one song, one book, and the Book Lovers Day prompt |
 | 14 | Culinary Salon | `culinary_salon` | Five breakfasts, one per kitchen language |
@@ -46,7 +46,7 @@ The roster below is the editorial plan; the built edition now runs longer than 3
   second essay in front of the first interview repeated it.
 - Keep one central question visible throughout: **What helps someone begin speaking again after fear, shame, or a discouraging classroom experience?**
 - Mark activities for A0–A2, B1–B2, and C1–C2. Use simpler language and more scaffolding at beginner levels; use more analysis and counterargument at advanced levels.
-- Alfinur M. interviews JY DM in three conversations, kept distinct: the **founder** (why COSY exists and how the method works), the **student** (his own school years, pressure, support, starting again), and the **teacher** (classroom practice: reading a room, scaffolding, feedback across ages). Do not invent James's memories or attribute unapproved quotations to him.
+- Alfinur M. interviews JY DM in three conversations, kept distinct: the **founder** (why COSYlanguages exists and how the method works), the **student** (his own school years, pressure, support, starting again), and the **teacher** (classroom practice: reading a room, scaffolding, feedback across ages). Do not invent James's memories or attribute unapproved quotations to him.
 - JY DM's school interview is a personal account, not an external student/teacher profile. Any separate *Student & Teacher Spotlight* requires a real, consenting contributor; do not fabricate a composite profile or testimonial.
 - The separate founder reflection on early acquisition and childhood curiosity remains deferred until JY DM supplies those memories and approves the wording.
 - Sprinkle practical micro-activities across departments: *Word of the Issue*, two idioms, and prompts to finish a thought, start from a given ending, or fill sentence gaps. Keep them brief and optional; fictional answers are welcome where a prompt touches personal experience.
@@ -65,9 +65,9 @@ The revised full-edition plan is 31 pages. Keep the public preview to the cover,
 
 | Page(s) | Department | August content and production notes |
 |---|---|---|
-| 1 | Front Cover | *Get Ready for School*; subtitle: *A new language, a new beginning. Speak before you feel ready.* Use the COSY Languages logo and end-of-summer/new-beginnings doodles; avoid generic stock photography. |
+| 1 | Front Cover | *Get Ready for School*; subtitle: *A new language, a new beginning. Speak before you feel ready.* Use the COSYlanguages logo and end-of-summer/new-beginnings doodles; avoid generic stock photography. |
 | 2 | Letter from the Editor (L'Édito) | Welcoming note from JY DM. |
-| 5–6 | In Conversation: Founder | Alfinur M. interviews JY DM about the 2020 origins of COSY Languages, early language-learning steps, what to avoid, handwriting, music, and motivation. Response to the continue/change/pause question is pending; founder review required. Set the scene as an online phone-camera conversation at James's home, with the vinyl player, books, and *Born to Die* visible. |
+| 5–6 | In Conversation: Founder | Alfinur M. interviews JY DM about the 2020 origins of COSYlanguages, early language-learning steps, what to avoid, handwriting, music, and motivation. Response to the continue/change/pause question is pending; founder review required. Set the scene as an online phone-camera conversation at James's home, with the vinyl player, books, and *Born to Die* visible. |
 | 7 | Wonder Column | *Why Do Adults Freeze at the Classroom Door?* Reflective opening, without diagnosing readers. |
 | 8 | Speaking Clubs + Research Spark | B1–B2 and C1–C2 adaptations for the Wonder question; include fields to explore and label the research question as a hypothesis. |
 | 9–10 | In Conversation: School Memories | Alfinur M. interviews JY DM about his own school experience, pressure, support, and starting again. Keep teachers unnamed in this draft; verify and obtain permission before using identifying details. This is not a substitute for an external student/teacher spotlight. The questions are written and staged in `content/issues/2026-08/drafts/`; the answers are his to record. |
@@ -107,7 +107,7 @@ For a teacher: What signs of apprehension do you notice? Which low-stakes tasks 
 
 ## Content Decisions
 
-- Remove *Welcome to the COSY Editorial & Learning Corner* and *How We Built the COSY Master Curriculum Across 14 Languages* from the August issue and public issue roster.
+- Remove *Welcome to the COSYlanguages Editorial & Learning Corner* and *How We Built the COSYlanguages Master Curriculum Across 14 Languages* from the August issue and public issue roster.
 - Keep *Why Speaking-First is the Only Way to True Fluency* and the English Top 10 verbs guide available as free standalone reads and as features in the paid issue.
 - Review the separate all-14-languages Top 10 verbs article. Keep it as a distinct reference-library resource or make its difference from the English master guide explicit; do not present two near-identical beginner features back-to-back.
 - Replace the former speaking-readiness debate with the revised typing-versus-handwriting debate in the new August roster.

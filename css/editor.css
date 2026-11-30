@@ -1,7 +1,7 @@
 /* ==========================================================================
    COSYmagazine Studio (css/editor.css)
    The working surface for the founder, editors and contributors: a calm,
-   warm-paper UI in the COSY brand (sage green, Commissioner, Fraunces) around
+   warm-paper UI in the COSYlanguages brand (sage green, Commissioner, Fraunces) around
    the live gazette preview. Light and dark themes share the site's
    `html[data-theme]` switch. Everything is scoped under `.studio-body` so it
    never leaks into the article pages that share the base stylesheets.

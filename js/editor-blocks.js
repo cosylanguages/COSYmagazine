@@ -158,7 +158,7 @@
       create: () => ({
         type: 'pullquote',
         quote: 'Language learning is not memorization; it is the joyful expansion of identity.',
-        attribution: 'COSY Founder JY DM',
+        attribution: 'COSYlanguages Founder JY DM',
         say: 'As we always say: language learning is the joyful expansion of identity.'
       })
     },
@@ -763,7 +763,7 @@
         {
           type: 'paragraph',
           text: 'Submit your solution or photos of quirky street signs and menus through our community channels to be featured in the next edition.',
-          say: 'Share your sightings with the COSY community.'
+          say: 'Share your sightings with the COSYlanguages community.'
         }
       ]
     },
@@ -1066,7 +1066,7 @@
             {
               type: 'pullquote',
               quote: 'The moment the script ends is the exact moment human connection begins.',
-              attribution: 'COSY Reflections Salon',
+              attribution: 'COSYlanguages Reflections Salon',
               say: 'Remember: the moment the script ends is the moment genuine conversation begins.'
             },
             {
@@ -1098,7 +1098,7 @@
               quotes: [
                 {
                   quote: 'Language is not an ornament of the mind; it is the living instrument of human communion.',
-                  author: 'COSY Publishing House'
+                  author: 'COSYlanguages Publishing House'
                 }
               ],
               say: 'Language is the living instrument of human communion.'
@@ -1116,7 +1116,7 @@
     },
     {
       id: 'preset-grammar-by-cosy',
-      name: 'Grammar by COSY',
+      name: 'Grammar by COSYlanguages',
       description: 'Pedagogical grammar explanations featuring constructing elements: visual timelines and decision trees',
       create: (opts = {}) => {
         const lang = opts.language || 'en';
@@ -1127,12 +1127,12 @@
           language: lang,
           draft: true,
           contentType: 'evergreen',
-          desk: 'Grammar by COSY',
+          desk: 'Grammar by COSYlanguages',
           format: 'essay',
           level: 'A1–A2',
           date: date,
           title: 'Demystifying Verb Tenses: A Visual Timeline Guide',
-          kicker: 'GRAMMAR BY COSY',
+          kicker: 'GRAMMAR BY COSYlanguages',
           dek: 'Understanding time, aspect, and completion without memorizing confusing grammatical jargon.',
           tags: ['Grammar', 'Timelines', 'DecisionTree', 'CosyGuides'],
           readingTime: 6,
@@ -1152,12 +1152,12 @@
             {
               type: 'paragraph',
               text: 'Grammar becomes completely intuitive when visualized along a spatial timeline rather than memorized as abstract rules.',
-              say: 'Welcome to Grammar by COSY. Today we make verb tenses intuitive using visual timelines and decision trees.'
+              say: 'Welcome to Grammar by COSYlanguages. Today we make verb tenses intuitive using visual timelines and decision trees.'
             },
             {
               type: 'pullquote',
               quote: 'Tense tells you when; aspect tells you how an action unfolds in time.',
-              attribution: 'COSY Grammar Atelier',
+              attribution: 'COSYlanguages Grammar Atelier',
               say: 'Keep this core principle in mind: tense tells you when, aspect tells you how the action unfolds.'
             },
             {
@@ -1208,7 +1208,7 @@
     },
     {
       id: 'preset-words-by-cosy',
-      name: 'Words by COSY',
+      name: 'Words by COSYlanguages',
       description: 'Vocabulary master guides featuring "Stop!" sentence frames and "Top Words" frequency tables',
       create: (opts = {}) => {
         const lang = opts.language || 'en';
@@ -1219,12 +1219,12 @@
           language: lang,
           draft: true,
           contentType: 'evergreen',
-          desk: 'Words by COSY',
+          desk: 'Words by COSYlanguages',
           format: 'list',
           level: 'A0–A1 / A2',
           date: date,
-          title: 'Words by COSY: Stop Translating & Essential Top Words',
-          kicker: 'WORDS BY COSY • VOCABULARY DESK',
+          title: 'Words by COSYlanguages: Stop Translating & Essential Top Words',
+          kicker: 'WORDS BY COSYlanguages • VOCABULARY DESK',
           dek: 'Replace word-for-word translation with high-yield sentence frames and high-frequency verb matrices that unlock natural spoken fluency.',
           tags: ['Vocabulary', 'WordsByCOSY', 'StopTranslating', 'TopWords', 'SentenceFrames'],
           readingTime: 6,
@@ -1244,7 +1244,7 @@
             {
               type: 'paragraph',
               text: 'Fluency does not come from memorizing thousands of isolated words. It comes from mastering high-frequency verbs and adaptable sentence frames that let you express thoughts spontaneously.',
-              say: 'Welcome to Words by COSY. Today we break down Stop Translating sentence frames and core high frequency vocabulary.'
+              say: 'Welcome to Words by COSYlanguages. Today we break down Stop Translating sentence frames and core high frequency vocabulary.'
             },
             {
               type: 'image',
@@ -1429,7 +1429,7 @@
             {
               type: 'pullquote',
               quote: 'You do not learn a language to live; you live, and language gathers around you like light.',
-              attribution: 'COSY Storyteller Ledger',
+              attribution: 'COSYlanguages Storyteller Ledger',
               say: 'You do not learn a language to live; you live, and language gathers around you.'
             },
             {
@@ -1482,7 +1482,7 @@
       create: () => ({
         type: 'pullquote',
         quote: 'Fluency is not the absence of mistakes; it is the presence of communicative courage.',
-        attribution: 'COSY Publishing House',
+        attribution: 'COSYlanguages Publishing House',
         say: 'Fluency is not the absence of mistakes, but the presence of communicative courage.'
       })
     },
@@ -1661,7 +1661,7 @@
     { url: 'images/off-script-flow-it.svg', label: 'Going Off Script Timeline (Italian)' },
     { url: 'images/off-script-flow-ru.svg', label: 'Going Off Script Timeline (Russian)' },
     { url: 'images/off-script-flow-el.svg', label: 'Going Off Script Timeline (Greek)' },
-    { url: 'images/logo.png', label: 'COSY Ecosystem Seal Logo' }
+    { url: 'images/logo.png', label: 'COSYlanguages Ecosystem Seal Logo' }
   ];
 
   /**

@@ -29,10 +29,10 @@ const ALLOWED_SECTIONS = new Set([
 const ALLOWED_DESKS = new Set([
   'Front Page',
   'Words',
-  'Words by COSY',
+  'Words by COSYlanguages',
   'Grammar',
   'Grammar Made Cosy',
-  'Grammar by COSY',
+  'Grammar by COSYlanguages',
   'Saturday Mistakes',
   'Thursday Stories',
   'COSYtalks',

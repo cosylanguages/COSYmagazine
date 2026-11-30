@@ -194,7 +194,7 @@ async function buildBlog() {
 
     const issueTitle = (issueTitleKey && hasTranslationsForLang(lang) && langDict.blog && langDict.blog[`issue_${issueMonthName}_title`] !== undefined)
       ? tStrict(langDict, issueTitleKey, lang)
-      : (post.issue?.title || 'COSY Editorial');
+      : (post.issue?.title || 'COSYlanguages Editorial');
 
     const palette = post.artDirection?.palette || ['#0d9488', '#faf7f2', '#1e293b', '#d69e2e'];
     const fontDisplay = resolveFont(post.artDirection?.fonts?.display, 'Fraunces');

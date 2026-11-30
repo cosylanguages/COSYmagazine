@@ -1002,7 +1002,7 @@ html[data-theme="dark"] .gazette-masthead-meta {
   margin-top: 0.75rem;
 }
 
-/* 7c. COSY Timeline Component */
+/* 7c. COSYlanguages Timeline Component */
 
 .cosy-timeline {
   max-width: 900px;
@@ -1458,7 +1458,7 @@ html[data-theme="dark"] .november-banner-content p {
   color: #bae6fd;
 }
 
-/* 7d. COSY Verb Network Map & CEFR Roadmap Components */
+/* 7d. COSYlanguages Verb Network Map & CEFR Roadmap Components */
 
 .verb-map-container {
   background: var(--blog-paper-card, #ffffff);

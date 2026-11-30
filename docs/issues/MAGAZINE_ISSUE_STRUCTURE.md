@@ -254,4 +254,4 @@ Every issue comprises 14 standardized editorial sections designed to flow natura
 
 ---
 
-© 2020–2026 COSY Languages. All rights reserved.
+© 2020–2026 COSYlanguages. All rights reserved.

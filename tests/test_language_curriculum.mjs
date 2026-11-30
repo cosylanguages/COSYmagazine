@@ -11,7 +11,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 const EXPECTED = ['en', 'fr', 'ru', 'it', 'el', 'es', 'de', 'pt', 'hy', 'ka', 'tt', 'ba', 'br', 'cv'];
 
-test('language curriculum covers every COSY language', () => {
+test('language curriculum covers every COSYlanguages language', () => {
   assert.deepEqual(Object.keys(LANGUAGES), EXPECTED);
   for (const code of EXPECTED) {
     assert.ok(LANGUAGES[code].name, `${code} needs a native name`);

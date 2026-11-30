@@ -1,7 +1,7 @@
 /**
  * js/art/generator.js
  * Primary entry point for rendering cover art, section dividers, pull-quote cards,
- * and word cards for COSY magazine posts.
+ * and word cards for COSYlanguages magazine posts.
  */
 
 import { createPRNG } from './rng.js';
@@ -18,7 +18,7 @@ function escapeXml(str) {
 
 const MOTIF_KEYS = Object.keys(MOTIFS);
 
-// 14 COSY Target Languages with AA-compliant warm accent colors for light paper bases
+// 14 COSYlanguages Target Languages with AA-compliant warm accent colors for light paper bases
 const LANG_ACCENTS = {
   en: '#225B58', // Tea Sage / Teal
   fr: '#274B7D', // Vintage French Navy

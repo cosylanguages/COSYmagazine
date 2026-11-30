@@ -1,4 +1,4 @@
-# 🎙️ COSY Blog & Magazine — English Voice Audio Recording Scripts
+# 🎙️ COSYlanguages Blog & Magazine — English Voice Audio Recording Scripts
 
 This document contains page-by-page audio recording scripts for all English blog post flipbook pages.
 Each script is adapted for the target CEFR level to assist learners with listening practice and accessibility.

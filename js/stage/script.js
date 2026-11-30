@@ -339,7 +339,7 @@ export class ScriptController {
 
   generateMarkdownScript() {
     const slug = this.post.slug || 'cosy-podcast';
-    const title = this.post.title || 'COSY Podcast Script';
+    const title = this.post.title || 'COSYlanguages Podcast Script';
     const date = this.post.date || new Date().toISOString().split('T')[0];
     const level = this.post.level || 'A0–B2';
     const estTime = this.formatTimestamp(this.totalDurationMs);
@@ -368,7 +368,7 @@ export class ScriptController {
 
   generateTextScript() {
     const slug = this.post.slug || 'cosy-podcast';
-    const title = this.post.title || 'COSY Podcast Script';
+    const title = this.post.title || 'COSYlanguages Podcast Script';
     const date = this.post.date || new Date().toISOString().split('T')[0];
     const level = this.post.level || 'A0–B2';
     const estTime = this.formatTimestamp(this.totalDurationMs);

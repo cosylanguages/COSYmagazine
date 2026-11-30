@@ -197,10 +197,10 @@ def folio(c, doc, dark=False):
     c.line(ML, 52, W - MR, 52)
     if n % 2 == 0:
         c.setFont('Bodoni-N', 12); c.setFillColor(col); c.drawString(ML, 36, str(n))
-        tracked(c, 'COSY  \u00b7  ' + ISSUE, ML + 26, 37.5, 'Jost-M', 6.4, 1.6, sub)
+        tracked(c, 'COSYlanguages  \u00b7  ' + ISSUE, ML + 26, 37.5, 'Jost-M', 6.4, 1.6, sub)
     else:
         c.setFont('Bodoni-N', 12); c.setFillColor(col); c.drawRightString(W - MR, 36, str(n))
-        tracked(c, (doc.section or 'COSY').upper(), W - MR - 26, 37.5, 'Jost-M', 6.4, 1.6, sub, 'r')
+        tracked(c, (doc.section or 'COSYlanguages').upper(), W - MR - 26, 37.5, 'Jost-M', 6.4, 1.6, sub, 'r')
     c.restoreState()
 
 def bg_cream(c, doc):
@@ -388,23 +388,23 @@ def render_article(art, qa=False):
 # ------------------------------------------------------------------ PART BUILDERS
 def run(path, first_page, section, story, templates):
     doc = Doc(path, pagesize=(W, H), leftMargin=0, rightMargin=0, topMargin=0, bottomMargin=0,
-              title='COSY Magazine, Vol. 2026.08, Get ready for school', author='COSY Languages')
+              title='COSYmagazine, Vol. 2026.08, Get ready for school', author='COSYlanguages')
     doc.first_page = first_page; doc.section = section
     doc.addPageTemplates(templates); doc.build(story)
     return len(PdfReader(path).pages)
 
 # ---- cover
 def build_cover(path):
-    c = rl_canvas.Canvas(path, pagesize=(W, H)); c.setTitle('COSY Magazine, Vol. 2026.08')
+    c = rl_canvas.Canvas(path, pagesize=(W, H)); c.setTitle('COSYmagazine, Vol. 2026.08')
     c.setFillColor(FIELD); c.rect(0, 0, W, H, stroke=0, fill=1)
     m = 30
     tracked(c, ISSUE + '  \u00b7  AUGUST 2026', m, H - 36, 'Jost-M', 6.8, 1.8, MINT)
     tracked(c, 'THE BACK TO SCHOOL ISSUE', W - m, H - 36, 'Jost-M', 6.8, 1.8, MINT, 'r')
     # masthead (Didone) \u2013 spans ~92% of width
-    target = W - 2 * m - 6; size = target / stringWidth('COSY', 'Bodoni-M', 1)
+    target = W - 2 * m - 6; size = target / stringWidth('COSYlanguages', 'Bodoni-M', 1)
     capH = cap_height('BodoniMasthead.ttf') * size
     base = H - 62 - capH
-    c.setFillColor(CREAM); c.setFont('Bodoni-M', size); c.drawCentredString(W / 2, base, 'COSY')
+    c.setFillColor(CREAM); c.setFont('Bodoni-M', size); c.drawCentredString(W / 2, base, 'COSYlanguages')
     c.setFont('Bodoni-I', 15); c.setFillColor(MINT)
     # photo window overlaps the masthead (the 'head-overlap' trick), then cover lines flank it
     aw = 262; ax = (W - aw) / 2; atop = base + capH * 0.42; ay = 196
@@ -469,7 +469,7 @@ def build_toc(path, pg):
     s += [P(note, S('n2', fontName='EBG', fontSize=13.5, leading=20, spaceAfter=18)),
           Spacer(1, 30), rule(FULLW, ACC, 0.9, 0, 12),
           P('\u201cSchool taught us to stay silent until we were perfect. Life teaches us that perfection never speaks.\u201d', S('n3', fontName='FrI', fontSize=24, leading=30, spaceAfter=10)),
-          P('JAMES (JY DM), FOUNDER OF COSY LANGUAGES', BYLINE), Spacer(1, 12), rule(FULLW, ACC, 0.9, 0, 0)]
+          P('JAMES (JY DM), FOUNDER OF COSYlanguages', BYLINE), Spacer(1, 12), rule(FULLW, ACC, 0.9, 0, 0)]
     wide = lambda name: T_(name, 'wide', bg_cream)
     return run(path, 2, 'Contents', s, [wide('toc'), wide('note')])
 
@@ -598,7 +598,7 @@ def build_credits(path, first, pg):
     t.setStyle(TableStyle([('LINEBELOW', (0, 0), (-1, -1), 0.5, RULE), ('LEFTPADDING', (0, 0), (-1, -1), 0), ('TOPPADDING', (0, 0), (-1, -1), 6), ('BOTTOMPADDING', (0, 0), (-1, -1), 6)]))
     s += [t]
     s += h('RIGHTS')
-    s += [P('\u00a9 2020\u20132026 COSY Languages. All rights reserved. Text is set from the live COSYmagazine articles; the typefaces remain the property of their designers under the SIL Open Font License.', b)]
+    s += [P('\u00a9 2020\u20132026 COSYlanguages. All rights reserved. Text is set from the live COSYmagazine articles; the typefaces remain the property of their designers under the SIL Open Font License.', b)]
     return run(path, first, 'Back of Book', s, [T_('cred', 'wide', bg_cream)])
 
 def build_back(path):
@@ -610,12 +610,12 @@ def build_back(path):
     c.setFont('FrI', 40); c.drawCentredString(W / 2, H - 330, 'Me vs')
     c.setFont('FrI', 40); c.drawCentredString(W / 2, H - 376, 'Intermediate Plateau')
     tracked(c, 'THE AUTUMN BREAKTHROUGH ISSUE', W / 2, H - 406, 'Jost-M', 6.8, 2.0, MINT, 'c')
-    size = 74; c.setFont('Bodoni-M', size); c.drawCentredString(W / 2, 112, 'COSY')
+    size = 74; c.setFont('Bodoni-M', size); c.drawCentredString(W / 2, 112, 'COSYlanguages')
     tracked(c, 'COSYLANGUAGES.GITHUB.IO/COSYMAGAZINE', W / 2, 78, 'Jost-M', 6.6, 1.8, MINT, 'c')
     c.showPage(); c.save()
 
 # ------------------------------------------------------------------ assemble
-FILL = [('\u201cEvery sentence you cannot finish is a map of what to learn next.\u201d', 'JY DM, founder of COSY Languages'),
+FILL = [('\u201cEvery sentence you cannot finish is a map of what to learn next.\u201d', 'JY DM, founder of COSYlanguages'),
         ('\u201cSorry, can you say that again, please?\u201d', 'The most important survival sentence for a beginner'),
         ('\u201cYour first words do not need to be perfect to be welcome.\u201d', 'From the lead essay')]
 
@@ -654,7 +654,7 @@ def main():
     w = PdfWriter()
     for name in book:
         for pgobj in PdfReader(p(name)).pages: w.add_page(pgobj)
-    w.add_metadata({'/Title': 'COSY Magazine, Vol. 2026.08, Get ready for school (English edition)', '/Author': 'COSY Languages', '/Subject': 'Back to School Issue'})
+    w.add_metadata({'/Title': 'COSYmagazine, Vol. 2026.08, Get ready for school (English edition)', '/Author': 'COSYlanguages', '/Subject': 'Back to School Issue'})
     final = os.path.join(HERE, 'COSYmagazine_2026-08_Get-ready-for-school_EN.pdf')
     with open(final, 'wb') as f: w.write(f)
     print('pages', len(w.pages), pg, '->', final)

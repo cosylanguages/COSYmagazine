@@ -1,6 +1,6 @@
 /**
  * js/art/motifs.js
- * SVG motif generators for COSY magazine cover art, dividers, pullquotes, and word cards.
+ * SVG motif generators for COSYlanguages magazine cover art, dividers, pullquotes, and word cards.
  * Provides 13 distinct procedural art motifs with cozy, tactile warm paper feel:
  * 1. paper-cut
  * 2. riso-print
@@ -284,7 +284,7 @@ export function generateVintageStamp({ width, height, palette, prng }) {
     <rect width="${width}" height="${height}" fill="${bg}" />
     <rect x="${cx - stampW/2}" y="${cy - stampH/2}" width="${stampW}" height="${stampH}" fill="${stampBg}" opacity="0.3" />
     <rect x="${cx - stampW/2 + 8}" y="${cy - stampH/2 + 8}" width="${stampW - 16}" height="${stampH - 16}" fill="none" stroke="${stampColor}" stroke-width="1.5" opacity="0.4" />
-    <text x="${cx}" y="${cy + 6}" fill="${stampColor}" font-family="Fraunces, serif" font-size="24" text-anchor="middle" font-weight="bold" opacity="0.6">COSY</text>
+    <text x="${cx}" y="${cy + 6}" fill="${stampColor}" font-family="Fraunces, serif" font-size="24" text-anchor="middle" font-weight="bold" opacity="0.6">COSYlanguages</text>
     ${teeth}
   `;
 }
@@ -393,7 +393,7 @@ export function generatePostcardStamp({ width, height, palette, prng }) {
     <g class="airmail-stripes">${stripes}</g>
     <circle cx="${pmX}" cy="${pmY}" r="${pmR}" fill="none" stroke="${blue}" stroke-width="2" stroke-dasharray="5 3" opacity="0.35" />
     <circle cx="${pmX}" cy="${pmY}" r="${pmR * 0.8}" fill="none" stroke="${blue}" stroke-width="1" opacity="0.25" />
-    <text x="${pmX}" y="${pmY - 4}" fill="${palette[0] || '#2B3542'}" font-family="Commissioner, sans-serif" font-size="9" font-weight="bold" text-anchor="middle" opacity="0.5">COSY POST</text>
+    <text x="${pmX}" y="${pmY - 4}" fill="${palette[0] || '#2B3542'}" font-family="Commissioner, sans-serif" font-size="9" font-weight="bold" text-anchor="middle" opacity="0.5">COSYlanguages POST</text>
     <text x="${pmX}" y="${pmY + 10}" fill="${palette[0] || '#2B3542'}" font-family="Commissioner, sans-serif" font-size="8" text-anchor="middle" opacity="0.4">AIR MAIL</text>
     ${postmarkLines}
   `;

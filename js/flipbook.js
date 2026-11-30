@@ -986,7 +986,7 @@
                         <span class="paywall-kicker">COSYMAGAZINE • DIGITAL EDITION</span>
                         <h3 class="paywall-heading">Unlock the Full Issue & PDF Archive</h3>
                         <p class="paywall-lede">
-                            You've reached the end of the free editorial preview. The complete digital issue, full interview transcripts, speaking club guides, and printable high-resolution PDF are available exclusively to COSY subscribers.
+                            You've reached the end of the free editorial preview. The complete digital issue, full interview transcripts, speaking club guides, and printable high-resolution PDF are available exclusively to COSYlanguages subscribers.
                         </p>
                         <div class="paywall-perks">
                             <div class="paywall-perk-item">✨ Full access to every page & interactive spread</div>

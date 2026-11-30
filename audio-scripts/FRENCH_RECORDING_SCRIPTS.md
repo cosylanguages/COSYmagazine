@@ -1,4 +1,4 @@
-# 🎙️ COSY Blog & Magazine — Guides d'Enregistrement Audio en Français
+# 🎙️ COSYlanguages Blog & Magazine — Guides d'Enregistrement Audio en Français
 
 Ce document contient les scripts d'enregistrement audio page par page pour les articles de blog en français.
 Chaque script est adapté au niveau CECRL visé pour offrir un support d'écoute progressif et accessible.

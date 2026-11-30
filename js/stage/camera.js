@@ -1,6 +1,6 @@
 /**
  * js/stage/camera.js
- * Smooth camera zoom & pan system for COSY Stage Mode.
+ * Smooth camera zoom & pan system for COSYlanguages Stage Mode.
  *
  * Uses requestAnimationFrame for smooth 60fps camera movement.
  * Respects prefers-reduced-motion by using instantaneous jump cuts with cross-fades.

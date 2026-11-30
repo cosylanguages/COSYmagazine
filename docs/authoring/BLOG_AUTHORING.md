@@ -157,7 +157,7 @@ Below is a complete, minimal, valid example of a post JSON file (`content/issues
   "date": "2026-08-01",
   "title": "Welcome to COSYmagazine Publishing",
   "kicker": "EDITORIAL GUIDE",
-  "dek": "A practical walkthrough of creating content with the COSY single-source JSON pipeline.",
+  "dek": "A practical walkthrough of creating content with the COSYlanguages single-source JSON pipeline.",
   "tags": ["Guide", "Top 10 / Top 100", "EcosystemUpdate"],
   "readingTime": 2,
   "podcast": {

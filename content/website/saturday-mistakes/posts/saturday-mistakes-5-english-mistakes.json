@@ -320,8 +320,8 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "The COSY takeaway",
-      "say": "The COSY takeaway",
+      "text": "The COSYlanguages takeaway",
+      "say": "The COSYlanguages takeaway",
       "beat": {
         "duration": 3000,
         "camera": "focus",
@@ -352,7 +352,7 @@
       "type": "links",
       "destination": "practice",
       "url": "https://cosylanguages.github.io/COSYpractice/",
-      "label": "Practise with the COSY exercises"
+      "label": "Practise with the COSYlanguages exercises"
     },
     {
       "type": "heading",
