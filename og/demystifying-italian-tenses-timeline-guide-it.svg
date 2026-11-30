@@ -70,11 +70,11 @@
       
       <g class="cover-text-overlay" filter="url(#soft-shadow)">
         <!-- Warm paper card overlay -->
-        <rect class="cover-overlay-box" x="24" y="436" width="1152" height="170" rx="8" fill="#FCF9F2" opacity="0.96" stroke="#c98a4b" stroke-width="1.2" />
-        <text x="54" y="474" fill="#3A6332" font-family="Fraunces, 'Lora', Georgia, serif" font-size="17" font-weight="bold" letter-spacing="1.5">GRAMMAR MADE COSY • Vol. 2026.11</text>
-        <text x="54" y="510" fill="#6b4423" font-family="Fraunces, 'Lora', Georgia, serif" font-size="24" font-weight="bold">Smontare i tempi verbali</text>
-<text x="54" y="542" fill="#6b4423" font-family="Fraunces, 'Lora', Georgia, serif" font-size="24" font-weight="bold">italiani: La guida definitiva</text>
-<text x="54" y="574" fill="#6b4423" font-family="Fraunces, 'Lora', Georgia, serif" font-size="24" font-weight="bold">alla linea del tempo ...</text>
+        <rect class="cover-overlay-box" x="24" y="451" width="1152" height="155" rx="8" fill="#FCF9F2" opacity="0.96" stroke="#c98a4b" stroke-width="1.2" />
+        <text x="54" y="489" fill="#3A6332" font-family="Fraunces, 'Lora', Georgia, serif" font-size="17" font-weight="bold" letter-spacing="1.5">GRAMMAR MADE COSY • Vol. 2026.11</text>
+        <text x="54" y="523" fill="#6b4423" font-family="Fraunces, 'Lora', Georgia, serif" font-size="21" font-weight="bold">Demistificare i tempi verbali italiani:</text>
+<text x="54" y="550" fill="#6b4423" font-family="Fraunces, 'Lora', Georgia, serif" font-size="21" font-weight="bold">La guida definitiva alla linea del</text>
+<text x="54" y="577" fill="#6b4423" font-family="Fraunces, 'Lora', Georgia, serif" font-size="21" font-weight="bold">tempo per studenti</text>
       </g>
     
       <rect width="1200" height="630" filter="url(#paper-grain)" opacity="0.18" pointer-events="none" />

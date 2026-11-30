@@ -6,7 +6,7 @@
   "desk": "Grammar",
   "section": "grammar_made_cosy",
   "format": "essay",
-  "level": "A2–C1",
+  "level": "A2–B2",
   "issue": {
     "number": "Vol. 2026.11",
     "title": "Ακαδημία Νοεμβρίου"
@@ -944,16 +944,6 @@
         "duration": 1000,
         "camera": "focus",
         "target": "#block-55"
-      }
-    },
-    {
-      "type": "paragraph",
-      "text": "Εστιάστε στο αν η πράξη έχει διάρκεια ή είναι στιγμιαία — αυτό είναι το μυστικό για την κατάκτηση των ελληνικών ρημάτων!",
-      "say": "Σκεφτείτε τη διάρκεια της πράξης και θα επιλέγετε πάντα το σωστό τύπο ρήματος.",
-      "beat": {
-        "duration": 1000,
-        "camera": "focus",
-        "target": "#block-11"
       }
     },
     {
