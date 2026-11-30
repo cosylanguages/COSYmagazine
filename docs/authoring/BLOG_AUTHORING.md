@@ -41,7 +41,7 @@ Each post JSON file MUST contain the following top-level fields:
 | `kicker` | `string` | Yes | Uppercase editorial category kicker. | `"FOUNDATIONAL VOCABULARY"` |
 | `dek` | `string` | Yes | Article subheadline / summary deck. | `"Master the core 100 words every learner needs for everyday conversation."` |
 | `tags` | `string[]` | Yes | Topic tags for filtering. | `["Vocabulary", "Top 10 / Top 100", "A0–A1"]` |
-| `readingTime` | `number` | Yes | Reading time in minutes. | `5` |
+| `readingTime` | `number` | Yes | Fallback value. The build recomputes it from visible prose at 200 wpm. | `5` |
 | `podcast` | `object` | No | Optional podcast metadata. If present, `episode` must be a number. | `{ "episode": 1, "audioUrl": "audio/top100-en.mp3" }` |
 | `artDirection` | `object` | Yes | Design system palette, typography, and motif. | See Art Direction Object below |
 | `blocks` | `block[]` | Yes | Sequential array of content blocks. | See Content Block Types below |
@@ -52,8 +52,8 @@ Each post JSON file MUST contain the following top-level fields:
   "palette": ["#0d9488", "#faf7f2", "#1e293b"],
   "fonts": {
     "display": "Fraunces",
-    "text": "DM Sans",
-    "accent": "Fraunces Italic"
+    "text": "Commissioner",
+    "accent": "Fraunces"
   },
   "layout": "magazine-spread",
   "motif": "paper-cut",
@@ -168,8 +168,8 @@ Below is a complete, minimal, valid example of a post JSON file (`content/issues
     "palette": ["#0d9488", "#faf7f2", "#1e293b"],
     "fonts": {
       "display": "Fraunces",
-      "text": "DM Sans",
-      "accent": "Fraunces Italic"
+      "text": "Commissioner",
+      "accent": "Fraunces"
     },
     "layout": "magazine-spread",
     "motif": "paper-cut",

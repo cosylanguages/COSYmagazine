@@ -7,6 +7,18 @@ import { StageCamera } from './camera.js';
 import { StageTimeline } from './timeline.js';
 import { ScriptController } from './script.js';
 
+const FONT_ALIASES = new Map([
+  ['dm sans', 'Commissioner'],
+  ['nunito', 'Commissioner'],
+  ['fraunces italic', 'Fraunces']
+]);
+
+function resolveFont(value, fallback) {
+  const raw = String(value || '').trim();
+  if (!raw) return fallback;
+  return FONT_ALIASES.get(raw.toLowerCase()) || raw;
+}
+
 export class StageController {
   constructor(containerElement, postData) {
     this.container = containerElement;
@@ -44,8 +56,8 @@ export class StageController {
         document.body.classList.add('stage-render-mode');
       }
       const palette = this.post.artDirection?.palette || ['#0d9488', '#faf7f2', '#1e293b', '#d69e2e'];
-      const fontDisplay = this.post.artDirection?.fonts?.display || 'Fraunces';
-      const fontText = this.post.artDirection?.fonts?.text || 'DM Sans';
+      const fontDisplay = resolveFont(this.post.artDirection?.fonts?.display, 'Fraunces');
+      const fontText = resolveFont(this.post.artDirection?.fonts?.text, 'Commissioner');
 
       const coverArtHtml = this.post.coverSvg
         ? `<div class="stage-title-cover-art">${this.post.coverSvg}</div>`

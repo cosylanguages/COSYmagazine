@@ -127,7 +127,7 @@ function guidesAsIndexPosts(guides) {
     podcast: { episode: 1, audioUrl: null },
     artDirection: {
       palette: ['#0d9488', '#faf7f2', '#1e293b'],
-      fonts: { display: 'Fraunces', text: 'DM Sans', accent: 'Fraunces Italic' },
+      fonts: { display: 'Fraunces', text: 'Commissioner', accent: 'Fraunces' },
       layout: 'magazine-spread',
       motif: 'editorial-stars',
       seed: g.slug,

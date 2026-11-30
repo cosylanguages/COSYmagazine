@@ -1009,7 +1009,7 @@
       },
       artDirection: {
         palette: opts.palette || ['#993c1d', '#faf7f2', '#1c1917', '#0f6e56'],
-        fonts: { display: 'Fraunces', text: 'DM Sans', accent: 'Fraunces Italic' },
+        fonts: { display: 'Fraunces', text: 'Commissioner', accent: 'Fraunces' },
         layout: 'magazine-spread',
         motif: 'editorial-stars',
         seed: `${sec.id}-seed`,

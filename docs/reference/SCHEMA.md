@@ -23,9 +23,9 @@ This document specifies the canonical JSON/Object schema for blog posts within t
 | `kicker` | `string` | Yes | Uppercase editorial kicker tag line above title. | `"EDITORIAL ROOM"` |
 | `dek` | `string` | Yes | Subheadline / article deck / summary description. | `"Welcome to our editorial room! Explore personal journal notes..."` |
 | `tags` | `string[]` | Yes | Array of topic tags for filtering. | `["Welcome", "EcosystemUpdate", "LanguageLearning"]` |
-| `readingTime` | `number` | Yes | Calculated reading duration in minutes. | `1` |
+| `readingTime` | `number` | Yes | Fallback value; the build recomputes it from visible prose at 200 wpm. | `1` |
 | `podcast` | `object` | No | Optional episode metadata. The validator requires a numeric `episode` when this object is present. | `{ "episode": 1, "audioUrl": "audio/welcome-podcast.mp3" }` |
-| `artDirection`| `object` | Yes | Visual styling & stage direction metadata. | `{ "palette": ["#0d9488", "#faf7f2", "#1e293b"], "fonts": { "display": "Fraunces", "text": "DM Sans", "accent": "Fraunces Italic" }, "layout": "magazine-spread", "motif": "editorial-stars", "seed": "cosy-001", "coverOverride": null }` |
+| `artDirection`| `object` | Yes | Visual styling & stage direction metadata. | `{ "palette": ["#0d9488", "#faf7f2", "#1e293b"], "fonts": { "display": "Fraunces", "text": "Commissioner", "accent": "Fraunces" }, "layout": "magazine-spread", "motif": "editorial-stars", "seed": "cosy-001", "coverOverride": null }` |
 | `blocks` | `block[]` | Yes | Array of structured content blocks forming the body. | See Block Types below |
 | `contentType` | `string` | No | What kind of piece this is. Posts without it are treated as issue articles. | `"issue-article"`, `"evergreen"`, `"podcast-companion"` |
 | `status` | `string` | No | Editorial workflow stage. Anything other than `"published"` must also have `"draft": true`. | `"idea"`, `"assigned"`, `"drafting"`, `"in-review"`, `"fact-checked"`, `"approved"`, `"published"` |

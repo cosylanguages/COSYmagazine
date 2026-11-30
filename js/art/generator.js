@@ -421,7 +421,7 @@ export function renderPullQuoteCard(quote, post, options = {}) {
       <rect x="4" y="4" width="${width - 8}" height="${height - 8}" rx="10" fill="${bg}" stroke="${border}" stroke-width="1.5" stroke-dasharray="5 3" />
       <text x="28" y="48" fill="${border}" font-family="Fraunces, serif" font-size="44" opacity="0.4">“</text>
       <text x="48" y="82" fill="${accent}" font-family="Fraunces, serif" font-size="17" font-style="italic">${escapeXml(textStr.length > 90 ? textStr.slice(0, 87) + '...' : textStr)}</text>
-      ${authorStr ? `<text x="${width - 48}" y="${height - 30}" fill="${border}" font-family="DM Sans, sans-serif" font-size="12" font-weight="bold" text-anchor="end">— ${escapeXml(authorStr)}</text>` : ''}
+      ${authorStr ? `<text x="${width - 48}" y="${height - 30}" fill="${border}" font-family="Commissioner, sans-serif" font-size="12" font-weight="bold" text-anchor="end">— ${escapeXml(authorStr)}</text>` : ''}
     </svg>
   `.trim();
 }
@@ -446,9 +446,9 @@ export function renderWordCard(wordData, post, options = {}) {
       <rect width="${width}" height="${height}" rx="8" fill="${bg}" stroke="${accent}" stroke-width="1.2" />
       <rect x="0" y="0" width="${width}" height="6" rx="3" fill="${accent}" />
       <text x="18" y="42" fill="${textClr}" font-family="Fraunces, serif" font-size="20" font-weight="bold">${escapeXml(word)}</text>
-      <text x="18" y="64" fill="${accent}" font-family="DM Sans, sans-serif" font-size="12" font-style="italic">${escapeXml(pos)}</text>
+      <text x="18" y="64" fill="${accent}" font-family="Commissioner, sans-serif" font-size="12" font-style="italic">${escapeXml(pos)}</text>
       <line x1="18" y1="76" x2="${width - 18}" y2="76" stroke="${accent}" opacity="0.2" />
-      <text x="18" y="105" fill="${textClr}" font-family="DM Sans, sans-serif" font-size="12" opacity="0.88">${escapeXml(definition.length > 70 ? definition.slice(0, 67) + '...' : definition)}</text>
+      <text x="18" y="105" fill="${textClr}" font-family="Commissioner, sans-serif" font-size="12" opacity="0.88">${escapeXml(definition.length > 70 ? definition.slice(0, 67) + '...' : definition)}</text>
     </svg>
   `.trim();
 }

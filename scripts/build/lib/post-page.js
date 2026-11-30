@@ -8,6 +8,7 @@
 
 const { escapeHtml, getDocumentTitle, getMetaDescription } = require('./text.js');
 const { issueKey } = require('./issues.js');
+const { resolveFont } = require('./fonts.js');
 
 function renderPostPage(ctx) {
   const {
@@ -21,6 +22,10 @@ function renderPostPage(ctx) {
     stageModeText, staticPodcastBoxHtml, translatedDesk, translatedKicker,
     writtenByText
   } = ctx;
+
+  const resolvedDisplay = resolveFont(fontDisplay, 'Fraunces');
+  const resolvedBody = resolveFont(fontText, 'Commissioner');
+  const resolvedAccent = resolveFont(fontAccent, 'Fraunces');
 
   const alternatesHtml = alternates.length > 1
     ? `\n${alternates.map((alt) => `    <link rel="alternate" hreflang="${escapeHtml(alt.language)}" href="https://cosylanguages.github.io/COSYmagazine/${escapeHtml(alt.slug)}.html">`).join('\n')}
@@ -73,9 +78,9 @@ function renderPostPage(ctx) {
         --post-palette-bg: ${escapeHtml(palette[1] || '#faf7f2')};
         --post-palette-text: ${escapeHtml(palette[2] || '#1e293b')};
         --post-palette-highlight: ${escapeHtml(palette[3] || palette[0] || '#d69e2e')};
-        --post-font-display: '${escapeHtml(fontDisplay)}', 'Lora', Georgia, serif;
-        --post-font-body: '${escapeHtml(fontText)}', -apple-system, BlinkMacSystemFont, sans-serif;
-        --post-font-accent: '${escapeHtml(fontAccent)}', Georgia, serif;
+        --post-font-display: '${escapeHtml(resolvedDisplay)}', 'Lora', Georgia, serif;
+        --post-font-body: '${escapeHtml(resolvedBody)}', -apple-system, BlinkMacSystemFont, sans-serif;
+        --post-font-accent: '${escapeHtml(resolvedAccent)}', Georgia, serif;
       }
     </style>
 </head>

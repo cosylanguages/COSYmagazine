@@ -11,7 +11,7 @@
   padding: 0;
   background-color: var(--post-palette-bg, var(--blog-paper-light, #faf7f2));
   color: var(--post-palette-text, var(--blog-ink-primary, #1c1917));
-  font-family: var(--post-font-body, var(--blog-font-body, 'DM Sans', sans-serif));
+  font-family: var(--post-font-body, var(--blog-font-body, 'Commissioner', sans-serif));
   line-height: 1.65;
   overflow-x: hidden;
 }
@@ -317,7 +317,7 @@
 .gazette-article {
   line-height: 1.8;
   font-size: 1.0625rem; /* 17px */
-  font-family: var(--post-font-body, 'DM Sans', sans-serif);
+  font-family: var(--post-font-body, 'Commissioner', sans-serif);
 }
 
 .gazette-article p {
@@ -828,12 +828,12 @@ h4.editorial-heading { font-size: var(--blog-text-lg, 1.25rem); color: var(--pos
 .cw-blank { border: 0; background: transparent; }
 .cw-num {
   position: absolute; top: 1px; left: 2px;
-  font-family: var(--post-font-text, 'DM Sans', sans-serif);
+  font-family: var(--post-font-text, 'Commissioner', sans-serif);
   font-size: .5rem; line-height: 1; color: var(--blog-ink-muted, #78716c);
 }
 .crossword-clues { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem 2rem; }
 .crossword-clue-head {
-  font-family: var(--post-font-text, 'DM Sans', sans-serif);
+  font-family: var(--post-font-text, 'Commissioner', sans-serif);
   font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
   color: var(--blog-ink-muted, #78716c); margin: 0 0 .5rem;
 }
@@ -845,7 +845,7 @@ h4.editorial-heading { font-size: var(--blog-text-lg, 1.25rem); color: var(--pos
 .cw-clue-num { font-weight: 700; font-variant-numeric: tabular-nums; margin-right: .15rem; }
 .crossword-answers { margin-top: 1.4rem; border-top: 1px solid var(--blog-border, #d6d3d1); padding-top: .8rem; }
 .crossword-answers-title {
-  font-family: var(--post-font-text, 'DM Sans', sans-serif);
+  font-family: var(--post-font-text, 'Commissioner', sans-serif);
   font-size: .68rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
   color: var(--blog-ink-muted, #78716c); margin: 0 0 .35rem;
 }

@@ -11,6 +11,7 @@ const fs = require('fs');
 const path = require('path');
 
 const { listPostFiles } = require('./lib/content-paths.js');
+const { normalizeArtDirection } = require('./lib/fonts.js');
 const { isLive } = require('./post-visibility.js');
 
 const BLOG_DIR = path.join(__dirname, '..', '..');
@@ -78,14 +79,14 @@ async function generateBlogArt() {
         const motif = postData.artDirection?.motif || DESK_MOTIF_MAP[desk] || 'paper-cut';
         const palette = postData.artDirection?.palette || DEFAULT_PALETTES[desk] || DEFAULT_PALETTES['Front Page'];
 
-        postData.artDirection = {
+        postData.artDirection = normalizeArtDirection({
           palette,
-          fonts: postData.artDirection?.fonts || { display: 'Fraunces', text: 'DM Sans', accent: 'Fraunces Italic' },
+          fonts: postData.artDirection?.fonts || { display: 'Fraunces', text: 'Commissioner', accent: 'Fraunces' },
           layout: postData.artDirection?.layout || 'magazine-spread',
           motif,
           seed: postData.artDirection?.seed || postData.slug,
           coverOverride: postData.artDirection?.coverOverride || null
-        };
+        });
 
         fs.writeFileSync(filePath, JSON.stringify(postData, null, 2), 'utf-8');
         sourceArt.set(postData.slug, postData.artDirection);
@@ -108,7 +109,7 @@ async function generateBlogArt() {
     const desk = post.type === 'guide' ? 'Long Reads' : determineDesk(post.category, post.tags, post.type);
     return {
       palette: DEFAULT_PALETTES[desk] || DEFAULT_PALETTES['Front Page'],
-      fonts: { display: 'Fraunces', text: 'DM Sans', accent: 'Fraunces Italic' },
+      fonts: { display: 'Fraunces', text: 'Commissioner', accent: 'Fraunces' },
       layout: 'standard-feed',
       motif: DESK_MOTIF_MAP[desk] || 'paper-cut',
       seed: post.slug,

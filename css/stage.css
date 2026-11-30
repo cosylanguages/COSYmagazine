@@ -11,7 +11,7 @@ body.script-mode-active {
   padding: 0;
   background-color: #0b0f19;
   color: #f8fafc;
-  font-family: 'DM Sans', sans-serif;
+  font-family: 'Commissioner', sans-serif;
 }
 
 body.stage-mode-active {
@@ -137,7 +137,7 @@ body.script-mode-active .gazette-wrapper {
 }
 
 .stage-dek {
-  font-family: var(--post-font-body, 'DM Sans', sans-serif);
+  font-family: var(--post-font-body, 'Commissioner', sans-serif);
   font-size: 1.35rem;
   color: var(--post-palette-text, #1e293b);
   opacity: 0.88;
@@ -189,7 +189,7 @@ body.script-mode-active .gazette-wrapper {
 }
 
 .stage-paragraph {
-  font-family: var(--post-font-body, 'DM Sans', sans-serif);
+  font-family: var(--post-font-body, 'Commissioner', sans-serif);
   font-size: 1.35rem;
   line-height: 1.65;
   color: var(--post-palette-text, #1e293b);
@@ -201,7 +201,7 @@ body.script-mode-active .gazette-wrapper {
 }
 
 .stage-list {
-  font-family: var(--post-font-body, 'DM Sans', sans-serif);
+  font-family: var(--post-font-body, 'Commissioner', sans-serif);
   font-size: 1.25rem;
   line-height: 1.6;
   margin: 0;
@@ -228,7 +228,7 @@ body.script-mode-active .gazette-wrapper {
 }
 
 .pullquote-cite {
-  font-family: var(--post-font-body, 'DM Sans', sans-serif);
+  font-family: var(--post-font-body, 'Commissioner', sans-serif);
   font-size: 1.1rem;
   font-weight: 700;
   color: var(--post-palette-accent, #0d9488);
@@ -258,7 +258,7 @@ body.script-mode-active .gazette-wrapper {
 }
 
 .stage-table-badge {
-  font-family: var(--post-font-body, 'DM Sans', sans-serif);
+  font-family: var(--post-font-body, 'Commissioner', sans-serif);
   font-size: 0.8rem;
   font-weight: 800;
   letter-spacing: 0.12em;
@@ -270,7 +270,7 @@ body.script-mode-active .gazette-wrapper {
   display: flex;
   width: 100%;
   box-sizing: border-box;
-  font-family: var(--post-font-body, 'DM Sans', sans-serif);
+  font-family: var(--post-font-body, 'Commissioner', sans-serif);
   font-weight: 800;
   border-bottom: 2px solid var(--post-palette-accent, #0d9488);
   padding-bottom: 0.75rem;
@@ -299,7 +299,7 @@ body.script-mode-active .gazette-wrapper {
 .stage-table-cell {
   flex: 1;
   padding: 0 0.5rem;
-  font-family: var(--post-font-body, 'DM Sans', sans-serif);
+  font-family: var(--post-font-body, 'Commissioner', sans-serif);
   font-size: 1.2rem;
   line-height: 1.45;
   color: var(--post-palette-text, #1e293b);
@@ -338,7 +338,7 @@ body.script-mode-active .gazette-wrapper {
 }
 
 .stage-outro-sub {
-  font-family: var(--post-font-body, 'DM Sans', sans-serif);
+  font-family: var(--post-font-body, 'Commissioner', sans-serif);
   font-size: 1.3rem;
   color: var(--post-palette-text, #1e293b);
   opacity: 0.85;
@@ -411,7 +411,7 @@ body.script-mode-active .gazette-wrapper {
 }
 
 .lower-third-text {
-  font-family: 'DM Sans', sans-serif;
+  font-family: 'Commissioner', sans-serif;
   font-size: 1.25rem;
   font-weight: 500;
   line-height: 1.4;
