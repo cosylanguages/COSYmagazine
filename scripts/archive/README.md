@@ -17,3 +17,8 @@ articles and the August issue fixes.
 
 For the supported workflow, use `npm run build` and edit `posts/*.json` directly.
 Bulk edits that need to stay repeatable belong in `scripts/content/`.
+
+## Print proofs
+
+`pdf-proof/` holds the one-off August proof generators. They are kept for reference
+and are not part of `npm run build` or `npm run build:issue:pdf`.

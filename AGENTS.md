@@ -68,8 +68,8 @@ changes; the JPEGs are committed and used by `og:image`.
 
 - `scripts/` is grouped by role: `build/` (the `npm run build` pipeline and validators),
   `ops/` (PDF, Supabase upload, stage video export), `content/` (Python scripts that rewrite
-  `content/**/posts/*.json` in bulk), `archive/` (one-off scripts that produced the current posts and are
-  kept only for reference). Nothing in `archive/` is wired into a package script.
+  `content/**/posts/*.json` in bulk), `archive/` (one-off content builders and print-proof scripts,
+  kept for reference but not wired into a package script). Nothing in `archive/` is wired into a package script.
 - `scripts/build/build-blog.js` is the entry point: it loads `content/**/posts/*.json`, decides what is
   live, and writes the pages and mirrors. The rendering work lives in `scripts/build/lib/`:
 
