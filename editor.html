@@ -31,7 +31,7 @@
     <link rel="stylesheet" href="css/magazine-templates.css">
     <link rel="stylesheet" href="css/article-visuals.css">
     <link rel="stylesheet" href="css/notebook.css">
-    <link rel="stylesheet" href="css/editor.css">
+    <link rel="stylesheet" href="css/editor.css?v=20261202b">
 
     <!-- Supabase JS Client SDK -->
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.1" integrity="sha384-YieCqqg9gQufX7+5HcFvCEg/n3KUEdl8/Jb+A6J0npf1mB740VayvwKjTrtCeUoy" crossorigin="anonymous"></script>
@@ -170,6 +170,48 @@
             </div>
         </div>
     </header>
+
+    <!-- Newsroom tool rail: the whole publishing house at a glance -->
+    <nav class="studio-deskrail" aria-label="Newsroom tools">
+        <div class="deskrail-title">
+            <span class="deskrail-kicker">The desk</span>
+            <strong>Newsroom</strong>
+        </div>
+        <div class="deskrail-tools">
+            <button type="button" class="deskrail-card" data-desk-tab="start">
+                <svg class="icon" aria-hidden="true"><use href="#i-template"/></svg>
+                <span><strong>Story desk</strong><small>Brief, angle, template</small></span>
+            </button>
+            <button type="button" class="deskrail-card" data-desk-tab="details">
+                <svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg>
+                <span><strong>Copy desk</strong><small>Headline, slug, desk</small></span>
+            </button>
+            <button type="button" class="deskrail-card" data-desk-tab="editorial">
+                <svg class="icon" aria-hidden="true"><use href="#i-check-circle"/></svg>
+                <span><strong>Fact-check</strong><small>Status, ledger, paper</small></span>
+            </button>
+            <button type="button" class="deskrail-card" data-desk-tab="content">
+                <svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>
+                <span><strong>Layout desk</strong><small>Blocks, art, elements</small></span>
+            </button>
+            <button type="button" class="deskrail-card" data-desk-action="planner">
+                <svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg>
+                <span><strong>Flatplan</strong><small>Plan the printed issue</small></span>
+            </button>
+            <button type="button" class="deskrail-card" data-desk-action="print">
+                <svg class="icon" aria-hidden="true"><use href="#i-book-open"/></svg>
+                <span><strong>Press proof</strong><small>Check the paper edition</small></span>
+            </button>
+            <button type="button" class="deskrail-card" data-desk-action="publish">
+                <svg class="icon" aria-hidden="true"><use href="#i-upload-cloud"/></svg>
+                <span><strong>Publish</strong><small>Send to the content DB</small></span>
+            </button>
+        </div>
+        <div class="deskrail-meta" aria-hidden="true">
+            <span class="deskrail-live-dot"></span>
+            <span>Issue in production</span>
+        </div>
+    </nav>
 
     <!-- Workspace -->
     <div class="studio-workspace" id="studio-main">
@@ -786,5 +828,36 @@
     <script src="js/print-spec.js"></script>
     <script src="js/editor-blocks.js"></script>
     <script src="js/editor.js"></script>
+
+    <script>
+        // The newsroom rail is a second, visual entry point into the same tools.
+        (function () {
+            const click = (selector) => {
+                const el = document.querySelector(selector);
+                if (el) el.click();
+            };
+            const cards = Array.from(document.querySelectorAll('.deskrail-card'));
+            const syncActive = (tab) => {
+                cards.forEach((card) => {
+                    card.classList.toggle('is-active', card.dataset.deskTab === tab);
+                });
+            };
+            document.querySelectorAll('[data-desk-tab]').forEach((card) => {
+                card.addEventListener('click', () => click('#tab-' + card.dataset.deskTab));
+            });
+            document.querySelectorAll('[data-desk-action]').forEach((card) => {
+                card.addEventListener('click', () => {
+                    if (card.dataset.deskAction === 'planner') click('#studio-issue-planner-btn');
+                    if (card.dataset.deskAction === 'print') click('[data-medium-btn="print"]');
+                    if (card.dataset.deskAction === 'publish') click('#studio-save-live-btn');
+                });
+            });
+            document.querySelectorAll('.wb-tab').forEach((tab) => {
+                tab.addEventListener('click', () => syncActive(tab.dataset.tab));
+            });
+            const currentTab = document.querySelector('.wb-tab[aria-selected="true"]');
+            if (currentTab) syncActive(currentTab.dataset.tab);
+        })();
+    </script>
 </body>
 </html>
