@@ -1482,6 +1482,7 @@ html[data-theme="dark"] {
 .deskrail-card.is-active small { color: #6c5b49; }
 .deskrail-meta {
   flex: none;
+  pointer-events: none;
   display: flex;
   align-items: center;
   gap: 7px;
@@ -1520,7 +1521,7 @@ html[data-theme="dark"] {
 .studio-body .preview-live { color: #8a1c1c; font-weight: 750; }
 .studio-body .live-dot { background: #8a1c1c; }
 
-@media (max-width: 1100px) {
+@media (max-width: 1500px) {
   .deskrail-meta { display: none; }
   .deskrail-card { min-width: 142px; }
 }
