@@ -329,7 +329,7 @@ async function build() {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>COSYmagazine Issue Catalog${esc(titleSuffix)}</title>
   <meta name="description" content="The complete catalog of COSYmagazine issues: every article of every${span ? ` ${span}` : ''} issue, in every language it is published in.">
-  <link rel="icon" href="images/logo.png">
+  <link rel="icon" href="images/favicon.png" type="image/png" sizes="192x192">
   <link rel="canonical" href="${BASE}issues-catalog.html">
   <meta property="og:title" content="COSYmagazine Issue Catalog">
   <meta property="og:description" content="Every article of every COSYmagazine issue, in every language it is published in.">
@@ -345,7 +345,7 @@ async function build() {
   <link rel="stylesheet" href="css/newsstand.css">
   <link rel="stylesheet" href="css/dark-fixes.css">
   <link rel="stylesheet" href="css/issues-catalog.css">
-  <link rel="stylesheet" href="https://cosylanguages.github.io/COSYlanguages/css/ecosystem-strip.css">
+  <link rel="stylesheet" href="https://cosylanguages.github.io/COSYlanguages/css/ecosystem-strip.css?v=20261202-3">
 </head>
 <body class="ns-page cat-page" data-product="editorial">
   <div data-ecosystem-strip data-self="magazine"></div>
@@ -379,7 +379,7 @@ ${body}
   <script src="js/cms-auth.js"></script>
   <script src="js/issue-download.js"></script>
   <script src="js/shell.js"></script>
-  <script src="https://cosylanguages.github.io/COSYlanguages/js/ecosystem-strip.js" defer></script>
+  <script src="https://cosylanguages.github.io/COSYlanguages/js/ecosystem-strip.js?v=20261202-3" defer></script>
 </body>
 </html>
 `;

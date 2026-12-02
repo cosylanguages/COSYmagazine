@@ -57,7 +57,7 @@ function renderPostPage(ctx) {
     <meta name="twitter:description" content="${escapeHtml(metaDescription)}">
     <meta name="twitter:image" content="https://cosylanguages.github.io/COSYmagazine/${escapeHtml(socialImage)}">
     <meta name="twitter:image:alt" content="${escapeHtml(socialImageAlt)}">
-    <link rel="icon" href="images/logo.png">
+    <link rel="icon" href="images/favicon.png" type="image/png" sizes="192x192">
     <meta name="theme-color" content="${escapeHtml(palette[1] || '#faf7f2')}">
     <script src="js/theme-init.js"></script>
     <link rel="stylesheet" href="css/core.css">
@@ -70,7 +70,7 @@ function renderPostPage(ctx) {
     <link rel="stylesheet" href="css/shell.css">
     <link rel="stylesheet" href="css/book.css">
     <link rel="stylesheet" href="css/notebook.css">
-    <link rel="stylesheet" href="https://cosylanguages.github.io/COSYlanguages/css/ecosystem-strip.css">
+    <link rel="stylesheet" href="https://cosylanguages.github.io/COSYlanguages/css/ecosystem-strip.css?v=20261202-3">
 
     <style>
       :root {
@@ -209,7 +209,7 @@ function renderPostPage(ctx) {
         });
       });
     </script>
-    <script src="https://cosylanguages.github.io/COSYlanguages/js/ecosystem-strip.js" defer></script>
+    <script src="https://cosylanguages.github.io/COSYlanguages/js/ecosystem-strip.js?v=20261202-3" defer></script>
 </body>
 </html>
 `;
