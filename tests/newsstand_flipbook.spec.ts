@@ -59,7 +59,9 @@ test.describe('COSYmagazine Newsstand & Flipbook Reader Interactive E2E Suite', 
     await page.waitForURL(/\.html/);
     await page.waitForSelector('.post-full-content');
 
-    // The article masthead carries the ecosystem entry; the dock stays hidden
+    // The article masthead carries the ecosystem entry; the dock stays hidden.
+    // The entry is intentionally revealed when the reader reaches for the masthead.
+    await page.locator('.gazette-masthead').hover();
     await expect(page.locator('.gazette-masthead-links [data-ecosystem-trigger]')).toBeVisible({ timeout: 10000 });
     await expect(page.locator('.cosy-eco-dock')).toBeHidden();
 
@@ -106,7 +108,8 @@ test.describe('COSYmagazine Newsstand & Flipbook Reader Interactive E2E Suite', 
     const frIndicator = page.locator('.flipbook-indicator');
     await expect(frIndicator).toContainText('PAGE 1 SUR');
 
-    // Article pages keep the ecosystem entry in the gazette masthead
+    // Article pages keep the ecosystem entry in the gazette masthead, revealed on hover
+    await page.locator('.gazette-masthead').hover();
     const ecoTrigger = page.locator('.gazette-masthead-links [data-ecosystem-trigger]');
     await expect(ecoTrigger).toBeVisible({ timeout: 10000 });
     await expect(ecoTrigger).toContainText('Écosystème');
@@ -141,7 +144,9 @@ test.describe('COSYmagazine Newsstand & Flipbook Reader Interactive E2E Suite', 
     expect(await cards.count()).toBeGreaterThan(0);
     await expect(page.locator('#ns-hero-rail .ns-rail-item').first()).toBeVisible();
 
-    // The ecosystem is one top-bar entry, not a second floating navigation
+    // The ecosystem is one top-bar entry, not a second floating navigation.
+    // It stays folded behind the publication name until the reader reaches for it.
+    await page.locator('.bn-brand').first().hover();
     const ecoTrigger = page.locator('.bn-links [data-ecosystem-trigger]');
     await expect(ecoTrigger).toBeVisible({ timeout: 10000 });
     await expect(ecoTrigger).toContainText('Ecosystem');
