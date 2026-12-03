@@ -154,7 +154,7 @@
     host.className = 'bn';
     host.innerHTML =
       '<div class="bn-inner">' +
-        '<a class="bn-brand" href="' + ECO.hub + '"><img src="images/logo.png" alt="" width="30" height="30"><span>COSY<b>languages</b></span></a>' +
+        '<a class="bn-brand" href="index.html"><img src="images/logo.png" alt="" width="30" height="30"><span>COSY<b>magazine</b></span></a>' +
         '<nav class="bn-links" aria-label="COSYmagazine">' +
           '<a href="index.html"' + (isHome ? ' aria-current="page"' : '') + ' data-i18n="nav.stories">Stories</a>' +
           '<a href="issues-catalog.html"' + (isIssues ? ' aria-current="page"' : '') + ' data-i18n="nav.magazine">Magazine</a>' +
@@ -171,6 +171,32 @@
     setTheme(isDark());
   }
 
+  // The ecosystem map stays out of the way until the reader reaches for the
+  // publication name, matching the other COSYlanguages product sites.
+  function bindEcosystemReveal() {
+    var host = document.querySelector('#cosy-nav.bn');
+    if (!host) return;
+    var brand = host.querySelector('.bn-brand');
+    var eco = host.querySelector('.bn-eco');
+    if (!brand || !eco) return;
+    function reveal() { host.classList.add('eco-open'); }
+    brand.addEventListener('mouseenter', reveal);
+    brand.addEventListener('focus', reveal);
+    brand.addEventListener('click', reveal);
+    host.addEventListener('mouseleave', function () {
+      if (!host.contains(document.activeElement)) host.classList.remove('eco-open');
+    });
+    host.addEventListener('focusout', function (e) {
+      if (!host.contains(e.relatedTarget)) host.classList.remove('eco-open');
+    });
+    document.addEventListener('click', function (e) {
+      if (!host.contains(e.target)) host.classList.remove('eco-open');
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') host.classList.remove('eco-open');
+    });
+  }
+
   /* ── Footer ───────────────────────────────────────────────────── */
   function buildFooter() {
     var host = document.getElementById('cosy-footer');
@@ -178,7 +204,7 @@
     host.className = 'bf';
     host.innerHTML =
       '<div class="bf-inner">' +
-        '<div class="bf-brand"><a class="bn-brand" href="' + ECO.hub + '"><img src="images/logo.png" alt="" width="30" height="30"><span>COSY<b>languages</b></span></a>' +
+        '<div class="bf-brand"><a class="bn-brand" href="index.html"><img src="images/logo.png" alt="" width="30" height="30"><span>COSY<b>magazine</b></span></a>' +
           '<p data-i18n="footer.tagline">Short, speaking-first reads for people learning a language: words, grammar made cosy, and a podcast.</p></div>' +
         '<nav class="bf-col" aria-label="Explore"><h3 data-i18n="footer.explore">Explore</h3>' +
           '<a href="index.html" data-i18n="nav.stories">Stories</a><a href="issues-catalog.html" data-i18n="nav.magazine">Magazine</a><a href="podcast.html" data-i18n="nav.podcast">Podcast</a>' +
@@ -194,7 +220,7 @@
   }
 
   function init() {
-    buildNav(); buildFooter();
+    buildNav(); buildFooter(); bindEcosystemReveal();
     loadDict(function () { applyTranslations(); window.__cosyI18nReady = true; document.dispatchEvent(new Event('cosy:i18nready')); });
   }
   // The nav and footer precede this script in every template. Building them now

@@ -111,8 +111,11 @@ changes; the JPEGs are committed and used by `og:image`.
   `<div data-ecosystem-strip data-self="magazine">`. Listing pages put one
   `[data-ecosystem-links]` trigger in the top bar; article pages hide the app nav
   (`gazette-body`) and put the trigger in the gazette masthead. Either way the fixed
-  dock is hidden. Do not put the ecosystem links (Courses, Practice, Tools, Games,
-  Events) back in the magazine nav — they live in the panel and the footer.
+  dock is hidden. The trigger stays folded away until the reader hovers or focuses
+  the `COSYmagazine` brand (`js/shell.js` adds `.eco-open`); touch devices show it
+  directly because they have no hover. Do not put the ecosystem links (Courses,
+  Practice, Tools, Games, Events) back in the magazine nav — they live in the panel
+  and the footer.
 - `index.html` is the **story feed** (`ns-*` classes) and does NOT load `flipbook.js`.
   It shows the free articles first: one featured story with a must-read rail, a
   print-style `#ns-contents` numbered edit (`renderContents()` takes the next six

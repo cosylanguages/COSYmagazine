@@ -65,3 +65,12 @@ test('article pages mount the trigger in the gazette masthead', () => {
   assert.match(template, /gazette-masthead-links[\s\S]*data-ecosystem-links/,
     'the article masthead must carry the shared ecosystem trigger');
 });
+
+test('the ecosystem trigger is folded behind the COSYmagazine brand', () => {
+  const shell = fs.readFileSync(path.join(ROOT, 'js', 'shell.js'), 'utf-8');
+  const css = fs.readFileSync(path.join(ROOT, 'css', 'shell.css'), 'utf-8');
+  assert.ok(shell.includes('COSY<b>magazine</b>'), 'the top bar must name the publication COSYmagazine');
+  assert.ok(shell.includes('bindEcosystemReveal'), 'the shell must bind the brand reveal');
+  assert.ok(css.includes('.bn-eco, .gazette-eco { display: none; }'), 'the trigger starts folded');
+  assert.ok(css.includes('.bn.eco-open .bn-eco'), 'the top-bar trigger opens with the brand');
+});
