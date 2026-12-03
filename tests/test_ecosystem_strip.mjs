@@ -39,3 +39,29 @@ test('the strip mount identifies the host as COSYmagazine and loads the componen
     assert.match(html, /ecosystem-strip\.css/, `${f}: missing component stylesheet`);
   }
 });
+
+test('the magazine shell exposes one ecosystem trigger in the top bar', () => {
+  const shell = fs.readFileSync(path.join(ROOT, 'js', 'shell.js'), 'utf-8');
+  const navStart = shell.indexOf('class="bn-links"');
+  const navEnd = shell.indexOf('</nav>', navStart);
+  assert.ok(navStart > -1 && navEnd > navStart, 'expected the top-bar nav template');
+  const nav = shell.slice(navStart, navEnd);
+
+  assert.match(nav, /data-ecosystem-links/, 'the top bar must mount the shared trigger');
+  assert.match(nav, /data-i18n="nav\.podcast"/, 'the magazine keeps its own Podcast link');
+  assert.doesNotMatch(nav, /data-i18n="nav\.(courses|practice|tools|games|events)"/,
+    'ecosystem destinations belong in the panel and footer, not beside the trigger');
+});
+
+test('every content dictionary labels the ecosystem trigger', () => {
+  for (const lang of ['en', 'fr', 'it', 'ru', 'el', 'es', 'de', 'pt', 'br', 'hy', 'ka', 'tt', 'ba', 'cv']) {
+    const dict = JSON.parse(fs.readFileSync(path.join(ROOT, 'js', 'i18n', `${lang}.json`), 'utf-8'));
+    assert.ok(dict.nav && dict.nav.ecosystem, `${lang}: missing nav.ecosystem`);
+  }
+});
+
+test('article pages mount the trigger in the gazette masthead', () => {
+  const template = fs.readFileSync(path.join(ROOT, 'scripts', 'build', 'lib', 'post-page.js'), 'utf-8');
+  assert.match(template, /gazette-masthead-links[\s\S]*data-ecosystem-links/,
+    'the article masthead must carry the shared ecosystem trigger');
+});

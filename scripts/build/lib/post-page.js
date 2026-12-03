@@ -106,6 +106,7 @@ function renderPostPage(ctx) {
                 <div class="gazette-masthead-links">
                     <a href="?script=1" class="gazette-mode-link" title="Open Teleprompter Script View Mode" data-i18n="blog.script_mode">${escapeHtml(scriptModeText)}</a>
                     <a href="?stage=1" class="gazette-mode-link" title="Open 16:9 Stage View Mode" data-i18n="blog.stage_mode">${escapeHtml(stageModeText)}</a>
+                    <span class="gazette-eco" data-ecosystem-links></span>
                 </div>
             </div>
             <div class="gazette-masthead-meta">

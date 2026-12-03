@@ -80,6 +80,20 @@
       if (word) el.textContent = n + ' ' + word;
     });
     root.lang = uiLang();
+    refreshEcosystemChrome();
+  }
+
+  // The shared strip renders once with the document language. Listing pages can
+  // switch language without a reload, so update its trigger label and panel copy.
+  function refreshEcosystemChrome() {
+    var trigger = document.querySelector('[data-ecosystem-links] [data-ecosystem-trigger]');
+    if (trigger) {
+      var label = trigger.querySelector('.cosy-global-link-label');
+      if (label) label.textContent = dict['nav.ecosystem'] || 'Ecosystem';
+    }
+    if (window.COSY_EcosystemStrip && typeof window.COSY_EcosystemStrip.refresh === 'function') {
+      window.COSY_EcosystemStrip.refresh();
+    }
   }
 
   function loadDict(done) {
@@ -132,19 +146,20 @@
     var page = (window.location.pathname.split('/').pop() || 'index.html');
     var isHome = page === '' || page === 'index.html';
     var isIssues = page === 'issues-catalog.html';
+    var isPodcast = page === 'podcast.html';
+    // Article pages hide the app nav and keep the shared dock; listing pages
+    // put the single ecosystem trigger in the top bar instead.
+    var isArticle = document.body.classList.contains('gazette-body');
 
     host.className = 'bn';
     host.innerHTML =
       '<div class="bn-inner">' +
         '<a class="bn-brand" href="' + ECO.hub + '"><img src="images/logo.png" alt="" width="30" height="30"><span>COSY<b>languages</b></span></a>' +
-        '<nav class="bn-links" aria-label="COSYlanguages sites">' +
-          '<a href="' + ECO.courses + '" data-i18n="nav.courses">Courses</a>' +
-          '<a href="' + ECO.practice + '" data-i18n="nav.practice">Practice</a>' +
+        '<nav class="bn-links" aria-label="COSYmagazine">' +
           '<a href="index.html"' + (isHome ? ' aria-current="page"' : '') + ' data-i18n="nav.stories">Stories</a>' +
           '<a href="issues-catalog.html"' + (isIssues ? ' aria-current="page"' : '') + ' data-i18n="nav.magazine">Magazine</a>' +
-          '<a href="' + ECO.tools + '" data-i18n="nav.tools">Tools</a>' +
-          '<a href="' + ECO.games + '" data-i18n="nav.games">Games</a>' +
-          '<a href="' + ECO.events + '" data-i18n="nav.events">Events</a>' +
+          '<a href="podcast.html"' + (isPodcast ? ' aria-current="page"' : '') + ' data-i18n="nav.podcast">Podcast</a>' +
+          (isArticle ? '' : '<span class="bn-eco" data-ecosystem-links></span>') +
         '</nav>' +
         '<div class="bn-actions">' + langSelect + studioLink +
           '<button type="button" id="bn-theme" class="bn-icon" aria-label="Toggle dark mode" aria-pressed="false">🌙</button>' +
@@ -182,7 +197,10 @@
     buildNav(); buildFooter();
     loadDict(function () { applyTranslations(); window.__cosyI18nReady = true; document.dispatchEvent(new Event('cosy:i18nready')); });
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+  // The nav and footer precede this script in every template. Building them now
+  // lets the deferred ecosystem strip see the top-bar trigger on first render.
+  if (document.getElementById('cosy-nav') && document.getElementById('cosy-footer')) init();
+  else if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
 
 /* ── Quiz blocks: reveal the answer only after a choice ─────────── */

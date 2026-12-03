@@ -16,10 +16,32 @@
 .bn-actions { display: flex; align-items: center; gap: .5rem; }
 .bn-select, .bn-icon { height: 38px; border-radius: 999px; border: 1px solid var(--border, rgba(74,107,80,.25)); background: var(--warm-white, #fffdf8); color: var(--ink, #1c1917); font: inherit; font-size: .9rem; padding: 0 .75rem; cursor: pointer; }
 .bn-icon { width: 38px; padding: 0; font-size: 1.05rem; }
+
+/* The ecosystem map is a top-bar entry, like the hub. The shared strip supplies
+   the panel; the magazine keeps one trigger and hides its floating dock. */
+[data-ecosystem-strip] { --cosy-topbar-offset: 58px; }
+.bn-links .cosy-global-links { display: inline-flex; margin-left: 0; }
+.bn-links .cosy-global-ecosystem { padding: .45rem .8rem; border-radius: 999px; color: var(--ink-soft, #44403c); font: inherit; font-size: .93rem; font-weight: 600; line-height: 1.1; }
+.bn-links .cosy-global-ecosystem:hover, .bn-links .cosy-global-ecosystem:focus-visible { background: var(--sage-mist, #F0F5F1); opacity: 1; }
+.bn-links .cosy-global-link-label { display: inline; }
+.bn-links .cosy-global-link-icon { font-size: .95rem; }
+body > .cosy-ecosystem-strip.has-topbar-trigger .cosy-eco-dock { display: none; }
+.gazette-body [data-ecosystem-strip] { --cosy-topbar-offset: 160px; }
+.gazette-masthead-links .cosy-global-ecosystem { display: inline-flex; align-items: center; gap: .35rem; padding: .35rem .75rem; font-size: var(--blog-text-xs, .75rem); font-weight: 700; color: var(--post-palette-accent, #0d9488); background: var(--blog-paper-card, #fff); border: 1px solid var(--blog-border-delicate, #e7e0d6); border-radius: 999px; min-height: 36px; box-sizing: border-box; }
+.gazette-masthead-links .cosy-global-ecosystem:hover, .gazette-masthead-links .cosy-global-ecosystem:focus-visible { background: var(--post-palette-accent, #0d9488); color: #fff; border-color: var(--post-palette-accent, #0d9488); opacity: 1; }
+.gazette-masthead-links .cosy-global-link-label { display: inline; }
+.gazette-masthead-links .cosy-global-link-icon { font-size: .9rem; }
+@media (max-width: 779px) and (min-width: 768px) {
+  .gazette-body [data-ecosystem-strip] { --cosy-topbar-offset: 280px; }
+}
+@media (max-width: 1199px) and (min-width: 780px) {
+  .gazette-body [data-ecosystem-strip] { --cosy-topbar-offset: 210px; }
+}
 @media (max-width: 760px) {
   .bn-inner { flex-wrap: wrap; row-gap: .35rem; }
   .bn-actions { margin-left: auto; }
   .bn-links { order: 3; width: 100%; margin-left: 0; }
+  .bn-links .cosy-global-ecosystem { padding: .45rem .65rem; }
 }
 
 .bf { margin-top: 4rem; background: var(--sage-mist, #F0F5F1); border-top: 1px solid var(--border, rgba(74,107,80,.18)); color: var(--ink, #1c1917); }
@@ -33,6 +55,8 @@
 
 html[data-theme="dark"] .bn { background: color-mix(in srgb, #141b16 92%, transparent); }
 html[data-theme="dark"] .bn-links a:hover, html[data-theme="dark"] .bn-links a[aria-current="page"] { background: #1f2a23; color: #e8f0e9; }
+html[data-theme="dark"] .bn-links .cosy-global-ecosystem { color: #e8f0e9; }
+html[data-theme="dark"] .bn-links .cosy-global-ecosystem:hover, html[data-theme="dark"] .bn-links .cosy-global-ecosystem:focus-visible { background: #1f2a23; }
 html[data-theme="dark"] .bf { background: #121a15; }
 html[data-theme="dark"] .bf-col a, html[data-theme="dark"] .bn-brand { color: #e8f0e9; }
 html[data-theme="dark"] .bn-select, html[data-theme="dark"] .bn-icon { background: #1f2a23; color: #e8f0e9; border-color: rgba(255,255,255,.14); }
