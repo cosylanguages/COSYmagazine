@@ -16,7 +16,8 @@
     "tools": "Tools",
     "magazine": "Magazine",
     "podcast": "Podcast",
-    "issue_catalog": "Issue catalog"
+    "issue_catalog": "Issue catalog",
+    "stories": "Stories"
   },
   "lang_locked_notice": "🔒 Device language locked! Interface language is fixed.",
   "lang_unlocked_notice": "🔓 Device language unlocked! You can now switch languages.",
@@ -176,11 +177,17 @@
     "view_mode_aria": "Switch view mode",
     "download_pdf": "PDF",
     "special_issue": "Special Issue",
-    "catalog_pill": "Issue Catalog",
+    "catalog_pill": "Issues",
     "catalog_pill_title": "Every issue, every article, every language",
     "search_label": "Search articles",
     "read_in_label": "Read in",
-    "issue_label": "Issue"
+    "issue_label": "Issue",
+    "must_read": "Must read",
+    "latest_stories": "Latest stories",
+    "magazine_kicker": "The magazine",
+    "magazine_title": "Every issue, in one place.",
+    "magazine_lede": "Each issue is published as a separate English, French and Russian edition, sold as a PDF and collected in the issue catalog with every article inside.",
+    "magazine_cta": "Browse all issues →"
   },
   "blog": {
     "back_to_hub": "← Back to Blog & Editorial Hub",
@@ -230,10 +237,10 @@
     "script_teleprompter": "📜 Script Teleprompter"
   },
   "catalog": {
-    "kicker": "Issue Catalog",
+    "kicker": "The magazine",
     "title": "Every issue, in one place.",
     "lede": "The full catalog of COSYmagazine issues. Each issue is published as separate English, French and Russian editions, and every article links to all the languages it exists in.",
-    "back": "← Back to Newsstand",
+    "back": "← All stories",
     "blueprint": "Issue blueprint →",
     "all_issues": "All issues",
     "articles": "articles",

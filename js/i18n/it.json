@@ -16,7 +16,8 @@
     "tools": "Strumenti",
     "magazine": "Magazine",
     "podcast": "Podcast",
-    "issue_catalog": "Catalogo dei numeri"
+    "issue_catalog": "Catalogo dei numeri",
+    "stories": "Articoli"
   },
   "footer": {
     "courses": "Corsi",
@@ -176,11 +177,17 @@
     "view_mode_aria": "Cambia modalità di visualizzazione",
     "download_pdf": "PDF",
     "special_issue": "Numero speciale",
-    "catalog_pill": "Catalogo dei numeri",
+    "catalog_pill": "Numeri",
     "catalog_pill_title": "Ogni numero, ogni articolo, ogni lingua",
     "search_label": "Cerca articoli",
     "read_in_label": "Leggi in",
-    "issue_label": "Numero"
+    "issue_label": "Numero",
+    "must_read": "Da leggere",
+    "latest_stories": "Ultimi articoli",
+    "magazine_kicker": "La rivista",
+    "magazine_title": "Ogni numero, in un solo posto.",
+    "magazine_lede": "Ogni numero esce in edizioni separate inglese, francese e russa, venduto in PDF e raccolto nel catalogo con tutti i suoi articoli.",
+    "magazine_cta": "Sfoglia tutti i numeri →"
   },
   "blog": {
     "back_to_hub": "← Torna all'Hub Editoriale",
@@ -230,10 +237,10 @@
     "script_teleprompter": "📜 Gobbo / Teleprompter"
   },
   "catalog": {
-    "kicker": "Catalogo dei numeri",
+    "kicker": "La rivista",
     "title": "Tutti i numeri, in un solo posto.",
     "lede": "Il catalogo completo dei numeri di COSYmagazine. Ogni numero esce in edizione inglese, francese e russa, e ogni articolo rimanda a tutte le lingue in cui esiste.",
-    "back": "← Torna all’edicola",
+    "back": "← Tutti gli articoli",
     "blueprint": "Sommario del numero →",
     "all_issues": "Tutti i numeri",
     "articles": "articoli",
