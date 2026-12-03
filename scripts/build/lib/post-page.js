@@ -15,7 +15,8 @@ function renderPostPage(ctx) {
     alternates = [], authorName, backToHubText, coverSvgHtml, deskKey, epBadgeText, fontAccent,
     fontDisplay, fontText, format, issueNum, issueTitle, kickerKey,
     langSwitcherHtml, minReadText, pageXofYText, palette, playerReady, post,
-    postForScript, renderedBlocksHtml, returnToIndexText, scriptModeText,
+    postForScript, related = [], relatedTitleText = 'Read next',
+    renderedBlocksHtml, returnToIndexText, scriptModeText,
     socialImage = 'images/logo.png', socialImageType = 'image/png',
     socialImageWidth = 1500, socialImageHeight = 1500,
     socialImageAlt = 'COSYmagazine', twitterCard = 'summary',
@@ -32,6 +33,28 @@ function renderPostPage(ctx) {
     <link rel="alternate" hreflang="x-default" href="https://cosylanguages.github.io/COSYmagazine/${escapeHtml((alternates.find((alt) => alt.language === 'en') || alternates[0]).slug)}.html">`
     : '';
   const metaDescription = getMetaDescription(post.dek);
+
+  const relatedHtml = related.length
+    ? `
+        <section class="gazette-related" aria-labelledby="gazette-related-title">
+            <div class="gazette-related-head">
+                <p class="gazette-related-kicker">${escapeHtml(issueNum ? `${issueNum} • ${issueTitle}` : issueTitle)}</p>
+                <h2 id="gazette-related-title">${escapeHtml(relatedTitleText)}</h2>
+            </div>
+            <div class="gazette-related-grid">${related.map((r) => `
+                <article class="gazette-related-card">
+                    <a class="gazette-related-art" href="${escapeHtml(r.slug)}.html" tabindex="-1" aria-hidden="true">
+                        <img src="${escapeHtml(r.image)}" alt="" loading="lazy">
+                    </a>
+                    <div class="gazette-related-copy">
+                        <p class="gazette-related-meta">${escapeHtml(r.deskLabel)}${r.level ? ` · ${escapeHtml(r.level)}` : ''}</p>
+                        <h3><a href="${escapeHtml(r.slug)}.html" lang="${escapeHtml(r.language)}">${escapeHtml(r.title)}</a></h3>
+                        <p class="gazette-related-dek" lang="${escapeHtml(r.language)}">${escapeHtml(r.dek)}</p>
+                        <p class="gazette-related-foot">${escapeHtml(r.date)} · ${r.readingTime} ${escapeHtml(minReadText)}</p>
+                    </div>
+                </article>`).join('')}
+            </div>
+        </section>` : '';
 
   return `<!DOCTYPE html>
 <html lang="${escapeHtml(post.language)}">
@@ -163,7 +186,7 @@ function renderPostPage(ctx) {
                 <a href="index.html" class="read-more-link" data-i18n="blog.return_to_index">${escapeHtml(returnToIndexText)}</a>
                 <span>${escapeHtml(pageXofYText)}</span>
             </div>
-        </main>
+        </main>${relatedHtml}
 
     </div>
 

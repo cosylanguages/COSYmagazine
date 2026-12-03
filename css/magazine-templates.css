@@ -1896,3 +1896,105 @@ html[data-theme="dark"] .ppt-slide-footer {
 .quiz-option-btn:disabled { cursor: default; opacity: 0.9; }
 .quiz-explanation { font-style: normal; font-size: var(--blog-text-sm, 0.9rem); }
 .gazette-figure-img { max-width: 100%; height: auto; display: block; margin: 0 auto; border-radius: 12px; }
+
+/* More from this issue: three cards below the reading view */
+.gazette-related {
+  margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+  padding-top: 1.5rem;
+  border-top: 2px solid var(--post-palette-text, #1e293b);
+}
+.gazette-related-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.25rem;
+}
+.gazette-related-kicker {
+  margin: 0;
+  font: 700 .7rem/1.3 var(--post-font-body, system-ui);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--post-palette-accent, #0d9488);
+}
+.gazette-related-head h2 {
+  margin: 0;
+  font-family: var(--post-font-display, Georgia, serif);
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-weight: 560;
+  line-height: 1.1;
+}
+.gazette-related-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+.gazette-related-card {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  min-width: 0;
+  padding-top: .75rem;
+  border-top: 1px solid var(--blog-border-delicate, #e7e0d6);
+}
+.gazette-related-art {
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-radius: 6px;
+  background: var(--sage-mist, #F0F5F1);
+}
+.gazette-related-art img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.gazette-related-meta {
+  margin: 0;
+  font: 700 .68rem/1.3 var(--post-font-body, system-ui);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--post-palette-accent, #0d9488);
+}
+.gazette-related-copy h3 {
+  margin: .25rem 0 0;
+  font-family: var(--post-font-display, Georgia, serif);
+  font-size: 1.1rem;
+  line-height: 1.2;
+  font-weight: 560;
+  text-wrap: balance;
+}
+.gazette-related-copy h3 a { color: inherit; text-decoration: none; }
+.gazette-related-copy h3 a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--post-palette-highlight, #d69e2e);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+.gazette-related-dek {
+  margin: .35rem 0 0;
+  font-size: .88rem;
+  line-height: 1.5;
+  color: var(--ink-muted, #5a5a50);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.gazette-related-foot {
+  margin: .5rem 0 0;
+  font: 600 .74rem/1.3 var(--post-font-body, system-ui);
+  color: var(--ink-muted, #5a5a50);
+}
+@media (max-width: 760px) {
+  .gazette-related-grid { grid-template-columns: 1fr; }
+  .gazette-related-card {
+    display: grid;
+    grid-template-columns: 7.5rem minmax(0, 1fr);
+    gap: .9rem;
+    align-items: start;
+  }
+  .gazette-related-art { aspect-ratio: 1 / 1; }
+  .gazette-related-copy h3 { margin-top: 0; }
+}
+html[data-theme="dark"] .gazette-related { border-top-color: rgba(255,255,255,.2); }
+html[data-theme="dark"] .gazette-related-card { border-top-color: rgba(255,255,255,.12); }
+html[data-theme="dark"] .gazette-related-dek,
+html[data-theme="dark"] .gazette-related-foot { color: #a3b899; }

@@ -142,6 +142,17 @@ function issueTitleFor(issue, dict) {
   return localized || issue.title || '';
 }
 
+// The cover wall reuses the CC0 issue photographs. Missing photos fall back to a
+// typographic card so a future issue never renders a broken image.
+function coverPhotoFor(issue) {
+  // The podcast portrait is a host photograph, not a room/object cover; keep the
+  // wall typographic for it so the cover rule (no faces) holds everywhere.
+  if (issue.number === 'Podcast Special') return '';
+  const m = /(\d{4})\.(\d{2})/.exec(issue.number || '');
+  const file = m ? `images/covers/${m[1]}-${m[2]}.jpg` : '';
+  return file && fs.existsSync(path.join(ROOT, file)) ? file : '';
+}
+
 async function build() {
   if (!fs.existsSync(INDEX_JSON)) {
     console.error('❌ index.json is missing. Run `node scripts/build/build-blog.js` first.');
@@ -202,6 +213,7 @@ async function build() {
     const articles = groupArticles(issuePosts)
       .sort((a, b) => new Date(b.base.date) - new Date(a.base.date));
     if (!articles.length) return '';
+    const isLatestIssue = issue === issues[0];
     const anchor = isPodcast(issue.number) ? 'podcast-special' : (issue.anchor || 'blueprint');
     const heading = isPodcast(issue.number)
       ? c('podcast_series', issue.title || 'Saturday Mistakes')
@@ -234,18 +246,34 @@ async function build() {
       // otherwise duplicate the parent section's id.
       const editionId = editions.length > 1 ? ` id="${esc(anchor)}-${esc(lang)}"` : '';
       const langName = LANG_NAMES[lang] || lang.toUpperCase();
+      // Lead with three cards; the rest stay in the DOM but fold away, so the
+      // catalog reads as a cover wall rather than a 14,000px list.
+      const featured = editionArticles.slice(0, 3);
+      const rest = editionArticles.slice(3);
+      const renderList = (items) => `<ul class="cat-article-list">${items.map(({ article, display }) => renderArticle(article, display, c('read_in', 'Read in'), c('all_languages', 'All languages'))).join('')}
+          </ul>`;
+      const more = rest.length ? `
+          <details class="cat-more">
+            <summary><span data-i18n="catalog.show_all">${esc(c('show_all', 'Show all'))}</span> <span data-i18n-count="catalog.count_article" data-count="${editionArticles.length}">${editionArticles.length} articles</span></summary>
+            ${renderList(rest)}
+          </details>` : '';
+      // One edition is open by default; the others fold away so the catalog
+      // reads as a cover wall, not a stack of every card in every language.
+      const openByDefault = isLatestIssue && (lang === 'en' || !editions.some((e) => e.lang === 'en' && e.articles.length));
       return `
         <section class="cat-edition"${editionId} data-edition-lang="${esc(lang)}">
-          <h3 class="cat-edition-head">
-            <span class="cat-edition-flag" aria-hidden="true">${LANG_FLAGS[lang] || '🌐'}</span>
-            <span class="cat-edition-lang">${esc(langName)}</span>
-            <span class="cat-edition-level">${esc(LANG_LEVELS[lang] || '')}</span>
-            <span class="cat-edition-count"><span data-i18n-count="catalog.count_article" data-count="${editionArticles.length}">${editionArticles.length} articles</span></span>
-            ${isPodcast(issue.number) ? '' : `<button type="button" class="cat-btn cat-btn-edition" data-action="download-issue-pdf" data-issue-id="${esc(issue.number)}" data-issue-number="${esc(issue.number)}" data-issue-language="${esc(lang)}" data-issue-title="${esc(heading)} (${esc(langName)})">📥 ${esc(langName)} PDF</button>`}
-          </h3>
-          <ul class="cat-article-list">
-            ${editionArticles.map(({ article, display }) => renderArticle(article, display, c('read_in', 'Read in'), c('all_languages', 'All languages'))).join('')}
-          </ul>
+          <details class="cat-edition-details"${openByDefault ? ' open' : ''}>
+            <summary class="cat-edition-head">
+              <span class="cat-edition-flag" aria-hidden="true">${LANG_FLAGS[lang] || '🌐'}</span>
+              <span class="cat-edition-lang">${esc(langName)}</span>
+              <span class="cat-edition-level">${esc(LANG_LEVELS[lang] || '')}</span>
+              <span class="cat-edition-count"><span data-i18n-count="catalog.count_article" data-count="${editionArticles.length}">${editionArticles.length} articles</span></span>
+              ${isPodcast(issue.number) ? '' : `<button type="button" class="cat-btn cat-btn-edition" data-action="download-issue-pdf" data-issue-id="${esc(issue.number)}" data-issue-number="${esc(issue.number)}" data-issue-language="${esc(lang)}" data-issue-title="${esc(heading)} (${esc(langName)})">📥 ${esc(langName)} PDF</button>`}
+            </summary>
+            <div class="cat-edition-body">
+${renderList(featured)}${more}
+            </div>
+          </details>
         </section>`;
     }).join('');
 
@@ -297,7 +325,7 @@ async function build() {
       </section>`;
   }).join('');
 
-  const navPills = issues.map((issue) => {
+  const coverWall = `<nav class="cat-wall" aria-label="${esc(c('all_issues', 'All issues'))}" data-i18n-aria-label="catalog.all_issues">${issues.map((issue) => {
     const anchor = isPodcast(issue.number) ? 'podcast-special' : (issue.anchor || 'blueprint');
     const label = isPodcast(issue.number)
       ? c('podcast_series', issue.title || 'Saturday Mistakes')
@@ -305,10 +333,17 @@ async function build() {
     const short = isPodcast(issue.number) ? c('podcast', 'Podcast') : issue.number.replace('Vol. ', '');
     const m = /(\d{4})\.(\d{2})/.exec(issue.number || '');
     const labelKey = isPodcast(issue.number) || !m
-      ? ''
+      ? (isPodcast(issue.number) ? ' data-i18n="catalog.podcast_series"' : '')
       : ` data-i18n="blog.issue_${MONTHS[parseInt(m[2], 10) - 1]}_title"`;
-    return `<a class="cat-nav-pill" href="#${esc(anchor)}">${esc(short)} · <span${labelKey}>${esc(label)}</span></a>`;
-  }).join('');
+    const photo = coverPhotoFor(issue);
+    return `<a class="cat-wall-item" href="#${esc(anchor)}">
+      <span class="cat-wall-cover">
+        ${photo ? `<img src="${esc(photo)}" alt="" loading="lazy">` : `<span class="cat-wall-fallback" aria-hidden="true">${esc(short)}</span>`}
+        <span class="cat-wall-number">${esc(short)}</span>
+      </span>
+      <span class="cat-wall-title"${labelKey}>${esc(label)}</span>
+    </a>`;
+  }).join('')}</nav>`;
 
   const body = sections.trim()
     ? sections
@@ -362,9 +397,7 @@ async function build() {
       </div>
     </header>
 
-    <nav class="cat-nav" aria-label="${esc(c('all_issues', 'All issues'))}">
-      ${navPills}
-    </nav>
+    ${coverWall}
 
     <p class="cat-summary"><span data-i18n-count="catalog.count_article" data-count="${totalArticles}">${totalArticles} articles</span> · <span data-i18n-count="catalog.count_issue" data-count="${issues.length}">${issues.length} issues</span></p>
 

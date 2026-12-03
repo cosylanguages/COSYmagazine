@@ -50,6 +50,48 @@ const RESERVED_SLUGS = new Set([
   'guides'
 ]);
 
+// The three cards below an article: same issue first, then the same desk, then
+// the latest stories in the same language. Keeps every article discoverable.
+function relatedPostsFor(post, publishedPosts, langDict) {
+  const lang = post.language || 'en';
+  const sameLanguage = publishedPosts.filter((p) => (p.language || 'en') === lang && p.slug !== post.slug);
+  const picked = [];
+  const push = (p) => { if (p && picked.length < 3 && !picked.some((x) => x.slug === p.slug)) picked.push(p); };
+
+  const issueNumber = post.issue && post.issue.number;
+  if (issueNumber) {
+    const order = (p) => (Number.isFinite(Number(p.printOrder)) ? Number(p.printOrder) : 1e9);
+    sameLanguage
+      .filter((p) => p.issue && p.issue.number === issueNumber)
+      .sort((a, b) => order(a) - order(b) || new Date(a.date) - new Date(b.date))
+      .forEach(push);
+  }
+  sameLanguage
+    .filter((p) => p.desk === post.desk)
+    .sort((a, b) => new Date(b.date) - new Date(a.date))
+    .forEach(push);
+  sameLanguage
+    .sort((a, b) => new Date(b.date) - new Date(a.date))
+    .forEach(push);
+
+  return picked.map((p) => {
+    const deskKey = DESK_KEY_MAP[p.desk];
+    const deskLabel = deskKey ? tStrict(langDict, 'desk.' + deskKey, lang) : (p.desk || '');
+    const image = path.join(BLOG_DIR, 'og', `${p.slug}.jpg`);
+    return {
+      slug: p.slug,
+      title: p.title,
+      dek: p.dek || '',
+      language: p.language || 'en',
+      deskLabel,
+      level: p.level || '',
+      readingTime: p.readingTime || 5,
+      date: p.date,
+      image: fs.existsSync(image) ? `og/${p.slug}.jpg` : 'images/logo.png'
+    };
+  });
+}
+
 async function buildBlog() {
   console.log('🚀 Starting COSYlanguages Vogue Gazette Build Pipeline...');
 
@@ -213,6 +255,8 @@ async function buildBlog() {
     const writtenByText = tStrict(langDict, 'blog.written_by', lang);
     const minReadText = tStrict(langDict, 'blog.min_read', lang);
     const returnToIndexText = tStrict(langDict, 'blog.return_to_index', lang);
+    const related = relatedPostsFor(post, publishedPosts, langDict);
+    const relatedTitleText = tStrict(langDict, post.issue && post.issue.number ? 'blog.more_from_issue' : 'blog.read_next', lang);
 
     const deskKey = DESK_KEY_MAP[desk];
     const translatedDesk = deskKey ? tStrict(langDict, 'desk.' + deskKey, lang) : desk;
@@ -248,7 +292,7 @@ async function buildBlog() {
       alternates, authorName, backToHubText, coverSvgHtml, deskKey, epBadgeText, fontAccent,
       fontDisplay, fontText, format, issueNum, issueTitle, kickerKey,
       langSwitcherHtml, minReadText, pageXofYText, palette, playerReady, post,
-      postForScript, renderedBlocksHtml, returnToIndexText, scriptModeText,
+      postForScript, related, relatedTitleText, renderedBlocksHtml, returnToIndexText, scriptModeText,
       socialImage, socialImageType, socialImageWidth, socialImageHeight,
       socialImageAlt: post.title, twitterCard,
       stageModeText, staticPodcastBoxHtml, translatedDesk, translatedKicker,

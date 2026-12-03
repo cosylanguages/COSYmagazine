@@ -188,7 +188,10 @@
     "magazine_kicker": "La rivista",
     "magazine_title": "Ogni numero, in un solo posto.",
     "magazine_lede": "Ogni numero esce in edizioni separate inglese, francese e russa, venduto in PDF e raccolto nel catalogo con tutti i suoi articoli.",
-    "magazine_cta": "Sfoglia tutti i numeri →"
+    "magazine_cta": "Sfoglia tutti i numeri →",
+    "contents_title": "Sommario",
+    "contents_meta": "La selezione",
+    "contents_all": "Tutte le storie"
   },
   "blog": {
     "back_to_hub": "← Torna all'Hub Editoriale",
@@ -235,7 +238,9 @@
     "issue_december_title": "Grammatica invernale e verbi ad alta frequenza",
     "issue_february_title": "Grammatica di febbraio e verbi ad alta frequenza",
     "page_x_of_y": "Pagina {current} di {total}",
-    "script_teleprompter": "📜 Gobbo / Teleprompter"
+    "script_teleprompter": "📜 Gobbo / Teleprompter",
+    "more_from_issue": "Altro da questo numero",
+    "read_next": "Leggi dopo"
   },
   "catalog": {
     "kicker": "La rivista",
@@ -409,7 +414,8 @@
     "coverage_title": "Lingue e livelli",
     "coverage_note": "Inglese, francese e russo coprono A0–C2. Italiano e greco coprono A0–B2. Le altre lingue sono A0–A1 / A2.",
     "coverage_edition": "Edizione completa",
-    "coverage_articles": "Articoli"
+    "coverage_articles": "Articoli",
+    "show_all": "Mostra tutto"
   },
   "section": {
     "words_desk": "Angolo delle Parole",

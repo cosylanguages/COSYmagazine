@@ -48,6 +48,16 @@
       </aside>
     </section>
 
+    <!-- Contents: the numbered edit, between the cover story and the full feed -->
+    <section class="ns-contents" id="ns-contents" aria-labelledby="ns-contents-title" hidden>
+      <div class="ns-section-head">
+        <h2 id="ns-contents-title" data-i18n="index.contents_title">Contents</h2>
+        <span class="ns-contents-meta" data-i18n="index.contents_meta">The edit</span>
+        <a class="ns-section-link" href="#ns-latest" data-i18n="index.contents_all">All stories</a>
+      </div>
+      <ol class="ns-contents-list" id="ns-contents-list"></ol>
+    </section>
+
     <!-- Free articles: searchable, filterable feed -->
     <section class="ns-latest" id="ns-latest" aria-labelledby="ns-latest-title">
       <div class="ns-section-head">
@@ -296,9 +306,39 @@
       </article>`;
     }
 
+    // The cover story and the must-read rail take the first five stories. The
+    // contents page then takes up to six, always leaving at least one story for
+    // the feed, and is skipped entirely when a filter leaves too few stories.
+    function contentsCount(groups) {
+      if (isFiltering() || groups.length < 9) return 0;
+      return Math.min(6, groups.length - 6);
+    }
+
+    function renderContents(groups) {
+      const el = $('ns-contents');
+      const count = contentsCount(groups);
+      if (!count) { el.hidden = true; return; }
+      const picks = groups.slice(5, 5 + count);
+      el.hidden = false;
+      $('ns-contents-list').innerHTML = picks.map((g, i) => {
+        const p = g.shown;
+        return `<li class="ns-contents-item">
+          <span class="ns-contents-num" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span>
+          <a class="ns-contents-art" href="${url(p)}" data-cover aria-hidden="true" tabindex="-1">${renderCover(p, { width: 320, height: 200, showText: false })}</a>
+          <div class="ns-contents-copy">
+            <p class="ns-contents-kicker">${esc(deskLabel(g.base.desk))} · ${esc(p.level || '')}</p>
+            <h3><a href="${url(p)}" data-cover lang="${p.language}">${esc(p.title)}</a></h3>
+            <p class="ns-dek" lang="${p.language}">${esc(p.dek)}</p>
+          </div>
+        </li>`;
+      }).join('');
+    }
+
     function renderGrid(groups) {
-      // The hero already shows the five newest stories; the feed continues from there.
-      const rest = isFiltering() ? groups : groups.slice(5);
+      // The cover story, the rail and the contents page take the first stories;
+      // the feed continues after them. Filtering always searches the whole list.
+      const offset = isFiltering() ? 0 : 5 + contentsCount(groups);
+      const rest = groups.slice(offset);
       $('ns-grid').innerHTML = rest.map(renderCard).join('');
       $('ns-empty').hidden = groups.length > 0;
       $('ns-count').textContent = `${tr('index.articles_label', 'Articles')}: ${groups.length}`;
@@ -338,6 +378,7 @@
     function render() {
       const groups = visibleGroups();
       renderHero(groups);
+      renderContents(groups);
       renderGrid(groups);
       writeUrl();
     }
@@ -351,7 +392,7 @@
       const a = e.target.closest('a[data-cover]');
       if (!a || e.ctrlKey || e.metaKey || e.shiftKey || !document.startViewTransition) return;
       e.preventDefault();
-      const art = a.closest('.ns-card, .ns-hero-lead, .ns-rail-item')?.querySelector('svg');
+      const art = a.closest('.ns-card, .ns-hero-lead, .ns-rail-item, .ns-contents-item')?.querySelector('svg');
       if (art) art.style.viewTransitionName = 'post-cover';
       document.startViewTransition(() => { location.href = a.href; });
     });

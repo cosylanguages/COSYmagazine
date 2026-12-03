@@ -188,7 +188,10 @@
     "magazine_kicker": "The magazine",
     "magazine_title": "Every issue, in one place.",
     "magazine_lede": "Each issue is published as a separate English, French and Russian edition, sold as a PDF and collected in the issue catalog with every article inside.",
-    "magazine_cta": "Browse all issues →"
+    "magazine_cta": "Browse all issues →",
+    "contents_title": "Contents",
+    "contents_meta": "The edit",
+    "contents_all": "All stories"
   },
   "blog": {
     "back_to_hub": "← Back to Blog & Editorial Hub",
@@ -235,7 +238,9 @@
     "issue_december_title": "Winter Grammar & High Frequency Verbs",
     "issue_february_title": "February Grammar & High Frequency Verbs",
     "page_x_of_y": "Page {current} of {total}",
-    "script_teleprompter": "📜 Script Teleprompter"
+    "script_teleprompter": "📜 Script Teleprompter",
+    "more_from_issue": "More from this issue",
+    "read_next": "Read next"
   },
   "catalog": {
     "kicker": "The magazine",
@@ -409,7 +414,8 @@
     "coverage_title": "Languages and levels",
     "coverage_note": "English, French and Russian run A0–C2. Italian and Greek run A0–B2. All other languages are A0–A1 / A2.",
     "coverage_edition": "Full edition",
-    "coverage_articles": "Articles"
+    "coverage_articles": "Articles",
+    "show_all": "Show all"
   },
   "section": {
     "words_desk": "Words Desk",

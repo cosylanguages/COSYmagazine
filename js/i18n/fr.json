@@ -188,7 +188,10 @@
     "magazine_kicker": "Le magazine",
     "magazine_title": "Chaque numéro, au même endroit.",
     "magazine_lede": "Chaque numéro paraît en éditions anglaise, française et russe distinctes, vendu en PDF et réuni dans le catalogue avec tous ses articles.",
-    "magazine_cta": "Voir tous les numéros →"
+    "magazine_cta": "Voir tous les numéros →",
+    "contents_title": "Sommaire",
+    "contents_meta": "La sélection",
+    "contents_all": "Toutes les histoires"
   },
   "blog": {
     "back_to_hub": "← Retour au Hub Éditiorial",
@@ -235,7 +238,9 @@
     "issue_december_title": "Grammaire d'hiver et verbes à haute fréquence",
     "issue_february_title": "Grammaire de février et verbes à haute fréquence",
     "page_x_of_y": "Page {current} sur {total}",
-    "script_teleprompter": "📜 Téléprompteur"
+    "script_teleprompter": "📜 Téléprompteur",
+    "more_from_issue": "Plus dans ce numéro",
+    "read_next": "À lire ensuite"
   },
   "catalog": {
     "kicker": "Le magazine",
@@ -409,7 +414,8 @@
     "coverage_title": "Langues et niveaux",
     "coverage_note": "L’anglais, le français et le russe vont de A0 à C2. L’italien et le grec vont de A0 à B2. Les autres langues sont A0–A1 / A2.",
     "coverage_edition": "Édition complète",
-    "coverage_articles": "Articles"
+    "coverage_articles": "Articles",
+    "show_all": "Tout afficher"
   },
   "section": {
     "words_desk": "Le Coin des Mots",

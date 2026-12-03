@@ -90,7 +90,9 @@ const ISSUE_COVERS = {
     accent: '#E8B75C',
     backdrop: '#201C16',
     subjectTone: '#6E614C',
-    photo: 'images/covers/podcast.jpg',
+    // The host portrait broke the no-faces cover rule; a desk is the right
+    // setting for a show about the mistakes made while learning.
+    photo: 'images/covers/2026-10.jpg',
     coverLines: {
       left: [['SATURDAY MISTAKES', 'The podcast series'], ['EVERY WEEK', 'Out loud']],
       right: [['LEARN FROM THE SLIP', 'Errors as material'], ['THE ROUTINE', 'One habit at a time']]

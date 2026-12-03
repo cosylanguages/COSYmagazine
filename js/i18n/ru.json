@@ -188,7 +188,10 @@
     "magazine_kicker": "Журнал",
     "magazine_title": "Каждый выпуск — в одном месте.",
     "magazine_lede": "Каждый выпуск выходит отдельными изданиями на английском, французском и русском языках, продаётся в PDF и собирается в каталоге со всеми статьями.",
-    "magazine_cta": "Все выпуски →"
+    "magazine_cta": "Все выпуски →",
+    "contents_title": "Содержание",
+    "contents_meta": "Выбор редакции",
+    "contents_all": "Все истории"
   },
   "blog": {
     "back_to_hub": "← Назад в редакционный блог-хаб",
@@ -235,7 +238,9 @@
     "issue_december_title": "Зимняя грамматика и частотные глаголы",
     "issue_february_title": "Февральская грамматика и частотные глаголы",
     "page_x_of_y": "Страница {current} из {total}",
-    "script_teleprompter": "📜 Сценарий суфлёра"
+    "script_teleprompter": "📜 Сценарий суфлёра",
+    "more_from_issue": "Ещё из этого номера",
+    "read_next": "Читать далее"
   },
   "catalog": {
     "kicker": "Журнал",
@@ -415,7 +420,8 @@
     "coverage_title": "Языки и уровни",
     "coverage_note": "Английский, французский и русский — A0–C2. Итальянский и греческий — A0–B2. Остальные языки — A0–A1 / A2.",
     "coverage_edition": "Полное издание",
-    "coverage_articles": "Статьи"
+    "coverage_articles": "Статьи",
+    "show_all": "Показать все"
   },
   "section": {
     "words_desk": "Стол слов",

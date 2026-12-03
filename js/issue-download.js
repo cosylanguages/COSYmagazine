@@ -352,6 +352,7 @@
 
       btn.addEventListener('click', async (e) => {
         e.preventDefault();
+        e.stopPropagation();
         const issueId = btn.dataset.issueId || btn.dataset.issueNumber || '';
         const issueTitle = btn.dataset.issueTitle || '';
         const issueLanguage = btn.dataset.issueLanguage || 'en';
