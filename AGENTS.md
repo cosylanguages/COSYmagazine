@@ -106,6 +106,13 @@ changes; the JPEGs are committed and used by `og:image`.
 - `js/flipbook.js` powers post-page reading: desktop uses spreads ("PAGE 1–2 OF N"),
   mobile uses single pages. The turn affordance is `.dog-ear-next` / `.dog-ear-prev`
   (not every `.magazine-dog-ear` is visible — `prev` is disabled on page 1).
+- The ecosystem map is the shared COSYlanguages strip (`js/ecosystem-strip.js` +
+  `css/ecosystem-strip.css`, loaded cross-origin). Every page mounts
+  `<div data-ecosystem-strip data-self="magazine">`. Listing pages put one
+  `[data-ecosystem-links]` trigger in the top bar; article pages hide the app nav
+  (`gazette-body`) and put the trigger in the gazette masthead. Either way the fixed
+  dock is hidden. Do not put the ecosystem links (Courses, Practice, Tools, Games,
+  Events) back in the magazine nav — they live in the panel and the footer.
 - `index.html` is the **story feed** (`ns-*` classes) and does NOT load `flipbook.js`.
   It shows the free articles first: one featured story with a must-read rail, then a
   searchable/filterable `#ns-grid`. Issues are a separate product, so the homepage only

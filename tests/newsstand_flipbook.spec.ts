@@ -59,6 +59,10 @@ test.describe('COSYmagazine Newsstand & Flipbook Reader Interactive E2E Suite', 
     await page.waitForURL(/\.html/);
     await page.waitForSelector('.post-full-content');
 
+    // The article masthead carries the ecosystem entry; the dock stays hidden
+    await expect(page.locator('.gazette-masthead-links [data-ecosystem-trigger]')).toBeVisible({ timeout: 10000 });
+    await expect(page.locator('.cosy-eco-dock')).toBeHidden();
+
     // 3. Flipbook loads on a spread and flips with the keyboard
     const indicator = page.locator('.flipbook-indicator');
     await expect(indicator).toContainText('PAGE 1');
@@ -102,6 +106,12 @@ test.describe('COSYmagazine Newsstand & Flipbook Reader Interactive E2E Suite', 
     const frIndicator = page.locator('.flipbook-indicator');
     await expect(frIndicator).toContainText('PAGE 1 SUR');
 
+    // Article pages keep the ecosystem entry in the gazette masthead
+    const ecoTrigger = page.locator('.gazette-masthead-links [data-ecosystem-trigger]');
+    await expect(ecoTrigger).toBeVisible({ timeout: 10000 });
+    await expect(ecoTrigger).toContainText('Écosystème');
+    await expect(page.locator('.cosy-eco-dock')).toBeHidden();
+
     // Dog-ear turn control advances the spread
     const dogEar = page.locator('.dog-ear-next').first();
     await expect(dogEar).toBeVisible();
@@ -130,6 +140,20 @@ test.describe('COSYmagazine Newsstand & Flipbook Reader Interactive E2E Suite', 
     await expect(cards.first()).toBeVisible();
     expect(await cards.count()).toBeGreaterThan(0);
     await expect(page.locator('#ns-hero-rail .ns-rail-item').first()).toBeVisible();
+
+    // The ecosystem is one top-bar entry, not a second floating navigation
+    const ecoTrigger = page.locator('.bn-links [data-ecosystem-trigger]');
+    await expect(ecoTrigger).toBeVisible({ timeout: 10000 });
+    await expect(ecoTrigger).toContainText('Ecosystem');
+    await expect(page.locator('.cosy-eco-dock')).toBeHidden();
+    await ecoTrigger.focus();
+    await page.keyboard.press('ArrowDown');
+    const ecoPanel = page.locator('.cosy-eco-panel.open');
+    await expect(ecoPanel).toBeVisible();
+    await expect(ecoPanel.locator('.cosy-eco-card[data-key="magazine"]')).toHaveCount(0);
+    await expect(ecoPanel.locator('.cosy-eco-card').first()).toBeVisible();
+    await page.keyboard.press('Escape');
+    await expect(ecoPanel).toHaveCount(0);
 
     // Desk filter narrows the feed
     await page.locator('#ns-desks .ns-chip').nth(1).click();

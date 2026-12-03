@@ -23,7 +23,7 @@
   box-sizing: border-box;
 }
 
-/* Hide the app navbar on blog post pages; the ecosystem dock stays visible. */
+/* Hide the app navbar on blog post pages; the ecosystem trigger lives in the masthead. */
 .gazette-body #cosy-nav,
 .blog-page #cosy-nav-drawer,
 .blog-page .cosy-navbar {
