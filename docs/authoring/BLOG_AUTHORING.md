@@ -253,3 +253,10 @@ The home page shows cards in **English, French, Italian, Russian and Greek**, fo
   the article back and releases it on that day with the daily run. To cancel, clear
   the date or set the status back to a draft state. The release runs once a day, so
   a post can go live up to a day after midnight UTC.
+- **Publishing from Studio**: **Save draft** stores the article in Supabase only.
+  **Publish article** queues a job; the Studio publishing workflow writes the
+  article to `content/`, runs the build and commits the generated site. The runner
+  checks every five minutes, so the page appears after that delay plus the GitHub
+  Pages deployment. See `docs/publishing/STUDIO_PUBLISHING.md`.
+- **Not the issue PDF**: the queue publishes the web article. The sold issue PDF
+  is still built by the separate print workflow.

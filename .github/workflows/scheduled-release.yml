@@ -12,7 +12,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: scheduled-release
+  group: cosy-content-write
   cancel-in-progress: false
 
 jobs:

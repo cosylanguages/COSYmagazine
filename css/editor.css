@@ -1120,6 +1120,7 @@ html[data-theme="dark"] .preset-card .icon { color: var(--st-primary-ink); }
 .modal-foot {
   flex: none;
   display: flex;
+  flex-wrap: wrap;
   justify-content: flex-end;
   gap: 8px;
   padding: 12px 20px;
@@ -1138,6 +1139,18 @@ html[data-theme="dark"] .preset-card .icon { color: var(--st-primary-ink); }
 .msg-success { color: var(--st-ok-ink); }
 .msg-info { color: var(--st-info-ink); }
 .msg-warn { color: var(--st-warn-ink); }
+
+.publish-live {
+  margin: 12px 0 0;
+  padding: 10px 12px;
+  background: var(--st-sunken);
+  border: 1px solid var(--st-line);
+  border-radius: var(--st-radius);
+  color: var(--st-ink-2);
+  font-size: 13px;
+  line-height: 1.5;
+}
+.publish-live a { color: var(--st-primary-ink); font-weight: 700; }
 
 .summary-list {
   display: grid;

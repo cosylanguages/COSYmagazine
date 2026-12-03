@@ -158,6 +158,14 @@ changes; the JPEGs are committed and used by `og:image`.
 - Document status belongs with the title (`#studio-doc-status`, updated by
   `renderEditorialPanel()`), and transient feedback uses the fixed
   `#studio-status-bar` toast rather than inline header text.
+- **Save draft** writes `magazine_article_overrides` only. **Publish article**
+  inserts a self-contained snapshot into `studio_publish_jobs`;
+  `.github/workflows/studio-publish.yml` claims it, writes `content/**/posts/<slug>.json`,
+  builds, commits and pushes to `main`. The scheduled runner is intentional: no
+  GitHub write token ever reaches the browser. Read `docs/publishing/STUDIO_PUBLISHING.md`
+  before changing the queue or the workflow.
+- The Studio does not build the sold issue PDF. PDF draft/promote remains the
+  `scripts/ops/build-issue-pdf.js` workflow described under Issues and editions.
 
 ## Issues and editions
 

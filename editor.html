@@ -726,7 +726,7 @@
         <div class="modal-backdrop" data-close></div>
         <div class="modal-card modal-card-wide" role="dialog" aria-modal="true" aria-labelledby="studio-publish-modal-heading">
             <header class="modal-head">
-                <h2 id="studio-publish-modal-heading">Save to the content database</h2>
+                <h2 id="studio-publish-modal-heading">Review and publish</h2>
                 <button type="button" id="studio-publish-modal-close" class="btn btn-icon btn-ghost" aria-label="Close" data-close>
                     <svg class="icon" aria-hidden="true"><use href="#i-x"/></svg>
                 </button>
@@ -737,14 +737,16 @@
                 <ul id="studio-readiness-list" class="readiness-list"></ul>
                 <div class="notice">
                     <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
-                    <p>Saving stores this article in the COSYlanguages content database (Supabase). It does <strong>not</strong> change the static site files in this repository. To ship it with the next site build, also download the JSON and commit it to <code>content/</code>.</p>
+                    <p>Publishing queues a build. The publishing bot checks every five minutes, writes the source JSON, rebuilds the site and pushes it to <code>main</code>. GitHub Pages then deploys the new page. The job stays safe here if anything fails.</p>
                 </div>
+                <p id="studio-publish-live" class="publish-live" hidden></p>
                 <div id="studio-publish-msg" class="form-msg" role="status" aria-live="polite"></div>
             </div>
             <footer class="modal-foot">
+                <button type="button" id="studio-publish-save-draft-btn" class="btn">Save draft</button>
                 <button type="button" class="btn" data-close>Cancel</button>
                 <button type="button" id="studio-publish-confirm-btn" class="btn btn-primary">
-                    <svg class="icon" aria-hidden="true"><use href="#i-upload-cloud"/></svg>Save to database
+                    <svg class="icon" aria-hidden="true"><use href="#i-upload-cloud"/></svg>Publish article
                 </button>
             </footer>
         </div>

@@ -322,7 +322,47 @@ create policy "Founders and Admins can manage page overrides"
   using (public.cosy_is_privileged())
   with check (public.cosy_is_privileged());
 
--- 8. INITIAL SEED DATA: Magazine Issues Arc
+-- 8. PUBLISHING QUEUE: Studio -> GitHub Actions -> static build
+-- The queue is the hand-off between the browser Studio and the build runner.
+-- A job contains a self-contained article snapshot so a later edit cannot
+-- silently change what is being published.
+create table if not exists public.studio_publish_jobs (
+  id uuid primary key default gen_random_uuid(),
+  kind text not null default 'article_publish'
+    check (kind in ('article_publish')),
+  status text not null default 'queued'
+    check (status in ('queued', 'running', 'succeeded', 'failed')),
+  slug text not null,
+  source_path text not null,
+  payload jsonb not null,
+  requested_by uuid references auth.users(id) on delete set null,
+  requested_at timestamptz not null default now(),
+  started_at timestamptz,
+  finished_at timestamptz,
+  commit_sha text,
+  error text,
+  result jsonb
+);
+
+-- Only one live publish attempt per slug. A new publish is allowed after the
+-- previous one succeeded or failed.
+create unique index if not exists studio_publish_jobs_one_active_idx
+  on public.studio_publish_jobs (slug)
+  where status in ('queued', 'running');
+
+create index if not exists studio_publish_jobs_queue_idx
+  on public.studio_publish_jobs (requested_at)
+  where status = 'queued';
+
+alter table public.studio_publish_jobs enable row level security;
+
+drop policy if exists "Founders and Admins can manage publish jobs" on public.studio_publish_jobs;
+create policy "Founders and Admins can manage publish jobs"
+  on public.studio_publish_jobs for all
+  using (public.cosy_is_privileged())
+  with check (public.cosy_is_privileged());
+
+-- 9. INITIAL SEED DATA: Magazine Issues Arc
 insert into public.magazine_issues (id, volume_number, language, title, theme, month_year, is_published, preview_page_limit, pdf_storage_path)
 values
   ('vol-2026-08', 'Vol. 2026.08', 'en', 'Get Ready for School', 'Foundations, Fresh Beginnings, Pedagogy & Early Acquisition', 'August 2026', true, 3, 'issues/cosymagazine-2026.08-en.pdf'),

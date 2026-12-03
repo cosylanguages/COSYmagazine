@@ -54,6 +54,15 @@ Ensure the following tables are created under the `public` schema:
   - `preview_page_limit` (integer, default 3)
   - `pdf_storage_path` (text, e.g. `'issues/cosymagazine-2026.08-en.pdf'`)
   - unique index on `(volume_number, language)`
+* `studio_publish_jobs`:
+  - `id` (uuid, primary key)
+  - `kind` (`'article_publish'` in this slice)
+  - `status` (`queued`, `running`, `succeeded`, `failed`)
+  - `slug`, `source_path`, `payload` (self-contained article snapshot)
+  - `requested_by`, `requested_at`, `started_at`, `finished_at`
+  - `commit_sha`, `error`, `result`
+  - unique partial index on `slug` for `queued`/`running` jobs
+  - RLS: founders/admins only
 
 ### Step 2.3: Storage Bucket Setup
 1. In the left navigation, open **Storage**.

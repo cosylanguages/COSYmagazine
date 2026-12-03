@@ -319,7 +319,7 @@
       stSel.value = currentPost.status || (currentPost.draft === false ? 'published' : 'drafting');
       const hint = $('ed-status-hint');
       if (hint) hint.textContent = caps.maxStatus === 'published'
-        ? 'Only "Published" makes the article go live. Everything earlier stays a draft.'
+        ? 'Status is the editorial state. To put the article on the website, use Review → Publish article.'
         : `With your role you can set a status up to "${STATUS_LABELS[caps.maxStatus]}". A founder publishes.`;
     }
     const docStatus = $('studio-doc-status');
@@ -408,6 +408,10 @@
     : [];
   let catalogPosts = [];
   let deletedBlockBackup = null; // for undo functionality
+  let activePublishJob = null;
+  let publishPollTimer = null;
+  let currentSourcePath = null;
+  let loadedSlug = null;
   let collapsedBlockIndices = new Set();
 
   // Flagship / lead articles for each canonical issue edition
@@ -967,6 +971,36 @@
     return rel || `posts/${encodeURIComponent(slug)}.json`;
   }
 
+  function folderSlug(value) {
+    return String(value || 'front-page')
+      .toLowerCase()
+      .replace(/&/g, 'and')
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-+|-+$/g, '') || 'front-page';
+  }
+
+  /** Repo path the publish worker should write. Existing posts keep their source path. */
+  function resolvePublishSourcePath(post) {
+    if (currentSourcePath) {
+      if (post.slug !== loadedSlug) {
+        throw new Error('Changing the slug of an existing article is not supported by Studio publishing yet.');
+      }
+      return currentSourcePath;
+    }
+    const existing = contentManifest?.posts?.[post.slug];
+    if (existing) return existing;
+    const issue = /(\d{4})\.(\d{2})/.exec(String(post.issue?.number || ''));
+    if (issue) return `content/issues/${issue[1]}-${issue[2]}/posts/${post.slug}.json`;
+    return `content/website/${folderSlug(post.desk)}/posts/${post.slug}.json`;
+  }
+
+  function publishSnapshot(post) {
+    const snapshot = Blocks.clone(post);
+    snapshot.status = 'published';
+    snapshot.draft = false;
+    return snapshot;
+  }
+
   async function loadCatalogPosts() {
     try {
       const res = await fetch('posts.json');
@@ -1007,7 +1041,7 @@
       const res = await fetch(postSourceUrl(slug));
       if (!res.ok) throw new Error(`Could not find source for ${slug}`);
       const postData = await res.json();
-      setCurrentPost(postData);
+      setCurrentPost(postData, contentManifest?.posts?.[slug] || postSourceUrl(slug));
       setStatus(`Loaded "${postData.title}"`, 'success');
       return true;
     } catch (err) {
@@ -1036,8 +1070,10 @@
     setStatus(`Initialized template: ${preset.name}`, 'info');
   }
 
-  function setCurrentPost(postData) {
+  function setCurrentPost(postData, sourcePath) {
     currentPost = Blocks.clone(postData);
+    currentSourcePath = sourcePath || null;
+    loadedSlug = currentPost.slug || null;
     collapsedBlockIndices.clear();
     populateMetadataForm(currentPost);
     renderBlockList();
@@ -1125,8 +1161,8 @@
       }
       if (capsEl) {
         capsEl.textContent = caps.isFounder
-          ? 'You can edit, export, save to the content database and upload issue PDFs.'
-          : 'You can edit, import and export articles. Saving to the database and PDF upload need a founder account.';
+          ? 'You can edit, save drafts, queue website publishing and upload issue PDFs.'
+          : 'You can edit, import and export articles. Draft saving, website publishing and PDF upload need a founder account.';
       }
     }
 
@@ -1136,8 +1172,8 @@
       btn.title = allowed ? allowedTitle : lockedTitle;
     };
     lock(saveLiveBtn, caps.publishLive,
-      'Save this article to the content database',
-      caps.signedIn ? 'Saving needs a founder account' : 'Sign in with a founder account to save');
+      'Review and publish this article to the website',
+      caps.signedIn ? 'Publishing needs a founder account' : 'Sign in with a founder account to publish');
     lock(uploadPdfBtn, caps.uploadPdf,
       'Upload the issue PDF to private storage',
       caps.signedIn ? 'Uploading PDFs needs a founder account' : 'Sign in with a founder account to upload PDFs');
@@ -3103,16 +3139,18 @@
     const caps = getCapabilities(currentUser);
     if (!caps.publishLive) {
       if (!currentUser) {
-        setStatus('Sign in with a founder account to save to the database.', 'info');
+        setStatus('Sign in with a founder account to publish.', 'info');
         openModal('studio-auth-modal');
       } else {
-        setStatus('Saving to the database needs a founder account. You can still export the JSON.', 'error');
+        setStatus('Publishing needs a founder account. You can still export the JSON.', 'error');
       }
       return;
     }
     if (!currentPost) return;
     renderPublishReview();
     setFormMsg($('studio-publish-msg'), '');
+    const live = $('studio-publish-live');
+    if (live) { live.hidden = true; live.textContent = ''; }
     openModal('studio-publish-modal');
   }
 
@@ -3160,85 +3198,240 @@
 
   function setupPublishFlow() {
     const confirmBtn = $('studio-publish-confirm-btn');
+    const draftBtn = $('studio-publish-save-draft-btn');
+
+    if (draftBtn) {
+      draftBtn.addEventListener('click', async () => {
+        draftBtn.disabled = true;
+        const idle = draftBtn.textContent;
+        draftBtn.textContent = 'Saving…';
+        const ok = await saveToSupabase();
+        draftBtn.textContent = idle;
+        draftBtn.disabled = false;
+        if (ok) setFormMsg($('studio-publish-msg'), 'Draft saved to the content database.', 'success');
+      });
+    }
+
     if (!confirmBtn) return;
     confirmBtn.addEventListener('click', async () => {
       confirmBtn.disabled = true;
       const idle = confirmBtn.innerHTML;
-      confirmBtn.textContent = 'Saving…';
+      confirmBtn.textContent = 'Queueing…';
       const msg = $('studio-publish-msg');
-      setFormMsg(msg, 'Saving to the content database…', 'info');
-      const ok = await saveToSupabase();
+      setFormMsg(msg, 'Saving the draft and queueing the build…', 'info');
+      const job = await queuePublish();
       confirmBtn.innerHTML = idle;
       confirmBtn.disabled = false;
-      if (ok) {
-        closeModal('studio-publish-modal');
+      if (job) {
+        setFormMsg(msg, 'Queued. The publishing bot checks every five minutes.', 'info');
+        startPublishPoll(job.id, job.slug);
       } else {
-        setFormMsg(msg, 'Saving failed. Your work is still here; check your connection and try again, or download the JSON as a backup.', 'error');
+        setFormMsg(msg, 'Could not queue the article. Your work is still here; try again or download the JSON as a backup.', 'error');
       }
     });
   }
 
+  async function persistDraft(post) {
+    const client = Auth ? Auth.getClient() : null;
+    if (!client) throw new Error('The content database is not reachable. Reload and sign in again.');
+
+    const { error } = await client
+      .from('magazine_article_overrides')
+      .upsert({
+        slug: post.slug,
+        post_data: post,
+        updated_at: new Date().toISOString()
+      }, { onConflict: 'slug' });
+
+    if (!error) return;
+
+    const { error: cmsErr } = await client
+      .from('cms_page_overrides')
+      .upsert({
+        page_path: `/${post.slug}.html`,
+        overrides: post,
+        updated_at: new Date().toISOString()
+      }, { onConflict: 'page_path' });
+
+    if (cmsErr) throw new Error(error.message || cmsErr.message);
+  }
+
+  /** Save the current draft without putting it in the publishing queue. */
   async function saveToSupabase() {
     if (!currentPost) return false;
     if (!getCapabilities(currentUser).publishLive) {
       setStatus('Saving to the database needs a founder account.', 'error');
       return false;
     }
-    const client = Auth ? Auth.getClient() : null;
 
-    if (!client) {
-      setStatus('The content database is not reachable. Reload and sign in again.', 'error');
-      return false;
-    }
-
-    setStatus('Saving to the database…', 'info');
-
-    // Saving marks the article published: stamp status/draft, undo if it fails.
-    const before = { status: currentPost.status, draft: currentPost.draft };
-    currentPost.status = 'published';
-    currentPost.draft = false;
-    const revert = () => {
-      if (before.status === undefined) delete currentPost.status; else currentPost.status = before.status;
-      if (before.draft === undefined) delete currentPost.draft; else currentPost.draft = before.draft;
-    };
-
+    setStatus('Saving draft…', 'info');
     try {
-      // 1. Try upserting to magazine_article_overrides
-      const payload = {
-        slug: currentPost.slug,
-        post_data: currentPost,
-        updated_at: new Date().toISOString()
-      };
-
-      const { error } = await client
-        .from('magazine_article_overrides')
-        .upsert(payload, { onConflict: 'slug' });
-
-      if (error) {
-        // Fallback to cms_page_overrides
-        const { error: cmsErr } = await client
-          .from('cms_page_overrides')
-          .upsert({
-            page_path: `/${currentPost.slug}.html`,
-            overrides: currentPost,
-            updated_at: new Date().toISOString()
-          }, { onConflict: 'page_path' });
-
-        if (cmsErr) {
-          throw cmsErr;
-        }
-      }
-
+      await persistDraft(currentPost);
       markClean();
       renderEditorialPanel();
-      setStatus(`Saved "${currentPost.slug}" to the content database.`, 'success');
+      setStatus(`Draft "${currentPost.slug}" saved to the content database.`, 'success');
       return true;
     } catch (err) {
-      revert();
-      console.error('[Studio] Supabase save error:', err);
+      console.error('[Studio] Supabase draft save error:', err);
       setStatus(`Could not save: ${err.message}`, 'error');
       return false;
     }
+  }
+
+  async function queuePublish() {
+    if (!currentPost) return null;
+    if (!getCapabilities(currentUser).publishLive) {
+      setStatus('Publishing needs a founder account.', 'error');
+      return null;
+    }
+    const client = Auth ? Auth.getClient() : null;
+    if (!client) {
+      setStatus('The content database is not reachable. Reload and sign in again.', 'error');
+      return null;
+    }
+
+    const snapshot = publishSnapshot(currentPost);
+    let sourcePath;
+    try {
+      sourcePath = resolvePublishSourcePath(snapshot);
+    } catch (err) {
+      setStatus(err.message, 'error');
+      return null;
+    }
+    if (!currentSourcePath && contentManifest?.posts?.[snapshot.slug]) {
+      setStatus(`The slug "${snapshot.slug}" already belongs to a published article. Open that article to edit it, or choose a new slug.`, 'error');
+      return null;
+    }
+
+    try {
+      await persistDraft(currentPost);
+
+      const { data: active, error: activeError } = await client
+        .from('studio_publish_jobs')
+        .select('id,slug,status')
+        .eq('slug', snapshot.slug)
+        .in('status', ['queued', 'running'])
+        .maybeSingle();
+      if (activeError) throw activeError;
+      if (active) return active;
+
+      const { data: job, error } = await client
+        .from('studio_publish_jobs')
+        .insert({
+          kind: 'article_publish',
+          slug: snapshot.slug,
+          source_path: sourcePath,
+          payload: snapshot,
+          requested_by: currentUser && currentUser.id ? currentUser.id : null
+        })
+        .select('id,slug,status')
+        .single();
+
+      if (error) {
+        if (error.code === '23505') {
+          const { data: raced } = await client
+            .from('studio_publish_jobs')
+            .select('id,slug,status')
+            .eq('slug', snapshot.slug)
+            .in('status', ['queued', 'running'])
+            .maybeSingle();
+          if (raced) return raced;
+        }
+        throw error;
+      }
+
+      markClean();
+      setStatus(`Queued "${snapshot.slug}" for publishing.`, 'success');
+      return job;
+    } catch (err) {
+      console.error('[Studio] Publish queue error:', err);
+      setStatus(`Could not queue publishing: ${err.message}`, 'error');
+      return null;
+    }
+  }
+
+  function stopPublishPoll() {
+    if (publishPollTimer) clearInterval(publishPollTimer);
+    publishPollTimer = null;
+    activePublishJob = null;
+  }
+
+  function showPublishLive(url, scheduledFor) {
+    const el = $('studio-publish-live');
+    if (!el) return;
+    el.hidden = false;
+    if (scheduledFor) {
+      el.textContent = `Scheduled for ${scheduledFor}. It goes live with the daily release.`;
+      return;
+    }
+    const safeUrl = String(url || '');
+    el.innerHTML = `<a href="${escapeHtml(safeUrl)}" target="_blank" rel="noopener">Open the live page</a>`;
+  }
+
+  function startPublishPoll(jobId, slug) {
+    const client = Auth ? Auth.getClient() : null;
+    if (!client || !jobId) return;
+    stopPublishPoll();
+    activePublishJob = { id: jobId, slug };
+    const started = Date.now();
+    const msg = $('studio-publish-msg');
+
+    const tick = async () => {
+      if (!activePublishJob || activePublishJob.id !== jobId) return;
+      const { data, error } = await client
+        .from('studio_publish_jobs')
+        .select('status,error,result,commit_sha')
+        .eq('id', jobId)
+        .maybeSingle();
+
+      if (error) {
+        setFormMsg(msg, `Could not read the publishing job: ${error.message}`, 'error');
+        setStatus('Could not read the publishing job.', 'error');
+        stopPublishPoll();
+        return;
+      }
+      if (!data) return;
+
+      if (data.status === 'queued') {
+        setFormMsg(msg, 'Queued. The publishing bot checks every five minutes.', 'info');
+      } else if (data.status === 'running') {
+        setFormMsg(msg, 'Publishing: writing the source, rebuilding the site and pushing to main…', 'info');
+      } else if (data.status === 'succeeded') {
+        const result = data.result || {};
+        setFormMsg(
+          msg,
+          result.scheduled
+            ? `Pushed to main. Scheduled to go live on ${result.scheduled}.`
+            : 'Pushed to main. GitHub Pages is deploying the new page now.',
+          'success'
+        );
+        setStatus(
+          result.scheduled
+            ? `"${slug}" is scheduled for ${result.scheduled}.`
+            : `"${slug}" is published. GitHub Pages may take a minute to show it.`,
+          'success'
+        );
+        if (currentPost && currentPost.slug === slug && !isDirty) {
+          currentPost.status = 'published';
+          currentPost.draft = false;
+          renderEditorialPanel();
+        }
+        showPublishLive(result.url || `/${slug}.html`, result.scheduled);
+        stopPublishPoll();
+      } else if (data.status === 'failed') {
+        setFormMsg(msg, data.error || 'Publishing failed. The draft is safe; check the workflow log and try again.', 'error');
+        setStatus(`Publishing "${slug}" failed. The draft is safe.`, 'error');
+        stopPublishPoll();
+      }
+
+      if (Date.now() - started > 15 * 60 * 1000) {
+        setFormMsg(msg, 'Still queued. The workflow may be delayed; the job remains safe in the queue.', 'warn');
+        stopPublishPoll();
+      }
+    };
+
+    tick();
+    publishPollTimer = setInterval(tick, 5000);
   }
 
   // Reads a File chosen in the import dialog. Resolves once the article is loaded (or rejected).
@@ -3318,6 +3511,8 @@
     downloadCanonicalJson,
     copyCanonicalJson,
     saveToSupabase,
+    queuePublish,
+    resolvePublishSourcePath,
     getCapabilities,
     getReadiness,
     maxStatusFor,

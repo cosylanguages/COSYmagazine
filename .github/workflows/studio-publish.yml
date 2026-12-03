@@ -1,0 +1,92 @@
+name: Publish Studio article
+
+# Claims queued Studio publications, rebuilds the static site, and commits the
+# source + generated output. The browser never holds a repository token.
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cosy-content-write
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Claim queued Studio job
+        id: claim
+        run: node scripts/ops/studio-publish-jobs.js claim
+
+      - name: Install dependencies
+        if: steps.claim.outputs.job_id != ''
+        run: npm ci
+
+      - name: Install Chromium for social cards
+        if: steps.claim.outputs.job_id != ''
+        run: npx playwright install --with-deps chromium
+
+      - name: Validate content
+        if: steps.claim.outputs.job_id != ''
+        run: npm run validate
+
+      - name: Build site
+        if: steps.claim.outputs.job_id != ''
+        run: npm run build
+
+      - name: Build social cards
+        if: steps.claim.outputs.job_id != ''
+        run: npm run build:og:jpg
+
+      - name: Commit and push source + generated output
+        if: steps.claim.outputs.job_id != ''
+        id: commit
+        run: |
+          git config user.name "cosy-studio-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No file changes; the article already matches the build."
+          else
+            git commit -m "Publish ${{ steps.claim.outputs.slug }} from Studio"
+          fi
+          git pull --rebase origin main
+          git push
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Complete Studio job
+        if: success() && steps.claim.outputs.job_id != ''
+        run: >-
+          node scripts/ops/studio-publish-jobs.js complete
+          --job "${{ steps.claim.outputs.job_id }}"
+          --commit "${{ steps.commit.outputs.sha }}"
+
+      - name: Mark Studio job failed
+        if: failure() && steps.claim.outputs.job_id != ''
+        env:
+          JOB_ID: ${{ steps.claim.outputs.job_id }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: >-
+          node scripts/ops/studio-publish-jobs.js fail
+          --job "$JOB_ID"
+          --error "Publishing failed. See $RUN_URL"
