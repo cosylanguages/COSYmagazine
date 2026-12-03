@@ -6,6 +6,25 @@ This guide describes how to publish PDF magazines to private Supabase Storage (`
 
 Each edition is sold and served per language. A row is identified by `(volume_number, language)`, and the storage object is named `issues/cosymagazine-<YYYY.MM>-<language>.pdf`.
 
+## Method 0: Studio draft and approval (recommended)
+
+1. Open `editor.html`, sign in as founder, and choose **Issue PDF**.
+2. Set the volume and edition language, then click **Build draft**.
+3. The Studio PDF workflow builds the edition from the committed issue content and
+   uploads it to `drafts/issues/cosymagazine-<YYYY.MM>-<lang>-<job>.pdf`.
+4. Wait for the Studio to show **Download draft PDF**. Check every page.
+5. If it is right, click **Publish this PDF**. The workflow downloads the exact
+   draft, verifies its SHA-256, copies it to the final `issues/` path, and marks
+   the matching `magazine_issues` row as published.
+6. If it is wrong, build another draft. The old draft is left in storage and can be
+   ignored or cleaned up later.
+
+This route never commits a PDF to git and never sends a GitHub write token to the
+browser. The draft prefix is private and is not resolved by
+`get-issue-download-url`; only the final `issues/` object is sold.
+
+The methods below remain available for a PDF made outside the Studio.
+
 ---
 
 ## Method 1: GitHub Actions (One-Click Web Interface)

@@ -258,5 +258,8 @@ The home page shows cards in **English, French, Italian, Russian and Greek**, fo
   article to `content/`, runs the build and commits the generated site. The runner
   checks every five minutes, so the page appears after that delay plus the GitHub
   Pages deployment. See `docs/publishing/STUDIO_PUBLISHING.md`.
-- **Not the issue PDF**: the queue publishes the web article. The sold issue PDF
-  is still built by the separate print workflow.
+- **Issue PDF**: open **Issue PDF** in the Studio, choose the volume and edition
+  language, and **Build draft**. The runner uploads a draft to private storage;
+  download and check it, then **Publish this PDF**. Promotion copies the exact
+  approved file to `issues/` and marks the matching `magazine_issues` row. The
+  PDF workflow does not commit site files and is separate from the article queue.

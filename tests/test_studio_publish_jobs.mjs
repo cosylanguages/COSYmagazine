@@ -49,6 +49,11 @@ test('Studio publish worker refuses to move an existing slug to a different sour
   );
 });
 
+test('the article worker claims only article jobs', () => {
+  const worker = fs.readFileSync(path.join(ROOT, 'scripts/ops/studio-publish-jobs.js'), 'utf8');
+  assert.match(worker, /claimJob\(\['article_publish'\]\)/);
+});
+
 test('Studio publishing workflow is a serialized, contents-write build', () => {
   const workflow = fs.readFileSync(path.join(ROOT, '.github/workflows/studio-publish.yml'), 'utf8');
   assert.match(workflow, /schedule:/);

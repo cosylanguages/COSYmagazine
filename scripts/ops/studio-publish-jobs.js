@@ -14,58 +14,19 @@
 
 const fs = require('fs');
 const path = require('path');
+const {
+  request,
+  readArg,
+  writeOutput,
+  claimJob,
+  completeJob,
+  failJob
+} = require('./lib/studio-jobs.js');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const RESERVED_SLUGS = new Set(['index', 'posts', 'guides']);
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const SOURCE_RE = /^content\/(?:issues\/\d{4}-\d{2}|website\/[a-z0-9-]+)\/posts\/([a-z0-9-]+)\.json$/;
-
-function env(name) {
-  const value = process.env[name];
-  if (!value) throw new Error(`${name} is required`);
-  return value.replace(/\/+$/, '');
-}
-
-function apiConfig() {
-  return {
-    url: env('SUPABASE_URL'),
-    key: env('SUPABASE_SERVICE_ROLE_KEY')
-  };
-}
-
-async function request(pathname, options = {}) {
-  const config = apiConfig();
-  const response = await fetch(`${config.url}/rest/v1/${pathname}`, {
-    ...options,
-    headers: {
-      apikey: config.key,
-      Authorization: `Bearer ${config.key}`,
-      'Content-Type': 'application/json',
-      ...(options.headers || {})
-    }
-  });
-  const text = await response.text();
-  let data = null;
-  if (text) {
-    try { data = JSON.parse(text); } catch { data = text; }
-  }
-  if (!response.ok) {
-    const detail = typeof data === 'string' ? data : JSON.stringify(data);
-    throw new Error(`Supabase ${response.status}: ${detail.slice(0, 500)}`);
-  }
-  return data;
-}
-
-function readArg(name) {
-  const index = process.argv.indexOf(name);
-  if (index === -1 || !process.argv[index + 1]) throw new Error(`${name} is required`);
-  return process.argv[index + 1];
-}
-
-function writeOutput(name, value) {
-  if (!process.env.GITHUB_OUTPUT) return;
-  fs.appendFileSync(process.env.GITHUB_OUTPUT, `${name}=${value}\n`);
-}
 
 function readManifest() {
   try {
@@ -116,26 +77,13 @@ function validateJob(job, manifest = readManifest()) {
 }
 
 async function claim() {
-  const queued = await request('studio_publish_jobs?select=*&status=eq.queued&order=requested_at.asc&limit=1');
-  if (!Array.isArray(queued) || queued.length === 0) {
-    console.log('No queued publishing jobs.');
+  const job = await claimJob(['article_publish']);
+  if (!job) {
+    console.log('No queued article publishing jobs.');
     writeOutput('job_id', '');
     return null;
   }
 
-  const candidate = queued[0];
-  const claimed = await request(`studio_publish_jobs?id=eq.${encodeURIComponent(candidate.id)}&status=eq.queued`, {
-    method: 'PATCH',
-    headers: { Prefer: 'return=representation' },
-    body: JSON.stringify({ status: 'running', started_at: new Date().toISOString() })
-  });
-  if (!Array.isArray(claimed) || claimed.length === 0) {
-    console.log('Another runner claimed the job first.');
-    writeOutput('job_id', '');
-    return null;
-  }
-
-  const job = claimed[0];
   try {
     const { absolute, relative } = validateJob(job);
     fs.mkdirSync(path.dirname(absolute), { recursive: true });
@@ -163,17 +111,7 @@ async function complete() {
     : null;
   const result = { url: `/${job.slug}.html`, commit, scheduled: scheduledFor };
 
-  await request(`studio_publish_jobs?id=eq.${encodeURIComponent(id)}`, {
-    method: 'PATCH',
-    headers: { Prefer: 'return=minimal' },
-    body: JSON.stringify({
-      status: 'succeeded',
-      finished_at: new Date().toISOString(),
-      commit_sha: commit,
-      error: null,
-      result
-    })
-  });
+  await completeJob(id, { result, commitSha: commit });
 
   try {
     if (job.payload && job.payload.slug === job.slug) {
@@ -202,17 +140,8 @@ async function complete() {
 }
 
 async function fail(id, message) {
-  if (!id) return;
-  await request(`studio_publish_jobs?id=eq.${encodeURIComponent(id)}`, {
-    method: 'PATCH',
-    headers: { Prefer: 'return=minimal' },
-    body: JSON.stringify({
-      status: 'failed',
-      finished_at: new Date().toISOString(),
-      error: String(message || 'Publishing failed').slice(0, 4000)
-    })
-  });
-  console.log(`Marked job ${id} as failed.`);
+  await failJob(id, message || 'Publishing failed');
+  if (id) console.log(`Marked job ${id} as failed.`);
 }
 
 async function main() {

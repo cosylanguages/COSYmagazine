@@ -250,9 +250,9 @@
                                     <svg class="icon icon-sm" aria-hidden="true"><use href="#i-grid"/></svg>
                                     <span>Plan issue</span>
                                 </button>
-                                <button type="button" id="studio-upload-pdf-btn" class="btn btn-sm" aria-disabled="true">
+                                <button type="button" id="studio-upload-pdf-btn" class="btn btn-sm" aria-disabled="true" title="Build, download and publish the sold issue PDF">
                                     <svg class="icon icon-sm" aria-hidden="true"><use href="#i-upload"/></svg>
-                                    <span>Upload PDF</span>
+                                    <span>Issue PDF</span>
                                     <span class="lock-tag"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-lock"/></svg>Founder</span>
                                 </button>
                             </div>
@@ -675,20 +675,16 @@
 
     <div id="studio-pdf-modal" class="modal" hidden>
         <div class="modal-backdrop" data-close></div>
-        <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="studio-pdf-modal-heading">
+        <div class="modal-card modal-card-wide" role="dialog" aria-modal="true" aria-labelledby="studio-pdf-modal-heading">
             <form id="studio-pdf-upload-form">
                 <header class="modal-head">
-                    <h2 id="studio-pdf-modal-heading">Upload issue PDF</h2>
+                    <h2 id="studio-pdf-modal-heading">Issue PDF</h2>
                     <button type="button" id="studio-pdf-modal-close" class="btn btn-icon btn-ghost" aria-label="Close" data-close>
                         <svg class="icon" aria-hidden="true"><use href="#i-x"/></svg>
                     </button>
                 </header>
                 <div class="modal-body">
-                    <p class="modal-lead">Uploads the full edition to private storage (<code>magazine-editions</code>) and registers it in the issues table.</p>
-                    <div class="field">
-                        <label for="studio-pdf-file-input">PDF file</label>
-                        <input type="file" id="studio-pdf-file-input" class="form-control" accept=".pdf,application/pdf" required>
-                    </div>
+                    <p class="modal-lead">Build the sold edition from this issue's published articles. Download a draft, check it, then publish the exact approved file.</p>
                     <div class="field">
                         <label for="studio-pdf-volume-input">Volume number</label>
                         <input type="text" id="studio-pdf-volume-input" class="form-control" placeholder="Vol. 2026.08" required autocomplete="off">
@@ -705,17 +701,31 @@
                         <label for="studio-pdf-title-input">Issue title <span class="optional">(optional)</span></label>
                         <input type="text" id="studio-pdf-title-input" class="form-control" placeholder="Get Ready for School" autocomplete="off">
                     </div>
-                    <label class="check-row" for="studio-pdf-publish-check">
-                        <input type="checkbox" id="studio-pdf-publish-check" checked>
-                        <span>Mark this issue as published immediately</span>
-                    </label>
+                    <div id="studio-pdf-draft-panel" class="publish-live" hidden>
+                        <p id="studio-pdf-draft-text"></p>
+                        <div class="pdf-draft-actions">
+                            <a id="studio-pdf-download-link" class="btn btn-sm" target="_blank" rel="noopener" hidden>Download draft PDF</a>
+                            <button type="button" id="studio-pdf-publish-btn" class="btn btn-primary btn-sm" hidden>Publish this PDF</button>
+                        </div>
+                    </div>
+                    <details class="advanced-tools">
+                        <summary>Or upload an existing PDF</summary>
+                        <div class="field">
+                            <label for="studio-pdf-file-input">PDF file</label>
+                            <input type="file" id="studio-pdf-file-input" class="form-control" accept=".pdf,application/pdf">
+                        </div>
+                        <label class="check-row" for="studio-pdf-publish-check">
+                            <input type="checkbox" id="studio-pdf-publish-check" checked>
+                            <span>Mark this upload as published immediately</span>
+                        </label>
+                        <p class="hint">Use this only for a PDF made outside the Studio. The normal path is Build draft → download → Publish.</p>
+                    </details>
                     <div id="studio-pdf-status-msg" class="form-msg" role="status" aria-live="polite"></div>
                 </div>
                 <footer class="modal-foot">
                     <button type="button" class="btn" data-close>Cancel</button>
-                    <button type="submit" id="studio-pdf-submit-btn" class="btn btn-primary">
-                        <svg class="icon" aria-hidden="true"><use href="#i-upload"/></svg>Upload PDF
-                    </button>
+                    <button type="submit" id="studio-pdf-submit-btn" class="btn">Upload existing</button>
+                    <button type="button" id="studio-pdf-build-btn" class="btn btn-primary">Build draft</button>
                 </footer>
             </form>
         </div>

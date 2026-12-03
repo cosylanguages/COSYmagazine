@@ -1,0 +1,71 @@
+name: Build or publish Studio issue PDF
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: studio-issue-pdf
+  cancel-in-progress: false
+
+jobs:
+  issue-pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Claim a queued issue PDF job
+        id: claim
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          SUPABASE_BUCKET: ${{ secrets.SUPABASE_BUCKET || 'magazine-editions' }}
+        run: node scripts/ops/studio-issue-pdf-jobs.js claim
+
+      - name: Install dependencies for a draft build
+        if: steps.claim.outputs.kind == 'issue_pdf_draft'
+        run: npm ci || npm install
+
+      - name: Install Playwright Chromium for a draft build
+        if: steps.claim.outputs.kind == 'issue_pdf_draft'
+        run: npx playwright install --with-deps chromium
+
+      - name: Build a draft or publish the approved PDF
+        if: steps.claim.outputs.job_id != ''
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          SUPABASE_BUCKET: ${{ secrets.SUPABASE_BUCKET || 'magazine-editions' }}
+          JOB_ID: ${{ steps.claim.outputs.job_id }}
+        run: node scripts/ops/studio-issue-pdf-jobs.js run --job "$JOB_ID"
+
+      - name: Mark the job failed if the runner aborted
+        if: steps.claim.outputs.job_id != '' && (failure() || cancelled())
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          JOB_ID: ${{ steps.claim.outputs.job_id }}
+        run: |
+          node scripts/ops/studio-issue-pdf-jobs.js fail \
+            --job "$JOB_ID" \
+            --error "The PDF workflow stopped before finishing. Open the Actions run for details."
+
+      - name: Report the Actions run on failure
+        if: failure()
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          echo "::error::Studio issue PDF job failed. Actions run: $RUN_URL"

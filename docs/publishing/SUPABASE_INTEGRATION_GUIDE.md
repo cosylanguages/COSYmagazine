@@ -56,9 +56,9 @@ Ensure the following tables are created under the `public` schema:
   - unique index on `(volume_number, language)`
 * `studio_publish_jobs`:
   - `id` (uuid, primary key)
-  - `kind` (`'article_publish'` in this slice)
+  - `kind` (`'article_publish'`, `'issue_pdf_draft'`, `'issue_pdf_publish'`)
   - `status` (`queued`, `running`, `succeeded`, `failed`)
-  - `slug`, `source_path`, `payload` (self-contained article snapshot)
+  - `slug`, `source_path`, `payload` (article snapshot, or issue PDF edition/draft metadata)
   - `requested_by`, `requested_at`, `started_at`, `finished_at`
   - `commit_sha`, `error`, `result`
   - unique partial index on `slug` for `queued`/`running` jobs

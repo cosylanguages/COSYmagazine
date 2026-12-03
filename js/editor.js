@@ -410,6 +410,10 @@
   let deletedBlockBackup = null; // for undo functionality
   let activePublishJob = null;
   let publishPollTimer = null;
+  let activePdfDraft = null;
+  let activePdfJobId = null;
+  let pdfPollTimer = null;
+  let pdfRefreshSeq = 0;
   let currentSourcePath = null;
   let loadedSlug = null;
   let collapsedBlockIndices = new Set();
@@ -1314,8 +1318,9 @@
       saveLiveBtn.addEventListener('click', requestPublish);
     }
 
-    // Upload Magazine PDF Modal & Form
+    // Issue PDF Modal & Form
     setupPdfUploadModal();
+    setupIssuePdfWorkflow();
 
     // Import JSON File
     const importInput = document.getElementById('studio-file-import');
@@ -2972,6 +2977,363 @@
     });
   }
 
+  function normalizePdfVolume(value) {
+    const match = String(value || '').match(/(\d{4})[.\-](\d{2})/);
+    if (!match) throw new Error('Volume must look like Vol. 2026.08.');
+    return `Vol. ${match[1]}.${match[2]}`;
+  }
+
+  function pdfVolumeSlug(value) {
+    return normalizePdfVolume(value).replace(/^Vol\.\s*/, '');
+  }
+
+  function pdfEditionKey(volume, language) {
+    return `issue-pdf:${pdfVolumeSlug(volume)}:${language}`;
+  }
+
+  function pdfFinalPath(volume, language) {
+    return `issues/cosymagazine-${pdfVolumeSlug(volume)}-${language}.pdf`;
+  }
+
+  function pdfDraftFromResult(result) {
+    let data = result;
+    if (typeof data === 'string') {
+      try { data = JSON.parse(data); } catch { return null; }
+    }
+    if (!data || typeof data !== 'object') return null;
+    const draftPath = String(data.draft_path || '');
+    if (!/^drafts\/issues\/cosymagazine-[^/]+\.pdf$/.test(draftPath)) return null;
+    if (!/^[a-f0-9]{64}$/i.test(String(data.sha256 || ''))) return null;
+    return {
+      path: draftPath,
+      hash: String(data.sha256).toLowerCase(),
+      pages: Number(data.pages) || 0,
+      bytes: Number(data.bytes) || 0,
+      volume: String(data.volume || ''),
+      language: String(data.language || ''),
+      title: String(data.title || '')
+    };
+  }
+
+  function clearPdfDraftPanel() {
+    activePdfDraft = null;
+    const panel = $('studio-pdf-draft-panel');
+    if (panel) panel.hidden = true;
+    const link = $('studio-pdf-download-link');
+    if (link) { link.hidden = true; link.removeAttribute('href'); }
+    const publishBtn = $('studio-pdf-publish-btn');
+    if (publishBtn) { publishBtn.hidden = true; publishBtn.disabled = false; }
+    const text = $('studio-pdf-draft-text');
+    if (text) text.textContent = '';
+  }
+
+  function renderPdfDraftPanel(draft) {
+    activePdfDraft = draft;
+    const panel = $('studio-pdf-draft-panel');
+    const text = $('studio-pdf-draft-text');
+    const publishBtn = $('studio-pdf-publish-btn');
+    if (panel) panel.hidden = false;
+    if (text) {
+      const size = draft.bytes ? ` · ${Math.round(draft.bytes / 1024)} KB` : '';
+      text.textContent = `Draft ready for ${draft.volume} ${draft.language.toUpperCase()}${draft.pages ? ` · ${draft.pages} pages` : ''}${size}. Check it before publishing.`;
+    }
+    if (publishBtn) { publishBtn.hidden = false; publishBtn.disabled = false; }
+  }
+
+  async function attachPdfDraft(draft) {
+    renderPdfDraftPanel(draft);
+    const link = $('studio-pdf-download-link');
+    const text = $('studio-pdf-draft-text');
+    if (!link) return;
+    const client = Auth ? Auth.getClient() : null;
+    if (!client) return;
+    try {
+      const { data, error } = await client.storage
+        .from('magazine-editions')
+        .createSignedUrl(draft.path, 3600, {
+          download: `cosymagazine-${draft.volume}-${draft.language}-draft.pdf`
+        });
+      if (error || !data || !data.signedUrl) throw error || new Error('No signed URL');
+      link.href = data.signedUrl;
+      link.hidden = false;
+    } catch (err) {
+      console.warn('[Studio] Could not sign the draft PDF URL:', err);
+      if (text) text.textContent += ' Open the draft from Supabase Storage if the download link is missing.';
+    }
+  }
+
+  async function refreshPdfDraft(volume, language) {
+    if (!volume || !language) { clearPdfDraftPanel(); return; }
+    const client = Auth ? Auth.getClient() : null;
+    if (!client) return;
+    const seq = ++pdfRefreshSeq;
+    const key = pdfEditionKey(volume, language);
+    const { data, error } = await client
+      .from('studio_publish_jobs')
+      .select('id,result')
+      .eq('kind', 'issue_pdf_draft')
+      .eq('slug', key)
+      .eq('status', 'succeeded')
+      .order('finished_at', { ascending: false })
+      .limit(1)
+      .maybeSingle();
+    if (seq !== pdfRefreshSeq) return;
+    if (error) { console.warn('[Studio] Could not load the latest PDF draft:', error); return; }
+    const draft = pdfDraftFromResult(data && data.result);
+    if (!draft || draft.volume !== pdfVolumeSlug(volume) || draft.language !== language) {
+      clearPdfDraftPanel();
+      return;
+    }
+    await attachPdfDraft(draft);
+  }
+
+  async function resumePdfJob(volume, language) {
+    if (!getCapabilities(currentUser).uploadPdf || activePdfJobId) return false;
+    const client = Auth ? Auth.getClient() : null;
+    if (!client) return false;
+    const key = pdfEditionKey(volume, language);
+    const { data, error } = await client
+      .from('studio_publish_jobs')
+      .select('id,kind,status,payload')
+      .eq('slug', key)
+      .in('status', ['queued', 'running'])
+      .order('requested_at', { ascending: true })
+      .limit(1)
+      .maybeSingle();
+    if (error || !data) return false;
+    const payload = data.payload || {};
+    setFormMsg($('studio-pdf-status-msg'),
+      data.status === 'queued' ? 'A PDF job for this edition is queued.' : 'A PDF job for this edition is running.',
+      'info');
+    startPdfJobPoll(data.id, data.kind, {
+      volume: payload.volume,
+      language: payload.language,
+      title: payload.title
+    });
+    return true;
+  }
+
+  function stopPdfPoll() {
+    if (pdfPollTimer) clearInterval(pdfPollTimer);
+    pdfPollTimer = null;
+  }
+
+  async function startPdfJobPoll(jobId, kind, context = {}) {
+    stopPdfPoll();
+    activePdfJobId = jobId;
+    const started = Date.now();
+    const statusMsg = $('studio-pdf-status-msg');
+    let busy = false;
+
+    const tick = async () => {
+      if (busy) return;
+      busy = true;
+      try {
+        const client = Auth ? Auth.getClient() : null;
+        if (!client) throw new Error('The content database is not reachable. Reload and sign in again.');
+        const { data, error } = await client
+          .from('studio_publish_jobs')
+          .select('id,status,error,result')
+          .eq('id', jobId)
+          .maybeSingle();
+        if (error) throw error;
+        if (!data) throw new Error('The PDF job disappeared from the queue.');
+
+        if (data.status === 'queued') {
+          setFormMsg(statusMsg, 'Waiting for the PDF runner…', 'info');
+        } else if (data.status === 'running') {
+          setFormMsg(statusMsg, kind === 'issue_pdf_draft' ? 'Building the PDF…' : 'Publishing the approved PDF…', 'info');
+        } else if (data.status === 'succeeded') {
+          stopPdfPoll();
+          activePdfJobId = null;
+          if (kind === 'issue_pdf_draft') {
+            const draft = pdfDraftFromResult(data.result);
+            if (!draft) throw new Error('The PDF runner returned no usable draft.');
+            await attachPdfDraft(draft);
+            setFormMsg(statusMsg, 'Draft ready. Download it and check every page before publishing.', 'success');
+            setStatus(`Draft PDF ready for ${draft.volume} ${draft.language.toUpperCase()}.`, 'success');
+          } else {
+            const path = data.result && data.result.storage_path ? data.result.storage_path : '';
+            const publishBtn = $('studio-pdf-publish-btn');
+            if (publishBtn) publishBtn.hidden = true;
+            setFormMsg(statusMsg, `Published${path ? ` as ${path}` : ''}. The edition is now available for sale.`, 'success');
+            setStatus(`Published the ${context.volume || ''} ${String(context.language || '').toUpperCase()} issue PDF.`, 'success');
+          }
+        } else if (data.status === 'failed') {
+          stopPdfPoll();
+          activePdfJobId = null;
+          const publishBtn = $('studio-pdf-publish-btn');
+          if (publishBtn) publishBtn.disabled = false;
+          setFormMsg(statusMsg, `PDF job failed: ${data.error || 'unknown error'}`, 'error');
+          setStatus('The PDF job failed. The previous draft and published file were left unchanged.', 'error');
+        }
+
+        if (Date.now() - started > 15 * 60 * 1000) {
+          stopPdfPoll();
+          activePdfJobId = null;
+          setFormMsg(statusMsg, 'This is taking longer than usual. You can close the dialog; the job keeps running.', 'warn');
+        }
+      } catch (err) {
+        stopPdfPoll();
+        activePdfJobId = null;
+        setFormMsg(statusMsg, `Could not check the PDF job: ${err.message}`, 'error');
+      } finally {
+        busy = false;
+      }
+    };
+
+    await tick();
+    if (activePdfJobId === jobId) pdfPollTimer = setInterval(tick, 4000);
+  }
+
+  async function queuePdfJob(kind, payload) {
+    const client = Auth ? Auth.getClient() : null;
+    if (!client) throw new Error('The content database is not reachable. Reload and sign in again.');
+    const volume = normalizePdfVolume(payload.volume);
+    const language = String(payload.language || '').toLowerCase();
+    if (!['en', 'fr', 'ru'].includes(language)) throw new Error('Choose an edition language (en, fr, or ru).');
+    const normalized = {
+      ...payload,
+      volume: pdfVolumeSlug(volume),
+      language,
+      title: String(payload.title || '').trim()
+    };
+    const { data, error } = await client
+      .from('studio_publish_jobs')
+      .insert({
+        kind,
+        slug: pdfEditionKey(volume, language),
+        source_path: pdfFinalPath(volume, language),
+        payload: normalized
+      })
+      .select('id,status')
+      .single();
+    if (error) {
+      if (error.code === '23505') throw new Error('A PDF job for this edition is already queued or running.');
+      throw error;
+    }
+    return data;
+  }
+
+  async function buildIssuePdfDraft() {
+    const statusMsg = $('studio-pdf-status-msg');
+    const buildBtn = $('studio-pdf-build-btn');
+    const volumeInput = $('studio-pdf-volume-input');
+    const languageInput = $('studio-pdf-language-input');
+    const titleInput = $('studio-pdf-title-input');
+    if (!getCapabilities(currentUser).uploadPdf) {
+      setFormMsg(statusMsg, 'Building issue PDFs needs a founder account.', 'error');
+      return;
+    }
+    if (activePdfJobId) {
+      setFormMsg(statusMsg, 'A PDF job is already running. Wait for it to finish.', 'warn');
+      return;
+    }
+
+    let volume;
+    try {
+      volume = normalizePdfVolume(volumeInput ? volumeInput.value : '');
+    } catch (err) {
+      setFormMsg(statusMsg, err.message, 'error');
+      return;
+    }
+    const language = languageInput ? languageInput.value : 'en';
+    const title = titleInput ? titleInput.value.trim() : '';
+
+    const idle = buildBtn ? buildBtn.textContent : '';
+    if (buildBtn) { buildBtn.disabled = true; buildBtn.textContent = 'Queueing…'; }
+    clearPdfDraftPanel();
+    setFormMsg(statusMsg, 'Queueing a draft build…', 'info');
+    try {
+      const job = await queuePdfJob('issue_pdf_draft', { volume, language, title });
+      if (buildBtn) { buildBtn.disabled = false; buildBtn.textContent = idle; }
+      setFormMsg(statusMsg, 'Queued. The PDF bot checks every five minutes.', 'info');
+      setStatus(`Draft PDF queued for ${volume} ${language.toUpperCase()}.`, 'info');
+      startPdfJobPoll(job.id, 'issue_pdf_draft', { volume, language, title });
+    } catch (err) {
+      if (buildBtn) { buildBtn.disabled = false; buildBtn.textContent = idle; }
+      setFormMsg(statusMsg, `Could not queue the draft: ${err.message}`, 'error');
+    }
+  }
+
+  async function publishIssuePdfDraft() {
+    const statusMsg = $('studio-pdf-status-msg');
+    const publishBtn = $('studio-pdf-publish-btn');
+    if (!activePdfDraft) {
+      setFormMsg(statusMsg, 'Build and download a draft first.', 'error');
+      return;
+    }
+    if (activePdfJobId) {
+      setFormMsg(statusMsg, 'A PDF job is already running. Wait for it to finish.', 'warn');
+      return;
+    }
+    const draft = activePdfDraft;
+    if (publishBtn) publishBtn.disabled = true;
+    setFormMsg(statusMsg, 'Queueing the approved draft for publication…', 'info');
+    try {
+      const job = await queuePdfJob('issue_pdf_publish', {
+        volume: draft.volume,
+        language: draft.language,
+        title: draft.title,
+        draft_path: draft.path,
+        sha256: draft.hash,
+        pages: draft.pages,
+        bytes: draft.bytes
+      });
+      setFormMsg(statusMsg, 'Queued. The PDF bot checks every five minutes.', 'info');
+      setStatus(`Publishing ${draft.volume} ${draft.language.toUpperCase()} PDF.`, 'info');
+      startPdfJobPoll(job.id, 'issue_pdf_publish', {
+        volume: draft.volume,
+        language: draft.language,
+        title: draft.title
+      });
+    } catch (err) {
+      if (publishBtn) publishBtn.disabled = false;
+      setFormMsg(statusMsg, `Could not queue publication: ${err.message}`, 'error');
+    }
+  }
+
+  function setupIssuePdfWorkflow() {
+    const uploadBtn = $('studio-upload-pdf-btn');
+    const buildBtn = $('studio-pdf-build-btn');
+    const publishBtn = $('studio-pdf-publish-btn');
+    const modal = $('studio-pdf-modal');
+    const volumeInput = $('studio-pdf-volume-input');
+    const languageInput = $('studio-pdf-language-input');
+    if (!buildBtn && !publishBtn) return;
+
+    if (buildBtn) buildBtn.addEventListener('click', buildIssuePdfDraft);
+    if (publishBtn) publishBtn.addEventListener('click', publishIssuePdfDraft);
+
+    if (uploadBtn) {
+      uploadBtn.addEventListener('click', () => {
+        setTimeout(() => {
+          if (!modal || modal.hidden) return;
+          clearPdfDraftPanel();
+          const volume = volumeInput ? volumeInput.value.trim() : '';
+          const language = languageInput ? languageInput.value : 'en';
+          if (volume && language) {
+            refreshPdfDraft(volume, language).catch(err => console.warn('[Studio] PDF draft refresh failed:', err));
+            resumePdfJob(volume, language).catch(err => console.warn('[Studio] PDF job resume failed:', err));
+          }
+        }, 0);
+      });
+    }
+
+    if (volumeInput && languageInput) {
+      [volumeInput, languageInput].forEach(el => el.addEventListener('change', () => {
+        if (!modal || modal.hidden) return;
+        clearPdfDraftPanel();
+        const volume = volumeInput.value.trim();
+        const language = languageInput.value;
+        if (volume && language) {
+          refreshPdfDraft(volume, language).catch(err => console.warn('[Studio] PDF draft refresh failed:', err));
+          resumePdfJob(volume, language).catch(err => console.warn('[Studio] PDF job resume failed:', err));
+        }
+      }));
+    }
+  }
+
   function setupPdfUploadModal() {
     const uploadBtn = document.getElementById('studio-upload-pdf-btn');
     const form = document.getElementById('studio-pdf-upload-form');
@@ -3020,7 +3382,7 @@
       form.addEventListener('submit', async (e) => {
         e.preventDefault();
         const file = fileInput && fileInput.files && fileInput.files[0];
-        const volume = volumeInput ? volumeInput.value.trim() : '';
+        let volume = volumeInput ? volumeInput.value.trim() : '';
         const language = languageInput ? languageInput.value : 'en';
         const title = titleInput ? titleInput.value.trim() : '';
         const isPublished = publishCheck ? publishCheck.checked : true;
@@ -3039,6 +3401,12 @@
         }
         if (!volume) {
           setFormMsg(statusMsg, 'Volume number is required (for example Vol. 2026.08).', 'error');
+          return;
+        }
+        try {
+          volume = normalizePdfVolume(volume);
+        } catch (err) {
+          setFormMsg(statusMsg, err.message, 'error');
           return;
         }
         if (!['en', 'fr', 'ru'].includes(language)) {

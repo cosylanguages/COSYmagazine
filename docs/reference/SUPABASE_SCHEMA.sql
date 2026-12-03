@@ -329,7 +329,7 @@ create policy "Founders and Admins can manage page overrides"
 create table if not exists public.studio_publish_jobs (
   id uuid primary key default gen_random_uuid(),
   kind text not null default 'article_publish'
-    check (kind in ('article_publish')),
+    check (kind in ('article_publish', 'issue_pdf_draft', 'issue_pdf_publish')),
   status text not null default 'queued'
     check (status in ('queued', 'running', 'succeeded', 'failed')),
   slug text not null,
@@ -343,6 +343,13 @@ create table if not exists public.studio_publish_jobs (
   error text,
   result jsonb
 );
+
+-- Existing installations created before issue PDF jobs: widen the kind rule.
+alter table public.studio_publish_jobs
+  drop constraint if exists studio_publish_jobs_kind_check;
+alter table public.studio_publish_jobs
+  add constraint studio_publish_jobs_kind_check
+  check (kind in ('article_publish', 'issue_pdf_draft', 'issue_pdf_publish'));
 
 -- Only one live publish attempt per slug. A new publish is allowed after the
 -- previous one succeeded or failed.

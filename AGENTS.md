@@ -164,8 +164,14 @@ changes; the JPEGs are committed and used by `og:image`.
   builds, commits and pushes to `main`. The scheduled runner is intentional: no
   GitHub write token ever reaches the browser. Read `docs/publishing/STUDIO_PUBLISHING.md`
   before changing the queue or the workflow.
-- The Studio does not build the sold issue PDF. PDF draft/promote remains the
-  `scripts/ops/build-issue-pdf.js` workflow described under Issues and editions.
+- The sold issue PDF has its own draft/promote flow in the same job table:
+  **Build draft** queues `issue_pdf_draft`, the runner uploads the exact file to
+  `drafts/issues/`, the founder downloads it, and **Publish this PDF** queues
+  `issue_pdf_publish` with that object path and SHA-256. Promotion copies those
+  exact bytes to `issues/cosymagazine-<YYYY.MM>-<lang>.pdf` and publishes the
+  `magazine_issues` row. It never rebuilds. The separate
+  `.github/workflows/studio-issue-pdf.yml` handles these jobs and does not commit
+  site files. See `docs/publishing/STUDIO_PUBLISHING.md`.
 
 ## Issues and editions
 

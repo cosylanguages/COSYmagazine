@@ -1151,6 +1151,8 @@ html[data-theme="dark"] .preset-card .icon { color: var(--st-primary-ink); }
   line-height: 1.5;
 }
 .publish-live a { color: var(--st-primary-ink); font-weight: 700; }
+.pdf-draft-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.pdf-draft-actions .btn { text-decoration: none; }
 
 .summary-list {
   display: grid;
