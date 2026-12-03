@@ -322,6 +322,12 @@
         ? 'Only "Published" makes the article go live. Everything earlier stays a draft.'
         : `With your role you can set a status up to "${STATUS_LABELS[caps.maxStatus]}". A founder publishes.`;
     }
+    const docStatus = $('studio-doc-status');
+    if (docStatus) {
+      const status = currentPost.status || (currentPost.draft === false ? 'published' : 'drafting');
+      docStatus.textContent = STATUS_LABELS[status] || 'Drafting';
+      docStatus.className = `doc-status is-${status}`;
+    }
     const owner = $('ed-owner'); if (owner) owner.value = wf.owner || '';
     const notes = $('ed-notes'); if (notes) notes.value = wf.notes || '';
     const real = $('ed-real-person'); if (real) real.checked = !!wf.featuresRealPerson;
@@ -453,6 +459,7 @@
     setupTabs();
     setupEditorialListeners();
     setupPreviewMedium();
+    setupPreviewFocus();
     setupThemeToggle();
     setupViewSwitch();
     setupAuthListeners();
@@ -718,7 +725,7 @@
   function readSavedTab() {
     try {
       const t = window.localStorage.getItem(TAB_KEY);
-      return t === 'start' || t === 'details' || t === 'content' ? t : null;
+      return t === 'start' || t === 'details' || t === 'content' || t === 'editorial' ? t : null;
     } catch (e) {
       return null;
     }
@@ -2443,6 +2450,25 @@
     if (typeof document === 'undefined') return;
     document.querySelectorAll('[data-medium-btn]').forEach(btn => {
       btn.addEventListener('click', () => setPreviewMedium(btn.getAttribute('data-medium-btn')));
+    });
+  }
+
+  function setupPreviewFocus() {
+    if (typeof document === 'undefined') return;
+    const btn = $('studio-focus-btn');
+    if (!btn) return;
+    const setFocus = (focused) => {
+      document.body.classList.toggle('studio-focus', focused);
+      btn.setAttribute('aria-pressed', String(focused));
+      btn.title = focused ? 'Show the editor' : 'Hide the editor and expand the preview';
+      const label = btn.querySelector('span');
+      if (label) label.textContent = focused ? 'Editor' : 'Focus';
+      const use = btn.querySelector('use');
+      if (use) use.setAttribute('href', focused ? '#i-collapse' : '#i-expand');
+    };
+    btn.addEventListener('click', () => setFocus(!document.body.classList.contains('studio-focus')));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && document.body.classList.contains('studio-focus')) setFocus(false);
     });
   }
 

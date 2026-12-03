@@ -147,6 +147,18 @@ changes; the JPEGs are committed and used by `og:image`.
   list; a test in `tests/test_build_integrity.mjs` guards the landing pages.
 - `robots.txt` allows all and points at the sitemap; it is hand-maintained.
 
+## Studio
+
+- `editor.html` is the writing Studio (not the public site). One app bar and one
+  four-step workbench: Story → Copy → Layout → Review. Do not reintroduce a second
+  "newsroom rail"; `tests/test_editor.mjs` guards the single workflow.
+- Advanced tools (canonical section builder, quick elements) live behind `<details>`
+  so the default view stays on essentials. The live preview has a Focus toggle that
+  hides the workbench; Escape returns.
+- Document status belongs with the title (`#studio-doc-status`, updated by
+  `renderEditorialPanel()`), and transient feedback uses the fixed
+  `#studio-status-bar` toast rather than inline header text.
+
 ## Issues and editions
 
 - Language coverage lives in one map, `js/languages.js` (UMD: browser and build).

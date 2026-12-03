@@ -239,7 +239,7 @@ The home page shows cards in **English, French, Italian, Russian and Greek**, fo
 
 - **Standalone articles** (blog posts that are not part of an issue) have no `issue`
   and `contentType: "evergreen"`. In the Studio, untick "Part of a magazine".
-- **Status** (Editorial tab): idea, assigned, drafting, in-review, fact-checked,
+- **Status** (Review step): idea, assigned, drafting, in-review, fact-checked,
   approved, published. Only `published` is live; every earlier status keeps
   `draft: true`.
 - **Fact-check ledger** is saved in `workflow.ledger`. An article that names a real
@@ -247,9 +247,9 @@ The home page shows cards in **English, French, Italian, Russian and Greek**, fo
   `consentOnFile` is `done`.
 - **Digital and paper**: each block can be digital only or paper only (`medium`).
   Paper-only blocks are left out of the website.
-- **Paper planning**: use Start, "Plan an issue (pages)". Details and what is not
+- **Paper planning**: use Story, "Plan issue". Details and what is not
   automated are in `docs/reference/PRINT_SPEC.md`. Fields are in `docs/reference/SCHEMA.md`.
-- **Scheduling**: set a publish date in the Editorial tab and publish. The site holds
+- **Scheduling**: set a publish date in the Review step and publish. The site holds
   the article back and releases it on that day with the daily run. To cancel, clear
   the date or set the status back to a draft state. The release runs once a day, so
   a post can go live up to a day after midnight UTC.

@@ -46,6 +46,7 @@
             <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
             <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
             <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+            <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
             <symbol id="i-chevron-up" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
             <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
             <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14M19 12l-7 7-7-7"/></symbol>
@@ -105,19 +106,18 @@
             <span class="studio-header-sep" aria-hidden="true"></span>
             <nav class="studio-crumbs" aria-label="Current article">
                 <span id="studio-crumb-issue" class="crumb-issue">Vol. —</span>
-                <svg class="icon icon-sm crumb-chev" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+                <svg class="icon icon-sm crumb-chev" aria-hidden="true"><use href="#i-chevron-right"/></svg>
                 <span id="studio-crumb-title" class="crumb-title">Untitled article</span>
                 <span id="studio-dirty-badge" class="dirty-badge" hidden title="You have changes that are not exported or published yet">Unsaved</span>
             </nav>
+            <span id="studio-doc-status" class="doc-status">Drafting</span>
         </div>
 
         <div class="studio-header-right">
-            <span id="studio-status-bar" class="studio-status" role="status" aria-live="polite"></span>
-
             <div class="menu">
-                <button type="button" id="studio-export-menu-btn" class="btn" aria-haspopup="menu" aria-expanded="false" aria-controls="studio-export-menu">
-                    <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
-                    <span class="btn-label">Export</span>
+                <button type="button" id="studio-export-menu-btn" class="btn" aria-label="File actions" aria-haspopup="menu" aria-expanded="false" aria-controls="studio-export-menu" title="Import, export or copy this article">
+                    <svg class="icon" aria-hidden="true"><use href="#i-file-text"/></svg>
+                    <span class="btn-label">File</span>
                     <svg class="icon icon-sm" aria-hidden="true"><use href="#i-chevron-down"/></svg>
                 </button>
                 <div id="studio-export-menu" class="menu-panel" role="menu" aria-label="Export and import" hidden>
@@ -137,16 +137,16 @@
                 <input type="file" id="studio-file-import" accept=".json,application/json" hidden>
             </div>
 
-            <button type="button" id="studio-save-live-btn" class="btn btn-primary" aria-disabled="true">
+            <button type="button" id="studio-save-live-btn" class="btn btn-primary" aria-disabled="true" title="Review and publish this article">
                 <svg class="icon" aria-hidden="true"><use href="#i-upload-cloud"/></svg>
-                <span class="btn-label">Save to DB</span>
+                <span class="btn-label">Publish</span>
             </button>
 
             <button type="button" id="studio-theme-btn" class="btn btn-icon btn-ghost" aria-label="Switch to dark theme" title="Switch theme">
                 <svg class="icon" aria-hidden="true"><use id="studio-theme-icon" href="#i-moon"/></svg>
             </button>
 
-            <button type="button" id="studio-login-btn" class="btn">
+            <button type="button" id="studio-login-btn" class="btn" aria-label="Sign in">
                 <svg class="icon" aria-hidden="true"><use href="#i-log-in"/></svg>
                 <span class="btn-label">Sign in</span>
             </button>
@@ -171,66 +171,24 @@
         </div>
     </header>
 
-    <!-- Newsroom tool rail: the whole publishing house at a glance -->
-    <nav class="studio-deskrail" aria-label="Newsroom tools">
-        <div class="deskrail-title">
-            <span class="deskrail-kicker">The desk</span>
-            <strong>Newsroom</strong>
-        </div>
-        <div class="deskrail-tools">
-            <button type="button" class="deskrail-card" data-desk-tab="start">
-                <svg class="icon" aria-hidden="true"><use href="#i-template"/></svg>
-                <span><strong>Story desk</strong><small>Brief, angle, template</small></span>
-            </button>
-            <button type="button" class="deskrail-card" data-desk-tab="details">
-                <svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg>
-                <span><strong>Copy desk</strong><small>Headline, slug, desk</small></span>
-            </button>
-            <button type="button" class="deskrail-card" data-desk-tab="editorial">
-                <svg class="icon" aria-hidden="true"><use href="#i-check-circle"/></svg>
-                <span><strong>Fact-check</strong><small>Status, ledger, paper</small></span>
-            </button>
-            <button type="button" class="deskrail-card" data-desk-tab="content">
-                <svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>
-                <span><strong>Layout desk</strong><small>Blocks, art, elements</small></span>
-            </button>
-            <button type="button" class="deskrail-card" data-desk-action="planner">
-                <svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg>
-                <span><strong>Flatplan</strong><small>Plan the printed issue</small></span>
-            </button>
-            <button type="button" class="deskrail-card" data-desk-action="print">
-                <svg class="icon" aria-hidden="true"><use href="#i-book-open"/></svg>
-                <span><strong>Press proof</strong><small>Check the paper edition</small></span>
-            </button>
-            <button type="button" class="deskrail-card" data-desk-action="publish">
-                <svg class="icon" aria-hidden="true"><use href="#i-upload-cloud"/></svg>
-                <span><strong>Publish</strong><small>Send to the content DB</small></span>
-            </button>
-        </div>
-        <div class="deskrail-meta" aria-hidden="true">
-            <span class="deskrail-live-dot"></span>
-            <span>Issue in production</span>
-        </div>
-    </nav>
-
     <!-- Workspace -->
     <div class="studio-workspace" id="studio-main">
 
         <!-- Left: builder -->
         <aside class="studio-workbench" aria-label="Article builder">
-            <div class="wb-tabs" role="tablist" aria-label="Builder sections">
-                <button type="button" class="wb-tab" role="tab" id="tab-start" data-tab="start" aria-controls="panel-start" aria-selected="false">
-                    <svg class="icon" aria-hidden="true"><use href="#i-template"/></svg>Start
+            <div class="wb-tabs" role="tablist" aria-label="Publishing steps">
+                <button type="button" class="wb-tab" role="tab" id="tab-start" data-tab="start" aria-controls="panel-start" aria-selected="false" title="Choose the publication and starting point">
+                    <span class="wb-step" aria-hidden="true">1</span><span class="wb-tab-label">Story</span>
                 </button>
-                <button type="button" class="wb-tab" role="tab" id="tab-details" data-tab="details" aria-controls="panel-details" aria-selected="false">
-                    <svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg>Details
+                <button type="button" class="wb-tab" role="tab" id="tab-details" data-tab="details" aria-controls="panel-details" aria-selected="false" title="Headline, URL, language and classification">
+                    <span class="wb-step" aria-hidden="true">2</span><span class="wb-tab-label">Copy</span>
                 </button>
-                <button type="button" class="wb-tab" role="tab" id="tab-editorial" data-tab="editorial" aria-controls="panel-editorial" aria-selected="false">
-                    <svg class="icon" aria-hidden="true"><use href="#i-check-circle"/></svg>Editorial
-                </button>
-                <button type="button" class="wb-tab" role="tab" id="tab-content" data-tab="content" aria-controls="panel-content" aria-selected="true">
-                    <svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>Content
+                <button type="button" class="wb-tab" role="tab" id="tab-content" data-tab="content" aria-controls="panel-content" aria-selected="true" title="Build the article block by block">
+                    <span class="wb-step" aria-hidden="true">3</span><span class="wb-tab-label">Layout</span>
                     <span id="studio-block-count" class="tab-count">0</span>
+                </button>
+                <button type="button" class="wb-tab" role="tab" id="tab-editorial" data-tab="editorial" aria-controls="panel-editorial" aria-selected="false" title="Status, fact-check and print estimate">
+                    <span class="wb-step" aria-hidden="true">4</span><span class="wb-tab-label">Review</span>
                 </button>
             </div>
 
@@ -240,7 +198,8 @@
                 <section class="wb-panel" id="panel-start" role="tabpanel" aria-labelledby="tab-start" data-panel="start" hidden>
 
                     <div class="card">
-                        <h2 class="card-title">Where does this article live?</h2>
+                        <h2 class="card-title">Publication</h2>
+                        <p class="card-lead">Choose where this piece lives. Issue articles also appear in the print edition.</p>
                         <div class="segmented segmented-full" role="group" aria-label="Constructor mode">
                             <button type="button" id="studio-mode-magazine-btn" class="segmented-btn is-active" data-mode="magazine" aria-pressed="true">
                                 <svg class="icon" aria-hidden="true"><use href="#i-book-open"/></svg>Magazine issue
@@ -286,26 +245,29 @@
                                 </select>
                             </div>
 
-                            <div class="field">
-                                <label for="studio-section-selector">Build a canonical section</label>
-                                <div class="field-row">
-                                    <select id="studio-section-selector" class="form-control"></select>
-                                    <button type="button" id="studio-apply-section-btn" class="btn btn-primary">Build</button>
-                                </div>
-                                <p id="studio-section-desc-hint" class="hint"></p>
+                            <div class="issue-tools" aria-label="Issue tools">
+                                <button type="button" id="studio-issue-planner-btn" class="btn btn-sm">
+                                    <svg class="icon icon-sm" aria-hidden="true"><use href="#i-grid"/></svg>
+                                    <span>Plan issue</span>
+                                </button>
+                                <button type="button" id="studio-upload-pdf-btn" class="btn btn-sm" aria-disabled="true">
+                                    <svg class="icon icon-sm" aria-hidden="true"><use href="#i-upload"/></svg>
+                                    <span>Upload PDF</span>
+                                    <span class="lock-tag"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-lock"/></svg>Founder</span>
+                                </button>
                             </div>
 
-                            <div class="divider"></div>
-
-                            <button type="button" id="studio-issue-planner-btn" class="btn btn-block">
-                                <svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>
-                                <span>Plan an issue (pages)</span>
-                            </button>
-                            <button type="button" id="studio-upload-pdf-btn" class="btn btn-block" aria-disabled="true">
-                                <svg class="icon" aria-hidden="true"><use href="#i-upload"/></svg>
-                                <span>Upload issue PDF</span>
-                                <span class="lock-tag"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-lock"/></svg>Founder</span>
-                            </button>
+                            <details class="advanced-tools">
+                                <summary>Advanced: build a canonical section</summary>
+                                <div class="field field-last">
+                                    <label for="studio-section-selector">Section preset</label>
+                                    <div class="field-row">
+                                        <select id="studio-section-selector" class="form-control"></select>
+                                        <button type="button" id="studio-apply-section-btn" class="btn btn-primary">Build</button>
+                                    </div>
+                                    <p id="studio-section-desc-hint" class="hint"></p>
+                                </div>
+                            </details>
                         </div>
 
                         <!-- Website mode -->
@@ -325,6 +287,7 @@
 
                     <div class="card">
                         <h2 class="card-title">Start from a template</h2>
+                        <p class="card-lead">Pick a structure, then make it yours.</p>
                         <div class="preset-grid">
                             <button type="button" class="preset-card" data-preset="preset-cosytalks">
                                 <svg class="icon" aria-hidden="true"><use href="#i-mic-script"/></svg>
@@ -355,7 +318,8 @@
                     </div>
 
                     <div class="card">
-                        <h2 class="card-title">Open a published article</h2>
+                        <h2 class="card-title">Open an existing article</h2>
+                        <p class="card-lead">Continue a published piece or reuse its structure.</p>
                         <div class="field">
                             <label for="studio-load-filter" class="visually-hidden">Filter articles</label>
                             <div class="search-field">
@@ -378,6 +342,7 @@
 
                     <div class="card">
                         <h2 class="card-title">Headline</h2>
+                        <p class="card-lead">The words readers see first.</p>
                         <div class="field">
                             <label for="meta-title">Title</label>
                             <input type="text" id="meta-title" class="form-control" placeholder="Article headline" autocomplete="off">
@@ -395,6 +360,7 @@
 
                     <div class="card">
                         <h2 class="card-title">Publishing</h2>
+                        <p class="card-lead">The URL, language and publication date.</p>
                         <div class="field">
                             <label for="meta-slug">Slug</label>
                             <div class="affix-field">
@@ -418,6 +384,7 @@
 
                     <div class="card">
                         <h2 class="card-title">Classification</h2>
+                        <p class="card-lead">How the piece is filed, found and read.</p>
                         <div class="field-grid">
                             <div class="field">
                                 <label for="meta-desk">Desk</label>
@@ -451,6 +418,7 @@
 
                     <div class="card">
                         <h2 class="card-title">Issue</h2>
+                        <p class="card-lead">The edition this article belongs to.</p>
                         <div class="field-grid field-last">
                             <div class="field">
                                 <label for="meta-issue-number">Issue number</label>
@@ -467,7 +435,8 @@
                 <!-- EDITORIAL -->
                 <section class="wb-panel" id="panel-editorial" role="tabpanel" aria-labelledby="tab-editorial" data-panel="editorial" hidden>
                     <div class="card">
-                        <h2 class="card-title">Type and status</h2>
+                        <h2 class="card-title">Workflow</h2>
+                        <p class="card-lead">Set the status, owner and schedule before publishing.</p>
                         <div class="form-row">
                             <div class="form-group">
                                 <label for="ed-content-type">Content type</label>
@@ -495,13 +464,15 @@
                         </div>
                     </div>
                     <div class="card">
-                        <h2 class="card-title">Fact-check ledger</h2>
+                        <h2 class="card-title">Fact-check</h2>
+                        <p class="card-lead">Record the checks that must be complete before publication.</p>
                         <label class="check-row"><input type="checkbox" id="ed-real-person"> This article names or quotes a real person</label>
                         <p class="hint">Publishing is blocked until consent is recorded as done for articles about real people.</p>
                         <div id="ed-ledger" class="ledger"></div>
                     </div>
                     <div class="card">
-                        <h2 class="card-title">Paper edition</h2>
+                        <h2 class="card-title">Print estimate</h2>
+                        <p class="card-lead">How much paper this piece needs.</p>
                         <dl class="summary-list" id="ed-print-summary"></dl>
                         <div class="form-group fg-xs">
                             <label for="ed-print-pages">Pages after layout proof</label>
@@ -545,36 +516,38 @@
                         <div id="studio-palette-grid" class="palette-grid"></div>
                     </div>
 
-                    <div class="element-bar" role="group" aria-label="Quick elements">
-                        <span class="element-bar-label">Quick elements</span>
-                        <button type="button" class="chip-btn studio-modular-insert-btn" data-preset="quote_pull" title="Stylised pullquote highlight">
-                            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-quote"/></svg>Pullquote
-                        </button>
-                        <button type="button" class="chip-btn studio-modular-insert-btn" data-preset="callout_spark" title="Research spark callout">
-                            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-bookmark"/></svg>Research spark
-                        </button>
-                        <button type="button" class="chip-btn studio-modular-insert-btn" data-preset="table_comparison" title="Comparative matrix table">
-                            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-table"/></svg>Matrix table
-                        </button>
-                        <button type="button" class="chip-btn studio-modular-insert-btn" data-preset="cards_vocabulary" title="Vocabulary upgrade cards">
-                            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-list"/></svg>Vocab cards
-                        </button>
-                        <button type="button" class="chip-btn studio-modular-insert-btn" data-preset="audio_script_dialogue" title="Dialogue with audio script">
-                            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-mic-script"/></svg>Audio script
-                        </button>
-                        <button type="button" class="chip-btn studio-modular-insert-btn" data-preset="thematic_crossword_preset" title="Full-page thematic crossword">
-                            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-table"/></svg>Crossword
-                        </button>
-                        <button type="button" class="chip-btn studio-modular-insert-btn" data-preset="timeline_visual" title="Visual grammar timeline">
-                            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-calendar"/></svg>Timeline
-                        </button>
-                        <button type="button" class="chip-btn studio-modular-insert-btn" data-preset="decision_tree_grammar" title="Grammar decision tree">
-                            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-layers"/></svg>Decision Tree
-                        </button>
-                        <button type="button" class="chip-btn studio-modular-insert-btn" data-preset="stop_translating_frames" title="Stop Translating frames table">
-                            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-table"/></svg>Stop! Frames
-                        </button>
-                    </div>
+                    <details class="quick-elements">
+                        <summary>Quick elements <span>Pullquote, table, audio script…</span></summary>
+                        <div class="element-bar" role="group" aria-label="Quick elements">
+                            <button type="button" class="chip-btn studio-modular-insert-btn" data-preset="quote_pull" title="Stylised pullquote highlight">
+                                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-quote"/></svg>Pullquote
+                            </button>
+                            <button type="button" class="chip-btn studio-modular-insert-btn" data-preset="callout_spark" title="Research spark callout">
+                                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-bookmark"/></svg>Research spark
+                            </button>
+                            <button type="button" class="chip-btn studio-modular-insert-btn" data-preset="table_comparison" title="Comparative matrix table">
+                                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-table"/></svg>Matrix table
+                            </button>
+                            <button type="button" class="chip-btn studio-modular-insert-btn" data-preset="cards_vocabulary" title="Vocabulary upgrade cards">
+                                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-list"/></svg>Vocab cards
+                            </button>
+                            <button type="button" class="chip-btn studio-modular-insert-btn" data-preset="audio_script_dialogue" title="Dialogue with audio script">
+                                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-mic-script"/></svg>Audio script
+                            </button>
+                            <button type="button" class="chip-btn studio-modular-insert-btn" data-preset="thematic_crossword_preset" title="Full-page thematic crossword">
+                                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-table"/></svg>Crossword
+                            </button>
+                            <button type="button" class="chip-btn studio-modular-insert-btn" data-preset="timeline_visual" title="Visual grammar timeline">
+                                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-calendar"/></svg>Timeline
+                            </button>
+                            <button type="button" class="chip-btn studio-modular-insert-btn" data-preset="decision_tree_grammar" title="Grammar decision tree">
+                                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-layers"/></svg>Decision Tree
+                            </button>
+                            <button type="button" class="chip-btn studio-modular-insert-btn" data-preset="stop_translating_frames" title="Stop Translating frames table">
+                                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-table"/></svg>Stop! Frames
+                            </button>
+                        </div>
+                    </details>
 
                     <div id="studio-blocks-container"></div>
                 </section>
@@ -598,6 +571,10 @@
                     <button type="button" class="medium-btn is-active" data-medium-btn="screen" aria-pressed="true">Screen</button>
                     <button type="button" class="medium-btn" data-medium-btn="print" aria-pressed="false">Print</button>
                 </span>
+                <button type="button" id="studio-focus-btn" class="btn btn-sm btn-ghost preview-focus" aria-pressed="false" title="Hide the editor and expand the preview">
+                    <svg class="icon icon-sm" aria-hidden="true"><use href="#i-expand"/></svg>
+                    <span>Focus</span>
+                </button>
                 <code id="studio-preview-path" class="preview-path"></code>
             </div>
             <div class="preview-scroll">
@@ -821,6 +798,8 @@
         </div>
     </div>
 
+    <div id="studio-status-bar" class="studio-status" role="status" aria-live="polite"></div>
+
     <!-- Scripts -->
     <script src="js/cms-auth.js"></script>
     <script src="js/studio-core.js"></script>
@@ -828,36 +807,5 @@
     <script src="js/print-spec.js"></script>
     <script src="js/editor-blocks.js"></script>
     <script src="js/editor.js"></script>
-
-    <script>
-        // The newsroom rail is a second, visual entry point into the same tools.
-        (function () {
-            const click = (selector) => {
-                const el = document.querySelector(selector);
-                if (el) el.click();
-            };
-            const cards = Array.from(document.querySelectorAll('.deskrail-card'));
-            const syncActive = (tab) => {
-                cards.forEach((card) => {
-                    card.classList.toggle('is-active', card.dataset.deskTab === tab);
-                });
-            };
-            document.querySelectorAll('[data-desk-tab]').forEach((card) => {
-                card.addEventListener('click', () => click('#tab-' + card.dataset.deskTab));
-            });
-            document.querySelectorAll('[data-desk-action]').forEach((card) => {
-                card.addEventListener('click', () => {
-                    if (card.dataset.deskAction === 'planner') click('#studio-issue-planner-btn');
-                    if (card.dataset.deskAction === 'print') click('[data-medium-btn="print"]');
-                    if (card.dataset.deskAction === 'publish') click('#studio-save-live-btn');
-                });
-            });
-            document.querySelectorAll('.wb-tab').forEach((tab) => {
-                tab.addEventListener('click', () => syncActive(tab.dataset.tab));
-            });
-            const currentTab = document.querySelector('.wb-tab[aria-selected="true"]');
-            if (currentTab) syncActive(currentTab.dataset.tab);
-        })();
-    </script>
 </body>
 </html>

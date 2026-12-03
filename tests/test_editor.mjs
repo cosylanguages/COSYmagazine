@@ -1,7 +1,11 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
 import { createRequire } from 'node:module';
+import { fileURLToPath } from 'node:url';
 
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const require = createRequire(import.meta.url);
 const Blocks = require('../js/editor-blocks.js');
 const Auth = require('../js/cms-auth.js');
@@ -291,4 +295,23 @@ test('CosyEditor - getArticlesForIssue correctly identifies and maps published i
   const febIssue = Blocks.CANONICAL_ISSUES.find(i => i.id === 'vol-2027-02');
   const febArticles = Editor.getArticlesForIssue(febIssue, postsCatalog);
   assert.equal(febArticles.length, 15, `Expected 15 articles for February 2027 issue, got ${febArticles.length}`);
+});
+
+test('CosyEditor - Studio presents one numbered publishing workflow', () => {
+  const html = fs.readFileSync(path.join(ROOT, 'editor.html'), 'utf8');
+  const css = fs.readFileSync(path.join(ROOT, 'css', 'editor.css'), 'utf8');
+
+  assert.ok(!html.includes('studio-deskrail'), 'the duplicate newsroom rail must stay removed');
+  assert.ok(!css.includes('.studio-deskrail'), 'the removed rail must not leave layout CSS behind');
+  assert.ok(html.includes('aria-label="Publishing steps"'), 'the workbench must expose the workflow steps');
+
+  const labels = ['Story', 'Copy', 'Layout', 'Review'];
+  labels.forEach((label, i) => {
+    assert.ok(html.includes(`>${i + 1}</span><span class="wb-tab-label">${label}</span>`),
+      `step ${i + 1} must be ${label}`);
+  });
+
+  assert.ok(html.includes('id="studio-doc-status"'), 'the header must show the document status');
+  assert.ok(html.includes('<details class="advanced-tools">'), 'the canonical section builder must be tucked away');
+  assert.ok(html.includes('<details class="quick-elements">'), 'quick elements must be tucked away');
 });
