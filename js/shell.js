@@ -128,6 +128,11 @@
       ? '<a href="editor.html" class="bn-studio-link" title="Founder Magazine Studio" style="font-size: 0.8rem; font-weight: 700; color: #f59e0b; margin-left: 0.5rem; text-decoration: none;">👑 Studio</a>'
       : '';
 
+    // The homepage is the story feed; the issues live on their own page.
+    var page = (window.location.pathname.split('/').pop() || 'index.html');
+    var isHome = page === '' || page === 'index.html';
+    var isIssues = page === 'issues-catalog.html';
+
     host.className = 'bn';
     host.innerHTML =
       '<div class="bn-inner">' +
@@ -135,8 +140,8 @@
         '<nav class="bn-links" aria-label="COSYlanguages sites">' +
           '<a href="' + ECO.courses + '" data-i18n="nav.courses">Courses</a>' +
           '<a href="' + ECO.practice + '" data-i18n="nav.practice">Practice</a>' +
-          '<a href="index.html" aria-current="page" data-i18n="nav.magazine">Magazine</a>' +
-          '<a href="issues-catalog.html" data-i18n="nav.issue_catalog">Issue catalog</a>' +
+          '<a href="index.html"' + (isHome ? ' aria-current="page"' : '') + ' data-i18n="nav.stories">Stories</a>' +
+          '<a href="issues-catalog.html"' + (isIssues ? ' aria-current="page"' : '') + ' data-i18n="nav.magazine">Magazine</a>' +
           '<a href="' + ECO.tools + '" data-i18n="nav.tools">Tools</a>' +
           '<a href="' + ECO.games + '" data-i18n="nav.games">Games</a>' +
           '<a href="' + ECO.events + '" data-i18n="nav.events">Events</a>' +
@@ -161,7 +166,7 @@
         '<div class="bf-brand"><a class="bn-brand" href="' + ECO.hub + '"><img src="images/logo.png" alt="" width="30" height="30"><span>COSY<b>languages</b></span></a>' +
           '<p data-i18n="footer.tagline">Short, speaking-first reads for people learning a language: words, grammar made cosy, and a podcast.</p></div>' +
         '<nav class="bf-col" aria-label="Explore"><h3 data-i18n="footer.explore">Explore</h3>' +
-          '<a href="index.html" data-i18n="nav.magazine">Magazine</a><a href="issues-catalog.html" data-i18n="nav.issue_catalog">Issue catalog</a><a href="podcast.html" data-i18n="nav.podcast">Podcast</a>' +
+          '<a href="index.html" data-i18n="nav.stories">Stories</a><a href="issues-catalog.html" data-i18n="nav.magazine">Magazine</a><a href="podcast.html" data-i18n="nav.podcast">Podcast</a>' +
           '<a href="' + ECO.practice + '" data-i18n="button.tryFreePractice">Free practice</a><a href="' + ECO.tools + '" data-i18n="footer.reference_tools">Reference tools</a></nav>' +
         '<nav class="bf-col" aria-label="COSYlanguages"><h3 data-i18n="footer.cosylanguages">COSYlanguages</h3>' +
           '<a href="' + ECO.courses + '" data-i18n="nav.courses">Courses</a><a href="' + ECO.quiz + '" data-i18n="nav.placement_quiz">Placement quiz</a>' +

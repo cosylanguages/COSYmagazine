@@ -49,11 +49,11 @@ test.describe('COSYmagazine Newsstand & Flipbook Reader Interactive E2E Suite', 
     // 1. Open the newsstand and confirm the hero furniture renders
     await page.goto(`http://localhost:${port}/index.html`);
     await page.waitForLoadState('domcontentloaded');
-    await expect(page.locator('.ns-kicker')).toHaveText('COSYmagazine');
-    await expect(page.locator('#ns-issues-shelf .ns-issue-volume').first()).toBeVisible();
+    await expect(page.locator('.ns-kicker').first()).toHaveText('COSYmagazine');
+    await expect(page.locator('#ns-hero-lead .ns-hero-art')).toBeVisible();
 
     // 2. The featured lead cover links to an article
-    const leadLink = page.locator('#ns-lead .ns-lead-art');
+    const leadLink = page.locator('#ns-hero-lead .ns-hero-art');
     await expect(leadLink).toBeVisible();
     await leadLink.click();
     await page.waitForURL(/\.html/);
@@ -120,25 +120,25 @@ test.describe('COSYmagazine Newsstand & Flipbook Reader Interactive E2E Suite', 
     await expect(page.locator('.flipbook-indicator')).toContainText('ΣΕΛΙΔΑ 1 ΑΠΟ');
   });
 
-  test('Back Issues Archive: shelf lists issues and the grid view lists articles', async ({ page }) => {
+  test('Homepage is a story feed; the issues live on their own page', async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 720 });
     await page.goto(`http://localhost:${port}/index.html`);
     await page.waitForLoadState('domcontentloaded');
 
-    // Issue shelf lists volumes
-    const volumes = page.locator('#ns-issues-shelf .ns-issue-volume');
-    await expect(volumes.first()).toBeVisible();
-    expect(await volumes.count()).toBeGreaterThan(0);
-
-    // Switching to the catalog view reveals article cards
-    await page.locator('#view-mode-grid').click();
-    await expect(page.locator('#ns-catalog-section')).toBeVisible();
+    // The feed lists free articles straight away
     const cards = page.locator('#ns-grid .ns-card');
+    await expect(cards.first()).toBeVisible();
     expect(await cards.count()).toBeGreaterThan(0);
+    await expect(page.locator('#ns-hero-rail .ns-rail-item').first()).toBeVisible();
 
-    // Desk filter narrows the catalog
+    // Desk filter narrows the feed
     await page.locator('#ns-desks .ns-chip').nth(1).click();
     await page.waitForTimeout(200);
     expect(await page.locator('#ns-grid .ns-card').count()).toBeGreaterThan(0);
+
+    // Issues are a separate product, reached from the magazine promo
+    await page.locator('#ns-magazine .ns-mag-cover').click();
+    await page.waitForURL(/issues-catalog\.html/);
+    await expect(page.locator('.cat-issue').first()).toBeVisible();
   });
 });
