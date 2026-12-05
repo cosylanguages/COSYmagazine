@@ -22,7 +22,7 @@ DEPT = {
     'cultural_salon': "The Month\u2019s List", 'culinary_salon': 'Culinary Salon', 'thematic_crossword': 'The Thematic Crossword'}
 
 # which English post stands for each department (the near-duplicate "-en"/"-english" twins are not printed twice)
-SKIP = {'top-10-verbs-en', 'top-100-a0-a1-english'}
+SKIP = {'top-10-verbs-en', 'top-100-a1-english'}
 
 def load_edition():
     posts = []
@@ -229,7 +229,7 @@ def main():
         if sec in VISUAL: need_even(); slots.append((DEPT[sec] + ' opener', page))
         pg[slug] = page
         if slug == 'top-10-verbs': add(f'p_{slug}', B.build_lexicon)
-        elif slug == 'top-100-a0-a1': add(f'p_{slug}', B.build_master)
+        elif slug == 'top-100-a1': add(f'p_{slug}', B.build_master)
         elif sec == 'thematic_crossword': add(f'p_{slug}', build_crossword, d)
         elif sec == 'founder_interview': add(f'p_{slug}', build_dept, d, qa=True, visual=VISUAL[sec], byline='Alfinur M. with James (JY DM)  \u00b7  7 min read', compact=False)
         else: add(f'p_{slug}', build_dept, d, visual=VISUAL.get(sec))

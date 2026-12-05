@@ -7,7 +7,7 @@ Chaque script est adapté au niveau CECRL visé pour offrir un support d'écoute
 
 ## 🎧 Directives d'Enregistrement et Diction
 
-### Niveau CECRL A0–A1 / A2 (Débutant / Faux Débutant)
+### Niveau CECRL A1 / A2 (Débutant / Faux Débutant)
 - **Article Cible:** `stop-translating-10-sentence-frames-fr.md`
 - **Rythme:** Posé, clair et bien articulé (environ 120–130 mots par minute).
 - **Ton:** Chaleureux, encourageant et pédagogique.
@@ -20,7 +20,7 @@ Chaque script est adapté au niveau CECRL visé pour offrir un support d'écoute
 
 ---
 
-## 📜 1. Ne traduisez plus ! 10 structures de phrases essentielles (A0–B1)
+## 📜 1. Ne traduisez plus ! 10 structures de phrases essentielles (A1–B1)
 **Fichier Audio Cible:** `audio/blog/stop-translating-10-sentence-frames-fr-page-{N}.mp3`
 
 ### Page 1: L'art de la circumlocution

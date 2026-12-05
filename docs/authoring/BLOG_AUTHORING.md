@@ -27,20 +27,20 @@ Each post JSON file MUST contain the following top-level fields:
 | Field | Type | Required | Description | Allowed / Example Values |
 | :--- | :--- | :--- | :--- | :--- |
 | `id` | `string` | Yes | Unique string identifier. | `"post-2026-top100-en"` |
-| `slug` | `string` | Yes | URL-friendly slug used for HTML page and SVG cover. | `"top-100-a0-a1-english"` |
+| `slug` | `string` | Yes | URL-friendly slug used for HTML page and SVG cover. | `"top-100-a1-english"` |
 | `language` | `string` | Yes | ISO 639-1 code of the article content. | `"en"`, `"fr"`, `"it"`, `"ru"`, `"el"`, `"es"`, `"de"`, `"pt"`, `"hy"`, `"ka"`, `"tt"`, `"ba"`, `"br"` |
-| `translationOf` | `string` | No | Base post slug if this is a language variant. | `"top-100-a0-a1"` |
+| `translationOf` | `string` | No | Base post slug if this is a language variant. | `"top-100-a1"` |
 | `draft` | `boolean` | No | When `true`, post is excluded from production builds. | `false` |
 | `desk` | `string` | Yes | Editorial desk classification. | `"Front Page"`, `"Words"`, `"Grammar Made Cosy"`, `"Say It"`, `"Culture & Quotes"`, `"Long Reads"`, `"Cosy Events"`, `"The Podcast"`, `"Back Issues"`, `"Reflections"` |
 | `format` | `string` | Yes | Vogue/Gazette layout format. | `"list"`, `"essay"`, `"qa"`, `"ranking"`, `"photo-essay"`, `"quiz"`, `"quote-wall"` |
 | `section` | `string` | No | 14-section anatomy classification (see `docs/issues/MAGAZINE_ISSUE_STRUCTURE.md`). | `"founder_interview"`, `"learner_spotlight"`, `"words_core"`, `"grammar_cosy"`, `"saturday_mistakes"`, `"debatable_relatable"`, `"science_expander"`, `"greatest_quotes"`, `"wonder_column"`, `"mind_matters"`, `"life_with_without"`, `"if_you_were"`, `"cultural_salon"` |
-| `level` | `string` | Yes | CEFR target level. | `"A0–A1"`, `"A1"`, `"A2"`, `"B1"`, `"B2"`, `"C1"`, `"C2"`, `"A0–B2"` |
+| `level` | `string` | Yes | CEFR target level. | `"A1"`, `"A1"`, `"A2"`, `"B1"`, `"B2"`, `"C1"`, `"C2"`, `"A1–B2"` |
 | `issue` | `object` | Yes | Magazine volume and issue title object. | `{ "number": "Vol. 2026.08", "title": "Get ready for school" }` |
 | `date` | `string` | Yes | Publication date (`YYYY-MM-DD`). | `"2026-08-15"` |
 | `title` | `string` | Yes | Primary headline title. | `"Top 100 Essential Words for Beginners"` |
 | `kicker` | `string` | Yes | Uppercase editorial category kicker. | `"FOUNDATIONAL VOCABULARY"` |
 | `dek` | `string` | Yes | Article subheadline / summary deck. | `"Master the core 100 words every learner needs for everyday conversation."` |
-| `tags` | `string[]` | Yes | Topic tags for filtering. | `["Vocabulary", "Top 10 / Top 100", "A0–A1"]` |
+| `tags` | `string[]` | Yes | Topic tags for filtering. | `["Vocabulary", "Top 10 / Top 100", "A1"]` |
 | `readingTime` | `number` | Yes | Fallback value. The build recomputes it from visible prose at 200 wpm. | `5` |
 | `podcast` | `object` | No | Optional podcast metadata. If present, `episode` must be a number. | `{ "episode": 1, "audioUrl": "audio/top100-en.mp3" }` |
 | `artDirection` | `object` | Yes | Design system palette, typography, and motif. | See Art Direction Object below |
@@ -149,7 +149,7 @@ Below is a complete, minimal, valid example of a post JSON file (`content/issues
   "draft": false,
   "desk": "Front Page",
   "format": "essay",
-  "level": "A0–A1",
+  "level": "A1",
   "issue": {
     "number": "Vol. 2026.08",
     "title": "Get ready for school"

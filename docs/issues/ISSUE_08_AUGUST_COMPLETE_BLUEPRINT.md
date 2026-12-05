@@ -45,7 +45,7 @@ The roster below is the editorial plan; the built edition now runs longer than 3
   department. There is no Founder's Editorial Dispatch: the letter carries the founder's voice, and a
   second essay in front of the first interview repeated it.
 - Keep one central question visible throughout: **What helps someone begin speaking again after fear, shame, or a discouraging classroom experience?**
-- Mark activities for A0–A2, B1–B2, and C1–C2. Use simpler language and more scaffolding at beginner levels; use more analysis and counterargument at advanced levels.
+- Mark activities for A1–A2, B1–B2, and C1–C2. Use simpler language and more scaffolding at beginner levels; use more analysis and counterargument at advanced levels.
 - Alfinur M. interviews JY DM in three conversations, kept distinct: the **founder** (why COSYlanguages exists and how the method works), the **student** (his own school years, pressure, support, starting again), and the **teacher** (classroom practice: reading a room, scaffolding, feedback across ages). Do not invent James's memories or attribute unapproved quotations to him.
 - JY DM's school interview is a personal account, not an external student/teacher profile. Any separate *Student & Teacher Spotlight* requires a real, consenting contributor; do not fabricate a composite profile or testimonial.
 - The separate founder reflection on early acquisition and childhood curiosity remains deferred until JY DM supplies those memories and approves the wording.
@@ -71,7 +71,7 @@ The revised full-edition plan is 31 pages. Keep the public preview to the cover,
 | 7 | Wonder Column | *Why Do Adults Freeze at the Classroom Door?* Reflective opening, without diagnosing readers. |
 | 8 | Speaking Clubs + Research Spark | B1–B2 and C1–C2 adaptations for the Wonder question; include fields to explore and label the research question as a hypothesis. |
 | 9–10 | In Conversation: School Memories | Alfinur M. interviews JY DM about his own school experience, pressure, support, and starting again. Keep teachers unnamed in this draft; verify and obtain permission before using identifying details. This is not a substitute for an external student/teacher spotlight. The questions are written and staged in `content/issues/2026-08/drafts/`; the answers are his to record. |
-| follows 9–10 | In Conversation: The Teacher's Room | JY DM as teacher: signs of apprehension, low-stakes entry tasks, the same method at A0–A2 / B1–B2 / C1–C2, feedback timing and age, mixed-age rooms. Drafted in full from his published method; founder review required before it prints. |
+| follows 9–10 | In Conversation: The Teacher's Room | JY DM as teacher: signs of apprehension, low-stakes entry tasks, the same method at A1–A2 / B1–B2 / C1–C2, feedback timing and age, mixed-age rooms. Drafted in full from his published method; founder review required before it prints. |
 | Deferred | Founder Reflection | Early acquisition and childhood curiosity; use founder-provided material, distinct from both Q&As. Do not invent memories. |
 | 11–12 | Fashion & Trends: The Trends Debate | *Typing vs Handwriting in Modern Schools*: three arguments for, three against, speaking placards, and sentence-finish/start/gap-fill prompts. |
 | 13–14 | Words & Creativity Desk: Stop Translating | Pillar 1: high-frequency verbs and *Word of the Issue*; Pillar 2: miming and circumlocution; Pillar 3: sensory upgrades across EN/FR/IT/RU/EL, with two idioms and optional sentence-completion practice. |
@@ -94,7 +94,7 @@ The revised full-edition plan is 31 pages. Keep the public preview to the cover,
 2. Why can a learner know the words and still hesitate to speak?
 3. What does "speaking-first" mean, and what does it not mean?
 4. What can a teacher do in the first ten minutes to make participation feel safer?
-5. How should the same speaking-first principle look at A0–A2, B1–B2, and C1–C2?
+5. How should the same speaking-first principle look at A1–A2, B1–B2, and C1–C2?
 6. How can we welcome teens, working adults, and seniors without assuming they share the same needs?
 7. Which benefits of learning languages are supported by evidence, and which popular claims need more care?
 8. What question about language anxiety or lifelong learning would you most like to investigate?

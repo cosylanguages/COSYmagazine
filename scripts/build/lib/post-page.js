@@ -158,7 +158,7 @@ function renderPostPage(ctx) {
                     <div class="byline-meta">
                         <span>📅 ${escapeHtml(post.date)}</span>
                         <span>⏱️ ${post.readingTime} <span data-i18n="blog.min_read">${escapeHtml(minReadText)}</span></span>
-                        <span class="stamp-sticker">${escapeHtml(post.level || 'A0–B2')}</span>
+                        <span class="stamp-sticker">${escapeHtml(post.level || 'A1–B2')}</span>
                         ${post.podcast ? `<span class="stamp-sticker">${escapeHtml(epBadgeText)}</span>` : ''}
                     </div>
                 </div>

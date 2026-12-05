@@ -451,11 +451,11 @@ def build_toc(path, pg):
     s = [P('CONTENTS', KICK), Spacer(1, 6), P('In this issue', S('c', fontName='FrD', fontSize=40, leading=44)),
          Spacer(1, 4), P(ISSUE + '  \u00b7  GET READY FOR SCHOOL', BYLINE), Spacer(1, 22)]
     s += sec('FRONT OF BOOK')
-    s += ent(nums('lex'), 'The Lexicon: ten verbs to begin with', 'The first ten high-frequency verbs, each with one true sentence to say out loud.', 'Words  \u00b7  A0\u2013A1')
+    s += ent(nums('lex'), 'The Lexicon: ten verbs to begin with', 'The first ten high-frequency verbs, each with one true sentence to say out loud.', 'Words  \u00b7  A1\u2013A1')
     s += sec('THE WELL')
-    s += ent(nums('essay'), 'Why speaking-first is the only way to true fluency', 'Grammar tables feel safe. Confidence comes when you open your mouth in lesson one.', 'Lead essay  \u00b7  6 min  \u00b7  A0\u2013B2')
+    s += ent(nums('essay'), 'Why speaking-first is the only way to true fluency', 'Grammar tables feel safe. Confidence comes when you open your mouth in lesson one.', 'Lead essay  \u00b7  6 min  \u00b7  A1\u2013B2')
     s += ent(nums('interview'), 'In conversation: Founder James on the fear of lesson one', 'Why articulate, accomplished adults freeze at the classroom door.', 'COSYtalks  \u00b7  7 min  \u00b7  A2\u2013C1')
-    s += ent(nums('master'), 'The Master List: top 100 A0\u2013A1', 'One hundred progressive chains of words across ten domains, each with a can-do milestone.', 'Long read  \u00b7  12 min')
+    s += ent(nums('master'), 'The Master List: top 100 A1\u2013A1', 'One hundred progressive chains of words across ten domains, each with a can-do milestone.', 'Long read  \u00b7  12 min')
     s += sec('BACK OF BOOK')
     s += ent(nums('practice'), 'Your first three sentences', 'A page to write on.', 'Practice')
     s += ent(nums('credits'), 'Credits & colophon', 'Typefaces, image credits, and the next issue.', 'Back matter')
@@ -488,7 +488,7 @@ def build_lexicon(path, first):
         t = Table([[num, left, right]], colWidths=[58, 190, FULLW - 248])
         t.setStyle(TableStyle([('VALIGN', (0, 0), (-1, -1), 'TOP'), ('LINEABOVE', (0, 0), (-1, 0), 0.6, RULE), ('LEFTPADDING', (0, 0), (-1, -1), 0),
                                ('TOPPADDING', (0, 0), (-1, -1), 11), ('BOTTOMPADDING', (0, 0), (-1, -1), 12)])); return t
-    s = [P('WORDS DESK  \u00b7  A0\u2013A1', KICK), Spacer(1, 10),
+    s = [P('WORDS DESK  \u00b7  A1\u2013A1', KICK), Spacer(1, 10),
          P('Top 10 Essential Verbs for Absolute Beginners', TITLE), Spacer(1, 11), rule(60, ACC, 1.2, 0, 11),
          P('The ten essential verbs every beginner needs first: be, have, think, know, like, want, work and study, go, can, eat and drink. '
            'Say each example out loud before you read on.', DEK), Spacer(1, 22)]
@@ -513,10 +513,10 @@ def build_article(path, first, section, slug, opener, header, qa=False):
     return run(path, first, section, story, temps)
 
 def build_master(path, first):
-    art = load('top-100-a0-a1'); story = [NextPageTemplate('body')]
-    story += header_block('Words Desk  \u00b7  Long read  \u00b7  A0\u2013A1', 'Top 100 A0\u2013A1: The Semantic Master List', 
+    art = load('top-100-a1'); story = [NextPageTemplate('body')]
+    story += header_block('Words Desk  \u00b7  Long read  \u00b7  A1\u2013A1', 'Top 100 A1\u2013A1: The Semantic Master List', 
                           'One hundred progressive chains of words across ten ordered domains, each with a can-do milestone. Read each chain aloud, left to right.',
-                          '12 min read  \u00b7  A0\u2013A1  \u00b7  14 languages online', tstyle=TITLE_M)
+                          '12 min read  \u00b7  A1\u2013A1  \u00b7  14 languages online', tstyle=TITLE_M)
     secs = art.find_all('section', class_='domain-section')
     chain_st = S('ch', fontSize=11, leading=14, spaceAfter=0)
     lab_st = S('chl', fontName='Jost-M', fontSize=6.2, leading=8.4, textColor=MUTED, charSpace=1.1)
@@ -620,7 +620,7 @@ FILL = [('\u201cEvery sentence you cannot finish is a map of what to learn next.
         ('\u201cYour first words do not need to be perfect to be welcome.\u201d', 'From the lead essay')]
 
 ESSAY = ('arch', 'essay', 'THE WELL  \u00b7  LEAD ESSAY')
-ESSAY_H = ('The Well  \u00b7  Lead essay  \u00b7  A0\u2013B2', 'Why speaking-first is the only way to true fluency',
+ESSAY_H = ('The Well  \u00b7  Lead essay  \u00b7  A1\u2013B2', 'Why speaking-first is the only way to true fluency',
            'When you start learning a language, grammar tables feel safe. But true confidence comes when you open your mouth in lesson one, and treat mistakes as stepping stones.',
            'By JY DM  \u00b7  6 min read')
 INTV = ('circle', 'interview', 'THE WELL  \u00b7  IN CONVERSATION')

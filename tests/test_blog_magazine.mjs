@@ -36,7 +36,7 @@ console.log('✅ Passed: index.html contains Founder Presentation Deck & Podcast
 
 // Test 3: Check all blog post HTML files for Founder Deck & Flipbook script
 const EXCLUDED_DEMO_PAGES = new Set(['index.html', 'editor.html', 'design-system.html', 'art-contact-sheet.html', 'stage-demo.html', 'podcast.html', 'issues-catalog.html', '404.html']);
-const blogFiles = fs.readdirSync('.').filter(f => f.endsWith('.html') && !EXCLUDED_DEMO_PAGES.has(f));
+const blogFiles = fs.readdirSync('.').filter(f => f.endsWith('.html') && !EXCLUDED_DEMO_PAGES.has(f) && !fs.readFileSync(f, 'utf8').includes('name="cosy-legacy-redirect"'));
 assert.ok(blogFiles.length > 0, 'Should find blog post HTML files');
 
 blogFiles.forEach(file => {

@@ -25,7 +25,7 @@ The founder is the host in all interviews. Each community spotlight has one real
 
 ## Level and Research Standards
 
-- Plan meaningful entry points for A0–A2, B1–B2, and C1–C2 across the issue. Levelled prompts and scaffolding are preferable to duplicating every article three times.
+- Plan meaningful entry points for A1–A2, B1–B2, and C1–C2 across the issue. Levelled prompts and scaffolding are preferable to duplicating every article three times.
 - Write for teens, adults, and seniors without infantilizing beginners or assuming that age determines proficiency.
 - Every speaking-club reference includes a Research Spark: a question worth investigating, relevant research fields, and a clear separation between a hypothesis and an established finding.
 - Use evidence carefully. Do not present "multilingual people have younger brains" as an established universal fact or turn associations about multilingualism into promises of preventing cognitive decline. Attribute findings and state limitations.

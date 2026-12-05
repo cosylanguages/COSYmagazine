@@ -25,8 +25,8 @@ const UI_LANGS = ['en', 'fr', 'it', 'ru', 'el'];
 
 const LANGUAGES = require('../../js/languages.js');
 
-// Full monthly editions are the A0–C2 languages. Italian and Greek publish A0–B2
-// article tracks; the remaining languages are the teachers' A0–A1 / A2 track.
+// Full monthly editions are the A1–C2 languages. Italian and Greek publish A1–B2
+// article tracks; the remaining languages are the teachers' A1 / A2 track.
 const EDITION_LANGS = Object.keys(LANGUAGES).filter((code) => LANGUAGES[code].edition);
 
 const LANG_NAMES = Object.fromEntries(Object.entries(LANGUAGES).map(([code, meta]) => [code, meta.name]));
@@ -129,7 +129,7 @@ function renderCoverage(c) {
   return `
     <section class="cat-coverage" aria-labelledby="cat-coverage-title">
       <h2 id="cat-coverage-title" data-i18n="catalog.coverage_title">${esc(c('coverage_title', 'Languages and levels'))}</h2>
-      <p class="cat-coverage-note" data-i18n="catalog.coverage_note">${esc(c('coverage_note', 'English, French and Russian run A0–C2. Italian and Greek run A0–B2. All other languages are A0–A1 / A2.'))}</p>
+      <p class="cat-coverage-note" data-i18n="catalog.coverage_note">${esc(c('coverage_note', 'English, French and Russian run A1–C2. Italian and Greek run A1–B2. All other languages are A1 / A2.'))}</p>
       <ul class="cat-coverage-list">${rows}
       </ul>
     </section>`;

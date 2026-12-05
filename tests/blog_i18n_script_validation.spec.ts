@@ -29,7 +29,7 @@ const NON_LATIN_LANGS = new Set(['ru', 'el']);
 const ALLOWLIST = new Set([
   'COSYlanguages', 'COSYmagazine', 'COSYdata', 'COSYevents', 'COSYgames', 'COSYmanuals',
   'COSYpractice', 'COSYtools', 'COSYstudio',
-  'Gazette', 'JY', 'DM', 'CELTA', 'IELTS', 'TOEFL', 'CEFR', 'A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2',
+  'Gazette', 'JY', 'DM', 'CELTA', 'IELTS', 'TOEFL', 'CEFR', 'A1', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2',
   'EPISODE', 'VOL', 'Vol', 'IPA', 'WhatsApp', 'Telegram', 'Google', 'YouTube', 'PDF', 'MP3', 'HTML', 'CSS', 'JS',
   'Instagram', 'TikTok', 'Facebook', 'LinkedIn', 'Spotify', 'Apple', 'Podcast',
   'https', 'http', 'com', 'org', 'vs', 'VS', 'Me', 'Plateau', 'Intermediate'

@@ -509,7 +509,7 @@ for code, lang in languages.items():
         "translationOf": "stop-translating-10-sentence-frames",
         "desk": "Words",
         "format": "list",
-        "level": "A0–A1 / A2",
+        "level": "A1 / A2",
         "issue": {
             "number": "Vol. 2026.10",
             "title": "JY DM's birthday & His favs"
@@ -518,7 +518,7 @@ for code, lang in languages.items():
         "title": lang["title"],
         "kicker": lang["kicker"],
         "dek": lang["dek"],
-        "tags": ["SentenceFrames", "Circumlocution", "Fluency", "A0-B1", lang["name"]],
+        "tags": ["SentenceFrames", "Circumlocution", "Fluency", "A1-B1", lang["name"]],
         "readingTime": 8,
         "podcast": {
             "episode": 1,

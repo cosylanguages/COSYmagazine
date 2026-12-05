@@ -176,9 +176,9 @@ changes; the JPEGs are committed and used by `og:image`.
 ## Issues and editions
 
 - Language coverage lives in one map, `js/languages.js` (UMD: browser and build).
-  English, French and Russian run **A0–C2** and are the only full editions. Italian and
-  Greek run **A0–B2** as article tracks. `es`, `de`, `pt`, `hy`, `ka`, `tt`, `ba`, `br`
-  and `cv` are the teachers' **A0–A1 / A2** track. Per-article `level` remains the
+  English, French and Russian run **A1–C2** and are the only full editions. Italian and
+  Greek run **A1–B2** as article tracks. `es`, `de`, `pt`, `hy`, `ka`, `tt`, `ba`, `br`
+  and `cv` are the teachers' **A1 / A2** track. Per-article `level` remains the
   authority for an individual piece; the map is the teaching range and edition policy.
 - An issue is published as one **edition per edition language**. Only `en`, `fr`, `ru`
   have editions (`EDITION_LANGS` in `scripts/build/generate-issues-catalog.js`). Other languages
@@ -188,7 +188,7 @@ changes; the JPEGs are committed and used by `og:image`.
   lists English articles only. The language pills on each catalog card still link every
   published variant, so nothing becomes unreachable.
 - Articles in 14 languages that are one article are linked with `translationOf` to a hub
-  slug (`top-10-verbs`, `top-100-a0-a1`). Without it each variant counts as a separate
+  slug (`top-10-verbs`, `top-100-a1`). Without it each variant counts as a separate
   article and inflates the catalog. `tests/test_build_integrity.mjs` guards both rules.
 - `docs/issues/ISSUE_08_AUGUST_COMPLETE_BLUEPRINT.md` is the authoritative page roster for
   August. The sold PDFs are produced by `scripts/ops/build-issue-pdf.js`
@@ -287,8 +287,8 @@ changes; the JPEGs are committed and used by `og:image`.
   other content language, `build-blog.js` now falls back to the post's own
   `issue.title` instead of the English `blog.issue_<month>_title`; keep that
   source title localized when editing those tracks.
-- Italian and Greek are A0–B2 article tracks, so their post `level` values must not
-  exceed B2. English, French and Russian are the only A0–C2 tracks.
+- Italian and Greek are A1–B2 article tracks, so their post `level` values must not
+  exceed B2. English, French and Russian are the only A1–C2 tracks.
 - French post copy carries non-breaking spaces before `: ? ! ;` and inside guillemets.
   Without them the flipbook and the printed PDF break `« préparation »` across a line
   and start the next one with a stray `»`.

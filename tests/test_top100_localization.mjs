@@ -9,7 +9,7 @@ const { listPostFiles } = require('../scripts/build/lib/content-paths.js');
 function top100Variants() {
   return listPostFiles()
     .map((file) => JSON.parse(fs.readFileSync(file, 'utf8')))
-    .filter((post) => /^top-100-a0-a1-.+$/.test(post.slug) && post.language !== 'en');
+    .filter((post) => /^top-100-a1-.+$/.test(post.slug) && post.language !== 'en');
 }
 
 const ENGLISH_ONLY_LABELS = [

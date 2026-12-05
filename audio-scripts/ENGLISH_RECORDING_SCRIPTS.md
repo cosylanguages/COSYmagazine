@@ -7,7 +7,7 @@ Each script is adapted for the target CEFR level to assist learners with listeni
 
 ## 🎧 Recording Guidelines & Level Directions
 
-### CEFR A0–A1 / A2 (Beginner Level)
+### CEFR A1 / A2 (Beginner Level)
 - **Target Post:** `stop-translating-10-sentence-frames.md`
 - **Pacing:** Moderate, clear, and unhurried (approx. 130–140 words per minute).
 - **Tone:** Encouraging, friendly, warm, and highly articulate.
@@ -21,7 +21,7 @@ Each script is adapted for the target CEFR level to assist learners with listeni
 
 ---
 
-## 📜 1. Stop Translating! 10 Reusable Sentence Frames (CEFR A0–B1)
+## 📜 1. Stop Translating! 10 Reusable Sentence Frames (CEFR A1–B1)
 **Audio Folder Target:** `audio/blog/stop-translating-10-sentence-frames-page-{N}.mp3`
 
 ### Page 1: Introduction to Circumlocution

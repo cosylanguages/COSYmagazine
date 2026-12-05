@@ -447,7 +447,7 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
 .bp-title { font-size: 9.6pt; font-weight: 700; margin: .4mm 0 .5mm; }
 .bp-desc { font-size: 7.7pt; line-height: 1.3; color: #4A3E35; margin: 0; }
 
-/* ---- Lexicon cards (the A0-A1 vocabulary chains) ---- */
+/* ---- Lexicon cards (the A1 vocabulary chains) ---- */
 .lex-card {
   border-left: 1.6pt solid #0F6E56; padding: 1.4mm 0 1.4mm 2.6mm; margin: 2.2mm 0;
   break-inside: avoid; text-align: left;

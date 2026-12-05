@@ -22,15 +22,15 @@ test('language curriculum covers every COSYlanguages language', () => {
 
 test('teaching ranges match the current curriculum', () => {
   for (const code of ['en', 'fr', 'ru']) {
-    assert.equal(LANGUAGES[code].levels, 'A0–C2', code);
+    assert.equal(LANGUAGES[code].levels, 'A1–C2', code);
     assert.equal(LANGUAGES[code].edition, true, code);
   }
   for (const code of ['it', 'el']) {
-    assert.equal(LANGUAGES[code].levels, 'A0–B2', code);
+    assert.equal(LANGUAGES[code].levels, 'A1–B2', code);
     assert.equal(LANGUAGES[code].edition, false, code);
   }
   for (const code of ['es', 'de', 'pt', 'hy', 'ka', 'tt', 'ba', 'br', 'cv']) {
-    assert.equal(LANGUAGES[code].levels, 'A0–A1 / A2', code);
+    assert.equal(LANGUAGES[code].levels, 'A1 / A2', code);
     assert.equal(LANGUAGES[code].edition, false, code);
   }
 });

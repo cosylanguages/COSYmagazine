@@ -159,7 +159,7 @@ export class StageTimeline {
         } else {
           const htmlText = block.text || block.content || block.question || block.title || '';
 
-          // Check if this block is a complex guide container (e.g. top-10-verbs or top-100-a0-a1 HTML spreads)
+          // Check if this block is a complex guide container (e.g. top-10-verbs or top-100-a1 HTML spreads)
           const verbSections = Array.from(htmlText.matchAll(/<section class="verb-section" id="([^"]+)"[\s\S]*?<\/section>/g));
           const listSections = Array.from(htmlText.matchAll(/<section class="list-section"[\s\S]*?<\/section>/g));
           const chainCards = Array.from(htmlText.matchAll(/<div class="chain-card"[\s\S]*?<\/div>\s*<\/div>/g));
@@ -204,7 +204,7 @@ export class StageTimeline {
             const groupSize = 10;
             const totalGroups = Math.ceil(chainCards.length / groupSize);
             for (let g = 0; g < totalGroups; g++) {
-              const groupSay = `Chains ${g * groupSize + 1} to ${Math.min((g + 1) * groupSize, chainCards.length)} of 100 A0-A1 knowledge chains.`;
+              const groupSay = `Chains ${g * groupSize + 1} to ${Math.min((g + 1) * groupSize, chainCards.length)} of 100 A1 knowledge chains.`;
               this.beats.push({
                 id: `beat-chains-group-${g}`,
                 targetSelector: blockId,

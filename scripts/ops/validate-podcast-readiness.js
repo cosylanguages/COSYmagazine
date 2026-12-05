@@ -74,7 +74,7 @@ function validatePodcastReadiness() {
       slug: post.slug || file.replace('.json', ''),
       title: post.title || 'Untitled',
       language: post.language || 'en',
-      level: post.level || 'A0–B2',
+      level: post.level || 'A1–B2',
       totalBlocks,
       sayCount,
       beatCount,

@@ -125,7 +125,7 @@ export class ScriptController {
               <span>•</span>
               <span>📝 <strong>${this.totalWords}</strong> <span data-i18n="blog.words_count">${this.escapeHtml(wordsCountText)}</span></span>
               <span>•</span>
-              <span>🌐 <span data-i18n="blog.level_label">${this.escapeHtml(levelLabelText)}</span> <strong>${this.escapeHtml(this.post.level || 'A0–B2')}</strong></span>
+              <span>🌐 <span data-i18n="blog.level_label">${this.escapeHtml(levelLabelText)}</span> <strong>${this.escapeHtml(this.post.level || 'A1–B2')}</strong></span>
             </div>
           </div>
 
@@ -341,7 +341,7 @@ export class ScriptController {
     const slug = this.post.slug || 'cosy-podcast';
     const title = this.post.title || 'COSYlanguages Podcast Script';
     const date = this.post.date || new Date().toISOString().split('T')[0];
-    const level = this.post.level || 'A0–B2';
+    const level = this.post.level || 'A1–B2';
     const estTime = this.formatTimestamp(this.totalDurationMs);
 
     let md = `# ${title}\n\n`;
@@ -370,7 +370,7 @@ export class ScriptController {
     const slug = this.post.slug || 'cosy-podcast';
     const title = this.post.title || 'COSYlanguages Podcast Script';
     const date = this.post.date || new Date().toISOString().split('T')[0];
-    const level = this.post.level || 'A0–B2';
+    const level = this.post.level || 'A1–B2';
     const estTime = this.formatTimestamp(this.totalDurationMs);
 
     let txt = `==================================================\n`;

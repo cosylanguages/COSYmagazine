@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" class="cosy-cover-art" data-motif="editorial-stars" data-seed="top-100-a1-armenian" data-lang="hy">
+      <defs>
+        <filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="140%">
+          <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#3C281E" flood-opacity="0.10" />
+        </filter>
+        <filter id="paper-grain" x="0%" y="0%" width="100%" height="100%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" result="noise" />
+          <feColorMatrix type="saturate" values="0" />
+          <feComponentTransfer>
+            <feFuncA type="linear" slope="0.05" />
+          </feComponentTransfer>
+          <feBlend mode="multiply" in="SourceGraphic" result="blend" />
+        </filter>
+      </defs>
+      <style>
+        @media (prefers-reduced-motion: reduce) {
+          .cosy-cover-art * { animation: none !important; transition: none !important; }
+        }
+      </style>
+      
+    <rect width="1200" height="630" fill="#fffef8" />
+    
+      <polygon points="258,447 -37,650 -69,188" fill="#D5E2D9" opacity="0.75" style="filter: drop-shadow(2px 3px 3px rgba(60,40,30,0.08));" />
+    
+      <polygon points="486,353 441,398 377,411 333,388 347,326 378,297 440,293" fill="#E8D2C2" opacity="0.75" style="filter: drop-shadow(2px 3px 3px rgba(60,40,30,0.08));" />
+    
+      <polygon points="228,284 -51,471 -49,196" fill="#ffe250" opacity="0.75" style="filter: drop-shadow(2px 3px 3px rgba(60,40,30,0.08));" />
+    
+      <polygon points="1150,50 756,471 368,169 832,-196" fill="#E8D2C2" opacity="0.75" style="filter: drop-shadow(2px 3px 3px rgba(60,40,30,0.08));" />
+    
+      <polygon points="569,557 372,840 142,686 176,484 404,388" fill="#D5E2D9" opacity="0.75" style="filter: drop-shadow(2px 3px 3px rgba(60,40,30,0.08));" />
+    
+      <polygon points="210,101 151,182 70,195 2,103 45,47 142,13" fill="#2d9cdb" opacity="0.75" style="filter: drop-shadow(2px 3px 3px rgba(60,40,30,0.08));" />
+    
+  
+      
+      <g transform="rotate(-1 794 347)">
+        <rect x="599" y="242" width="390" height="210" rx="6" fill="#FFFFFF" opacity="0.3" stroke="#2d9cdb" stroke-width="1" filter="url(#soft-shadow)" />
+      </g>
+    
+      <g transform="rotate(1 783 185.5)">
+        <rect x="561" y="79" width="444" height="213" rx="6" fill="#ffe250" opacity="0.3" stroke="#2d9cdb" stroke-width="1" filter="url(#soft-shadow)" />
+      </g>
+    
+      
+    <g class="cover-torn-paper" filter="url(#soft-shadow)">
+      <polygon points="996,0 1200,0 1200,283.5 1185,264.59999999999997 1165,289.8 1140,239.4 1110,258.3 1080,220.5 1050,245.70000000000002 1020,201.6 1016,157.5 996,0" fill="#FCF9F2" opacity="0.9" stroke="#2d9cdb" stroke-width="0.8" stroke-dasharray="3 2" />
+    </g>
+  
+      
+    <g transform="rotate(1 557 29)" filter="url(#soft-shadow)">
+      <rect x="497" y="17" width="120" height="24" rx="2" fill="#ffe250" opacity="0.45" />
+      <line x1="497" y1="17" x2="497" y2="41" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="2 2" opacity="0.7" />
+      <line x1="617" y1="17" x2="617" y2="41" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="2 2" opacity="0.7" />
+    </g>
+  
+      
+    <g class="cover-tiny-doodles" stroke="#2d9cdb" stroke-width="1.5" fill="none" opacity="0.7">
+      <!-- Four-pointed sparkle doodle -->
+      <path d="M 960 76 Q 960 88 972 88 Q 960 88 960 100 Q 960 88 948 88 Q 960 88 960 76 Z" fill="#ffe250" opacity="0.3" />
+      <path d="M 1005 118 Q 1005 126 1013 126 Q 1005 126 1005 134 Q 1005 126 997 126 Q 1005 126 1005 118 Z" stroke="#ffe250" stroke-width="1" />
+      <!-- Botanical sprig doodle -->
+      <path d="M 47 125 C 57 110, 42 90, 62 75" />
+      <circle cx="51" cy="110" r="3" fill="#2d9cdb" opacity="0.5" />
+      <circle cx="57" cy="93" r="3" fill="#ffe250" opacity="0.5" />
+    </g>
+  
+      
+    <g class="cover-sketchy-underline">
+      <path d="M 68 597 Q 174 601 280 594" stroke="#ffe250" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.75" />
+      <path d="M 78 600 Q 174 604 270 599" stroke="#2d9cdb" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.5" />
+    </g>
+  
+      
+    <g class="cover-masthead-label" filter="url(#soft-shadow)">
+      <rect x="20" y="20" width="236" height="30" rx="4" fill="#FCF9F2" opacity="0.95" stroke="#ffe250" stroke-width="1.2" />
+      <text x="34" y="40" fill="#1e46a0" font-family="Fraunces, 'Lora', Georgia, serif" font-size="11" font-weight="bold" letter-spacing="1.4">COSYMAGAZINE • LONG READS</text>
+    </g>
+  
+      
+      <g class="cover-text-overlay" filter="url(#soft-shadow)">
+        <!-- Warm paper card overlay -->
+        <rect class="cover-overlay-box" x="24" y="448" width="1152" height="158" rx="8" fill="#FCF9F2" opacity="0.96" stroke="#2d9cdb" stroke-width="1.2" />
+        <text x="54" y="486" fill="#633353" font-family="Fraunces, 'Lora', Georgia, serif" font-size="17" font-weight="bold" letter-spacing="1.5">ՀԱՅԵՐԵՆԻ A1 ՑԱՆԿ • Vol. 2026.08</text>
+        <text x="54" y="529" fill="#1e46a0" font-family="Fraunces, 'Lora', Georgia, serif" font-size="33" font-weight="bold">Հայերենի 100 հիմնականները</text>
+<text x="54" y="571" fill="#1e46a0" font-family="Fraunces, 'Lora', Georgia, serif" font-size="33" font-weight="bold">(A1)</text>
+      </g>
+    
+      <rect width="1200" height="630" filter="url(#paper-grain)" opacity="0.18" pointer-events="none" />
+    </svg>

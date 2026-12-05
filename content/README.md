@@ -29,9 +29,9 @@ content/
 ## Language coverage
 
 The canonical map is `js/languages.js`. English, French and Russian are full
-A0–C2 editions. Italian and Greek are A0–B2 article tracks. Spanish, German,
+A1–C2 editions. Italian and Greek are A1–B2 article tracks. Spanish, German,
 Portuguese, Armenian, Georgian, Tatar, Bashkir, Breton and Chuvash are the
-teachers' A0–A1 / A2 track. An individual post's `level` is still the authority
+teachers' A1 / A2 track. An individual post's `level` is still the authority
 for that piece; do not widen it just because its language has a wider edition.
 
 ## Adding a new issue

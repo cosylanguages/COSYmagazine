@@ -67,7 +67,7 @@ function buildPostsCatalog(publishedPosts, guides, hasPlayer) {
       language: p.language || 'en',
       translationOf: p.translationOf || null,
       content_type: p.contentType || (p.issue ? 'issue-article' : 'evergreen'),
-      cefr_level: p.level || 'A0\u2013B2',
+      cefr_level: p.level || 'A1\u2013B2',
       vibe: 'Editorial Vibe',
       founder_notes: `Target-language guidance by JY DM for COSYmagazine ${p.issue?.title || 'COSYlanguages Editorial'} edition.`,
       audio_podcast: hasPlayer(p),
@@ -91,9 +91,9 @@ function buildPostsCatalog(publishedPosts, guides, hasPlayer) {
       issue_title: g.issue_title || 'Get ready for school',
       language: g.language || 'en',
       translationOf: g.translationOf || null,
-      cefr_level: g.cefr_level || 'A0\u2013A1 / A2',
+      cefr_level: g.cefr_level || 'A1\u2013A1 / A2',
       vibe: g.vibe || 'Curriculum Vibe',
-      founder_notes: g.founder_notes || 'A0\u2013A1 / A2 target-language guidance by JY DM for COSYmagazine Get ready for school edition.',
+      founder_notes: g.founder_notes || 'A1\u2013A1 / A2 target-language guidance by JY DM for COSYmagazine Get ready for school edition.',
       audio_podcast: Boolean(g.audio_podcast !== false)
     }))
   ];
@@ -113,7 +113,7 @@ function guidesAsIndexPosts(guides) {
     language: 'en',
     desk: 'Long Reads',
     format: 'essay',
-    level: g.cefr_level || 'A0\u2013A1 / A2',
+    level: g.cefr_level || 'A1\u2013A1 / A2',
     issue: {
       number: (g.issue_volume && g.issue_volume.includes('August')) ? 'Vol. 2026.08' : (g.issue_volume || 'Vol. 2026.08'),
       title: g.issue_title || 'Get ready for school'

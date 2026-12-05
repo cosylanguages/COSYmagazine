@@ -61,9 +61,9 @@
   ];
 
   const LEVELS = [
-    'A0–A1',
     'A1',
-    'A0–A1 / A2',
+    'A1',
+    'A1 / A2',
     'A1–A2',
     'A1–C1',
     'A2',
@@ -79,8 +79,8 @@
     'C1',
     'C1–C2',
     'C2',
-    'A0–B2',
-    'A0–C2'
+    'A1–B2',
+    'A1–C2'
   ];
 
   const FORMATS = [
@@ -2618,7 +2618,7 @@
               <div class="byline-meta">
                 <span>📅 ${escapeHtml(currentPost.date || '')}</span>
                 <span>⏱️ ${currentPost.readingTime || 5} min read</span>
-                <span class="stamp-sticker">${escapeHtml(currentPost.level || 'A0–A1')}</span>
+                <span class="stamp-sticker">${escapeHtml(currentPost.level || 'A1')}</span>
               </div>
             </div>
           </div>

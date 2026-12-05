@@ -30,8 +30,8 @@ test('August English edition prints the longer member of each family once', () =
 
   assert.ok(slugs.includes('top-10-verbs-en'), 'the full English deep dive should print');
   assert.ok(!slugs.includes('top-10-verbs'), 'the short multilingual hub must not replace it');
-  assert.ok(slugs.includes('top-100-a0-a1-english'), 'the full English guide should print');
-  assert.ok(!slugs.includes('top-100-a0-a1'), 'the short multilingual hub must not replace it');
+  assert.ok(slugs.includes('top-100-a1-english'), 'the full English guide should print');
+  assert.ok(!slugs.includes('top-100-a1'), 'the short multilingual hub must not replace it');
 
   const families = english.map((post) => post.translationOf || post.slug);
   assert.equal(new Set(families).size, families.length, 'one printed article per translation family');
