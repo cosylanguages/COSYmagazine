@@ -1,0 +1,53 @@
+name: Remove legacy A0 content
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: Type DELETE to remove A0 rows; any other value is a dry run.
+        required: true
+        default: DRY_RUN
+
+jobs:
+  remove:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Inspect and optionally delete A0 rows
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          CONFIRM: ${{ inputs.confirm }}
+        run: |
+          set -euo pipefail
+          test -n "$SUPABASE_URL"
+          test -n "$SUPABASE_SERVICE_ROLE_KEY"
+          api="${SUPABASE_URL%/}/rest/v1"
+          hdr=(-H "apikey: $SUPABASE_SERVICE_ROLE_KEY" -H "Authorization: Bearer $SUPABASE_SERVICE_ROLE_KEY" -H "Content-Type: application/json")
+          curl -fsS "${hdr[@]}" "$api/courses?select=id,cefr" > /tmp/courses.json
+          curl -fsS "${hdr[@]}" "$api/lessons?select=id,slug,cefr" > /tmp/lessons.json
+          jq -r '.[] | select(((.cefr // "") | ascii_downcase) == "a0" or ((.id // "") | test("(^|-)[aA]0($|-)"))) | .id' /tmp/courses.json > /tmp/course_ids
+          jq -r '.[] | select(((.cefr // "") | ascii_downcase) == "a0" or ((.id // "") | test("(^|-)[aA]0($|-)")) or ((.slug // "") | test("(^|-)[aA]0($|-)"))) | .id' /tmp/lessons.json > /tmp/lesson_ids
+          echo "A0 courses: $(wc -l < /tmp/course_ids)"
+          sed 's/^/  /' /tmp/course_ids
+          echo "A0 lessons: $(wc -l < /tmp/lesson_ids)"
+          sed 's/^/  /' /tmp/lesson_ids
+          if [ "$CONFIRM" != "DELETE" ]; then
+            echo "Dry run; nothing deleted."
+            exit 0
+          fi
+          while IFS= read -r id; do
+            [ -n "$id" ] || continue
+            curl -fsS -X DELETE "${hdr[@]}" "$api/courses?id=eq.$(jq -rn --arg v "$id" '$v|@uri')" >/dev/null
+          done < /tmp/course_ids
+          while IFS= read -r id; do
+            [ -n "$id" ] || continue
+            curl -fsS -X DELETE "${hdr[@]}" "$api/lessons?id=eq.$(jq -rn --arg v "$id" '$v|@uri')" >/dev/null
+          done < /tmp/lesson_ids
+          curl -fsS "${hdr[@]}" "$api/courses?select=id,cefr" > /tmp/courses-after.json
+          curl -fsS "${hdr[@]}" "$api/lessons?select=id,slug,cefr" > /tmp/lessons-after.json
+          remaining_courses=$(jq -r '.[] | select(((.cefr // "") | ascii_downcase) == "a0" or ((.id // "") | test("(^|-)[aA]0($|-)"))) | .id' /tmp/courses-after.json | wc -l)
+          remaining_lessons=$(jq -r '.[] | select(((.cefr // "") | ascii_downcase) == "a0" or ((.id // "") | test("(^|-)[aA]0($|-)")) or ((.slug // "") | test("(^|-)[aA]0($|-)"))) | .id' /tmp/lessons-after.json | wc -l)
+          echo "Remaining A0 courses: $remaining_courses"
+          echo "Remaining A0 lessons: $remaining_lessons"
+          test "$remaining_courses" -eq 0
+          test "$remaining_lessons" -eq 0
