@@ -38,7 +38,7 @@
       "order": 5
     },
     {
-      "key": "Grammar Made Cosy",
+      "key": "Grammar Made COSY",
       "i18n_key": "desk_grammar_made_cosy",
       "icon": "📐",
       "order": 6
@@ -62,7 +62,7 @@
       "order": 9
     },
     {
-      "key": "Cosy Events",
+      "key": "COSYevents",
       "i18n_key": "desk_cosy_events",
       "icon": "🎉",
       "order": 10
@@ -779,7 +779,7 @@
       "id": "post-the-logic-of-phrasal-verbs-everybody-scream",
       "slug": "the-logic-of-phrasal-verbs-everybody-scream",
       "language": "en",
-      "desk": "Grammar Made Cosy",
+      "desk": "Grammar Made COSY",
       "section": "grammar_made_cosy",
       "format": "essay",
       "level": "B1–C1",

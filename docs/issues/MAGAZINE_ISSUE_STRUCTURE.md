@@ -18,7 +18,7 @@ Use the broad rhythm of an editorial magazine without copying another publicatio
 8. Words & Creativity Desk: choose exactly one standalone format per issue: *Stop Translating*, *Go Creative*, or *Go Diverse*.
 9. Science & Cognition, framed as a research question or evidence-based feature, never as an unsupported promise.
 10. Stories & Voices: founder reflections, *Mind Matters*, consented reader work, and *My Life With & Without* when each serves the issue's theme.
-11. Living & Salon: *If You Were*, *Grammar Made Cosy*, Philosophy Café, one film/series pick, a short soundtrack with one song per target language, one book recommendation, and Culinary Salon.
+11. Living & Salon: *If You Were*, *Grammar Made COSY*, Philosophy Café, one film/series pick, a short soundtrack with one song per target language, one book recommendation, and Culinary Salon.
 12. A thematic crossword or puzzle occupying an entire full-page spread in PDF and print editions (enlarged for legibility and comfortable solving), with clues and answers connected to the core issue theme and vocabulary extracted directly from the actual issue's articles, followed by the last word and next-issue preview.
 
 The founder is the host in all interviews. Each community spotlight has one real guest, either a learner or a teacher. Do not invent testimonials or publish identifying stories without consent.
@@ -183,7 +183,7 @@ Every issue comprises 14 standardized editorial sections designed to flow natura
   3. *Go Diverse* (register shifts, sociolinguistic variants & dialectal richness)
   *Rule:* These are three separate types and cannot all appear in a single issue. Each issue features one dedicated format. The August 2026 issue exclusively features **Stop Translating**.
 
-### Section 05: Grammar Made Cosy
+### Section 05: Grammar Made COSY
 - **CELTA Framework:**
   1. *Thematic Anchor:* Authentic context.
   2. *Notice (Guided Observation):* Noticing pattern in example sentences.

@@ -442,7 +442,7 @@
     {
       id: 'debatable_relatable',
       name: '06 • Debatable & Relatable',
-      desk: 'Cosy Events',
+      desk: 'COSYevents',
       format: 'essay',
       kicker: 'DEBATABLE & RELATABLE',
       description: 'Provocative debate dilemma with 3 arguments for and 3 against.',
@@ -617,8 +617,8 @@
     },
     {
       id: 'grammar_made_cosy',
-      name: '11 • Grammar Made Cosy (Comparative)',
-      desk: 'Grammar Made Cosy',
+      name: '11 • Grammar Made COSY (Comparative)',
+      desk: 'Grammar Made COSY',
       format: 'essay',
       kicker: 'GRAMMAR MADE COSY',
       description: 'Comparative grammar across EN, FR, IT, RU, EL using CELTA inductive discovery.',
@@ -626,7 +626,7 @@
         {
           type: 'paragraph',
           text: 'Grammar is intuitive when discovered through pattern recognition (Notice 👀 → Concept Check 🧠) across multiple languages rather than memorized in isolation.',
-          say: 'Welcome to Grammar Made Cosy: inductive discovery across languages.'
+          say: 'Welcome to Grammar Made COSY: inductive discovery across languages.'
         },
         {
           type: 'heading',
@@ -872,7 +872,7 @@
     {
       id: 'thematic_crossword',
       name: '19 • Thematic Crossword & Puzzle',
-      desk: 'Cosy Events',
+      desk: 'COSYevents',
       format: 'quiz',
       kicker: 'FULL-PAGE THEMATIC CROSSWORD',
       description: 'End-of-issue playful consolidation occupying a full page in PDF/print with words extracted directly from the issue.',
@@ -909,7 +909,7 @@
           'Vol. 2026.11': [
             ['Across', '1', 'PLASTICITY — Adult synaptic adaptability and structural connectivity', '10 letters'],
             ['Across', '4', 'RELATIVITY — Wonder Column: Sapir-Whorf linguistic shaping of thought', '10 letters'],
-            ['Across', '6', 'TIMELINE — Grammar Made Cosy: spatial visualization of verb aspect', '8 letters'],
+            ['Across', '6', 'TIMELINE — Grammar Made COSY: spatial visualization of verb aspect', '8 letters'],
             ['Down', '2', 'ATTENTION — Feynman Quote Café: the currency required for deep knowledge', '9 letters'],
             ['Down', '3', 'FASOLADA — Nourishing Greek comfort soup from the Culinary Salon', '8 letters'],
             ['Down', '5', 'FILTER — Mind Matters: Krashen\'s emotional barrier in language acquisition', '6 letters']
@@ -919,12 +919,12 @@
             ['Across', '4', 'SOLSTICE — Cultural Salon: the astronomical turning point of winter light', '8 letters'],
             ['Across', '6', 'POLENTA — Italian hearthside comfort bake with fontina cheese', '7 letters'],
             ['Down', '2', 'REPETITION — Founder Interview: the quiet winter rhythm of habit consolidation', '10 letters'],
-            ['Down', '3', 'STATIVE — Grammar Made Cosy: verbs describing inner sensory states', '7 letters'],
+            ['Down', '3', 'STATIVE — Grammar Made COSY: verbs describing inner sensory states', '7 letters'],
             ['Down', '5', 'SILENCE — Narrative Ledger: acoustics and presence in winter stillness', '7 letters']
           ],
           'Vol. 2027.02': [
             ['Across', '1', 'AFFECTION — Editorial Dispatch: the nuanced spectrum of human tenderness', '9 letters'],
-            ['Across', '4', 'SUBJUNCTIVE — Grammar Made Cosy: expressing wishes, desires, and emotional stance', '11 letters'],
+            ['Across', '4', 'SUBJUNCTIVE — Grammar Made COSY: expressing wishes, desires, and emotional stance', '11 letters'],
             ['Across', '6', 'PASTITSIO — Greek romantic supper: baked spiced beef & velvet béchamel', '9 letters'],
             ['Down', '2', 'OXYTOCIN — Science Expander: vocal prosody and bonding neuropeptides', '8 letters'],
             ['Down', '3', 'CANDOR — Narrative Ledger: shedding polite evasion for honest emotional truth', '6 letters'],

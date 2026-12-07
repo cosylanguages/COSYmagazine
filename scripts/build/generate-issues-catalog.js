@@ -37,9 +37,9 @@ const LANG_LEVELS = Object.fromEntries(Object.entries(LANGUAGES).map(([code, met
 const DESK_KEYS = {
   'Front Page': 'front_page', 'Saturday Mistakes': 'saturday_mistakes',
   'COSYtalks': 'cosytalks', 'Grammar': 'grammar', 'Words': 'words',
-  'Grammar Made Cosy': 'grammar_made_cosy', 'Say It': 'say_it',
+  'Grammar Made COSY': 'grammar_made_cosy', 'Say It': 'say_it',
   'Culture & Quotes': 'culture_quotes', 'Long Reads': 'long_reads',
-  'Cosy Events': 'cosy_events', 'The Podcast': 'the_podcast',
+  'COSYevents': 'cosy_events', 'The Podcast': 'the_podcast',
   'Back Issues': 'back_issues', 'Reflections': 'reflections'
 };
 

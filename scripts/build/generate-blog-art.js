@@ -21,11 +21,11 @@ const OG_DIR = path.join(BLOG_DIR, 'og');
 const DESK_MOTIF_MAP = {
   'Front Page': 'paper-cut',
   'Words': 'riso-print',
-  'Grammar Made Cosy': 'window-light',
+  'Grammar Made COSY': 'window-light',
   'Say It': 'gingham-knit',
   'Culture & Quotes': 'ticket-stub',
   'Long Reads': 'doodle-border',
-  'Cosy Events': 'vintage-stamp',
+  'COSYevents': 'vintage-stamp',
   'The Podcast': 'tea-stain',
   'Back Issues': 'paper-cut'
 };
@@ -33,11 +33,11 @@ const DESK_MOTIF_MAP = {
 const DEFAULT_PALETTES = {
   'Front Page': ['#1e293b', '#0d9488', '#f59e0b', '#faf7f2'],
   'Words': ['#2d3748', '#319795', '#d69e2e', '#f7fafc'],
-  'Grammar Made Cosy': ['#1a365d', '#3182ce', '#dd6b20', '#ebf8ff'],
+  'Grammar Made COSY': ['#1a365d', '#3182ce', '#dd6b20', '#ebf8ff'],
   'Say It': ['#742a2a', '#e53e3e', '#d69e2e', '#fff5f5'],
   'Culture & Quotes': ['#44337a', '#805ad5', '#b794f4', '#faf5ff'],
   'Long Reads': ['#22543d', '#38a169', '#d69e2e', '#f0fff4'],
-  'Cosy Events': ['#702459', '#b83280', '#ed64a6', '#fff5f7'],
+  'COSYevents': ['#702459', '#b83280', '#ed64a6', '#fff5f7'],
   'The Podcast': ['#1a202c', '#4a5568', '#a0aec0', '#f7fafc'],
   'Back Issues': ['#2c5282', '#4299e1', '#90cdf4', '#ebf8ff']
 };
@@ -46,7 +46,7 @@ function determineDesk(category, tags, type) {
   if (type === 'guide') return 'Long Reads';
   if (!tags) return 'Words';
   const tagStr = tags.join(' ').toLowerCase();
-  if (tagStr.includes('grammar')) return 'Grammar Made Cosy';
+  if (tagStr.includes('grammar')) return 'Grammar Made COSY';
   if (tagStr.includes('phrases') || tagStr.includes('verbs') || tagStr.includes('adjectives') || tagStr.includes('vocabulary')) return 'Words';
   if (tagStr.includes('sentenceframes') || tagStr.includes('speaking')) return 'Say It';
   if (tagStr.includes('welcome') || tagStr.includes('ecosystem')) return 'Front Page';
