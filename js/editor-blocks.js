@@ -442,7 +442,7 @@
     {
       id: 'debatable_relatable',
       name: '06 • Debatable & Relatable',
-      desk: 'Cosy Events',
+      desk: 'COSYevents',
       format: 'essay',
       kicker: 'DEBATABLE & RELATABLE',
       description: 'Provocative debate dilemma with 3 arguments for and 3 against.',
@@ -872,7 +872,7 @@
     {
       id: 'thematic_crossword',
       name: '19 • Thematic Crossword & Puzzle',
-      desk: 'Cosy Events',
+      desk: 'COSYevents',
       format: 'quiz',
       kicker: 'FULL-PAGE THEMATIC CROSSWORD',
       description: 'End-of-issue playful consolidation occupying a full page in PDF/print with words extracted directly from the issue.',

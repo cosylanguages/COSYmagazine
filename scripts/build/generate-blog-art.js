@@ -25,7 +25,7 @@ const DESK_MOTIF_MAP = {
   'Say It': 'gingham-knit',
   'Culture & Quotes': 'ticket-stub',
   'Long Reads': 'doodle-border',
-  'Cosy Events': 'vintage-stamp',
+  'COSYevents': 'vintage-stamp',
   'The Podcast': 'tea-stain',
   'Back Issues': 'paper-cut'
 };
@@ -37,7 +37,7 @@ const DEFAULT_PALETTES = {
   'Say It': ['#742a2a', '#e53e3e', '#d69e2e', '#fff5f5'],
   'Culture & Quotes': ['#44337a', '#805ad5', '#b794f4', '#faf5ff'],
   'Long Reads': ['#22543d', '#38a169', '#d69e2e', '#f0fff4'],
-  'Cosy Events': ['#702459', '#b83280', '#ed64a6', '#fff5f7'],
+  'COSYevents': ['#702459', '#b83280', '#ed64a6', '#fff5f7'],
   'The Podcast': ['#1a202c', '#4a5568', '#a0aec0', '#f7fafc'],
   'Back Issues': ['#2c5282', '#4299e1', '#90cdf4', '#ebf8ff']
 };

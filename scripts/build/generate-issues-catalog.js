@@ -39,7 +39,7 @@ const DESK_KEYS = {
   'COSYtalks': 'cosytalks', 'Grammar': 'grammar', 'Words': 'words',
   'Grammar Made Cosy': 'grammar_made_cosy', 'Say It': 'say_it',
   'Culture & Quotes': 'culture_quotes', 'Long Reads': 'long_reads',
-  'Cosy Events': 'cosy_events', 'The Podcast': 'the_podcast',
+  'COSYevents': 'cosy_events', 'The Podcast': 'the_podcast',
   'Back Issues': 'back_issues', 'Reflections': 'reflections'
 };
 

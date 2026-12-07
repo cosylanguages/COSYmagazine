@@ -43,7 +43,7 @@ export const DEFAULT_PALETTES = {
   'Say It': ['#4A282D', '#C97A8B', '#D4A359', '#FAF0EB'],           // Rose Cream base, Dusty Rose, Butter Gold, Deep Maroon ink
   'Culture & Quotes': ['#3B2338', '#98738E', '#B05C49', '#F6F4EE'], // Linen base, Soft Plum, Terracotta, Deep Plum ink
   'Long Reads': ['#22382D', '#52796F', '#A0522D', '#EFF3ED'],       // Sage Parchment base, Sage Green, Warm Clay, Deep Forest ink
-  'Cosy Events': ['#3E2723', '#C06C84', '#C8963E', '#F9EBEA'],     // Soft Pink base, Dusty Rose, Ochre Gold, Espresso ink
+  'COSYevents': ['#3E2723', '#C06C84', '#C8963E', '#F9EBEA'],     // Soft Pink base, Dusty Rose, Ochre Gold, Espresso ink
   'The Podcast': ['#3D2B1F', '#8C6239', '#5A7B6A', '#F4EBE1'],      // Vintage Tea base, Tea Brown, Sage, Dark Sepia ink
   'Back Issues': ['#332219', '#B85A3A', '#4A6572', '#F5EFE6']       // Cream Beige base, Terracotta, Muted Slate, Deep Sepia ink
 };

@@ -39,7 +39,7 @@ const ALLOWED_DESKS = new Set([
   'Say It',
   'Culture & Quotes',
   'Long Reads',
-  'Cosy Events',
+  'COSYevents',
   'The Podcast',
   'Back Issues',
   'Reflections'

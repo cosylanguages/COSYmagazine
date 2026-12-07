@@ -55,7 +55,7 @@
     'Culture & Quotes',
     'Long Reads',
     'The Podcast',
-    'Cosy Events',
+    'COSYevents',
     'Reflections',
     'Back Issues'
   ];

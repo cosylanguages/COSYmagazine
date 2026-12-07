@@ -18,7 +18,7 @@ const DESKS_CATALOG = [
   { key: 'Say It', i18n_key: 'desk_say_it', icon: '🗣️', order: 7 },
   { key: 'Culture & Quotes', i18n_key: 'desk_culture_quotes', icon: '🎭', order: 8 },
   { key: 'Long Reads', i18n_key: 'desk_long_reads', icon: '📖', order: 9 },
-  { key: 'Cosy Events', i18n_key: 'desk_cosy_events', icon: '🎉', order: 10 },
+  { key: 'COSYevents', i18n_key: 'desk_cosy_events', icon: '🎉', order: 10 },
   { key: 'The Podcast', i18n_key: 'desk_the_podcast', icon: '🎙️', order: 11 },
   { key: 'Back Issues', i18n_key: 'desk_back_issues', icon: '🗄️', order: 12 },
   { key: 'Reflections', i18n_key: 'desk_reflections', icon: '💭', order: 13 }
@@ -34,7 +34,7 @@ const DESK_KEY_MAP = {
   'Say It': 'say_it',
   'Culture & Quotes': 'culture_quotes',
   'Long Reads': 'long_reads',
-  'Cosy Events': 'cosy_events',
+  'COSYevents': 'cosy_events',
   'The Podcast': 'the_podcast',
   'Back Issues': 'back_issues',
   'Reflections': 'reflections'
