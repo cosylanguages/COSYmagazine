@@ -70,7 +70,7 @@
 }
 
 html[data-theme="dark"], body.theme-dark {
-    /* COSY Button System Dark Overrides */
+    /* Cosy Button System Dark Overrides */
     --btn-primary-bg: var(--sage, #6c9172);
     --btn-primary-hover-bg: var(--sage-dark, #a8c0ab);
     --btn-secondary-border: 1.5px solid var(--sage-soft, #6b9474);
@@ -245,7 +245,7 @@ body.theme-dark #cosy-nav {
 }
 
 
-/* ── Buttons (Unified COSY Button System) ──────────── */
+/* ── Buttons (Unified Cosy Button System) ──────────── */
 /* Shared base button styling for identical height, radius, padding, font size, and shadow depth */
 .btn-primary, a.btn-primary, button.btn-primary,
 .btn-secondary, a.btn-secondary, button.btn-secondary,
