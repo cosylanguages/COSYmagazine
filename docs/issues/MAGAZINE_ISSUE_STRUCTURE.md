@@ -26,7 +26,7 @@ The founder is the host in all interviews. Each community spotlight has one real
 ## Level and Research Standards
 
 - Plan meaningful entry points for A1–A2, B1–B2, and C1–C2 across the issue. Levelled prompts and scaffolding are preferable to duplicating every article three times.
-- Write for teens, adults, and seniors without infantilizing beginners or assuming that age determines proficiency.
+- Write for adults: do not infantilize beginners and do not assume that a CEFR level says anything about a reader's life.
 - Every speaking-club reference includes a Research Spark: a question worth investigating, relevant research fields, and a clear separation between a hypothesis and an established finding.
 - Use evidence carefully. Do not present "multilingual people have younger brains" as an established universal fact or turn associations about multilingualism into promises of preventing cognitive decline. Attribute findings and state limitations.
 - Keep Saturday Mistakes as podcast content, not a magazine department or magazine-issue article.
