@@ -35,7 +35,7 @@ keeps the puzzle to one spread: opener on one page, grid, clues and key on the n
 
 ## Production Brief
 
-This is the revised editorial plan for the first issue, not final page copy. The issue's promise is: **a new language can be a new beginning, and speaking does not have to wait for perfection.** It is for teens, adults, and seniors; examples should be age-inclusive without assuming the same goals or experiences.
+This is the revised editorial plan for the first issue, not final page copy. The issue's promise is: **a new language can be a new beginning, and speaking does not have to wait for perfection.** It is for adults; examples should not assume the same goals or experiences.
 
 The roster below is the editorial plan; the built edition now runs longer than 31 pages because the founder, student and teacher conversations print in full. The two conversations still staged in `drafts/` remain the only unwritten pages, and the contest showcase stays closed until winners and permissions exist.
 
@@ -95,7 +95,7 @@ The revised full-edition plan is 31 pages. Keep the public preview to the cover,
 3. What does "speaking-first" mean, and what does it not mean?
 4. What can a teacher do in the first ten minutes to make participation feel safer?
 5. How should the same speaking-first principle look at A1–A2, B1–B2, and C1–C2?
-6. How can we welcome teens, working adults, and seniors without assuming they share the same needs?
+6. How can we welcome adults at every stage of working life without assuming they share the same needs?
 7. Which benefits of learning languages are supported by evidence, and which popular claims need more care?
 8. What question about language anxiety or lifelong learning would you most like to investigate?
 
