@@ -48,7 +48,7 @@
     'Saturday Mistakes',
     'Thursday Stories',
     'Words',
-    'Grammar Made Cosy',
+    'Grammar Made COSY',
     'Grammar',
     'Say It',
     'Front Page',

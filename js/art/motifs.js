@@ -39,7 +39,7 @@ export const MOTIFS = {
 export const DEFAULT_PALETTES = {
   'Front Page': ['#3A2E2B', '#C86D51', '#6B8E7B', '#FAF6EE'],       // Cream base, Terracotta, Sage, Dark Espresso ink
   'Words': ['#2C3630', '#5A7A66', '#C97A7E', '#F7F0D8'],            // Butter Yellow base, Sage, Dusty Rose, Dark Slate ink
-  'Grammar Made Cosy': ['#2B3542', '#4A7A82', '#B85C38', '#F5EFE6'],// Parchment base, Slate Teal, Burnt Sienna, Deep Charcoal ink
+  'Grammar Made COSY': ['#2B3542', '#4A7A82', '#B85C38', '#F5EFE6'],// Parchment base, Slate Teal, Burnt Sienna, Deep Charcoal ink
   'Say It': ['#4A282D', '#C97A8B', '#D4A359', '#FAF0EB'],           // Rose Cream base, Dusty Rose, Butter Gold, Deep Maroon ink
   'Culture & Quotes': ['#3B2338', '#98738E', '#B05C49', '#F6F4EE'], // Linen base, Soft Plum, Terracotta, Deep Plum ink
   'Long Reads': ['#22382D', '#52796F', '#A0522D', '#EFF3ED'],       // Sage Parchment base, Sage Green, Warm Clay, Deep Forest ink

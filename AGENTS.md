@@ -12,9 +12,10 @@ directly, so generated output is committed (see the note at the bottom of
   `COSYpractice`, `COSYtools`, `COSYtalks`, `COSYstudio`, `COSYevents`,
   `COSYgames`, `COSYdata` and `COSYscience`.
 - `COSY` remains only in established editorial and method terms such as
-  `COSY rule`, `COSY journey`, `COSY Manner`, `Cosy` as a style adjective
-  (`Grammar Made Cosy`), and the artwork monogram. Do not mechanically expand
-  those; they are not company references.
+  `COSY rule`, `COSY journey`, `COSY Manner`, the desk `Grammar Made COSY`,
+  and the artwork monogram. Do not mechanically expand those; they are not
+  company references. Lowercase `cosy` stays available as an ordinary English
+  adjective in prose.
 - `tests/test_brand_naming.mjs` guards the legacy spellings and page titles.
   It deliberately excludes the vendored `js/studio-core.js`, whose comment is
   pinned to the upstream `COSYstudio` copy.

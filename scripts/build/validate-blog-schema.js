@@ -31,7 +31,7 @@ const ALLOWED_DESKS = new Set([
   'Words',
   'Words by COSYlanguages',
   'Grammar',
-  'Grammar Made Cosy',
+  'Grammar Made COSY',
   'Grammar by COSYlanguages',
   'Saturday Mistakes',
   'Thursday Stories',
