@@ -462,7 +462,7 @@
 /* ── 14. Dark Mode Theme Overrides & Fallback ────────────────────────────── */
 
 /* Dark Mode Fallback via System Preferences when no explicit data-theme is saved */
-@media (prefers-color-scheme: dark) {
+@media not all {
     :root:not([data-theme="light"]) {
         --cosy-color-cream:                  #181C18;
         --cosy-color-cream-dark:             #121512;
@@ -524,8 +524,8 @@
     }
 }
 
-/* Explicit Dark Theme Selector (`html[data-theme="dark"]` / `body.theme-dark`) */
-html[data-theme="dark"], body.theme-dark {
+/* Explicit Dark Theme Selector (`html[data-theme="cosy-dark-disabled"]` / `body.cosy-dark-disabled`) */
+html[data-theme="cosy-dark-disabled"], body.cosy-dark-disabled {
     --cosy-color-cream:                  #181C18;
     --cosy-color-cream-dark:             #121512;
     --cosy-color-warm-white:             #222B22;
@@ -580,8 +580,8 @@ html[data-theme="dark"], body.theme-dark {
     --btn-tertiary-hover-color:          #ffffff;
 }
 
-html[data-theme="dark"] .cosy-ecosystem-strip,
-body.theme-dark .cosy-ecosystem-strip {
+html[data-theme="cosy-dark-disabled"] .cosy-ecosystem-strip,
+body.cosy-dark-disabled .cosy-ecosystem-strip {
     background: #141A15;
     border-bottom-color: rgba(255, 255, 255, 0.08);
 }
@@ -643,3 +643,9 @@ body.theme-dark .cosy-ecosystem-strip {
     letter-spacing: var(--cosy-product-tracking);
     line-height: var(--cosy-product-leading);
 }
+
+/* Light-only policy: dark mode removed; hide now-inert theme toggles. */
+#cosy-theme-toggle, .cosy-theme-toggle-btn, .cosy-theme-fab, #theme-btn,
+[data-cosy-theme-toggle], .cg-theme-btn, .dh-theme-btn, .ex-theme-btn,
+.st-theme-btn, .vd-theme-btn, #bn-theme, .theme-toggle, #themeToggle,
+[data-theme-toggle], .theme-switch { display: none !important; }

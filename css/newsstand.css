@@ -104,13 +104,13 @@
 @media (max-width: 820px) { .ns-filters { top: 92px; } .ns-count { margin-left: 0; width: 100%; } }
 @media (prefers-reduced-motion: reduce) { .ns-card { transition: none; } .ns-card:hover { transform: none; } }
 
-html[data-theme="dark"] .ns-about-grid div { background: #19231c; }
-html[data-theme="dark"] .ns-card, html[data-theme="dark"] .ns-select, html[data-theme="dark"] .ns-search, html[data-theme="dark"] .ns-pill { background: #1b251e; border-color: rgba(255,255,255,.12); color: #e8f0e9; }
-html[data-theme="dark"] .ns-filters { background: color-mix(in srgb, #121a15 94%, transparent); }
-html[data-theme="dark"] .ns-langs a { background: #26332a; color: #e8f0e9; }
-html[data-theme="dark"] .ns-card h3 a { color: #f1ecdf; }
-html[data-theme="dark"] .ns-chip { color: #e8f0e9; }
-html[data-theme="dark"] .ns-sub-box { background: #141f17 !important; border: 1px solid rgba(255, 255, 255, 0.12); }
+html[data-theme="cosy-dark-disabled"] .ns-about-grid div { background: #19231c; }
+html[data-theme="cosy-dark-disabled"] .ns-card, html[data-theme="cosy-dark-disabled"] .ns-select, html[data-theme="cosy-dark-disabled"] .ns-search, html[data-theme="cosy-dark-disabled"] .ns-pill { background: #1b251e; border-color: rgba(255,255,255,.12); color: #e8f0e9; }
+html[data-theme="cosy-dark-disabled"] .ns-filters { background: color-mix(in srgb, #121a15 94%, transparent); }
+html[data-theme="cosy-dark-disabled"] .ns-langs a { background: #26332a; color: #e8f0e9; }
+html[data-theme="cosy-dark-disabled"] .ns-card h3 a { color: #f1ecdf; }
+html[data-theme="cosy-dark-disabled"] .ns-chip { color: #e8f0e9; }
+html[data-theme="cosy-dark-disabled"] .ns-sub-box { background: #141f17 !important; border: 1px solid rgba(255, 255, 255, 0.12); }
 
 /* Never let a scroller or a long title widen the page on phones. */
 .ns { min-width: 0; }
@@ -151,8 +151,8 @@ html, body { overflow-x: clip; }
 .ns-card[data-issue] h3 { text-decoration: underline wavy var(--c-line); text-decoration-thickness: 1.5px; text-underline-offset: 6px; text-decoration-skip-ink: none; }
 .ns-card[data-issue] .ns-card-art { border-bottom: 2px solid var(--c-ink); }
 @media (prefers-reduced-motion: no-preference) { .ns-card[data-issue]:nth-child(odd) { transform: rotate(-.25deg); } .ns-card[data-issue]:nth-child(even) { transform: rotate(.2deg); } .ns-card[data-issue]:hover { transform: translateY(-3px) rotate(0); } }
-html[data-theme="dark"] .ns-card[data-issue] { background: #1b251e; --c-line: rgba(255, 255, 255, .08); border-color: rgba(255, 255, 255, .12); }
-html[data-theme="dark"] .ns-card[data-issue] .ns-card-art { border-bottom-color: var(--c-tape); }
+html[data-theme="cosy-dark-disabled"] .ns-card[data-issue] { background: #1b251e; --c-line: rgba(255, 255, 255, .08); border-color: rgba(255, 255, 255, .12); }
+html[data-theme="cosy-dark-disabled"] .ns-card[data-issue] .ns-card-art { border-bottom-color: var(--c-tape); }
 
 /* Section heading shared by the feed */
 .ns-section-head {
@@ -234,14 +234,14 @@ html[data-theme="dark"] .ns-card[data-issue] .ns-card-art { border-bottom-color:
   .ns-contents-meta { display: none; }
 }
 
-html[data-theme="dark"] .ns-hero-rail { border-color: rgba(255, 255, 255, .12); }
-html[data-theme="dark"] .ns-rail-art { background: #26332a; }
-html[data-theme="dark"] .ns-contents-list,
-html[data-theme="dark"] .ns-contents-item { border-color: rgba(255, 255, 255, .12); }
-html[data-theme="dark"] .ns-contents-art { background: #26332a; }
-html[data-theme="dark"] .ns-section-link { color: #a3d6b0; }
-html[data-theme="dark"] .ns-magazine { background: #19231c; }
-html[data-theme="dark"] .ns-magazine-copy p { color: #a3b899; }
+html[data-theme="cosy-dark-disabled"] .ns-hero-rail { border-color: rgba(255, 255, 255, .12); }
+html[data-theme="cosy-dark-disabled"] .ns-rail-art { background: #26332a; }
+html[data-theme="cosy-dark-disabled"] .ns-contents-list,
+html[data-theme="cosy-dark-disabled"] .ns-contents-item { border-color: rgba(255, 255, 255, .12); }
+html[data-theme="cosy-dark-disabled"] .ns-contents-art { background: #26332a; }
+html[data-theme="cosy-dark-disabled"] .ns-section-link { color: #a3d6b0; }
+html[data-theme="cosy-dark-disabled"] .ns-magazine { background: #19231c; }
+html[data-theme="cosy-dark-disabled"] .ns-magazine-copy p { color: #a3b899; }
 
 /* Product identity: the lead panel and its art follow the editorial rhythm. */
 [data-product] .ns-hero-art {

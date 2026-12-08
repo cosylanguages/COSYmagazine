@@ -54,7 +54,7 @@
   color-scheme: light;
 }
 
-html[data-theme="dark"] {
+html[data-theme="cosy-dark-disabled"] {
   --st-bg: #0e0d0b;
   --st-chrome: #171512;
   --st-surface: #1f1c19;
@@ -483,7 +483,7 @@ html[data-theme="dark"] {
 }
 .wb-tab:hover { color: var(--st-ink); }
 .wb-tab[aria-selected="true"] { color: var(--st-primary-ink); border-bottom-color: var(--st-primary); }
-html[data-theme="dark"] .wb-tab[aria-selected="true"] { border-bottom-color: var(--st-primary-ink); }
+html[data-theme="cosy-dark-disabled"] .wb-tab[aria-selected="true"] { border-bottom-color: var(--st-primary-ink); }
 
 .tab-count {
   min-width: 20px;
@@ -772,7 +772,7 @@ html[data-theme="dark"] .wb-tab[aria-selected="true"] { border-bottom-color: var
 }
 .preset-card:hover { border-color: var(--st-primary); background: var(--st-primary-soft); }
 .preset-card .icon { color: var(--st-primary); margin-bottom: 4px; }
-html[data-theme="dark"] .preset-card .icon { color: var(--st-primary-ink); }
+html[data-theme="cosy-dark-disabled"] .preset-card .icon { color: var(--st-primary-ink); }
 .preset-name { font-size: 13px; font-weight: 650; }
 .preset-desc { font-size: 12px; color: var(--st-ink-3); line-height: 1.35; }
 
@@ -1372,7 +1372,7 @@ html[data-theme="dark"] .preset-card .icon { color: var(--st-primary-ink); }
   --st-primary-ink: #6f1515;
 }
 
-html[data-theme="dark"] {
+html[data-theme="cosy-dark-disabled"] {
   --st-primary: #c04747;
   --st-primary-hover: #d45a5a;
   --st-primary-soft: #351a19;

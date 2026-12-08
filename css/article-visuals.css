@@ -15,7 +15,7 @@
   --av-good: #0f766e;
   --av-radius: 14px;
 }
-html[data-theme="dark"] {
+html[data-theme="cosy-dark-disabled"] {
   --av-everyday: #2dd4bf;
   --av-work: #fbbf24;
   --av-formal: #a5b4fc;
@@ -330,20 +330,20 @@ mark.hl-handwritten,
   padding-bottom: 4px;
 }
 
-html[data-theme="dark"] .handwritten-note {
+html[data-theme="cosy-dark-disabled"] .handwritten-note {
   background: #1d4ed8;
   color: #dbeafe;
   border-color: #3b82f6;
 }
 
-html[data-theme="dark"] .handwritten-annotation,
-html[data-theme="dark"] .notebook-margin-note,
-html[data-theme="dark"] .doodle-accent,
-html[data-theme="dark"] .handwritten-kicker {
+html[data-theme="cosy-dark-disabled"] .handwritten-annotation,
+html[data-theme="cosy-dark-disabled"] .notebook-margin-note,
+html[data-theme="cosy-dark-disabled"] .doodle-accent,
+html[data-theme="cosy-dark-disabled"] .handwritten-kicker {
   color: #93c5fd;
 }
 
-html[data-theme="dark"] .notebook-margin-line {
+html[data-theme="cosy-dark-disabled"] .notebook-margin-line {
   border-left-color: rgba(251, 113, 133, 0.45);
 }
 

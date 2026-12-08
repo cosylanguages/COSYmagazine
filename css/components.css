@@ -69,7 +69,7 @@
     --sensitive-tag-color: #B91C1C;
 }
 
-html[data-theme="dark"], body.theme-dark {
+html[data-theme="cosy-dark-disabled"], body.cosy-dark-disabled {
     /* Cosy Button System Dark Overrides */
     --btn-primary-bg: var(--sage, #6c9172);
     --btn-primary-hover-bg: var(--sage-dark, #a8c0ab);
@@ -104,8 +104,8 @@ html[data-theme="dark"], body.theme-dark {
   gap: 1rem;
 }
 
-html[data-theme="dark"] #cosy-nav,
-body.theme-dark #cosy-nav {
+html[data-theme="cosy-dark-disabled"] #cosy-nav,
+body.cosy-dark-disabled #cosy-nav {
   background: rgba(22, 26, 23, 0.95);
   border-color: #323A34;
 }
@@ -620,8 +620,8 @@ body.theme-dark #cosy-nav {
   color: var(--post-palette-accent, var(--teal, #0d9488));
 }
 
-html[data-theme="dark"] .cosy-callout,
-body.theme-dark .cosy-callout {
+html[data-theme="cosy-dark-disabled"] .cosy-callout,
+body.cosy-dark-disabled .cosy-callout {
   background: var(--blog-paper-card, #221f1d);
   border-color: var(--blog-border-delicate, #3c3836);
   border-left-color: var(--post-palette-accent, #2dd4bf);

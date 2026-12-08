@@ -251,31 +251,31 @@
 .cat-lang-pill.is-base { border-color: var(--cosy-color-primary, #3f6b4b); }
 .cat-empty { color: var(--ink-muted, #5a5a50); }
 
-html[data-theme="dark"] .cat-issue,
-html[data-theme="dark"] .cat-coverage { background: #1b251e; border-color: rgba(255,255,255,.12); }
-html[data-theme="dark"] .cat-issue-head { border-bottom-color: rgba(255,255,255,.1); }
-html[data-theme="dark"] .cat-article { background: #243027; border-color: rgba(255,255,255,.1); }
-html[data-theme="dark"] .cat-issue-vibe,
-html[data-theme="dark"] .cat-article-dek,
-html[data-theme="dark"] .cat-issue-count,
-html[data-theme="dark"] .cat-coverage-note,
-html[data-theme="dark"] .cat-coverage-level,
-html[data-theme="dark"] .cat-coverage-kind,
-html[data-theme="dark"] .cat-edition-level,
-html[data-theme="dark"] .cat-summary { color: #a3b899; }
-html[data-theme="dark"] .cat-article-title { color: #FAF7F2; }
-html[data-theme="dark"] .cat-lang-pill { background: #33422f; color: #E7EDE8; border-color: rgba(231, 237, 232, .25); }
+html[data-theme="cosy-dark-disabled"] .cat-issue,
+html[data-theme="cosy-dark-disabled"] .cat-coverage { background: #1b251e; border-color: rgba(255,255,255,.12); }
+html[data-theme="cosy-dark-disabled"] .cat-issue-head { border-bottom-color: rgba(255,255,255,.1); }
+html[data-theme="cosy-dark-disabled"] .cat-article { background: #243027; border-color: rgba(255,255,255,.1); }
+html[data-theme="cosy-dark-disabled"] .cat-issue-vibe,
+html[data-theme="cosy-dark-disabled"] .cat-article-dek,
+html[data-theme="cosy-dark-disabled"] .cat-issue-count,
+html[data-theme="cosy-dark-disabled"] .cat-coverage-note,
+html[data-theme="cosy-dark-disabled"] .cat-coverage-level,
+html[data-theme="cosy-dark-disabled"] .cat-coverage-kind,
+html[data-theme="cosy-dark-disabled"] .cat-edition-level,
+html[data-theme="cosy-dark-disabled"] .cat-summary { color: #a3b899; }
+html[data-theme="cosy-dark-disabled"] .cat-article-title { color: #FAF7F2; }
+html[data-theme="cosy-dark-disabled"] .cat-lang-pill { background: #33422f; color: #E7EDE8; border-color: rgba(231, 237, 232, .25); }
 
 .cat-lang-pill.is-hub { background: transparent; border: 1px dashed var(--border, rgba(74,107,80,.45)); }
-html[data-theme="dark"] .cat-lang-pill.is-hub { background: transparent; border-color: rgba(255,255,255,.3); }
+html[data-theme="cosy-dark-disabled"] .cat-lang-pill.is-hub { background: transparent; border-color: rgba(255,255,255,.3); }
 
 /* Night mode: the rust pills were tuned for cream only */
-html[data-theme="dark"] .cat-btn {
+html[data-theme="cosy-dark-disabled"] .cat-btn {
   background: rgba(253, 186, 116, .12);
   color: #FDBA74;
   border-color: rgba(253, 186, 116, .30);
 }
-html[data-theme="dark"] .cat-btn:hover:not(:disabled) { background: #9A3412; color: #fff; }
+html[data-theme="cosy-dark-disabled"] .cat-btn:hover:not(:disabled) { background: #9A3412; color: #fff; }
 
 /* Cover wall: the newsstand, before the full contents */
 .cat-wall {
@@ -356,8 +356,8 @@ html[data-theme="dark"] .cat-btn:hover:not(:disabled) { background: #9A3412; col
 /* The grid display on .cat-article-list would otherwise defeat the closed state. */
 .cat-more:not([open]) > .cat-article-list { display: none; }
 
-html[data-theme="dark"] .cat-wall-title { color: #FAF7F2; }
-html[data-theme="dark"] .cat-more summary { border-top-color: rgba(255,255,255,.12); color: #a3d6b0; }
+html[data-theme="cosy-dark-disabled"] .cat-wall-title { color: #FAF7F2; }
+html[data-theme="cosy-dark-disabled"] .cat-more summary { border-top-color: rgba(255,255,255,.12); color: #a3d6b0; }
 
 /* Edition accordion: the English edition opens first, the others wait */
 .cat-edition-head { cursor: pointer; list-style: none; }

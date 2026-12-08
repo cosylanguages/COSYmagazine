@@ -852,86 +852,86 @@ h4.editorial-heading { font-size: var(--blog-text-lg, 1.25rem); color: var(--pos
 
 /* 9. Dark Mode Adjustments for Gazette Elements */
 
-html[data-theme="dark"] .gazette-body,
-body.theme-dark.gazette-body {
+html[data-theme="cosy-dark-disabled"] .gazette-body,
+body.cosy-dark-disabled.gazette-body {
   background-color: var(--blog-paper-light, #181614);
   color: var(--blog-ink-primary, #f5f5f4);
 }
 
-html[data-theme="dark"] .gazette-cover-art-container {
+html[data-theme="cosy-dark-disabled"] .gazette-cover-art-container {
   background: var(--blog-paper-aged, #2c2825);
   border-color: var(--blog-border-delicate, #3c3836);
 }
 
-html[data-theme="dark"] .instead-try-spread,
-html[data-theme="dark"] .phrase-upgrade-card,
-html[data-theme="dark"] .gazette-marginalia,
-html[data-theme="dark"] .founder-colophon-block,
-html[data-theme="dark"] .gazette-quiz-card {
+html[data-theme="cosy-dark-disabled"] .instead-try-spread,
+html[data-theme="cosy-dark-disabled"] .phrase-upgrade-card,
+html[data-theme="cosy-dark-disabled"] .gazette-marginalia,
+html[data-theme="cosy-dark-disabled"] .founder-colophon-block,
+html[data-theme="cosy-dark-disabled"] .gazette-quiz-card {
   background: var(--blog-paper-card, #221f1d);
   color: var(--blog-ink-primary, #f5f5f4);
   border-color: var(--blog-border-delicate, #3c3836);
 }
 
-html[data-theme="dark"] .dog-ear-fold {
+html[data-theme="cosy-dark-disabled"] .dog-ear-fold {
   border-color: transparent var(--blog-paper-aged, #2c2825) transparent transparent;
 }
 
-html[data-theme="dark"] .instead-cell {
+html[data-theme="cosy-dark-disabled"] .instead-cell {
   background: rgba(251, 113, 133, 0.12);
   color: var(--blog-ink-primary, #f5f5f4);
 }
 
-html[data-theme="dark"] .try-cell {
+html[data-theme="cosy-dark-disabled"] .try-cell {
   background: rgba(45, 212, 191, 0.12);
   color: var(--blog-ink-primary, #f5f5f4);
 }
 
-html[data-theme="dark"] .gazette-pullquote,
-html[data-theme="dark"] .colophon-btn,
-html[data-theme="dark"] .lang-switcher-link,
-html[data-theme="dark"] .quiz-option-btn,
-html[data-theme="dark"] .quote-tile {
+html[data-theme="cosy-dark-disabled"] .gazette-pullquote,
+html[data-theme="cosy-dark-disabled"] .colophon-btn,
+html[data-theme="cosy-dark-disabled"] .lang-switcher-link,
+html[data-theme="cosy-dark-disabled"] .quiz-option-btn,
+html[data-theme="cosy-dark-disabled"] .quote-tile {
   background: var(--blog-paper-aged, #2c2825);
   color: var(--blog-ink-primary, #f5f5f4);
   border-color: var(--blog-border-delicate, #3c3836);
 }
 
-html[data-theme="dark"] .post-full-content.flipbook-mode.desktop-spread-view {
+html[data-theme="cosy-dark-disabled"] .post-full-content.flipbook-mode.desktop-spread-view {
   background: var(--blog-paper-card, #221f1d);
   border-color: var(--blog-border-delicate, #3c3836);
 }
 
-html[data-theme="dark"] .flipbook-toolbar.magazine-furniture-bar {
+html[data-theme="cosy-dark-disabled"] .flipbook-toolbar.magazine-furniture-bar {
   background: var(--blog-paper-card, #221f1d);
   border-color: var(--blog-border-delicate, #3c3836);
 }
 
-html[data-theme="dark"] .magazine-nav-btn,
-html[data-theme="dark"] .magazine-mode-toggle,
-html[data-theme="dark"] .magazine-contents-trigger {
+html[data-theme="cosy-dark-disabled"] .magazine-nav-btn,
+html[data-theme="cosy-dark-disabled"] .magazine-mode-toggle,
+html[data-theme="cosy-dark-disabled"] .magazine-contents-trigger {
   color: var(--blog-ink-primary, #f5f5f4);
   border-color: var(--blog-border-delicate, #3c3836);
 }
 
-html[data-theme="dark"] .magazine-contents-popover {
+html[data-theme="cosy-dark-disabled"] .magazine-contents-popover {
   background: var(--blog-paper-card, #221f1d);
   color: var(--blog-ink-primary, #f5f5f4);
   border-color: var(--blog-border-delicate, #3c3836);
 }
 
-html[data-theme="dark"] .contents-item-btn {
+html[data-theme="cosy-dark-disabled"] .contents-item-btn {
   color: var(--blog-ink-primary, #f5f5f4);
 }
 
-html[data-theme="dark"] .contents-item-btn:hover {
+html[data-theme="cosy-dark-disabled"] .contents-item-btn:hover {
   background: var(--blog-paper-aged, #2c2825);
 }
 
-html[data-theme="dark"] .editorial-dek,
-html[data-theme="dark"] .byline-meta,
-html[data-theme="dark"] .gazette-folio,
-html[data-theme="dark"] .gazette-masthead-meta {
+html[data-theme="cosy-dark-disabled"] .editorial-dek,
+html[data-theme="cosy-dark-disabled"] .byline-meta,
+html[data-theme="cosy-dark-disabled"] .gazette-folio,
+html[data-theme="cosy-dark-disabled"] .gazette-masthead-meta {
   color: var(--blog-ink-secondary, #d6d3d1);
 }
 
@@ -1240,16 +1240,16 @@ html[data-theme="dark"] .gazette-masthead-meta {
   color: #92400e;
 }
 
-html[data-theme="dark"] .august-issue-banner {
+html[data-theme="cosy-dark-disabled"] .august-issue-banner {
   background: linear-gradient(135deg, #451a03 0%, #78350f 100%);
   border-color: #f59e0b;
 }
 
-html[data-theme="dark"] .august-banner-content h4 {
+html[data-theme="cosy-dark-disabled"] .august-banner-content h4 {
   color: #fef3c7;
 }
 
-html[data-theme="dark"] .august-banner-content p {
+html[data-theme="cosy-dark-disabled"] .august-banner-content p {
   color: #fde68a;
 }
 
@@ -1308,16 +1308,16 @@ html[data-theme="dark"] .august-banner-content p {
   color: #115e59;
 }
 
-html[data-theme="dark"] .september-issue-banner {
+html[data-theme="cosy-dark-disabled"] .september-issue-banner {
   background: linear-gradient(135deg, #042f2e 0%, #115e59 100%);
   border-color: #2dd4bf;
 }
 
-html[data-theme="dark"] .september-banner-content h4 {
+html[data-theme="cosy-dark-disabled"] .september-banner-content h4 {
   color: #ccfbf1;
 }
 
-html[data-theme="dark"] .september-banner-content p {
+html[data-theme="cosy-dark-disabled"] .september-banner-content p {
   color: #99f6e4;
 }
 
@@ -1376,16 +1376,16 @@ html[data-theme="dark"] .september-banner-content p {
   color: #334155;
 }
 
-html[data-theme="dark"] .october-issue-banner {
+html[data-theme="cosy-dark-disabled"] .october-issue-banner {
   background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);
   border-color: #60a5fa;
 }
 
-html[data-theme="dark"] .october-banner-content h4 {
+html[data-theme="cosy-dark-disabled"] .october-banner-content h4 {
   color: #e0e7ff;
 }
 
-html[data-theme="dark"] .october-banner-content p {
+html[data-theme="cosy-dark-disabled"] .october-banner-content p {
   color: #c7d2fe;
 }
 
@@ -1444,16 +1444,16 @@ html[data-theme="dark"] .october-banner-content p {
   color: #0369a1;
 }
 
-html[data-theme="dark"] .november-issue-banner {
+html[data-theme="cosy-dark-disabled"] .november-issue-banner {
   background: linear-gradient(135deg, #0c4a6e 0%, #075985 100%);
   border-color: #38bdf8;
 }
 
-html[data-theme="dark"] .november-banner-content h4 {
+html[data-theme="cosy-dark-disabled"] .november-banner-content h4 {
   color: #e0f2fe;
 }
 
-html[data-theme="dark"] .november-banner-content p {
+html[data-theme="cosy-dark-disabled"] .november-banner-content p {
   color: #bae6fd;
 }
 
@@ -1759,39 +1759,39 @@ html[data-theme="dark"] .november-banner-content p {
   letter-spacing: 0.05em;
 }
 
-html[data-theme="dark"] .ppt-slide-card {
+html[data-theme="cosy-dark-disabled"] .ppt-slide-card {
   background: var(--blog-paper-card, #1e293b);
   border-color: #334155;
 }
 
-html[data-theme="dark"] .ppt-box-trap {
+html[data-theme="cosy-dark-disabled"] .ppt-box-trap {
   background: rgba(225, 29, 72, 0.15);
   color: #fecdd3;
 }
 
-html[data-theme="dark"] .ppt-box-correct {
+html[data-theme="cosy-dark-disabled"] .ppt-box-correct {
   background: rgba(16, 185, 129, 0.15);
   color: #a7f3d0;
 }
 
-html[data-theme="dark"] .ppt-box-formula {
+html[data-theme="cosy-dark-disabled"] .ppt-box-formula {
   background: rgba(37, 99, 235, 0.15);
   border-color: #3b82f6;
   color: #e0e7ff;
 }
 
-html[data-theme="dark"] .ppt-box-hook {
+html[data-theme="cosy-dark-disabled"] .ppt-box-hook {
   background: rgba(217, 119, 6, 0.2);
   color: #fef3c7;
 }
 
-html[data-theme="dark"] .ppt-box-quiz {
+html[data-theme="cosy-dark-disabled"] .ppt-box-quiz {
   background: #0f172a;
   border-color: #334155;
   color: #f8fafc;
 }
 
-html[data-theme="dark"] .ppt-slide-footer {
+html[data-theme="cosy-dark-disabled"] .ppt-slide-footer {
   background: #0f172a;
   border-color: #334155;
   color: #94a3b8;
@@ -1994,7 +1994,7 @@ html[data-theme="dark"] .ppt-slide-footer {
   .gazette-related-art { aspect-ratio: 1 / 1; }
   .gazette-related-copy h3 { margin-top: 0; }
 }
-html[data-theme="dark"] .gazette-related { border-top-color: rgba(255,255,255,.2); }
-html[data-theme="dark"] .gazette-related-card { border-top-color: rgba(255,255,255,.12); }
-html[data-theme="dark"] .gazette-related-dek,
-html[data-theme="dark"] .gazette-related-foot { color: #a3b899; }
+html[data-theme="cosy-dark-disabled"] .gazette-related { border-top-color: rgba(255,255,255,.2); }
+html[data-theme="cosy-dark-disabled"] .gazette-related-card { border-top-color: rgba(255,255,255,.12); }
+html[data-theme="cosy-dark-disabled"] .gazette-related-dek,
+html[data-theme="cosy-dark-disabled"] .gazette-related-foot { color: #a3b899; }

@@ -53,12 +53,12 @@
 }
 
 /* 2. Dark Mode Theme Tokens */
-html[data-theme="dark"],
-html[data-theme="dark"] body.blog-page,
-html[data-theme="dark"] body.gazette-body,
-body.theme-dark.blog-page,
-body.theme-dark.gazette-body,
-[data-theme="dark"] .gazette-container {
+html[data-theme="cosy-dark-disabled"],
+html[data-theme="cosy-dark-disabled"] body.blog-page,
+html[data-theme="cosy-dark-disabled"] body.gazette-body,
+body.cosy-dark-disabled.blog-page,
+body.cosy-dark-disabled.gazette-body,
+[data-theme="cosy-dark-disabled"] .gazette-container {
   --blog-paper-light: #181614;
   --blog-paper-card: #221f1d;
   --blog-paper-aged: #2c2825;
@@ -133,3 +133,9 @@ body.theme-dark.gazette-body,
     scroll-behavior: auto !important;
   }
 }
+
+/* Light-only policy: dark mode removed; hide now-inert theme toggles. */
+#cosy-theme-toggle, .cosy-theme-toggle-btn, .cosy-theme-fab, #theme-btn,
+[data-cosy-theme-toggle], .cg-theme-btn, .dh-theme-btn, .ex-theme-btn,
+.st-theme-btn, .vd-theme-btn, #bn-theme, .theme-toggle, #themeToggle,
+[data-theme-toggle], .theme-switch { display: none !important; }

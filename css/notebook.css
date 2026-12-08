@@ -115,7 +115,7 @@ body[data-issue="feb"] {
 }
 
 /* Night mode: the notebook becomes a dark one */
-html[data-theme="dark"] body[data-issue] {
+html[data-theme="cosy-dark-disabled"] body[data-issue] {
   --paper: #232a33;
   --page-ink: #ece7dc;
   --page-ink-soft: #b9afa3;
@@ -124,7 +124,7 @@ html[data-theme="dark"] body[data-issue] {
   --paper-lines: repeating-linear-gradient(transparent 0 27px, rgba(255, 255, 255, 0.06) 27px 28px);
   --paper-size: auto;
 }
-html[data-theme="dark"] body[data-issue="oct"] .flipbook-page::after { border-color: rgba(255, 255, 255, 0.18); }
+html[data-theme="cosy-dark-disabled"] body[data-issue="oct"] .flipbook-page::after { border-color: rgba(255, 255, 255, 0.18); }
 
 /* ---- The editor's hand ---------------------------------------------------------------------------------------- */
 .post-full-content mark.hl-handwritten,
@@ -278,10 +278,10 @@ body[data-issue="sat"] .mc-right .mc-sentence { font-family: var(--hand); font-s
   border: 1.5px solid var(--ink-accent); background: #fff; color: var(--ink-accent); cursor: pointer;
 }
 .fulllist-btn:hover, .fulllist-btn:focus-visible { background: var(--ink-accent); color: #fff; }
-html[data-theme="dark"] .fulllist-bar { background: rgba(255, 255, 255, 0.06); }
-html[data-theme="dark"] .fulllist-btn { background: transparent; color: var(--ink-accent); }
-html[data-theme="dark"] .fulllist-btn:hover, html[data-theme="dark"] .fulllist-btn:focus-visible { background: var(--ink-accent); color: #14181d; }
-html[data-theme="dark"] .fulllist-table td { border-bottom-color: rgba(255, 255, 255, 0.16); }
+html[data-theme="cosy-dark-disabled"] .fulllist-bar { background: rgba(255, 255, 255, 0.06); }
+html[data-theme="cosy-dark-disabled"] .fulllist-btn { background: transparent; color: var(--ink-accent); }
+html[data-theme="cosy-dark-disabled"] .fulllist-btn:hover, html[data-theme="cosy-dark-disabled"] .fulllist-btn:focus-visible { background: var(--ink-accent); color: #14181d; }
+html[data-theme="cosy-dark-disabled"] .fulllist-table td { border-bottom-color: rgba(255, 255, 255, 0.16); }
 .fulllist-table { margin: 0 0 1rem; }
 .fulllist-table table { width: 100%; border-collapse: collapse; font-size: 0.76rem; line-height: 1.35; }
 .fulllist-table th { text-align: left; font-family: var(--font-display, Fraunces, serif); font-size: 0.68rem; letter-spacing: 0.06em; text-transform: uppercase; border-bottom: 2px solid var(--ink-accent); padding: 0.25rem 0.35rem; background: transparent; color: inherit; }

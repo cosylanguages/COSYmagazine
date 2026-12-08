@@ -62,13 +62,13 @@ body > .cosy-ecosystem-strip.has-topbar-trigger .cosy-eco-dock { display: none; 
 .bf-bottom { max-width: 1180px; margin: 0 auto; padding: 1rem clamp(1rem, 4vw, 2rem) 1.75rem; color: var(--ink-muted, #5a5a50); font-size: .85rem; }
 @media (max-width: 760px) { .bf-inner { grid-template-columns: 1fr 1fr; } .bf-brand { grid-column: 1 / -1; } }
 
-html[data-theme="dark"] .bn { background: color-mix(in srgb, #141b16 92%, transparent); }
-html[data-theme="dark"] .bn-links a:hover, html[data-theme="dark"] .bn-links a[aria-current="page"] { background: #1f2a23; color: #e8f0e9; }
-html[data-theme="dark"] .bn-links .cosy-global-ecosystem { color: #e8f0e9; }
-html[data-theme="dark"] .bn-links .cosy-global-ecosystem:hover, html[data-theme="dark"] .bn-links .cosy-global-ecosystem:focus-visible { background: #1f2a23; }
-html[data-theme="dark"] .bf { background: #121a15; }
-html[data-theme="dark"] .bf-col a, html[data-theme="dark"] .bn-brand { color: #e8f0e9; }
-html[data-theme="dark"] .bn-select, html[data-theme="dark"] .bn-icon { background: #1f2a23; color: #e8f0e9; border-color: rgba(255,255,255,.14); }
+html[data-theme="cosy-dark-disabled"] .bn { background: color-mix(in srgb, #141b16 92%, transparent); }
+html[data-theme="cosy-dark-disabled"] .bn-links a:hover, html[data-theme="cosy-dark-disabled"] .bn-links a[aria-current="page"] { background: #1f2a23; color: #e8f0e9; }
+html[data-theme="cosy-dark-disabled"] .bn-links .cosy-global-ecosystem { color: #e8f0e9; }
+html[data-theme="cosy-dark-disabled"] .bn-links .cosy-global-ecosystem:hover, html[data-theme="cosy-dark-disabled"] .bn-links .cosy-global-ecosystem:focus-visible { background: #1f2a23; }
+html[data-theme="cosy-dark-disabled"] .bf { background: #121a15; }
+html[data-theme="cosy-dark-disabled"] .bf-col a, html[data-theme="cosy-dark-disabled"] .bn-brand { color: #e8f0e9; }
+html[data-theme="cosy-dark-disabled"] .bn-select, html[data-theme="cosy-dark-disabled"] .bn-icon { background: #1f2a23; color: #e8f0e9; border-color: rgba(255,255,255,.14); }
 
 /* The hub's older #cosy-nav rules (fixed height, flex, side padding) must not leak into this bar. */
 #cosy-nav.bn { display: block; height: auto; padding: 0; justify-content: initial; gap: 0; top: 0; }
