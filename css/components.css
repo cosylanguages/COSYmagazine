@@ -2020,3 +2020,11 @@ body.page-privacy .wa-fab,
   vertical-align: middle;
   line-height: 1;
 }
+
+/* COSY pill/badge language (canonical, mirrors COSYlanguages) */
+.comp-feature-info .badge-level {
+  border-radius: 100px;
+  padding: 4px 12px;
+  font-weight: 800;
+  font-size: 0.72rem;
+}

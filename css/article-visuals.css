@@ -489,3 +489,11 @@ html[data-theme="cosy-dark-disabled"] .notebook-margin-line {
 .mc-more li { margin: .15rem 0; line-height: 1.45; }
 .mc-turn { margin-top: 1rem; }
 .mc-turn .gazette-quiz-card { margin: 0; }
+
+/* COSY pill/badge language (canonical, mirrors COSYlanguages) */
+.chip {
+  border-radius: 100px;
+  padding: 8px 14px;
+  font-weight: 700;
+  font-size: 0.875rem;
+}
