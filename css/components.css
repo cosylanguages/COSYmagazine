@@ -2028,3 +2028,11 @@ body.page-privacy .wa-fab,
   font-weight: 800;
   font-size: 0.72rem;
 }
+
+/* COSY badge sub-type language (canonical) */
+.badge-tag-uppercase {
+  border-radius: 100px;
+  padding: 4px 12px;
+  font-weight: 800;
+  font-size: 0.72rem;
+}
