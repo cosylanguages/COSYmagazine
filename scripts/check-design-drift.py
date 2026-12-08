@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""COSY design drift guard.
+"""COSYlanguages design drift guard.
 
 Fails when this repo's design tokens diverge from the COSYlanguages canonical
 contract, or when dark mode is reintroduced.
@@ -152,7 +152,7 @@ def main():
         print("Design drift detected:\n")
         for v in violations:
             print("  - " + v)
-        print("\nThe COSY design contract drifted from the canonical COSYlanguages system.")
+        print("\nThe COSYlanguages design contract drifted from the canonical COSYlanguages system.")
         return 1
 
     print("design-drift: OK — canonical tokens and light-only mode intact")
