@@ -1620,7 +1620,7 @@ body.page-privacy .wa-fab,
   color: white;
 }
 .course-card-relocation {
-  background: linear-gradient(135deg, #d66161, #8a2a2a);
+  background: linear-gradient(135deg, #0CA2B0, #087A80);
   color: white;
 }
 .course-card-upcoming {
@@ -1641,7 +1641,7 @@ body.page-privacy .wa-fab,
 .btn-card-white[data-accent="plum"] { --btn-accent-color: var(--plum); }
 .btn-card-white[data-accent="green"] { --btn-accent-color: var(--green); }
 .btn-card-white[data-accent="navy"] { --btn-accent-color: var(--navy); }
-.btn-card-white[data-accent="relocation"] { --btn-accent-color: #d66161; }
+.btn-card-white[data-accent="relocation"] { --btn-accent-color: #0CA2B0; }
 
 /* Coming Soon Clean CSS Classes */
 .coming-soon-cta-sec {
