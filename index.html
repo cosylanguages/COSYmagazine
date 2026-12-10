@@ -69,7 +69,7 @@
           <label class="visually-hidden" for="ns-q" data-i18n="index.search_label">Search articles</label>
           <input id="ns-q" class="ns-search" type="search" placeholder="Search articles…" data-i18n="index.search_placeholder" autocomplete="off">
           <label class="visually-hidden" for="ns-lang" data-i18n="index.read_in_label">Read in</label>
-          <select id="ns-lang" class="ns-select"></select>
+          <select id="ns-lang" class="ns-select" data-language-menu data-language-more-label="+ 9 languages"></select>
         </div>
         <div class="ns-row">
           <div class="ns-chips" id="ns-desks" role="group" aria-label="Desks"></div>
@@ -105,7 +105,8 @@
 
   <script src="js/cms-auth.js"></script>
   <script src="js/languages.js"></script>
-  <script src="js/shell.js"></script>
+  <script src="shared/vendor/language-menu.js" defer></script>
+<script src="js/shell.js"></script>
   <script type="module">
     import { renderCover } from './js/art/generator.js';
 
@@ -277,6 +278,7 @@
       $('ns-lang').innerHTML = SUPPORTED.map((l) => `<option value="${l}">${esc(LANG_NAMES[l])} · ${esc(LANG_LEVELS[l])}</option>`).join('') +
         `<option value="all">${esc(tr('index.all_languages', 'All languages'))}</option>`;
       $('ns-lang').value = effLang();
+      if (window.COSYLanguageMenu) window.COSYLanguageMenu.rebuild($('ns-lang'));
       $('ns-q').value = state.q;
     }
 
