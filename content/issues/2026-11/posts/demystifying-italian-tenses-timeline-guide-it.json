@@ -47,7 +47,7 @@
   "blocks": [
     {
       "type": "paragraph",
-      "text": "<div class=\"november-issue-banner\">\n    <div class=\"november-banner-badge\">🎓 Vol. 2026.11 — Accademia di Novembre</div>\n    <div class=\"november-banner-content\">\n        <h4>Edizione Speciale: Smontare i tempi verbali italiani</h4>\n        <p>Benvenuti nel numero speciale dell'Accademia di Novembre! Scopri la mappa cronologica dei tempi verbali, il congiuntivo ed elementi scritti a mano.</p>\n    </div>\n</div>"
+      "text": "<div class=\"november-issue-banner\">\n    <div class=\"november-banner-badge\">Vol. 2026.11 — Accademia di Novembre</div>\n    <div class=\"november-banner-content\">\n        <h4>Edizione Speciale: Smontare i tempi verbali italiani</h4>\n        <p>Benvenuti nel numero speciale dell'Accademia di Novembre! Scopri la mappa cronologica dei tempi verbali, il congiuntivo ed elementi scritti a mano.</p>\n    </div>\n</div>"
     },
     {
       "type": "culture-bite",
@@ -73,7 +73,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Molti studenti di italiano si scoraggiano davanti alle tabelle dei verbi: quattro modi finiti, otto tempi nell'indicativo, il congiuntivo, il condizionale, il passato remoto, i verbi irregolari e per di più la scelta tra *avere* ed *essere*. I metodi tradizionali rovesciano tutte le desinenze addosso a chi studia in un colpo solo, e il risultato è un sovraccarico cognitivo. In realtà, per padroneggiare i tempi verbali italiani basta un'espansione visiva, passo dopo passo: un approccio a linea del tempo, costruito gruppo per gruppo. Il segreto è non memorizzare le forme come elenchi isolati, ma collegare ogni tempo a una domanda precisa: *quando è successo? È finito o era in corso? È un fatto, un'ipotesi o un'emozione?* <span class=\"handwritten-note\">💡 Consiglio: impara prima i 5 tempi fondamentali!</span>",
+      "text": "Molti studenti di italiano si scoraggiano davanti alle tabelle dei verbi: quattro modi finiti, otto tempi nell'indicativo, il congiuntivo, il condizionale, il passato remoto, i verbi irregolari e per di più la scelta tra *avere* ed *essere*. I metodi tradizionali rovesciano tutte le desinenze addosso a chi studia in un colpo solo, e il risultato è un sovraccarico cognitivo. In realtà, per padroneggiare i tempi verbali italiani basta un'espansione visiva, passo dopo passo: un approccio a linea del tempo, costruito gruppo per gruppo. Il segreto è non memorizzare le forme come elenchi isolati, ma collegare ogni tempo a una domanda precisa: *quando è successo? È finito o era in corso? È un fatto, un'ipotesi o un'emozione?* <span class=\"handwritten-note\">Consiglio: impara prima i 5 tempi fondamentali!</span>",
       "say": "In questa guida scomponiamo i tempi verbali italiani in sei gruppi visivi e concludiamo con un confronto chiaro tra l'italiano parlato di ogni giorno e l'italiano scritto, formale e letterario.",
       "beat": {
         "duration": 1000,
@@ -83,7 +83,7 @@
     },
     {
       "type": "paragraph",
-      "text": "<div class=\"printable-reference-card\">\n    <div class=\"printable-reference-header\">\n        <h3 class=\"printable-reference-title\">📋 Scheda di Riferimento: Matrice dei Tempi Italiani</h3>\n        <button class=\"print-download-btn\" data-action=\"print\">🖨️ Stampa / Salva Scheda PDF</button>\n    </div>\n    <table class=\"printable-reference-table\">\n        <thead>\n            <tr>\n                <th>Tempo / Modo</th>\n                <th>Struttura Chiave</th>\n                <th>Parola Segnale</th>\n                <th>Uso Principale</th>\n            </tr>\n        </thead>\n        <tbody>\n            <tr><td>Presente</td><td>Radice + desinenza (-o, -i, -a...)</td><td>oggi, di solito, ogni giorno</td><td>Abitudini, fatti, stato attuale</td></tr>\n            <tr><td>Passato Prossimo</td><td>avere/essere + participio passato</td><td>ieri, stamattina, l'anno scorso</td><td>Azione conclusa con legame al presente</td></tr>\n            <tr><td>Imperfetto</td><td>Radice + -avo, -evo, -ivo</td><td>mentre, una volta, da bambino</td><td>Sfondo, abitudine passata, descrizione</td></tr>\n            <tr><td>Trapassato Prossimo</td><td>avevo/ero + participio passato</td><td>già, prima che, non ancora</td><td>Azione anteriore a un altro fatto passato</td></tr>\n            <tr><td>Passato Remoto</td><td>Radice + -ai, -ei, -ii (forme proprie)</td><td>nel 1492, un tempo</td><td>Storia, narrativa, passato lontano</td></tr>\n            <tr><td>Futuro Semplice</td><td>Radice + -erò, -erai, -erà</td><td>domani, l'anno prossimo</td><td>Progetti, previsioni, ipotesi sul presente</td></tr>\n            <tr><td>Condizionale Presente</td><td>Radice + -erei, -eresti, -erebbe</td><td>vorrei, se potessi</td><td>Cortesia, desideri, ipotesi</td></tr>\n            <tr><td>Congiuntivo Presente</td><td>che + forma in -i / -a</td><td>penso che, spero che, bisogna che</td><td>Opinione, dubbio, emozione</td></tr>\n        </tbody>\n    </table>\n</div>"
+      "text": "<div class=\"printable-reference-card\">\n    <div class=\"printable-reference-header\">\n        <h3 class=\"printable-reference-title\">Scheda di Riferimento: Matrice dei Tempi Italiani</h3>\n        <button class=\"print-download-btn\" data-action=\"print\">Stampa / Salva Scheda PDF</button>\n    </div>\n    <table class=\"printable-reference-table\">\n        <thead>\n            <tr>\n                <th>Tempo / Modo</th>\n                <th>Struttura Chiave</th>\n                <th>Parola Segnale</th>\n                <th>Uso Principale</th>\n            </tr>\n        </thead>\n        <tbody>\n            <tr><td>Presente</td><td>Radice + desinenza (-o, -i, -a...)</td><td>oggi, di solito, ogni giorno</td><td>Abitudini, fatti, stato attuale</td></tr>\n            <tr><td>Passato Prossimo</td><td>avere/essere + participio passato</td><td>ieri, stamattina, l'anno scorso</td><td>Azione conclusa con legame al presente</td></tr>\n            <tr><td>Imperfetto</td><td>Radice + -avo, -evo, -ivo</td><td>mentre, una volta, da bambino</td><td>Sfondo, abitudine passata, descrizione</td></tr>\n            <tr><td>Trapassato Prossimo</td><td>avevo/ero + participio passato</td><td>già, prima che, non ancora</td><td>Azione anteriore a un altro fatto passato</td></tr>\n            <tr><td>Passato Remoto</td><td>Radice + -ai, -ei, -ii (forme proprie)</td><td>nel 1492, un tempo</td><td>Storia, narrativa, passato lontano</td></tr>\n            <tr><td>Futuro Semplice</td><td>Radice + -erò, -erai, -erà</td><td>domani, l'anno prossimo</td><td>Progetti, previsioni, ipotesi sul presente</td></tr>\n            <tr><td>Condizionale Presente</td><td>Radice + -erei, -eresti, -erebbe</td><td>vorrei, se potessi</td><td>Cortesia, desideri, ipotesi</td></tr>\n            <tr><td>Congiuntivo Presente</td><td>che + forma in -i / -a</td><td>penso che, spero che, bisogna che</td><td>Opinione, dubbio, emozione</td></tr>\n        </tbody>\n    </table>\n</div>"
     },
     {
       "type": "heading",
@@ -151,7 +151,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Ogni zona del tempo è accompagnata da parole chiave inconfondibili. Riconoscerle dice subito al tuo cervello in quale punto della linea ti trovi. In italiano i marcatori aiutano soprattutto a scegliere tra *passato prossimo* e *imperfetto*: parole come *ieri*, *una volta sola* o *all'improvviso* chiamano il passato prossimo, mentre *di solito*, *ogni estate*, *da piccolo* o *mentre* chiamano l'imperfetto. <span class=\"notebook-margin-note\">✍️ Segnali: «Ieri» = passato prossimo, «Già» = trapassato prossimo, «Ogni giorno» = presente o imperfetto!</span>",
+      "text": "Ogni zona del tempo è accompagnata da parole chiave inconfondibili. Riconoscerle dice subito al tuo cervello in quale punto della linea ti trovi. In italiano i marcatori aiutano soprattutto a scegliere tra *passato prossimo* e *imperfetto*: parole come *ieri*, *una volta sola* o *all'improvviso* chiamano il passato prossimo, mentre *di solito*, *ogni estate*, *da piccolo* o *mentre* chiamano l'imperfetto. <span class=\"notebook-margin-note\">Segnali: «Ieri» = passato prossimo, «Già» = trapassato prossimo, «Ogni giorno» = presente o imperfetto!</span>",
       "say": "Parole come ieri o due giorni fa ti ancorano al passato, adesso o in questo momento ti legano al presente, e domani o l'anno prossimo ti mandano nel futuro.",
       "beat": {
         "duration": 1000,
@@ -162,9 +162,9 @@
     {
       "type": "table",
       "headers": [
-        "Marcatori del passato 🕰️",
-        "Marcatori del presente ⏳",
-        "Marcatori del futuro 🚀"
+        "Marcatori del passato 🕰",
+        "Marcatori del presente ",
+        "Marcatori del futuro "
       ],
       "rows": [
         [
@@ -396,7 +396,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Ecco la regola d'oro per non sbagliare mai:\n\n- **Imperfetto**: descrive lo sfondo, la durata, uno stato d'animo o un'abitudine nel passato (*Pioveva e c'era molto traffico*).\n- **Passato prossimo**: esprime un evento preciso e concluso che fa avanzare l'azione (*All'improvviso è squillato il telefono*). <span class=\"notebook-margin-note\">✍️ Nota: Imperfetto = scenografia, Passato prossimo = azione!</span>",
+      "text": "Ecco la regola d'oro per non sbagliare mai:\n\n- **Imperfetto**: descrive lo sfondo, la durata, uno stato d'animo o un'abitudine nel passato (*Pioveva e c'era molto traffico*).\n- **Passato prossimo**: esprime un evento preciso e concluso che fa avanzare l'azione (*All'improvviso è squillato il telefono*). <span class=\"notebook-margin-note\">Nota: Imperfetto = scenografia, Passato prossimo = azione!</span>",
       "say": "L'imperfetto crea la scenografia del passato, mentre il passato prossimo inserisce le azioni puntuali e concluse.",
       "beat": {
         "duration": 1500,
@@ -834,8 +834,8 @@
     {
       "type": "table",
       "headers": [
-        "Italiano parlato 🗣️",
-        "Italiano scritto e formale 📝",
+        "Italiano parlato ",
+        "Italiano scritto e formale ",
         "Priorità di studio"
       ],
       "rows": [
@@ -1094,7 +1094,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "📚 Per approfondire",
+      "text": "Per approfondire",
       "webOnly": true,
       "listId": "refs"
     },

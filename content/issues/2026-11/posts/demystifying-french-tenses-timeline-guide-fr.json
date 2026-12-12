@@ -47,7 +47,7 @@
   "blocks": [
     {
       "type": "paragraph",
-      "text": "<div class=\"november-issue-banner\">\n    <div class=\"november-banner-badge\">🎓 Vol. 2026.11 — Académie de novembre</div>\n    <div class=\"november-banner-content\">\n        <h4>Édition Spéciale : Démystifier les temps en français</h4>\n        <p>Bienvenue dans notre numéro spécial Académie de novembre ! Maîtrisez la chronologie des temps, l'imparfait vs passé composé et l'ancrage conversationnel.</p>\n    </div>\n</div>"
+      "text": "<div class=\"november-issue-banner\">\n    <div class=\"november-banner-badge\">Vol. 2026.11 — Académie de novembre</div>\n    <div class=\"november-banner-content\">\n        <h4>Édition Spéciale : Démystifier les temps en français</h4>\n        <p>Bienvenue dans notre numéro spécial Académie de novembre ! Maîtrisez la chronologie des temps, l'imparfait vs passé composé et l'ancrage conversationnel.</p>\n    </div>\n</div>"
     },
     {
       "type": "heading",
@@ -62,8 +62,8 @@
     },
     {
       "type": "paragraph",
-      "text": "Le français n'a pas douze temps à avaler d'un coup : il a surtout <strong>huit repères</strong> qui font presque tout le travail. Sur la ligne du temps, il y a le passé, le présent et le futur ; mais le français ajoute une seconde question, plus subtile : l'action est-elle <em>vue de l'extérieur, comme un événement terminé</em> (passé composé), ou <em>vue de l'intérieur, comme un décor ou une habitude</em> (imparfait) ? Ce guide suit la grammaire de référence (Riegel, Pellat et Rioul) et vous donne, pour chaque temps, sa forme, son emploi et trois exemples à imiter. <span class=\"handwritten-note\">💡 Astuce : apprenez les temps par paires, pas un par un !</span>",
-      "say": "Le français n'a pas douze temps à avaler d'un coup : il a surtout huit repères qui font presque tout le travail. Sur la ligne du temps, il y a le passé, le présent et le futur ; mais le français ajoute une seconde question, plus subtile : l'action est-elle vue de l'extérieur, comme un événement terminé (passé composé), ou vue de l'intérieur, comme un décor ou une habitude (imparfait) ? Ce guide suit la grammaire de référence (Riegel, Pellat et Rioul) et vous donne, pour chaque temps, sa forme, son emploi et trois exemples à imiter. 💡 Astuce : apprenez les temps par paires, pas un par un !",
+      "text": "Le français n'a pas douze temps à avaler d'un coup : il a surtout <strong>huit repères</strong> qui font presque tout le travail. Sur la ligne du temps, il y a le passé, le présent et le futur ; mais le français ajoute une seconde question, plus subtile : l'action est-elle <em>vue de l'extérieur, comme un événement terminé</em> (passé composé), ou <em>vue de l'intérieur, comme un décor ou une habitude</em> (imparfait) ? Ce guide suit la grammaire de référence (Riegel, Pellat et Rioul) et vous donne, pour chaque temps, sa forme, son emploi et trois exemples à imiter. <span class=\"handwritten-note\">Astuce : apprenez les temps par paires, pas un par un !</span>",
+      "say": "Le français n'a pas douze temps à avaler d'un coup : il a surtout huit repères qui font presque tout le travail. Sur la ligne du temps, il y a le passé, le présent et le futur ; mais le français ajoute une seconde question, plus subtile : l'action est-elle vue de l'extérieur, comme un événement terminé (passé composé), ou vue de l'intérieur, comme un décor ou une habitude (imparfait) ? Ce guide suit la grammaire de référence (Riegel, Pellat et Rioul) et vous donne, pour chaque temps, sa forme, son emploi et trois exemples à imiter. Astuce : apprenez les temps par paires, pas un par un !",
       "beat": {
         "duration": 1000,
         "camera": "focus",
@@ -72,7 +72,7 @@
     },
     {
       "type": "paragraph",
-      "text": "<div class=\"printable-reference-card\">\n    <div class=\"printable-reference-header\">\n        <h3 class=\"printable-reference-title\">📋 Fiche à imprimer : la carte des temps français</h3>\n        <button class=\"print-download-btn\" data-action=\"print\">🖨️ Imprimer / enregistrer en PDF</button>\n    </div>\n    <table class=\"printable-reference-table\">\n        <thead>\n            <tr><th>Temps</th><th>Formation</th><th>Mots-signaux</th><th>Emploi principal</th></tr>\n        </thead>\n        <tbody>\n            <tr><td>Présent</td><td>radical + -e, -es, -e, -ons, -ez, -ent</td><td>en ce moment, tous les jours, depuis</td><td>Maintenant, habitudes, vérités générales</td></tr><tr><td>Passé composé</td><td>avoir / être (présent) + participe passé</td><td>hier, soudain, ce matin</td><td>Événement terminé, première plan</td></tr><tr><td>Imparfait</td><td>radical de nous + -ais, -ais, -ait, -ions, -iez, -aient</td><td>autrefois, souvent, pendant que</td><td>Décor, habitude passée, action en cours</td></tr><tr><td>Plus-que-parfait</td><td>avoir / être (imparfait) + participe passé</td><td>déjà, jamais, avant</td><td>Passé du passé</td></tr><tr><td>Futur proche</td><td>aller (présent) + infinitif</td><td>bientôt, ce soir, tout de suite</td><td>Futur imminent ou certain</td></tr><tr><td>Futur simple</td><td>infinitif (ou radical irrégulier) + -ai, -as, -a, -ons, -ez, -ont</td><td>demain, un jour, dès que</td><td>Prédiction, promesse, projet</td></tr><tr><td>Conditionnel présent</td><td>radical du futur + -ais, -ais, -ait, -ions, -iez, -aient</td><td>si + imparfait, peut-être</td><td>Politesse, hypothèse, conseil</td></tr><tr><td>Subjonctif présent</td><td>que + radical de ils + -e, -es, -e, -ions, -iez, -ent</td><td>il faut que, bien que, pour que</td><td>Nécessité, volonté, émotion, doute</td></tr>\n        </tbody>\n    </table>\n</div>"
+      "text": "<div class=\"printable-reference-card\">\n    <div class=\"printable-reference-header\">\n        <h3 class=\"printable-reference-title\">Fiche à imprimer : la carte des temps français</h3>\n        <button class=\"print-download-btn\" data-action=\"print\">Imprimer / enregistrer en PDF</button>\n    </div>\n    <table class=\"printable-reference-table\">\n        <thead>\n            <tr><th>Temps</th><th>Formation</th><th>Mots-signaux</th><th>Emploi principal</th></tr>\n        </thead>\n        <tbody>\n            <tr><td>Présent</td><td>radical + -e, -es, -e, -ons, -ez, -ent</td><td>en ce moment, tous les jours, depuis</td><td>Maintenant, habitudes, vérités générales</td></tr><tr><td>Passé composé</td><td>avoir / être (présent) + participe passé</td><td>hier, soudain, ce matin</td><td>Événement terminé, première plan</td></tr><tr><td>Imparfait</td><td>radical de nous + -ais, -ais, -ait, -ions, -iez, -aient</td><td>autrefois, souvent, pendant que</td><td>Décor, habitude passée, action en cours</td></tr><tr><td>Plus-que-parfait</td><td>avoir / être (imparfait) + participe passé</td><td>déjà, jamais, avant</td><td>Passé du passé</td></tr><tr><td>Futur proche</td><td>aller (présent) + infinitif</td><td>bientôt, ce soir, tout de suite</td><td>Futur imminent ou certain</td></tr><tr><td>Futur simple</td><td>infinitif (ou radical irrégulier) + -ai, -as, -a, -ons, -ez, -ont</td><td>demain, un jour, dès que</td><td>Prédiction, promesse, projet</td></tr><tr><td>Conditionnel présent</td><td>radical du futur + -ais, -ais, -ait, -ions, -iez, -aient</td><td>si + imparfait, peut-être</td><td>Politesse, hypothèse, conseil</td></tr><tr><td>Subjonctif présent</td><td>que + radical de ils + -e, -es, -e, -ions, -iez, -ent</td><td>il faut que, bien que, pour que</td><td>Nécessité, volonté, émotion, doute</td></tr>\n        </tbody>\n    </table>\n</div>"
     },
     {
       "type": "heading",
@@ -125,9 +125,9 @@
     {
       "type": "table",
       "headers": [
-        "Marqueurs du passé 🕰️",
-        "Marqueurs du présent ⏳",
-        "Marqueurs du futur 🚀"
+        "Marqueurs du passé 🕰",
+        "Marqueurs du présent ",
+        "Marqueurs du futur "
       ],
       "rows": [
         [
@@ -959,7 +959,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "📚 Pour aller plus loin",
+      "text": "Pour aller plus loin",
       "webOnly": true,
       "listId": "refs"
     },

@@ -7,6 +7,7 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--cosy-nav-h, 58px) + .5rem);
     overflow-x: clip;
 }
 

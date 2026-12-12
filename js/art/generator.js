@@ -149,10 +149,14 @@ function wrapTitleText(title, maxCharsPerLine = 32) {
  * Full-bleed without empty side bands.
  * Light, warm paper-based aesthetics with torn-paper edges, washi tape, and hand-drawn doodles.
  */
+let coverRenderCount = 0;
+
 export function renderCover(post, options = {}) {
   const width = options.width || 800;
   const height = options.height || 450;
   const showText = options.showText !== false;
+  // Inline covers share one document; every filter/pattern id must be unique.
+  const uid = 'cover-' + (++coverRenderCount);
 
   const { palette, motif, seed, coverOverride, lang } = resolveArtDirection(post);
 
@@ -197,7 +201,7 @@ export function renderCover(post, options = {}) {
   ].join(' ');
 
   const tornPaperSvg = `
-    <g class="cover-torn-paper" filter="url(#soft-shadow)">
+    <g class="cover-torn-paper" filter="url(#${uid}-shadow)">
       <polygon points="${tornPoints}" fill="#FCF9F2" opacity="0.9" stroke="${accent2}" stroke-width="0.8" stroke-dasharray="3 2" />
     </g>
   `;
@@ -207,7 +211,7 @@ export function renderCover(post, options = {}) {
   const washiY = prng.rangeInt(15, 35);
   const washiRot = prng.rangeInt(-8, 8);
   const washiTapeSvg = `
-    <g transform="rotate(${washiRot} ${washiX + 60} ${washiY + 12})" filter="url(#soft-shadow)">
+    <g transform="rotate(${washiRot} ${washiX + 60} ${washiY + 12})" filter="url(#${uid}-shadow)">
       <rect x="${washiX}" y="${washiY}" width="120" height="24" rx="2" fill="${accent1}" opacity="0.45" />
       <line x1="${washiX}" y1="${washiY}" x2="${washiX}" y2="${washiY + 24}" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="2 2" opacity="0.7" />
       <line x1="${washiX + 120}" y1="${washiY}" x2="${washiX + 120}" y2="${washiY + 24}" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="2 2" opacity="0.7" />
@@ -291,7 +295,7 @@ export function renderCover(post, options = {}) {
     const kickerAccent = LANG_ACCENTS[lang] || accent1;
 
     textOverlay = `
-      <g class="cover-text-overlay" filter="url(#soft-shadow)">
+      <g class="cover-text-overlay" filter="url(#${uid}-shadow)">
         <!-- Warm paper card overlay -->
         <rect class="cover-overlay-box" x="${rectX}" y="${rectY}" width="${rectW}" height="${rectHeight}" rx="8" fill="#FCF9F2" opacity="0.96" stroke="${accent2}" stroke-width="1.2" />
         <text x="${rectX + padX}" y="${kickerY}" fill="${kickerAccent}" font-family="Fraunces, 'Lora', Georgia, serif" font-size="${kickerFontSize}" font-weight="bold" letter-spacing="1.5">${escapeXml(kicker.toUpperCase())} ${escapeXml(issueStr ? '• ' + issueStr : '')}</text>
@@ -316,7 +320,7 @@ export function renderCover(post, options = {}) {
 
     paperShapes += `
       <g transform="rotate(${rot} ${px + pw/2} ${py + ph/2})">
-        <rect x="${px}" y="${py}" width="${pw}" height="${ph}" rx="6" fill="${color}" opacity="0.3" stroke="${accent2}" stroke-width="1" filter="url(#soft-shadow)" />
+        <rect x="${px}" y="${py}" width="${pw}" height="${ph}" rx="6" fill="${color}" opacity="0.3" stroke="${accent2}" stroke-width="1" filter="url(#${uid}-shadow)" />
       </g>
     `;
   }
@@ -343,7 +347,7 @@ export function renderCover(post, options = {}) {
   const labelY = 20;
 
   const mastheadLabelSvg = `
-    <g class="cover-masthead-label" filter="url(#soft-shadow)">
+    <g class="cover-masthead-label" filter="url(#${uid}-shadow)">
       <rect x="${labelX}" y="${labelY}" width="${labelW}" height="${labelH}" rx="4" fill="#FCF9F2" opacity="0.95" stroke="${accent1}" stroke-width="1.2" />
       <text x="${labelX + 14}" y="${labelY + 20}" fill="${inkColor}" font-family="Fraunces, 'Lora', Georgia, serif" font-size="11" font-weight="bold" letter-spacing="1.4">${escapeXml(labelText)}</text>
     </g>
@@ -352,10 +356,10 @@ export function renderCover(post, options = {}) {
   return `
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" class="cosy-cover-art" data-motif="${motif}" data-seed="${escapeXml(seed)}" data-lang="${lang}">
       <defs>
-        <filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="140%">
+        <filter id="${uid}-shadow" x="-20%" y="-20%" width="140%" height="140%">
           <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#3C281E" flood-opacity="0.10" />
         </filter>
-        <filter id="paper-grain" x="0%" y="0%" width="100%" height="100%">
+        <filter id="${uid}-grain" x="0%" y="0%" width="100%" height="100%">
           <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" result="noise" />
           <feColorMatrix type="saturate" values="0" />
           <feComponentTransfer>
@@ -377,7 +381,7 @@ export function renderCover(post, options = {}) {
       ${underlineSvg}
       ${mastheadLabelSvg}
       ${textOverlay}
-      <rect width="${width}" height="${height}" filter="url(#paper-grain)" opacity="0.18" pointer-events="none" />
+      <rect width="${width}" height="${height}" filter="url(#${uid}-grain)" opacity="0.18" pointer-events="none" />
     </svg>
   `.trim();
 }

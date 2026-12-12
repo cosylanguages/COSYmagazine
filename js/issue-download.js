@@ -132,7 +132,7 @@
 
     modal.innerHTML = `
       <div class="issue-download-card ${isError ? 'is-error' : ''}">
-        <span class="issue-download-kicker">${isError ? '⚠️ DOWNLOAD NOTICE' : 'COSYMAGAZINE • DIGITAL ARCHIVE'}</span>
+        <span class="issue-download-kicker">${isError ? 'DOWNLOAD NOTICE' : 'COSYMAGAZINE • DIGITAL ARCHIVE'}</span>
         <h3 class="issue-download-title" id="issue-feedback-title">${escapeHtml(title)}</h3>
         <p class="issue-download-message">${escapeHtml(message)}</p>
         <div class="issue-download-actions">

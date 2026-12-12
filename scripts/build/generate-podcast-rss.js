@@ -138,7 +138,7 @@ function generatePodcastRss() {
       <guid isPermaLink="true">${escapeXml(item.url)}</guid>
       <pubDate>${item.pubDate}</pubDate>
       <description>${escapeXml(item.description)}</description>
-      <content:encoded><![CDATA[<p>${escapeXml(item.description)}</p><p>📜 <a href="${item.scriptUrl}">Teleprompter Script</a> | 📺 <a href="${item.stageUrl}">16:9 Stage Deck</a></p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>${escapeXml(item.description)}</p><p><a href="${item.scriptUrl}">Teleprompter Script</a> | <a href="${item.stageUrl}">16:9 Stage Deck</a></p>]]></content:encoded>
       <enclosure url="${escapeXml(item.audioUrl)}" type="${item.audioMime}"${item.audioLength != null ? ` length="${item.audioLength}"` : ''} />
       <itunes:episode>${item.epNum}</itunes:episode>
       <itunes:author>${escapeXml(item.author)}</itunes:author>

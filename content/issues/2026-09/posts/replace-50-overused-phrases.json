@@ -45,7 +45,7 @@
   "blocks": [
     {
       "type": "paragraph",
-      "text": "<div class=\"september-issue-banner\">\n    <div class=\"september-banner-badge\">⛰️ Vol. 2026.09 — Me vs Intermediate Plateau</div>\n    <div class=\"september-banner-content\">\n        <h4>Special Edition: Breaking the B1–B2 Ceiling</h4>\n        <p>Welcome to our September notebook special issue! Discover natural upgrades, stronger adjectives, and precise verb synonyms to overcome the intermediate plateau.</p>\n    </div>\n</div>"
+      "text": "<div class=\"september-issue-banner\">\n    <div class=\"september-banner-badge\">Vol. 2026.09 — Me vs Intermediate Plateau</div>\n    <div class=\"september-banner-content\">\n        <h4>Special Edition: Breaking the B1–B2 Ceiling</h4>\n        <p>Welcome to our September notebook special issue! Discover natural upgrades, stronger adjectives, and precise verb synonyms to overcome the intermediate plateau.</p>\n    </div>\n</div>"
     },
     {
       "type": "paragraph",
@@ -354,7 +354,7 @@
     },
     {
       "type": "paragraph",
-      "text": "\n<div class=\"print-table-wrapper\" style=\"margin: 2rem 0; padding: 1.25rem; background: var(--blog-paper-card, #ffffff); border: 2px solid var(--post-palette-accent, #0d9488); border-radius: 12px;\">\n    <div style=\"display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1rem; border-bottom: 1px solid var(--blog-border-delicate, rgba(74, 107, 80, 0.15)); padding-bottom: 0.75rem;\">\n        <div>\n            <h3 style=\"margin: 0; color: var(--post-palette-accent, #0d9488); font-family: var(--font-serif);\">📊 Complete Vocabulary Reference Table</h3>\n            <p style=\"margin: 0.25rem 0 0; font-size: 0.88rem; color: var(--ink-muted, #4a4a4a);\">Full list of B1 intermediate default expressions and B2 natural upgrades.</p>\n        </div>\n        <button type=\"button\" data-action=\"print\" class=\"blog-print-btn\" style=\"display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.5rem 1rem; background: var(--post-palette-accent, #0d9488); color: #ffffff; border: none; border-radius: 999px; font-weight: 700; cursor: pointer; font-size: 0.88rem;\">\n            🖨️ Print / Save Table (PDF)\n        </button>\n    </div>\n</div>\n"
+      "text": "\n<div class=\"print-table-wrapper\" style=\"margin: 2rem 0; padding: 1.25rem; background: var(--blog-paper-card, #ffffff); border: 2px solid var(--post-palette-accent, #0d9488); border-radius: 12px;\">\n    <div style=\"display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1rem; border-bottom: 1px solid var(--blog-border-delicate, rgba(74, 107, 80, 0.15)); padding-bottom: 0.75rem;\">\n        <div>\n            <h3 style=\"margin: 0; color: var(--post-palette-accent, #0d9488); font-family: var(--font-serif);\">Complete Vocabulary Reference Table</h3>\n            <p style=\"margin: 0.25rem 0 0; font-size: 0.88rem; color: var(--ink-muted, #4a4a4a);\">Full list of B1 intermediate default expressions and B2 natural upgrades.</p>\n        </div>\n        <button type=\"button\" data-action=\"print\" class=\"blog-print-btn\" style=\"display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.5rem 1rem; background: var(--post-palette-accent, #0d9488); color: #ffffff; border: none; border-radius: 999px; font-weight: 700; cursor: pointer; font-size: 0.88rem;\">\n            Print / Save Table (PDF)\n        </button>\n    </div>\n</div>\n"
     },
     {
       "type": "table",
@@ -628,7 +628,7 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "🌐 Multilingual Adaptations for FR, RU, IT & EL Learners"
+      "text": "Multilingual Adaptations for FR, RU, IT & EL Learners"
     },
     {
       "type": "paragraph",
@@ -637,7 +637,7 @@
     {
       "type": "heading",
       "level": 4,
-      "text": "🇫🇷 French (Phrases fréquentes & Opposés)"
+      "text": " French (Phrases fréquentes & Opposés)"
     },
     {
       "type": "list-item",
@@ -652,7 +652,7 @@
     {
       "type": "heading",
       "level": 4,
-      "text": "🇷🇺 Russian (Частые фразы и противоположности)"
+      "text": " Russian (Частые фразы и противоположности)"
     },
     {
       "type": "list-item",
@@ -667,7 +667,7 @@
     {
       "type": "heading",
       "level": 4,
-      "text": "🇮🇹 Italian (Frasi comuni e opposti)"
+      "text": " Italian (Frasi comuni e opposti)"
     },
     {
       "type": "list-item",
@@ -682,7 +682,7 @@
     {
       "type": "heading",
       "level": 4,
-      "text": "🇬🇷 Greek (Συχνές φράσεις & Αντίθετα)"
+      "text": " Greek (Συχνές φράσεις & Αντίθετα)"
     },
     {
       "type": "list-item",
@@ -722,7 +722,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "📚 Further reading",
+      "text": "Further reading",
       "webOnly": true,
       "listId": "refs"
     },

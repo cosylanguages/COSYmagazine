@@ -46,7 +46,7 @@
   "blocks": [
     {
       "type": "paragraph",
-      "text": "<div class=\"september-issue-banner\">\n    <div class=\"september-banner-badge\">⛰️ Vol. 2026.09 — Ενδιάμεσο Πλατώ B1–B2</div>\n    <div class=\"september-banner-content\">\n        <h4>Ειδική Έκδοση: Ξεπερνώντας το Ενδιάμεσο Επίπεδο</h4>\n        <p>Καλώς ήρθατε στο ειδικό τετράδιο Σεπτεμβρίου! Ανακαλύψτε φυσικές εναλλακτικές φράσεις και ακριβή συνώνυμα.</p>\n    </div>\n</div>"
+      "text": "<div class=\"september-issue-banner\">\n    <div class=\"september-banner-badge\">Vol. 2026.09 — Ενδιάμεσο Πλατώ B1–B2</div>\n    <div class=\"september-banner-content\">\n        <h4>Ειδική Έκδοση: Ξεπερνώντας το Ενδιάμεσο Επίπεδο</h4>\n        <p>Καλώς ήρθατε στο ειδικό τετράδιο Σεπτεμβρίου! Ανακαλύψτε φυσικές εναλλακτικές φράσεις και ακριβή συνώνυμα.</p>\n    </div>\n</div>"
     },
     {
       "type": "paragraph",
@@ -778,7 +778,7 @@
     {
       "type": "heading",
       "level": 4,
-      "text": "🇬🇧 Αγγλικά"
+      "text": " Αγγλικά"
     },
     {
       "type": "list-item",
@@ -792,7 +792,7 @@
     {
       "type": "heading",
       "level": 4,
-      "text": "🇮🇹 Ιταλικά"
+      "text": " Ιταλικά"
     },
     {
       "type": "list-item",
@@ -806,7 +806,7 @@
     {
       "type": "heading",
       "level": 4,
-      "text": "🇪🇸 Ισπανικά"
+      "text": " Ισπανικά"
     },
     {
       "type": "list-item",
@@ -849,7 +849,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "📚 Για περαιτέρω ανάγνωση",
+      "text": "Για περαιτέρω ανάγνωση",
       "webOnly": true,
       "listId": "refs"
     },

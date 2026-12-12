@@ -121,7 +121,7 @@ function renderPostPage(ctx) {
         <header class="gazette-masthead">
             <div class="gazette-masthead-top">
                 <div class="gazette-masthead-left">
-                    <a href="https://cosylanguages.github.io/COSYlanguages/" class="gazette-home-link" title="COSYlanguages Home">🏡 Home</a>
+                    <a href="https://cosylanguages.github.io/COSYlanguages/" class="gazette-home-link" title="COSYlanguages Home">Home</a>
                     <span class="gazette-link-sep">•</span>
                     <a href="index.html" class="gazette-back-link" data-i18n="blog.back_to_hub">${escapeHtml(backToHubText)}</a>
                 </div>
@@ -156,8 +156,8 @@ function renderPostPage(ctx) {
                         <span><span data-i18n="blog.written_by">${escapeHtml(writtenByText)}</span> <strong>${escapeHtml(authorName)}</strong></span>
                     </div>
                     <div class="byline-meta">
-                        <span>📅 ${escapeHtml(post.date)}</span>
-                        <span>⏱️ ${post.readingTime} <span data-i18n="blog.min_read">${escapeHtml(minReadText)}</span></span>
+                        <span>${escapeHtml(post.date)}</span>
+                        <span>${post.readingTime} <span data-i18n="blog.min_read">${escapeHtml(minReadText)}</span></span>
                         <span class="stamp-sticker">${escapeHtml(post.level || 'A1–B2')}</span>
                         ${post.podcast ? `<span class="stamp-sticker">${escapeHtml(epBadgeText)}</span>` : ''}
                     </div>
@@ -182,7 +182,7 @@ function renderPostPage(ctx) {
             </div>` : ''}
 
             <div class="gazette-folio">
-                <span>🗞️ COSYmagazine${issueNum ? ` • ${escapeHtml(issueNum)}` : ''}</span>
+                <span>COSYmagazine${issueNum ? ` • ${escapeHtml(issueNum)}` : ''}</span>
                 <a href="index.html" class="read-more-link" data-i18n="blog.return_to_index">${escapeHtml(returnToIndexText)}</a>
                 <span>${escapeHtml(pageXofYText)}</span>
             </div>

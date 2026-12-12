@@ -81,6 +81,18 @@
     });
     root.lang = uiLang();
     refreshEcosystemChrome();
+    syncNavHeight();
+  }
+
+  // The sticky newsstand filter and in-page anchors both need the real rendered
+  // nav height. It changes with language and viewport width, so publish it as a
+  // CSS variable instead of hard-coding breakpoint guesses.
+  var navResizeObserver = null;
+  function syncNavHeight() {
+    var host = document.getElementById('cosy-nav');
+    if (!host) return;
+    var height = Math.round(host.getBoundingClientRect().height);
+    if (height > 0) root.style.setProperty('--cosy-nav-h', height + 'px');
   }
 
   // The shared strip renders once with the document language. Listing pages can
@@ -105,6 +117,8 @@
   }
 
   /* ── Theme ────────────────────────────────────────────────────── */
+  var MOON_ICON = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>';
+  var SUN_ICON = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
   function isDark() {
     var attr = root.getAttribute('data-theme');
     if (attr) return attr === 'dark';
@@ -115,7 +129,7 @@
     document.body.classList.toggle('theme-dark', dark);
     store('cosy.theme', dark ? 'dark' : 'light'); store('cosy_theme', dark ? 'dark' : 'light');
     var b = document.getElementById('bn-theme');
-    if (b) { b.textContent = dark ? '☀️' : '🌙'; b.setAttribute('aria-pressed', String(dark)); }
+    if (b) { b.innerHTML = dark ? SUN_ICON : MOON_ICON; b.setAttribute('aria-pressed', String(dark)); }
   }
 
   /* ── Top bar ──────────────────────────────────────────────────── */
@@ -139,7 +153,7 @@
     } catch (e) {}
 
     var studioLink = isFounder
-      ? '<a href="editor.html" class="bn-studio-link" title="Founder Magazine Studio" style="font-size: 0.8rem; font-weight: 700; color: #f59e0b; margin-left: 0.5rem; text-decoration: none;">👑 Studio</a>'
+      ? '<a href="editor.html" class="bn-studio-link" title="Founder Magazine Studio" style="font-size: 0.8rem; font-weight: 700; color: #f59e0b; margin-left: 0.5rem; text-decoration: none;">Studio</a>'
       : '';
 
     // The homepage is the story feed; the issues live on their own page.
@@ -152,23 +166,29 @@
     var isArticle = document.body.classList.contains('gazette-body');
 
     host.className = 'bn';
+    host.setAttribute('aria-label', 'COSYmagazine');
     host.innerHTML =
       '<div class="bn-inner">' +
-        '<a class="bn-brand" href="index.html"><img src="images/logo.png" alt="" width="30" height="30"><span>COSY<b>magazine</b></span></a>' +
-        '<nav class="bn-links" aria-label="COSYmagazine">' +
+        '<a class="bn-brand" href="index.html"><img src="images/logo-60.png" srcset="images/logo-60.png 1x, images/logo-120.png 2x" alt="" width="30" height="30" decoding="async"><span>COSY<b>magazine</b></span></a>' +
+        '<div class="bn-links">' +
           '<a href="index.html"' + (isHome ? ' aria-current="page"' : '') + ' data-i18n="nav.stories">Stories</a>' +
           '<a href="issues-catalog.html"' + (isIssues ? ' aria-current="page"' : '') + ' data-i18n="nav.magazine">Magazine</a>' +
           '<a href="podcast.html"' + (isPodcast ? ' aria-current="page"' : '') + ' data-i18n="nav.podcast">Podcast</a>' +
           (isArticle ? '' : '<span class="bn-eco" data-ecosystem-links></span>') +
-        '</nav>' +
+        '</div>' +
         '<div class="bn-actions">' + langSelect + studioLink +
-          '<button type="button" id="bn-theme" class="bn-icon" aria-label="Toggle dark mode" aria-pressed="false">🌙</button>' +
+          '<button type="button" id="bn-theme" class="bn-icon" aria-label="Toggle dark mode" data-i18n-aria-label="nav.toggle_theme" aria-pressed="false">' + MOON_ICON + '</button>' +
         '</div>' +
       '</div>';
     var sel = document.getElementById('bn-lang');
     if (sel) sel.addEventListener('change', function () { store('cosy_ui_lang', sel.value); store('cosy_last_language', sel.value); loadDict(function () { applyTranslations(); document.dispatchEvent(new CustomEvent('cosy:langchange', { detail: sel.value })); }); });
     document.getElementById('bn-theme').addEventListener('click', function () { setTheme(!isDark()); });
     setTheme(isDark());
+    syncNavHeight();
+    if (!navResizeObserver && window.ResizeObserver) {
+      navResizeObserver = new ResizeObserver(syncNavHeight);
+      navResizeObserver.observe(host);
+    }
   }
 
   // The ecosystem map stays out of the way until the reader reaches for the
@@ -201,18 +221,21 @@
   function buildFooter() {
     var host = document.getElementById('cosy-footer');
     if (!host) return;
+    var page = (location.pathname.split('/').pop() || '');
+    var isHome = page === '' || page === 'index.html';
     host.className = 'bf';
     host.innerHTML =
       '<div class="bf-inner">' +
-        '<div class="bf-brand"><a class="bn-brand" href="index.html"><img src="images/logo.png" alt="" width="30" height="30"><span>COSY<b>magazine</b></span></a>' +
+        '<div class="bf-brand"><a class="bn-brand" href="index.html"><img src="images/logo-60.png" srcset="images/logo-60.png 1x, images/logo-120.png 2x" alt="" width="30" height="30" decoding="async"><span>COSY<b>magazine</b></span></a>' +
           '<p data-i18n="footer.tagline">Short, speaking-first reads for people learning a language: words, grammar made cosy, and a podcast.</p></div>' +
-        '<nav class="bf-col" aria-label="Explore"><h3 data-i18n="footer.explore">Explore</h3>' +
+        '<nav class="bf-col" aria-labelledby="bf-explore"><h3 id="bf-explore" data-i18n="footer.explore">Explore</h3>' +
           '<a href="index.html" data-i18n="nav.stories">Stories</a><a href="issues-catalog.html" data-i18n="nav.magazine">Magazine</a><a href="podcast.html" data-i18n="nav.podcast">Podcast</a>' +
+          (isHome ? '<a href="#about" data-i18n="index.about_title">About COSYmagazine</a>' : '') +
           '<a href="' + ECO.practice + '" data-i18n="button.tryFreePractice">Free practice</a><a href="' + ECO.tools + '" data-i18n="footer.reference_tools">Reference tools</a></nav>' +
-        '<nav class="bf-col" aria-label="COSYlanguages"><h3 data-i18n="footer.cosylanguages">COSYlanguages</h3>' +
+        '<nav class="bf-col" aria-labelledby="bf-cosylanguages"><h3 id="bf-cosylanguages" data-i18n="footer.cosylanguages">COSYlanguages</h3>' +
           '<a href="' + ECO.courses + '" data-i18n="nav.courses">Courses</a><a href="' + ECO.quiz + '" data-i18n="nav.placement_quiz">Placement quiz</a>' +
           '<a href="' + ECO.events + '" data-i18n="nav.events">Events</a><a href="' + ECO.games + '" data-i18n="nav.games">Games</a></nav>' +
-        '<nav class="bf-col" aria-label="Contact"><h3 data-i18n="footer.contact">Contact</h3>' +
+        '<nav class="bf-col" aria-labelledby="bf-contact"><h3 id="bf-contact" data-i18n="footer.contact">Contact</h3>' +
           '<a href="https://wa.me/330766784195">WhatsApp</a><a href="https://t.me/cosylanguagesproject">Telegram</a>' +
           '<a href="mailto:cosylanguages@gmail.com">cosylanguages@gmail.com</a><a href="' + ECO.privacy + '" data-i18n="footer.privacy">Privacy</a></nav>' +
       '</div>' +
@@ -237,7 +260,7 @@ document.addEventListener('click', function (e) {
   if (card.getAttribute('data-done')) return;
   var ok = btn.getAttribute('data-correct') === 'true';
   btn.classList.add(ok ? 'is-right' : 'is-wrong');
-  btn.querySelector('.quiz-mark').textContent = ok ? '✅' : '❌';
+  btn.querySelector('.quiz-mark').textContent = ok ? '✓' : '✗';
   if (ok) {
     card.setAttribute('data-done', '1');
     card.querySelectorAll('.quiz-option-btn').forEach(function (b) { b.disabled = true; });

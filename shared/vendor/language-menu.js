@@ -57,12 +57,49 @@
         return (option && option.getAttribute && option.getAttribute('data-badge')) || BADGES[code] || code.toUpperCase();
     }
 
+    // Flip the dropdown above the trigger when the viewport has no room below,
+    // clamp it horizontally, and cap its height so it never opens off-screen.
+    function placeMenu(button, menu) {
+        menu.style.top = '';
+        menu.style.bottom = '';
+        menu.style.left = '';
+        menu.style.right = '';
+        menu.style.maxHeight = '';
+        menu.style.overflow = '';
+        var b = button.getBoundingClientRect();
+        var m = menu.getBoundingClientRect();
+        var gap = 6;
+        var nav = document.getElementById('cosy-nav');
+        var topBound = nav ? Math.max(0, nav.getBoundingClientRect().bottom) : 0;
+        var below = window.innerHeight - b.bottom - gap;
+        var above = b.top - topBound - gap;
+        if (m.height > below && above > below) {
+            menu.style.top = 'auto';
+            menu.style.bottom = 'calc(100% + .35rem)';
+        }
+        if (m.height > Math.max(below, above)) {
+            menu.style.maxHeight = Math.max(120, Math.max(below, above)) + 'px';
+            menu.style.overflow = 'auto';
+        }
+        var r = menu.getBoundingClientRect();
+        if (r.left < 8) {
+            menu.style.left = '0';
+            menu.style.right = 'auto';
+        } else if (r.right > window.innerWidth - 8) {
+            menu.style.right = '0';
+            menu.style.left = 'auto';
+        }
+    }
+
     function setOpen(button, menu, open, focusFirst) {
         button.setAttribute('aria-expanded', String(open));
         menu.hidden = !open;
-        if (open && focusFirst) {
-            var first = menu.querySelector('.clm-item');
-            if (first) first.focus();
+        if (open) {
+            placeMenu(button, menu);
+            if (focusFirst) {
+                var first = menu.querySelector('.clm-item');
+                if (first) first.focus();
+            }
         }
     }
 
@@ -200,6 +237,17 @@
             var inMore = Boolean(more.querySelector('.clm-item[data-code="' + selected.replace(/"/g, '\\"') + '"]'));
             moreButton.classList.toggle('is-active', inMore);
         }
+        // On a phone the main pills scroll horizontally; keep the selected one
+        // visible instead of leaving the row parked on English.
+        var active = wrapper.querySelector('.clm-pill[aria-pressed="true"]');
+        var main = wrapper.querySelector('.clm-main');
+        if (active && main && main.scrollWidth > main.clientWidth) {
+            var ar = active.getBoundingClientRect();
+            var mr = main.getBoundingClientRect();
+            if (ar.left < mr.left || ar.right > mr.right) {
+                main.scrollLeft += ar.left - mr.left - 8;
+            }
+        }
         wrapper.querySelectorAll('button').forEach(function (button) {
             button.disabled = select.disabled;
         });
@@ -253,7 +301,7 @@
             button.className = 'clm-more-btn';
             button.setAttribute('aria-haspopup', 'menu');
             button.setAttribute('aria-expanded', 'false');
-            var moreLabel = select.dataset.languageMoreLabel || ('+ ' + more.length + ' languages');
+            var moreLabel = (select.dataset.languageMoreLabel || '+ {n} languages').replace('{n}', more.length);
             button.innerHTML = '<span>' + moreLabel + '</span> <span aria-hidden="true">▾</span>';
             var menu = document.createElement('div');
             menu.className = 'clm-menu';

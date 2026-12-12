@@ -101,14 +101,14 @@ export class ScriptController {
     const getT = (key, fallback) => (typeof window !== 'undefined' && typeof window.t === 'function') ? window.t(key) || fallback : fallback;
 
     const exitViewText = getT('blog.exit_script_view', '← Exit Script View');
-    const podcastScriptModeText = getT('blog.podcast_script_mode', '🎙️ Podcast Script Mode');
-    const estDurationText = getT('blog.est_duration', '⏱️ Est. Duration:');
+    const podcastScriptModeText = getT('blog.podcast_script_mode', 'Podcast Script Mode');
+    const estDurationText = getT('blog.est_duration', 'Est. Duration:');
     const wordsCountText = getT('blog.words_count', 'words');
     const levelLabelText = getT('blog.level_label', 'Level:');
     const fontSizeText = getT('blog.font_size', 'Font Size');
     const autoScrollText = getT('blog.auto_scroll', 'Auto-Scroll');
     const mirrorGlassText = getT('blog.mirror_glass', 'Mirror Glass');
-    const flipMirrorText = getT('blog.flip_mirror', '🪞 Flip Mirror');
+    const flipMirrorText = getT('blog.flip_mirror', 'Flip Mirror');
     const exportScriptText = getT('blog.export_script', 'Export Script');
     const endOfScriptText = getT('blog.end_of_script', '--- END OF PODCAST SCRIPT ---');
 
@@ -123,9 +123,9 @@ export class ScriptController {
               <span class="teleprompter-badge" data-i18n="blog.podcast_script_mode">${this.escapeHtml(podcastScriptModeText)}</span>
               <span><span data-i18n="blog.est_duration">${this.escapeHtml(estDurationText)}</span> <strong>${estDurationFormatted}</strong></span>
               <span>•</span>
-              <span>📝 <strong>${this.totalWords}</strong> <span data-i18n="blog.words_count">${this.escapeHtml(wordsCountText)}</span></span>
+              <span><strong>${this.totalWords}</strong> <span data-i18n="blog.words_count">${this.escapeHtml(wordsCountText)}</span></span>
               <span>•</span>
-              <span>🌐 <span data-i18n="blog.level_label">${this.escapeHtml(levelLabelText)}</span> <strong>${this.escapeHtml(this.post.level || 'A1–B2')}</strong></span>
+              <span><span data-i18n="blog.level_label">${this.escapeHtml(levelLabelText)}</span> <strong>${this.escapeHtml(this.post.level || 'A1–B2')}</strong></span>
             </div>
           </div>
 
@@ -162,9 +162,9 @@ export class ScriptController {
             <div class="ctrl-group">
               <label data-i18n="blog.export_script">${this.escapeHtml(exportScriptText)}</label>
               <div class="btn-cluster">
-                <button type="button" id="tp-download-md" class="tp-btn tp-btn-accent">📥 .MD</button>
-                <button type="button" id="tp-download-txt" class="tp-btn tp-btn-accent">📥 .TXT</button>
-                <button type="button" id="tp-print" class="tp-btn">🖨️ Print</button>
+                <button type="button" id="tp-download-md" class="tp-btn tp-btn-accent">.MD</button>
+                <button type="button" id="tp-download-txt" class="tp-btn tp-btn-accent">.TXT</button>
+                <button type="button" id="tp-print" class="tp-btn">Print</button>
               </div>
             </div>
           </div>
@@ -195,10 +195,10 @@ export class ScriptController {
   renderBeatHtml(beat) {
     const highlightedSay = this.highlightForeignWords(beat.say);
     const directionBadge = beat.beatDirection?.camera
-      ? `<span class="beat-dir-badge">🎥 ${beat.beatDirection.camera}</span>`
+      ? `<span class="beat-dir-badge">${beat.beatDirection.camera}</span>`
       : '';
     const ipaBadge = beat.ipa
-      ? `<span class="beat-ipa-badge">🗣️ /${this.escapeHtml(beat.ipa)}/</span>`
+      ? `<span class="beat-ipa-badge">/${this.escapeHtml(beat.ipa)}/</span>`
       : '';
 
     return `

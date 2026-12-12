@@ -68,14 +68,14 @@ export class StageController {
       const readyText = getT('blog.ready_to_start', 'Ready to start presentation...');
       const outroTitle = getT('blog.outro_title', 'COSYlanguages');
       const outroSub = getT('blog.outro_subtitle', 'Learn languages naturally, conversationally, and beautifully.');
-      const cleanViewText = getT('blog.clean_view', '🔴 Clean View');
+      const cleanViewText = getT('blog.clean_view', 'Clean View');
 
       const podcastInfo = this.post.podcast || this.post.audio_podcast;
       const podcastAudioUrl = podcastInfo?.audioUrl || podcastInfo?.audio_url || '';
       const podcastCtaHtml = podcastAudioUrl ? `
         <div class="stage-outro-podcast-box">
           <a href="${this.escapeHtml(podcastAudioUrl)}" target="_blank" rel="noopener" class="stage-outro-podcast-btn">
-            🎙️ Listen to the Podcast Episode
+            Listen to the Podcast Episode
           </a>
         </div>
       ` : '';
@@ -113,7 +113,7 @@ export class StageController {
                 <p class="stage-outro-sub" data-i18n="blog.outro_subtitle">${this.escapeHtml(outroSub)}</p>
                 ${podcastCtaHtml}
                 <div class="stage-outro-footer">
-                  <a href="../index.html" class="stage-home-link">🏡 Return to COSYlanguages</a>
+                  <a href="../index.html" class="stage-home-link">Return to COSYlanguages</a>
                 </div>
               </div>
             </div>
@@ -214,7 +214,7 @@ export class StageController {
     } else if (block.type === 'culture-bite') {
       return `
         <div id="${id}" class="stage-card stage-block stage-culture-bite">
-          <h3>📌 ${this.parseMarkdown(block.title)}</h3>
+          <h3>${this.parseMarkdown(block.title)}</h3>
           <p>${this.parseMarkdown(block.content)}</p>
         </div>
       `;

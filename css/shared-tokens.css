@@ -186,8 +186,8 @@
     --focus-ring:                        0 0 0 3px rgba(65, 107, 73, 0.4);
 
     /* ── 7. Typography Scale & Font Stacks ──────────────────────────────── */
-    --cosy-font-sans:                    'Commissioner', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-    --cosy-font-serif:                   'Fraunces', 'Literata', Georgia, 'Times New Roman', serif;
+    --cosy-font-sans:                    'Commissioner', system-ui, -apple-system, 'Segoe UI', Roboto, 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif;
+    --cosy-font-serif:                   'Fraunces', 'Literata', Georgia, 'Times New Roman', 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', serif;
     --cosy-font-mono:                    'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
 
     --font-sans:                         var(--cosy-font-sans);
@@ -650,5 +650,5 @@ body.cosy-dark-disabled .cosy-ecosystem-strip {
 /* Light-only policy: dark mode removed; hide now-inert theme toggles. */
 #cosy-theme-toggle, .cosy-theme-toggle-btn, .cosy-theme-fab, #theme-btn,
 [data-cosy-theme-toggle], .cg-theme-btn, .dh-theme-btn, .ex-theme-btn,
-.st-theme-btn, .vd-theme-btn, #bn-theme, .theme-toggle, #themeToggle,
+.st-theme-btn, .vd-theme-btn, #bn-theme, #studio-theme-btn, .theme-toggle, #themeToggle,
 [data-theme-toggle], .theme-switch { display: none !important; }

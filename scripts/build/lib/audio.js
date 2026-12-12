@@ -74,8 +74,8 @@ function renderStaticPodcastBoxHtml(post, langDict, lang, podcastEmbed) {
     `;
   }
 
-  const externalBtn = podcast.externalUrl ? `<a href="${escapeHtml(podcast.externalUrl)}" target="_blank" rel="noopener" class="podcast-action-link" style="background: #1db954; color: #ffffff;" title="Listen on Spotify">🎧 Spotify</a>` : '';
-  const appleBtn = podcast.appleUrl ? `<a href="${escapeHtml(podcast.appleUrl)}" target="_blank" rel="noopener" class="podcast-action-link" style="background: #9933ff; color: #ffffff;" title="Listen on Apple Podcasts">🍏 Apple Podcasts</a>` : '';
+  const externalBtn = podcast.externalUrl ? `<a href="${escapeHtml(podcast.externalUrl)}" target="_blank" rel="noopener" class="podcast-action-link" style="background: #1db954; color: #ffffff;" title="Listen on Spotify">Spotify</a>` : '';
+  const appleBtn = podcast.appleUrl ? `<a href="${escapeHtml(podcast.appleUrl)}" target="_blank" rel="noopener" class="podcast-action-link" style="background: #9933ff; color: #ffffff;" title="Listen on Apple Podcasts">Apple Podcasts</a>` : '';
 
   return `
 <section class="cosy-podcast-box" aria-label="Podcast Episode Controls">
@@ -94,7 +94,7 @@ function renderStaticPodcastBoxHtml(post, langDict, lang, podcastEmbed) {
 
   <div class="podcast-box-body">
     <div class="podcast-title-row">
-      <h3 class="podcast-box-title">🎙️ ${escapeHtml(post.title || 'COSYlanguages Podcast Episode')}</h3>
+      <h3 class="podcast-box-title">${escapeHtml(post.title || 'COSYlanguages Podcast Episode')}</h3>
       <p class="podcast-box-dek">${escapeHtml(post.dek || post.summary || '')}</p>
     </div>
 

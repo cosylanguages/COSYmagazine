@@ -1,5 +1,8 @@
 /* COSYmagazine newsstand: warm, quiet, easy to filter. */
 .ns { max-width: 1180px; margin: 0 auto; padding: clamp(1.5rem, 4vw, 3rem) clamp(1rem, 4vw, 2rem) 0; color: var(--ink, #1c1917); }
+.ns:focus, .ns:focus-visible { outline: none; }
+.ns-skip { position: fixed; left: 1rem; top: -4rem; z-index: 100; padding: .7rem 1rem; border-radius: 999px; background: var(--warm-white, #fffdf8); color: var(--ink, #1c1917); font-weight: 700; text-decoration: none; box-shadow: 0 8px 24px -12px rgba(35,56,39,.5); }
+.ns-skip:focus { top: .75rem; }
 .ns-head { max-width: 46rem; margin-bottom: 1.75rem; }
 .ns-kicker { font: 700 .78rem/1 var(--font-sans, system-ui); letter-spacing: .12em; text-transform: uppercase; color: var(--cosy-color-primary, #3f6b4b); margin: 0 0 .75rem; }
 .ns h1 { font-family: var(--font-serif, Georgia, serif); font-weight: 560; font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.06; letter-spacing: -.015em; margin: 0 0 .9rem; text-wrap: balance; }
@@ -15,6 +18,7 @@
 .ns-hero-art { display: block; border-radius: 18px; overflow: hidden; box-shadow: 0 1px 2px rgba(35,56,39,.14), 0 18px 36px -22px rgba(35,56,39,.5); }
 .ns-hero-art svg, .ns-rail-art svg, .ns-card-art svg { display: block; width: 100%; height: auto; }
 .ns-hero-body { padding-top: 1.1rem; }
+.ns-hero-cta { margin: .9rem 0 .1rem; }
 .ns-hero-eyebrow { font: 700 .74rem/1.3 var(--font-sans, system-ui); letter-spacing: .1em; text-transform: uppercase; color: var(--cosy-color-primary, #3f6b4b); margin: 0 0 .55rem; }
 .ns-hero-lead h2 { font-family: var(--font-serif, Georgia, serif); font-weight: 560; font-size: clamp(1.9rem, 3.6vw, 2.9rem); line-height: 1.06; letter-spacing: -.015em; margin: 0 0 .7rem; text-wrap: balance; }
 .ns-hero-lead h2 a { color: inherit; text-decoration: none; }
@@ -56,24 +60,37 @@
 .ns-btn:hover { filter: brightness(1.08); }
 
 /* Filters */
-.ns-filters { position: sticky; top: 58px; z-index: 20; display: grid; gap: .75rem; padding: .85rem 0; margin-bottom: 1.25rem; background: color-mix(in srgb, var(--cream, #FAF7F2) 94%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border, rgba(74,107,80,.18)); }
+.ns-filters { position: sticky; top: var(--cosy-nav-h, 58px); z-index: 20; display: grid; gap: .75rem; padding: .85rem 0; margin-bottom: 1.25rem; background: rgba(250, 247, 242, .94); background: color-mix(in srgb, var(--cream, #FAF7F2) 94%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border, rgba(74,107,80,.18)); }
 .ns-row { display: flex; gap: .6rem; flex-wrap: wrap; align-items: center; }
 .ns-search { flex: 1 1 15rem; min-width: 0; height: 42px; padding: 0 1rem; border-radius: 999px; border: 1px solid var(--border, rgba(74,107,80,.3)); background: var(--warm-white, #fffdf8); color: inherit; font: inherit; }
 .ns-select { height: 42px; padding: 0 .9rem; border-radius: 999px; border: 1px solid var(--border, rgba(74,107,80,.3)); background: var(--warm-white, #fffdf8); color: inherit; font: inherit; font-size: .93rem; max-width: 100%; }
-.ns-chips { display: flex; gap: .45rem; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+.ns-chips { display: flex; gap: .45rem; overflow-x: auto; scrollbar-width: none; padding: 0 2rem 2px 0; }
 .ns-chips::-webkit-scrollbar { display: none; }
+.ns-chips.is-scrollable { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 2rem), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 2rem), transparent); }
 .ns-chip { flex: none; padding: .4rem .85rem; border-radius: 999px; border: 1px solid var(--border, rgba(74,107,80,.3)); background: transparent; color: inherit; font: inherit; font-size: .9rem; font-weight: 600; cursor: pointer; }
 .ns-chip[aria-pressed="true"] { background: var(--cosy-color-primary, #3f6b4b); border-color: transparent; color: #fff; }
 .ns-chip span { opacity: .65; font-weight: 500; margin-left: .25rem; }
+.ns-chip[aria-pressed="true"] span { opacity: .9; }
+.ns-free { font: 700 .68rem/1 var(--font-sans, system-ui); letter-spacing: .08em; text-transform: uppercase; color: var(--cosy-color-primary, #3f6b4b); background: var(--sage-mist, #F0F5F1); border: 1px solid rgba(74,107,80,.18); border-radius: 999px; padding: .35rem .55rem; white-space: nowrap; }
 .ns-count { margin-left: auto; font-size: .9rem; color: var(--ink-muted, #5a5a50); }
 .ns-reset { border: 0; background: none; color: var(--cosy-color-primary, #3f6b4b); font: inherit; font-weight: 700; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; padding: 0 .25rem; }
 .ns-reset[hidden] { display: none; }
+.ns-fallback-row { margin-top: .1rem; }
+.ns-fallback-toggle { display: inline-flex; align-items: center; gap: .5rem; font-size: .85rem; color: var(--ink-muted, #5a5a50); cursor: pointer; }
+.ns-fallback-toggle[hidden] { display: none; }
+.ns-fallback-toggle input { width: 1rem; height: 1rem; accent-color: var(--cosy-color-primary, #3f6b4b); }
 
 /* Cards */
+.ns-skeleton { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1.5rem; margin-top: 1.25rem; }
+.ns-skeleton[hidden] { display: none; }
+.ns-skeleton-card { min-height: 340px; border-radius: 14px; border: 1px solid var(--border, rgba(74,107,80,.18)); background: linear-gradient(90deg, var(--sage-mist, #F0F5F1) 25%, var(--warm-white, #fffdf8) 37%, var(--sage-mist, #F0F5F1) 63%); background-size: 400% 100%; animation: ns-shimmer 1.4s ease infinite; }
+@keyframes ns-shimmer { 0% { background-position: 100% 0; } 100% { background-position: 0 0; } }
 .ns-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1.5rem; }
 .ns-card { display: flex; flex-direction: column; background: var(--warm-white, #fffdf8); border: 1px solid var(--border, rgba(74,107,80,.2)); border-radius: 18px; overflow: hidden; transition: transform .2s ease, box-shadow .2s ease; position: relative; }
 .ns-card:hover { transform: translateY(-3px); box-shadow: 0 14px 28px -18px rgba(35,56,39,.5); }
-.ns-card-art { display: block; }
+.ns-card:focus-within, .ns-contents-item:focus-within, .ns-rail-item:focus-within { outline: 3px solid var(--cosy-signal-deep, #087A80); outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) { .ns-card:hover { transform: none; } .ns-skeleton-card { animation: none; } }
+.ns-card-art { display: block; color: inherit; text-decoration: none; }
 .ns-card-body { display: flex; flex-direction: column; gap: .5rem; padding: 1rem 1.15rem 1.15rem; flex: 1; }
 .ns-meta { display: flex; gap: .5rem; align-items: center; font: 700 .72rem/1 var(--font-sans, system-ui); letter-spacing: .08em; text-transform: uppercase; color: var(--cosy-color-primary, #3f6b4b); }
 .ns-meta i { font-style: normal; color: var(--ink-muted, #5a5a50); font-weight: 600; letter-spacing: 0; text-transform: none; }
@@ -86,13 +103,18 @@
 .ns-card-langs { margin-top: auto; padding-top: .6rem; display: flex; flex-direction: column; gap: .35rem; position: relative; z-index: 2; }
 .ns-langs-badge { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--cosy-color-primary, #3f6b4b); display: flex; align-items: center; gap: .25rem; }
 .ns-langs-pills { display: flex; flex-wrap: wrap; gap: .25rem; align-items: center; }
-.ns-lang-pill { display: inline-flex; align-items: center; justify-content: center; min-width: 1.6rem; padding: .15rem .4rem; border-radius: 6px; background: var(--sage-mist, #F0F5F1); color: var(--ink, #1c1917); text-decoration: none; font-size: .72rem; font-weight: 700; text-transform: uppercase; border: 1px solid transparent; transition: all .15s ease; }
+.ns-lang-pill { display: inline-flex; align-items: center; justify-content: center; min-width: 1.6rem; min-height: 24px; padding: .15rem .4rem; border-radius: 6px; background: var(--sage-mist, #F0F5F1); color: var(--ink, #1c1917); text-decoration: none; font-size: .72rem; font-weight: 700; text-transform: uppercase; border: 1px solid transparent; transition: all .15s ease; }
 .ns-lang-pill:hover { background: #F3C969; color: #1c1917; border-color: rgba(0,0,0,.1); transform: translateY(-1px); }
 .ns-lang-pill.is-active { background: var(--cosy-color-primary, #3f6b4b); color: #ffffff; border-color: transparent; }
+.ns-lang-pill:focus-visible { outline: 3px solid #F3C969; outline-offset: 2px; }
 
 .ns-foot { padding-top: .5rem; display: flex; gap: .4rem; align-items: center; flex-wrap: wrap; font-size: .85rem; color: var(--ink-muted, #5a5a50); }
 .ns-foot-meta { margin-top: auto; }
+.ns-loading { padding: 3rem 1rem; text-align: center; color: var(--ink-muted, #5a5a50); }
+.ns-loading[hidden] { display: none; }
 .ns-empty { padding: 3rem 1rem; text-align: center; color: var(--ink-muted, #5a5a50); }
+.ns-noscript { margin: 1.5rem 0; padding: 1rem 1.2rem; border: 1px solid var(--border, rgba(74,107,80,.25)); border-radius: 14px; background: var(--sage-mist, #F0F5F1); color: var(--ink, #1c1917); }
+.ns-noscript a { color: var(--cosy-color-primary, #3f6b4b); font-weight: 700; }
 
 .ns-about { margin: 3rem 0 0; border-top: 1px solid var(--border, rgba(74,107,80,.2)); padding-top: 1.25rem; }
 .ns-about summary { cursor: pointer; font-weight: 700; }
@@ -101,7 +123,16 @@
 .ns-about-grid h3 { font-size: 1rem; margin: 0 0 .4rem; font-family: var(--font-serif, Georgia, serif); }
 .ns-about-grid p { margin: 0; font-size: .93rem; line-height: 1.5; color: var(--ink-muted, #5a5a50); }
 
-@media (max-width: 820px) { .ns-filters { top: 92px; } .ns-count { margin-left: 0; width: 100%; } }
+@media (max-width: 820px) { .ns-count { margin-left: 0; width: 100%; } .ns-section-head { flex-wrap: wrap; } }
+@media (max-width: 520px) {
+  /* One swipeable language row keeps the filter from eating half the phone screen.
+     Only the pills scroll: the +N trigger stays put and its menu must not be
+     clipped by the scroller. */
+  .ns-filters .clm { width: 100%; min-width: 0; flex-wrap: nowrap; overflow: visible; }
+  .ns-filters .clm-main { flex: 1 1 auto; min-width: 0; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 0 1.5rem 2px 0; -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 1.5rem), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 1.5rem), transparent); }
+  .ns-filters .clm-main::-webkit-scrollbar { display: none; }
+  .ns-filters .clm-more { flex: none; }
+}
 @media (prefers-reduced-motion: reduce) { .ns-card { transition: none; } .ns-card:hover { transform: none; } }
 
 html[data-theme="cosy-dark-disabled"] .ns-about-grid div { background: #19231c; }
@@ -120,7 +151,7 @@ html[data-theme="cosy-dark-disabled"] .ns-sub-box { background: #141f17 !importa
 html, body { overflow-x: clip; }
 
 /* Shown when an article has no version in the selected navigation language yet */
-.ns-fallback { font-size: .68rem; font-weight: 700; padding: .1rem .45rem; border-radius: 999px; background: var(--cosy-color-surface-2, #f1ece3); color: var(--cosy-color-muted, #78716c); }
+.ns-fallback { font-size: .68rem; font-weight: 700; padding: .1rem .45rem; border-radius: 999px; background: var(--cosy-color-surface-2, #f1ece3); color: var(--ink-muted, #5a5a50); }
 
 
 /* ---- Issue vibes: each card is a page torn from that month's notebook -------------------------------------- */
@@ -155,6 +186,11 @@ html[data-theme="cosy-dark-disabled"] .ns-card[data-issue] { background: #1b251e
 html[data-theme="cosy-dark-disabled"] .ns-card[data-issue] .ns-card-art { border-bottom-color: var(--c-tape); }
 
 /* Section heading shared by the feed */
+/* Keep the sticky filter in its containing block when a search collapses the feed. */
+#ns-latest.is-filtering { min-height: 100vh; }
+/* A filtered feed is short: a sticky filter gets pushed out by its own section.
+   Keep it in normal flow so the one-time scroll can put it under the nav. */
+#ns-latest.is-filtering .ns-filters { position: static; }
 .ns-section-head {
   display: flex;
   align-items: baseline;
@@ -218,6 +254,8 @@ html[data-theme="cosy-dark-disabled"] .ns-card[data-issue] .ns-card-art { border
   text-wrap: balance;
 }
 .ns-magazine-copy p { color: var(--ink-muted, #5a5a50); line-height: 1.55; margin: 0 0 1.25rem; max-width: 34rem; }
+.ns-mag-meta { font: 600 .8rem/1.4 var(--font-sans, system-ui); color: var(--cosy-color-primary, #3f6b4b); letter-spacing: .02em; margin: -.45rem 0 1rem; }
+.ns-mag-meta:empty { display: none; }
 
 @media (max-width: 900px) {
   .ns-hero { grid-template-columns: 1fr; }
@@ -226,12 +264,28 @@ html[data-theme="cosy-dark-disabled"] .ns-card[data-issue] .ns-card-art { border
   .ns-magazine { grid-template-columns: 1fr; }
   .ns-magazine-art { max-width: 16rem; }
 }
+/* Tablets have room for the cover and copy side by side; a centred 16rem cover
+   left the promotion looking like a stranded thumbnail. */
+@media (min-width: 561px) and (max-width: 900px) {
+  .ns-magazine { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); }
+  .ns-magazine-art { max-width: clamp(12rem, 28vw, 15rem); }
+}
+/* The rail becomes a full-width strip under the lead on tablets, so use two columns. */
+@media (min-width: 700px) and (max-width: 900px) {
+  .ns-rail-list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.25rem; }
+}
 @media (max-width: 560px) {
   .ns-rail-item { grid-template-columns: 72px minmax(0, 1fr); }
   .ns-contents-item { grid-template-columns: 1.8rem 5.5rem minmax(0, 1fr); gap: .75rem; }
   .ns-contents-num { font-size: 1.35rem; }
   .ns-contents-copy .ns-dek { display: none; }
   .ns-contents-meta { display: none; }
+}
+@media (max-width: 480px) {
+  /* On a phone the thumbnails squeeze the numbered edit; the list reads better
+     as number + headline, like a print contents page. */
+  .ns-contents-item { grid-template-columns: 1.6rem minmax(0, 1fr); gap: .65rem; }
+  .ns-contents-art { display: none; }
 }
 
 html[data-theme="cosy-dark-disabled"] .ns-hero-rail { border-color: rgba(255, 255, 255, .12); }

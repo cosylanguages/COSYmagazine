@@ -30,7 +30,6 @@ const LANGUAGES = require('../../js/languages.js');
 const EDITION_LANGS = Object.keys(LANGUAGES).filter((code) => LANGUAGES[code].edition);
 
 const LANG_NAMES = Object.fromEntries(Object.entries(LANGUAGES).map(([code, meta]) => [code, meta.name]));
-const LANG_FLAGS = Object.fromEntries(Object.entries(LANGUAGES).map(([code, meta]) => [code, meta.flag]));
 const LANG_LEVELS = Object.fromEntries(Object.entries(LANGUAGES).map(([code, meta]) => [code, meta.levels]));
 
 // Desk labels are localized in js/i18n/*.json under the `desk` object.
@@ -90,12 +89,11 @@ function groupArticles(posts) {
 function renderLanguagePills(article, readInLabel, allLanguagesLabel) {
   const hub = article.variants.includes(article.base)
     ? ''
-    : `<a class="cat-lang-pill is-hub" href="${esc(article.base.slug)}.html" data-i18n-title="catalog.all_languages" title="${esc(allLanguagesLabel)}">🌐 <span data-i18n="catalog.hub">Hub</span> <span class="visually-hidden" data-i18n="catalog.hub_hint"> — ${esc(allLanguagesLabel ? readInLabel + ' ' + allLanguagesLabel.toLowerCase() : readInLabel)}</span></a>`;
+    : `<a class="cat-lang-pill is-hub" href="${esc(article.base.slug)}.html" data-i18n-title="catalog.all_languages" title="${esc(allLanguagesLabel)}"><span data-i18n="catalog.hub">Hub</span> <span class="visually-hidden" data-i18n="catalog.hub_hint"> — ${esc(allLanguagesLabel ? readInLabel + ' ' + allLanguagesLabel.toLowerCase() : readInLabel)}</span></a>`;
   return hub + article.variants.map((v) => {
     const name = LANG_NAMES[v.language] || v.language.toUpperCase();
-    const flag = LANG_FLAGS[v.language] || '🌐';
     const title = [name, LANG_LEVELS[v.language]].filter(Boolean).join(' · ');
-    return `<a class="cat-lang-pill${v === article.base ? ' is-base' : ''}" href="${esc(v.slug)}.html" lang="${esc(v.language)}" hreflang="${esc(v.language)}" title="${esc(title)}">${flag} ${esc(v.language.toUpperCase())}<span class="visually-hidden"> — <span data-i18n="catalog.read_in">${esc(readInLabel)}</span> ${esc(name)}</span></a>`;
+    return `<a class="cat-lang-pill${v === article.base ? ' is-base' : ''}" href="${esc(v.slug)}.html" lang="${esc(v.language)}" hreflang="${esc(v.language)}" title="${esc(title)}">${esc(v.language.toUpperCase())}<span class="visually-hidden"> — <span data-i18n="catalog.read_in">${esc(readInLabel)}</span> ${esc(name)}</span></a>`;
   }).join('');
 }
 
@@ -120,7 +118,7 @@ function renderArticle(article, display, readInLabel, allLanguagesLabel) {
 function renderCoverage(c) {
   const rows = Object.entries(LANGUAGES).map(([code, meta]) => `
         <li class="cat-coverage-item" lang="${esc(code)}">
-          <span class="cat-coverage-flag" aria-hidden="true">${meta.flag}</span>
+          <span class="cat-coverage-flag" aria-hidden="true">${esc(code.toUpperCase())}</span>
           <span class="cat-coverage-name">${esc(meta.name)}</span>
           <span class="cat-coverage-level">${esc(meta.levels)}</span>
           <span class="cat-coverage-kind" data-i18n="catalog.coverage_${meta.edition ? 'edition' : 'articles'}">${esc(c(meta.edition ? 'coverage_edition' : 'coverage_articles', meta.edition ? 'Full edition' : 'Articles'))}</span>
@@ -264,11 +262,11 @@ async function build() {
         <section class="cat-edition"${editionId} data-edition-lang="${esc(lang)}">
           <details class="cat-edition-details"${openByDefault ? ' open' : ''}>
             <summary class="cat-edition-head">
-              <span class="cat-edition-flag" aria-hidden="true">${LANG_FLAGS[lang] || '🌐'}</span>
+              <span class="cat-edition-flag" aria-hidden="true">${esc(lang.toUpperCase())}</span>
               <span class="cat-edition-lang">${esc(langName)}</span>
               <span class="cat-edition-level">${esc(LANG_LEVELS[lang] || '')}</span>
               <span class="cat-edition-count"><span data-i18n-count="catalog.count_article" data-count="${editionArticles.length}">${editionArticles.length} articles</span></span>
-              ${isPodcast(issue.number) ? '' : `<button type="button" class="cat-btn cat-btn-edition" data-action="download-issue-pdf" data-issue-id="${esc(issue.number)}" data-issue-number="${esc(issue.number)}" data-issue-language="${esc(lang)}" data-issue-title="${esc(heading)} (${esc(langName)})">📥 ${esc(langName)} PDF</button>`}
+              ${isPodcast(issue.number) ? '' : `<button type="button" class="cat-btn cat-btn-edition" data-action="download-issue-pdf" data-issue-id="${esc(issue.number)}" data-issue-number="${esc(issue.number)}" data-issue-language="${esc(lang)}" data-issue-title="${esc(heading)} (${esc(langName)})">${esc(langName)} PDF</button>`}
             </summary>
             <div class="cat-edition-body">
 ${renderList(featured)}${more}
@@ -318,7 +316,7 @@ ${renderList(featured)}${more}
           </div>
           <div class="cat-issue-actions">
             <span class="cat-issue-count">${editionCount}<span data-i18n-count="catalog.count_article" data-count="${articles.length}">${articles.length} articles</span> · <span data-i18n-count="catalog.count_language" data-count="${languages.length}">${languages.length} languages</span></span>
-            ${isPodcast(issue.number) ? `<a class="cat-btn" href="podcast.html">🎙️ <span data-i18n="catalog.blueprint">${esc(c('blueprint', 'Issue blueprint →'))}</span></a>` : ''}
+            ${isPodcast(issue.number) ? `<a class="cat-btn" href="podcast.html"><span data-i18n="catalog.blueprint">${esc(c('blueprint', 'Issue blueprint →'))}</span></a>` : ''}
           </div>
         </header>
         ${articleList}
@@ -393,7 +391,7 @@ ${renderList(featured)}${more}
       <p class="ns-lede" data-i18n="catalog.lede">${esc(c('lede', ''))}</p>
       <div class="ns-head-links">
         <a class="ns-pill" href="index.html" data-i18n="catalog.back">${esc(c('back', '← Back to Newsstand'))}</a>
-        <a class="ns-pill" href="podcast.html">🎙️ <span data-i18n="catalog.podcast">${esc(c('podcast', 'Podcast'))}</span></a>
+        <a class="ns-pill" href="podcast.html"><span data-i18n="catalog.podcast">${esc(c('podcast', 'Podcast'))}</span></a>
       </div>
     </header>
 
