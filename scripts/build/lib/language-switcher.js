@@ -8,22 +8,7 @@
  */
 const { escapeHtml } = require('./text.js');
 
-const LANG_FLAG_MAP = {
-  en: '🇬🇧',
-  fr: '🇫🇷',
-  it: '🇮🇹',
-  ru: '🇷🇺',
-  el: '🇬🇷',
-  es: '🇪🇸',
-  de: '🇩🇪',
-  pt: '🇵🇹',
-  hy: '🇦🇲',
-  ka: '🇬🇪',
-  tt: '🌐',
-  ba: '🌐',
-  br: '🌐',
-  cv: '🌐'
-};
+
 
 function uniqueLanguageVariants(variants, currentSlug = '') {
   const byLanguage = new Map();
@@ -59,12 +44,11 @@ function renderLanguageSwitcherHtml(currentPost, allPosts, langDict) {
   if (variants.length <= 1) return '';
 
   const linksHtml = variants.map((variant) => {
-    const flag = LANG_FLAG_MAP[variant.language] || '🌐';
     const langCode = variant.language.toUpperCase();
     if (variant.slug === currentPost.slug) {
-      return `<span class="lang-switcher-active">${flag} ${langCode}</span>`;
+      return `<span class="lang-switcher-active">${langCode}</span>`;
     }
-    return `<a href="${variant.slug}.html" class="lang-switcher-link">${flag} ${langCode}</a>`;
+    return `<a href="${variant.slug}.html" class="lang-switcher-link">${langCode}</a>`;
   }).join(' ');
 
   const readInLabel = (langDict && langDict.blog && langDict.blog.read_in) ? langDict.blog.read_in : 'Read in';
@@ -76,4 +60,4 @@ function renderLanguageSwitcherHtml(currentPost, allPosts, langDict) {
 </div>`;
 }
 
-module.exports = { LANG_FLAG_MAP, uniqueLanguageVariants, baseSlugFor, renderLanguageSwitcherHtml };
+module.exports = { uniqueLanguageVariants, baseSlugFor, renderLanguageSwitcherHtml };

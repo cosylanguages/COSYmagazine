@@ -662,7 +662,7 @@
                         <div class="magazine-furniture-right">
                             <div class="contents-popover-wrapper">
                                 <button type="button" class="magazine-contents-trigger" aria-expanded="false" aria-controls="magazine-contents-menu" aria-label="${i18n.tableOfContents}">
-                                    <span class="contents-icon">📖</span>
+                                    <span class="contents-icon" aria-hidden="true"></span>
                                     <span class="contents-label">${i18n.contents}</span>
                                 </button>
                                 <div id="magazine-contents-menu" class="magazine-contents-popover" hidden>
@@ -696,7 +696,7 @@
                             </select>
 
                             <button type="button" class="magazine-mode-toggle flipbook-mode-toggle" aria-label="Toggle Read as One Page or Flipbook View">
-                                <span class="mode-icon">📜</span>
+                                <span class="mode-icon" aria-hidden="true"></span>
                                 <span class="mode-label">${i18n.flatScroll}</span>
                             </button>
                         </div>
@@ -728,8 +728,8 @@
                     if (expandBtn) {
                         expandBtn.setAttribute('aria-expanded', isExpanded ? 'true' : 'false');
                         expandBtn.innerHTML = isExpanded
-                            ? '<span>🎙️ Collapse Founder Deck</span>'
-                            : '<span>🎙️ Expand Founder Deck</span>';
+                            ? '<span>Collapse Founder Deck</span>'
+                            : '<span>Expand Founder Deck</span>';
                     }
                 };
 
@@ -754,8 +754,8 @@
             const podcastBtn = document.querySelector('.podcast-mode-btn');
             if (podcastBtn) {
                 podcastBtn.innerHTML = isPodcast
-                    ? '<span>📺 Exit Podcast View</span>'
-                    : '<span>🎙️ Podcast View Mode</span>';
+                    ? '<span>Exit Podcast View</span>'
+                    : '<span>Podcast View Mode</span>';
             }
         },
 
@@ -989,9 +989,9 @@
                             You've reached the end of the free editorial preview. The complete digital issue, full interview transcripts, speaking club guides, and printable high-resolution PDF are available exclusively to COSYlanguages subscribers.
                         </p>
                         <div class="paywall-perks">
-                            <div class="paywall-perk-item">✨ Full access to every page & interactive spread</div>
-                            <div class="paywall-perk-item">📥 High-resolution downloadable PDF version (Supabase Cloud)</div>
-                            <div class="paywall-perk-item">🎙️ All Founder audio dispatches & speaking club materials</div>
+                            <div class="paywall-perk-item">Full access to every page & interactive spread</div>
+                            <div class="paywall-perk-item">High-resolution downloadable PDF version (Supabase Cloud)</div>
+                            <div class="paywall-perk-item">All Founder audio dispatches & speaking club materials</div>
                         </div>
                         <div class="paywall-actions">
                             <a href="${loginUrl}" class="paywall-btn paywall-btn-primary">Sign In / Subscribe →</a>

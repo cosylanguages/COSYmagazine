@@ -12,14 +12,14 @@ const { blockAudioUrl } = require('./audio.js');
 
 // Labels for the Top 10 "full list" toolbar (languages without a native entry fall back to English)
 const FULLLIST_LABELS = {
-  en: { list: 'The full list', print: '🖨 Print', pdf: '📄 Save as PDF', csv: '⬇ Table (CSV)' },
-  fr: { list: 'La liste complète', print: '🖨 Imprimer', pdf: '📄 Enregistrer en PDF', csv: '⬇ Tableau (CSV)' },
-  it: { list: 'L’elenco completo', print: '🖨 Stampa', pdf: '📄 Salva in PDF', csv: '⬇ Tabella (CSV)' },
-  ru: { list: 'Полный список', print: '🖨 Печать', pdf: '📄 Сохранить в PDF', csv: '⬇ Таблица (CSV)' },
-  el: { list: 'Ολόκληρη η λίστα', print: '🖨 Εκτύπωση', pdf: '📄 Αποθήκευση σε PDF', csv: '⬇ Πίνακας (CSV)' },
-  es: { list: 'La lista completa', print: '🖨 Imprimir', pdf: '📄 Guardar como PDF', csv: '⬇ Tabla (CSV)' },
-  de: { list: 'Die vollständige Liste', print: '🖨 Drucken', pdf: '📄 Als PDF speichern', csv: '⬇ Tabelle (CSV)' },
-  pt: { list: 'A lista completa', print: '🖨 Imprimir', pdf: '📄 Guardar como PDF', csv: '⬇ Tabela (CSV)' }
+  en: { list: 'The full list', print: 'Print', pdf: 'Save as PDF', csv: 'Table (CSV)' },
+  fr: { list: 'La liste complète', print: 'Imprimer', pdf: 'Enregistrer en PDF', csv: 'Tableau (CSV)' },
+  it: { list: 'L’elenco completo', print: 'Stampa', pdf: 'Salva in PDF', csv: 'Tabella (CSV)' },
+  ru: { list: 'Полный список', print: 'Печать', pdf: 'Сохранить в PDF', csv: 'Таблица (CSV)' },
+  el: { list: 'Ολόκληρη η λίστα', print: 'Εκτύπωση', pdf: 'Αποθήκευση σε PDF', csv: 'Πίνακας (CSV)' },
+  es: { list: 'La lista completa', print: 'Imprimir', pdf: 'Guardar como PDF', csv: 'Tabla (CSV)' },
+  de: { list: 'Die vollständige Liste', print: 'Drucken', pdf: 'Als PDF speichern', csv: 'Tabelle (CSV)' },
+  pt: { list: 'A lista completa', print: 'Imprimir', pdf: 'Guardar como PDF', csv: 'Tabela (CSV)' }
 };
 
 // Default mistake-card labels. Posts may still override any label through
@@ -123,12 +123,12 @@ function renderCrosswordHtml(block, lang) {
 function renderQuizCardHtml(q) {
   const optionsHtml = (q.options || []).map((opt, i) => `
         <button type="button" class="quiz-option-btn" data-correct="${i === q.correctIndex ? 'true' : 'false'}">
-          <span class="quiz-mark" aria-hidden="true">⚪</span> <span>${parseFormattedText(opt)}</span>
+          <span class="quiz-mark" aria-hidden="true">○</span> <span>${parseFormattedText(opt)}</span>
         </button>
       `).join('');
   return `
 <div class="gazette-quiz-card" data-quiz>
-  <h4 class="quiz-question">❓ ${parseFormattedText(q.question)}</h4>
+  <h4 class="quiz-question">${parseFormattedText(q.question)}</h4>
   <div class="quiz-options-list" role="group">${optionsHtml}</div>
   ${q.explanation ? `<p class="quiz-explanation" hidden aria-live="polite">${parseFormattedText(q.explanation)}</p>` : ''}
 </div>`;
@@ -288,7 +288,7 @@ ${tr}
     case 'culture-bite': {
       return `
 <aside class="gazette-marginalia">
-  <div class="gazette-marginalia-title">📌 ${parseFormattedText(block.title)}</div>
+        <div class="gazette-marginalia-title">${parseFormattedText(block.title)}</div>
   <p class="marginalia-body">${parseFormattedText(block.content)}</p>
 </aside>`;
     }

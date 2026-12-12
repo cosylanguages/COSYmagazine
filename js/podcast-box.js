@@ -36,10 +36,10 @@ export class PodcastBoxComponent {
     const getT = (key, fallback) => (typeof window !== 'undefined' && typeof window.t === 'function') ? window.t(key) || fallback : fallback;
 
     const epText = `${getT('blog.episode', 'EPISODE')} ${episodeNum}`;
-    const noticeText = getT('blog.podcast_in_production', '🎙️ Audio recording in production for this episode.');
-    const stageViewText = getT('blog.stage_view', '📺 Stage View');
-    const scriptPromptText = getT('blog.script_teleprompter', '📜 Script Teleprompter');
-    const listenReadingText = getT('blog.listen_while_reading', '🎧 Listen While Reading');
+    const noticeText = getT('blog.podcast_in_production', 'Audio recording in production for this episode.');
+    const stageViewText = getT('blog.stage_view', 'Stage View');
+    const scriptPromptText = getT('blog.script_teleprompter', 'Script Teleprompter');
+    const listenReadingText = getT('blog.listen_while_reading', 'Listen While Reading');
 
     let playerHtml = '';
     if (iframeUrl) {
@@ -75,8 +75,8 @@ export class PodcastBoxComponent {
             <span class="podcast-show-name">cosylanguages / такиеязыки</span>
           </div>
           <div class="podcast-quick-links">
-            ${externalUrl ? `<a href="${this.escapeHtml(externalUrl)}" target="_blank" rel="noopener" class="podcast-action-link" style="background: #1db954; color: #ffffff;" title="Listen on Spotify">🎧 Spotify</a>` : ''}
-            ${appleUrl ? `<a href="${this.escapeHtml(appleUrl)}" target="_blank" rel="noopener" class="podcast-action-link" style="background: #9933ff; color: #ffffff;" title="Listen on Apple Podcasts">🍏 Apple Podcasts</a>` : ''}
+            ${externalUrl ? `<a href="${this.escapeHtml(externalUrl)}" target="_blank" rel="noopener" class="podcast-action-link" style="background: #1db954; color: #ffffff;" title="Listen on Spotify">Spotify</a>` : ''}
+            ${appleUrl ? `<a href="${this.escapeHtml(appleUrl)}" target="_blank" rel="noopener" class="podcast-action-link" style="background: #9933ff; color: #ffffff;" title="Listen on Apple Podcasts">Apple Podcasts</a>` : ''}
             <a href="${stageUrl}" class="podcast-action-link" title="Open in 16:9 Animated Presentation Deck" data-i18n="blog.stage_view">${this.escapeHtml(stageViewText)}</a>
             <a href="${scriptUrl}" class="podcast-action-link" title="Open in Teleprompter Script Mode" data-i18n="blog.script_teleprompter">${this.escapeHtml(scriptPromptText)}</a>
           </div>
@@ -84,7 +84,7 @@ export class PodcastBoxComponent {
 
         <div class="podcast-box-body">
           <div class="podcast-title-row">
-            <h3 class="podcast-box-title">🎙️ ${this.escapeHtml(this.post.title || 'COSYlanguages Podcast Episode')}</h3>
+            <h3 class="podcast-box-title">${this.escapeHtml(this.post.title || 'COSYlanguages Podcast Episode')}</h3>
             <p class="podcast-box-dek">${this.escapeHtml(this.post.dek || this.post.summary || '')}</p>
           </div>
 
@@ -105,8 +105,8 @@ export class PodcastBoxComponent {
     readalongBtn?.addEventListener('click', () => {
       this.highlightActive = !this.highlightActive;
       readalongBtn.classList.toggle('active', this.highlightActive);
-      const syncActiveText = getT('blog.readalong_active', '✨ Read-Along Sync Active');
-      const listenReadingText = getT('blog.listen_while_reading', '🎧 Listen While Reading');
+      const syncActiveText = getT('blog.readalong_active', 'Read-Along Sync Active');
+      const listenReadingText = getT('blog.listen_while_reading', 'Listen While Reading');
       readalongBtn.innerHTML = this.highlightActive
         ? `<span data-i18n="blog.readalong_active">${this.escapeHtml(syncActiveText)}</span>`
         : `<span data-i18n="blog.listen_while_reading">${this.escapeHtml(listenReadingText)}</span>`;
@@ -149,7 +149,7 @@ export class PodcastBoxComponent {
       if (readalongBtn) {
         this.highlightActive = false;
         readalongBtn.classList.remove('active');
-        readalongBtn.innerHTML = '<span>🎧 Listen While Reading</span>';
+        readalongBtn.innerHTML = '<span>Listen While Reading</span>';
       }
     });
   }
