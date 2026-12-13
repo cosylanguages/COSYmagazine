@@ -89,6 +89,8 @@
 .ns-skeleton-card { min-height: 340px; border-radius: 14px; border: 1px solid var(--border, rgba(74,107,80,.18)); background: linear-gradient(90deg, var(--sage-mist, #F0F5F1) 25%, var(--warm-white, #fffdf8) 37%, var(--sage-mist, #F0F5F1) 63%); background-size: 400% 100%; animation: ns-shimmer 1.4s ease infinite; }
 @keyframes ns-shimmer { 0% { background-position: 100% 0; } 100% { background-position: 0 0; } }
 .ns-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1.5rem; }
+.ns-more { margin: 1.75rem auto 0; display: flex; width: max-content; }
+.ns-more[hidden] { display: none; }
 .ns-card { display: flex; flex-direction: column; background: var(--warm-white, #fffdf8); border: 1px solid var(--border, rgba(74,107,80,.2)); border-radius: 18px; overflow: hidden; transition: transform .2s ease, box-shadow .2s ease; position: relative; content-visibility: auto; contain-intrinsic-size: auto 360px; }
 .ns-card:hover { transform: translateY(-3px); box-shadow: 0 14px 28px -18px rgba(35,56,39,.5); }
 .ns-card:focus-within, .ns-contents-item:focus-within, .ns-rail-item:focus-within { outline: 3px solid var(--cosy-signal-deep, #087A80); outline-offset: 4px; }
