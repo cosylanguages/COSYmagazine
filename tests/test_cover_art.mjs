@@ -29,6 +29,15 @@ test('cover art - every issue cover points at a committed photograph', () => {
     const miniAbs = path.join(ROOT, mini);
     assert.ok(fs.existsSync(miniAbs), `${key} mini variant ${mini} is missing`);
     assert.ok(fs.statSync(miniAbs).size < fs.statSync(homeAbs).size, `${key} mini variant should be lighter than the homepage variant`);
+    const mid = art.photo.replace(/\.jpg$/, '-mid.jpg');
+    const midAbs = path.join(ROOT, mid);
+    assert.ok(fs.existsSync(midAbs), `${key} mid variant ${mid} is missing`);
+    assert.ok(fs.statSync(midAbs).size < fs.statSync(homeAbs).size, `${key} mid variant should be lighter than the homepage variant`);
+    for (const webp of [art.photo.replace(/\.jpg$/, '-home.webp'), art.photo.replace(/\.jpg$/, '-mid.webp')]) {
+      const webpAbs = path.join(ROOT, webp);
+      assert.ok(fs.existsSync(webpAbs), `${key} WebP variant ${webp} is missing`);
+      assert.ok(fs.statSync(webpAbs).size < stat.size, `${key} WebP variant should be lighter than the source`);
+    }
   }
 });
 
