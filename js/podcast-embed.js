@@ -7,15 +7,17 @@
  *   "podcast": { "episode": 4, "externalUrl": "https://open.spotify.com/episode/..." }
  * or set "iframeUrl" when they already have an embed address.
  *
- * Supported: Spotify (episode / show), Spotify for Podcasters (ex-Anchor), Apple Podcasts,
- * Mave, YouTube. Anything else returns null (the page then shows the honest
- * "recording in production" notice instead of a broken player).
+ * Supported: Spotify (episode / show), Apple Podcasts, Mave, YouTube. Anything else
+ * returns null (the page then shows the honest "recording in production" notice
+ * instead of a broken player).
+ *
+ * Spotify for Podcasters (podcasters.spotify.com / anchor.fm) page links are not
+ * embeddable: their legacy embed redirects to accounts.spotify.com, which refuses
+ * to be framed. Posts should provide a direct audioUrl instead.
  */
 
 const TRUSTED_EMBED_HOSTS = [
   'open.spotify.com',
-  'podcasters.spotify.com',
-  'anchor.fm',
   'embed.podcasts.apple.com',
   'player.mave.digital',
   'www.youtube.com',
@@ -52,19 +54,9 @@ export function resolveEmbed(link) {
     return null;
   }
 
-  // Spotify for Podcasters (formerly Anchor): .../pod/show/<show>/episodes/<slug>
-  if (host === 'podcasters.spotify.com' || host === 'anchor.fm') {
-    const iShow = parts.indexOf('show');
-    const base = host === 'anchor.fm' ? parts : parts.slice(iShow >= 0 ? iShow + 1 : 0);
-    const show = base[0];
-    const iEp = base.indexOf('episodes');
-    const embedAt = base.indexOf('embed');
-    const slug = base[(embedAt >= 0 && base[embedAt + 1] === 'episodes' ? embedAt + 2 : iEp + 1)];
-    if (show && slug && (iEp >= 0 || embedAt >= 0)) {
-      return { src: `https://podcasters.spotify.com/pod/show/${show}/embed/episodes/${slug}`, height: 152, provider: 'spotify-podcasters' };
-    }
-    return null;
-  }
+  // Spotify for Podcasters / Anchor page links are intentionally not embedded:
+  // their legacy embed redirects to accounts.spotify.com, which blocks framing.
+  if (host === 'podcasters.spotify.com' || host === 'anchor.fm') return null;
 
   // Apple Podcasts: needs the ?i=<episodeId> to point at an episode, not the whole show
   if (host === 'podcasts.apple.com' || host === 'embed.podcasts.apple.com') {
