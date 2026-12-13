@@ -93,7 +93,8 @@ function renderPostPage(ctx) {
     <link rel="stylesheet" href="css/shell.css">
     <link rel="stylesheet" href="css/book.css">
     <link rel="stylesheet" href="css/notebook.css">
-    <link rel="stylesheet" href="https://cosylanguages.github.io/COSYlanguages/css/ecosystem-strip.css?v=20261202-3">
+    <link rel="stylesheet" href="https://cosylanguages.github.io/COSYlanguages/css/ecosystem-strip.css?v=20261202-3" media="print" data-async-css>
+  <noscript><link rel="stylesheet" href="https://cosylanguages.github.io/COSYlanguages/css/ecosystem-strip.css?v=20261202-3"></noscript>
 
     <style>
       :root {

@@ -33,6 +33,14 @@
 
   window.cosyUiLang = uiLang;
 
+  /* The ecosystem stylesheet is loaded with media=print so it never blocks the
+     document; switch it on as soon as the browser has it. */
+  Array.prototype.forEach.call(document.querySelectorAll('link[data-async-css]'), function (link) {
+    function enable() { link.media = 'all'; }
+    if (link.sheet) enable();
+    else link.addEventListener('load', enable, { once: true });
+  });
+
   /* ── Translations ─────────────────────────────────────────────── */
   var dict = {};
   function flatten(o, prefix, out) {
