@@ -511,6 +511,9 @@
       const photo = m ? `images/covers/${m[1]}-${m[2]}.jpg` : '';
       const photoSmall = photo ? photo.replace(/\.jpg$/, '-home.jpg') : '';
       const photoMini = photo ? photo.replace(/\.jpg$/, '-mini.jpg') : '';
+      const photoMid = photo ? photo.replace(/\.jpg$/, '-mid.jpg') : '';
+      const photoSmallWebp = photo ? photo.replace(/\.jpg$/, '-home.webp') : '';
+      const photoMidWebp = photo ? photo.replace(/\.jpg$/, '-mid.webp') : '';
       const future = isFutureIssue(latest);
       const monthName = m ? new Date(Number(m[1]), Number(m[2]) - 1, 1).toLocaleDateString(uiLang(), { month: 'long' }) : (latest.month || '');
       $('ns-mag-kicker').textContent = future
@@ -536,7 +539,7 @@
       el.hidden = false;
       $('ns-magazine-art').innerHTML = `
         <a class="ns-mag-cover" href="issues-catalog.html#${esc(meta.anchor)}">
-          ${photo ? `<img src="${photo}" srcset="${photoSmall} 600w, ${photo} 900w" sizes="(max-width: 520px) 256px, 320px" alt="" loading="lazy" width="900" height="1200">` : ''}
+          ${photo ? `<picture><source type="image/webp" srcset="${photoMidWebp} 480w, ${photoSmallWebp} 600w" sizes="(max-width: 520px) 256px, 448px"><img src="${photo}" srcset="${photoMid} 480w, ${photoSmall} 600w, ${photo} 900w" sizes="(max-width: 520px) 256px, 448px" alt="" loading="lazy" width="900" height="1200"></picture>` : ''}
           <span class="ns-mag-scrim" aria-hidden="true"></span>
           <span class="ns-mag-masthead" aria-hidden="true">COSYMAGAZINE</span>
           <span class="ns-mag-line">
