@@ -317,7 +317,10 @@ changes; the JPEGs are committed and used by `og:image`.
   licence for every file; `tests/test_cover_art.mjs` fails if a cover, its credit
   or a sellable licence is missing, and asserts the cover embeds `<image>` and
   draws no `<ellipse>`. Add a new photo by dropping the file in, adding its
-  credit, and pointing `ISSUE_COVERS[key].photo` at it. The podcast special uses
+  credit, and pointing `ISSUE_COVERS[key].photo` at it. Also add the `-home.jpg`
+  (600x800) and `-mini.jpg` (108x144) variants; the homepage issue teaser uses the
+  mini through `srcset`, so the 54x72 thumbnail does not download the full cover.
+  The podcast special uses
   the October desk photograph, not the old host portrait: the no-faces rule
   applies to the cover wall and the printed cover alike.
 - The photo is full-bleed under a vertical scrim. Keep the scrim light enough in

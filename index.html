@@ -510,6 +510,7 @@
       const m = /(\d{4})\.(\d{2})/.exec(latest.number || '');
       const photo = m ? `images/covers/${m[1]}-${m[2]}.jpg` : '';
       const photoSmall = photo ? photo.replace(/\.jpg$/, '-home.jpg') : '';
+      const photoMini = photo ? photo.replace(/\.jpg$/, '-mini.jpg') : '';
       const future = isFutureIssue(latest);
       const monthName = m ? new Date(Number(m[1]), Number(m[2]) - 1, 1).toLocaleDateString(uiLang(), { month: 'long' }) : (latest.month || '');
       $('ns-mag-kicker').textContent = future
@@ -521,7 +522,7 @@
       if (teaser) {
         const issueLabel = future ? tr('index.next_issue', 'Next issue') : tr('index.latest_issue', 'Latest issue');
         teaser.hidden = false;
-        teaser.innerHTML = `${photo ? `<img src="${photoSmall}" alt="" loading="lazy" width="54" height="72">` : ''}<span><small>${esc(issueLabel)}</small> <strong>${esc(title)}</strong></span>`;
+        teaser.innerHTML = `${photo ? `<img src="${photoSmall}" srcset="${photoMini} 108w, ${photoSmall} 600w" sizes="54px" alt="" loading="lazy" width="54" height="72">` : ''}<span><small>${esc(issueLabel)}</small> <strong>${esc(title)}</strong></span>`;
       }
       const issueGroups = buildGroups(DATA.posts).filter((g) => g.base.issue?.number === latest.number);
       const issueLangs = new Set(issueGroups.flatMap((g) => g.variants.map((v) => v.language))).size;
