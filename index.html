@@ -41,9 +41,9 @@
   </style>
   <link rel="stylesheet" href="https://cosylanguages.github.io/COSYlanguages/css/ecosystem-strip.css?v=20261202-3" media="print" data-async-css>
   <noscript><link rel="stylesheet" href="https://cosylanguages.github.io/COSYlanguages/css/ecosystem-strip.css?v=20261202-3"></noscript>
-  <noscript><style>.ns-latest, [data-ecosystem-strip] { display: none; }</style></noscript>
+  <noscript><style>.ns-latest, .ns-feed-loading, [data-ecosystem-strip] { display: none; }</style></noscript>
 </head>
-<body class="ns-page" data-product="editorial">
+<body class="ns-page ns-feed-pending" data-product="editorial">
   <a class="ns-skip" href="#main" data-i18n="index.skip_to_content">Skip to content</a>
   <noscript>
     <nav class="ns-noscript-nav" aria-label="COSYmagazine">
@@ -72,6 +72,7 @@
       <p class="ns-noscript">The story feed needs JavaScript. You can still browse <a href="issues-catalog.html">the magazine</a> or listen to <a href="podcast.html">the podcast</a>.</p>
       <p class="ns-noscript">Start with <a href="top-10-verbs.html">Top 10 verbs</a>, <a href="top-100-a1.html">Top 100 A1</a>, <a href="top-10-verbs-part-3.html">Top 10 verbs, part 3</a>, or <a href="saturday-mistakes-5-english-mistakes.html">Saturday Mistakes</a>.</p>
     </noscript>
+    <p class="ns-feed-loading" id="ns-feed-loading" role="status" data-i18n="index.loading_stories">Loading stories…</p>
 
     <!-- Featured stories: one lead article and a short must-read rail -->
     <section class="ns-hero" id="ns-hero" aria-label="Featured stories" data-i18n-aria-label="index.featured_stories" hidden>
@@ -642,12 +643,16 @@
         issues: d.issues || []
       };
       renderFilters(); renderMagazine(); render();
+      document.body.classList.remove('ns-feed-pending');
+      $('ns-feed-loading').hidden = true;
     }).catch(() => {
       $('ns-skeleton').hidden = true;
       $('ns-loading').hidden = true;
       $('ns-empty').hidden = true;
       $('ns-error').hidden = false;
       $('ns-latest').setAttribute('aria-busy', 'false');
+      $('ns-feed-loading').hidden = true;
+      document.body.classList.remove('ns-feed-pending');
       $('ns-error-msg').textContent = tr('index.load_error', 'The magazine could not be loaded. Please refresh.');
     });
     $('ns-retry').addEventListener('click', () => location.reload());
