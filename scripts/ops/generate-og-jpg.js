@@ -47,6 +47,7 @@ async function generateOgJpgs() {
   let removed = 0;
   for (const name of fs.readdirSync(OG_DIR)) {
     if (!name.endsWith('.jpg')) continue;
+    if (name === 'home.jpg') continue;
     if (!live.has(name.slice(0, -4))) {
       fs.rmSync(path.join(OG_DIR, name));
       removed++;

@@ -56,9 +56,11 @@
   }
 
   function applyTranslations() {
+    var year = String(new Date().getFullYear());
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
       var v = dict[el.getAttribute('data-i18n')];
       if (!v) return;
+      v = v.replace(/\{year\}/g, year);
       if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') el.setAttribute('placeholder', v); else el.textContent = v;
     });
     document.querySelectorAll('[data-i18n-title]').forEach(function (el) {
@@ -138,7 +140,7 @@
     if (!host) return;
     var cur = uiLang();
     var langSelect = isListing
-      ? '<label class="visually-hidden" for="bn-lang">Interface language</label><select id="bn-lang" class="bn-select">' +
+      ? '<span class="bn-lang-label" data-i18n="nav.interface">Interface</span><label class="visually-hidden" for="bn-lang">Interface language</label><select id="bn-lang" class="bn-select">' +
         Object.keys(LANGS).map(function (c) { return '<option value="' + c + '"' + (c === cur ? ' selected' : '') + '>' + LANGS[c] + '</option>'; }).join('') + '</select>'
       : '';
 
@@ -239,7 +241,7 @@
           '<a href="https://wa.me/330766784195">WhatsApp</a><a href="https://t.me/cosylanguagesproject">Telegram</a>' +
           '<a href="mailto:cosylanguages@gmail.com">cosylanguages@gmail.com</a><a href="' + ECO.privacy + '" data-i18n="footer.privacy">Privacy</a></nav>' +
       '</div>' +
-      '<div class="bf-bottom" data-i18n="footer.allRightsReserved">© 2020–2026 COSYlanguages. All rights reserved.</div>';
+      '<div class="bf-bottom" data-i18n="footer.allRightsReserved">© 2020–{year} COSYlanguages. All rights reserved.</div>';
   }
 
   function init() {

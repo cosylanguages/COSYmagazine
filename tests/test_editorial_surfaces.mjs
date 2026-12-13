@@ -12,7 +12,7 @@ test('homepage carries a numbered contents page before the feed', () => {
   assert.match(html, /id="ns-contents"/);
   assert.match(html, /id="ns-contents-list"/);
   assert.match(html, /index\.contents_title/);
-  assert.match(html, /function contentsCount/);
+  assert.match(html, /function homepageSelection/);
   assert.match(html, /function renderContents/);
 });
 

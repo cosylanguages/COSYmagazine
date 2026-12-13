@@ -141,7 +141,7 @@ function renderPostPage(ctx) {
 
         <!-- Full-Bleed Inlined Cover Art -->
         <div class="gazette-cover-hero">
-            ${coverSvgHtml ? `<div class="gazette-cover-art-container">${coverSvgHtml}</div>` : ''}
+            ${coverSvgHtml ? `<div class="gazette-cover-art-container" style="view-transition-name: post-cover">${coverSvgHtml}</div>` : ''}
 
             <div class="gazette-header-content">
                 <span class="editorial-kicker" ${kickerKey ? `data-i18n="desk.${kickerKey}"` : ''}>${escapeHtml(translatedKicker)}</span>
