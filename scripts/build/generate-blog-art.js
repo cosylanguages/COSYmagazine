@@ -18,6 +18,14 @@ const BLOG_DIR = path.join(__dirname, '..', '..');
 const POSTS_JSON = path.join(BLOG_DIR, 'posts.json');
 const OG_DIR = path.join(BLOG_DIR, 'og');
 
+function writeIfChanged(file, content) {
+  try {
+    if (fs.readFileSync(file, 'utf8') === content) return false;
+  } catch {}
+  fs.writeFileSync(file, content, 'utf8');
+  return true;
+}
+
 const DESK_MOTIF_MAP = {
   'Front Page': 'paper-cut',
   'Words': 'riso-print',
@@ -94,7 +102,7 @@ async function generateBlogArt() {
         // Only live posts get public OG art; future/draft titles stay unpublished.
         if (isLive(postData)) {
           const svgContent = renderCover(postData, { width: 1200, height: 630 });
-          fs.writeFileSync(path.join(OG_DIR, `${postData.slug}.svg`), svgContent, 'utf-8');
+          writeIfChanged(path.join(OG_DIR, `${postData.slug}.svg`), svgContent);
           generatedOgSlugs.add(postData.slug);
         }
       } catch (e) {
@@ -139,7 +147,7 @@ async function generateBlogArt() {
           },
           { width: 1200, height: 630 }
         );
-        fs.writeFileSync(path.join(OG_DIR, `${post.slug}.svg`), svgContent, 'utf-8');
+        writeIfChanged(path.join(OG_DIR, `${post.slug}.svg`), svgContent);
         generatedOgSlugs.add(post.slug);
       }
       updatedCount++;
