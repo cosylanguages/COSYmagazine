@@ -64,6 +64,7 @@
 .ns-row { display: flex; gap: .6rem; flex-wrap: wrap; align-items: center; }
 .ns-search { flex: 1 1 15rem; min-width: 0; height: 42px; padding: 0 1rem; border-radius: 999px; border: 1px solid var(--border, rgba(74,107,80,.3)); background: var(--warm-white, #fffdf8); color: inherit; font: inherit; }
 .ns-select { height: 42px; padding: 0 .9rem; border-radius: 999px; border: 1px solid var(--border, rgba(74,107,80,.3)); background: var(--warm-white, #fffdf8); color: inherit; font: inherit; font-size: .93rem; max-width: 100%; }
+.ns-filters .clm-badge { opacity: 1; }
 .ns-lang-control { display: flex; align-items: center; gap: .45rem; min-width: 0; }
 .ns-lang-label { font: 700 .7rem/1 var(--font-sans, system-ui); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-muted, #5a5a50); white-space: nowrap; }
 .ns-lang-mobile { display: none; min-width: 9rem; }
