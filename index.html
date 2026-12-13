@@ -144,6 +144,7 @@
         <div class="ns-skeleton-card"></div>
       </div>
       <div class="ns-grid" id="ns-grid"></div>
+      <button type="button" class="ns-btn ns-more" id="ns-more" aria-controls="ns-grid" data-i18n="index.show_more" hidden>Show more stories</button>
     </section>
 
 
@@ -189,7 +190,7 @@
 
     let DATA = { posts: [], desks: [], issues: [] };
     // state.lang: 'ui' = follow the navigation language (default) · a language code or 'all' = the reader pinned it.
-    const state = { q: '', desk: 'all', lang: 'ui', fallbacks: true };
+    const state = { q: '', desk: 'all', lang: 'ui', fallbacks: true, limit: 12 };
     const uiLang = () => { const l = (window.cosyUiLang ? window.cosyUiLang() : 'en'); return SUPPORTED.includes(l) ? l : 'en'; };
     const effLang = () => (state.lang === 'ui' ? uiLang() : state.lang);
     const fallbacksMuted = () => state.fallbacks === false && effLang() !== 'all' && effLang() !== 'en';
@@ -482,7 +483,9 @@
     }
 
     function renderGrid(groups, selection) {
-      $('ns-grid').innerHTML = selection.feed.map(renderCard).join('');
+      const shown = selection.feed.slice(0, state.limit);
+      $('ns-grid').innerHTML = shown.map(renderCard).join('');
+      $('ns-more').hidden = shown.length >= selection.feed.length;
       $('ns-skeleton').hidden = true;
       $('ns-loading').hidden = true;
       $('ns-empty').hidden = groups.length > 0;
@@ -574,20 +577,23 @@
     const settleFilter = () => [0, 120, 350, 700].forEach((ms) => setTimeout(keepFilterVisible, ms));
     $('ns-q').addEventListener('input', (e) => {
       state.q = e.target.value;
+      state.limit = 12;
       clearTimeout(searchTimer);
       searchTimer = setTimeout(() => { render(); settleFilter(); }, 160);
     });
     const onLanguageChange = (value) => {
       state.lang = value === uiLang() ? 'ui' : value;
+      state.limit = 12;
       renderFilters();
       render();
       settleFilter();
     };
     $('ns-lang').addEventListener('change', (e) => onLanguageChange(e.target.value));
     $('ns-lang-mobile').addEventListener('change', (e) => onLanguageChange(e.target.value));
-    $('ns-desks').addEventListener('click', (e) => { const b = e.target.closest('.ns-chip'); if (b) { state.desk = b.dataset.desk; render(); settleFilter(); } });
-    $('ns-show-fallbacks').addEventListener('change', (e) => { state.fallbacks = e.target.checked; render(); settleFilter(); });
-    $('ns-reset').addEventListener('click', () => { Object.assign(state, { q: '', desk: 'all', lang: 'ui', fallbacks: true }); $('ns-q').value = ''; $('ns-lang').value = effLang(); $('ns-lang-mobile').value = effLang(); $('ns-show-fallbacks').checked = true; renderFilters(); render(); settleFilter(); });
+    $('ns-desks').addEventListener('click', (e) => { const b = e.target.closest('.ns-chip'); if (b) { state.desk = b.dataset.desk; state.limit = 12; render(); settleFilter(); } });
+    $('ns-show-fallbacks').addEventListener('change', (e) => { state.fallbacks = e.target.checked; state.limit = 12; render(); settleFilter(); });
+    $('ns-reset').addEventListener('click', () => { Object.assign(state, { q: '', desk: 'all', lang: 'ui', fallbacks: true, limit: 12 }); $('ns-q').value = ''; $('ns-lang').value = effLang(); $('ns-lang-mobile').value = effLang(); $('ns-show-fallbacks').checked = true; renderFilters(); render(); settleFilter(); });
+    $('ns-more').addEventListener('click', () => { state.limit += 12; render(); });
     document.addEventListener('click', (e) => {
       const a = e.target.closest('a[data-cover]');
       if (!a || e.ctrlKey || e.metaKey || e.shiftKey || !document.startViewTransition) return;
@@ -602,7 +608,7 @@
       new ResizeObserver(() => { if (isFiltering()) keepFilterVisible(); }).observe($('ns-latest'));
     }
     // Changing the navigation language re-themes the whole feed: cards switch to that language.
-    document.addEventListener('cosy:langchange', () => { state.lang = 'ui'; renderFilters(); renderMagazine(); render(); });
+    document.addEventListener('cosy:langchange', () => { state.lang = 'ui'; state.limit = 12; renderFilters(); renderMagazine(); render(); });
     window.addEventListener('resize', updateChipScroll);
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(updateChipScroll);
     // If the dictionary arrives after the feed first painted, re-render the
