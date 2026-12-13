@@ -21,6 +21,10 @@ test('cover art - every issue cover points at a committed photograph', () => {
     assert.ok(fs.existsSync(abs), `${key} photo ${art.photo} is missing`);
     const stat = fs.statSync(abs);
     assert.ok(stat.size > 20_000, `${key} photo looks like a stub (${stat.size} bytes)`);
+    const home = art.photo.replace(/\.jpg$/, '-home.jpg');
+    const homeAbs = path.join(ROOT, home);
+    assert.ok(fs.existsSync(homeAbs), `${key} homepage variant ${home} is missing`);
+    assert.ok(fs.statSync(homeAbs).size < stat.size, `${key} homepage variant should be lighter`);
   }
 });
 
