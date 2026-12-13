@@ -155,6 +155,7 @@ export function renderCover(post, options = {}) {
   const width = options.width || 800;
   const height = options.height || 450;
   const showText = options.showText !== false;
+  const compact = !showText || width <= 520;
   // Inline covers share one document; every filter/pattern id must be unique.
   const uid = 'cover-' + (++coverRenderCount);
 
@@ -320,7 +321,7 @@ export function renderCover(post, options = {}) {
 
     paperShapes += `
       <g transform="rotate(${rot} ${px + pw/2} ${py + ph/2})">
-        <rect x="${px}" y="${py}" width="${pw}" height="${ph}" rx="6" fill="${color}" opacity="0.3" stroke="${accent2}" stroke-width="1" filter="url(#${uid}-shadow)" />
+        <rect x="${px}" y="${py}" width="${pw}" height="${ph}" rx="6" fill="${color}" opacity="${compact ? '0.55' : '0.3'}" stroke="${accent2}" stroke-width="1" filter="url(#${uid}-shadow)" />
       </g>
     `;
   }
@@ -338,7 +339,15 @@ export function renderCover(post, options = {}) {
     </g>
   `;
 
-  // 7. Masthead-style label tag
+  // 7. Compact cards need a stronger colour anchor than the large editorial cover.
+  const accentBand = compact ? `
+    <g class="cover-accent-band" aria-hidden="true">
+      <rect x="0" y="${Math.round(height * 0.72)}" width="${width}" height="${Math.round(height * 0.28)}" fill="${inkColor}" opacity="0.94" />
+      <rect x="0" y="${Math.round(height * 0.72)}" width="${Math.max(14, Math.round(width * 0.1))}" height="${Math.round(height * 0.28)}" fill="${accent1}" opacity="0.98" />
+    </g>
+  ` : '';
+
+  // 8. Masthead-style label tag
   const desk = post ? (post.desk || 'Front Page') : 'Front Page';
   const labelText = `COSYMAGAZINE • ${desk.toUpperCase()}`;
   const labelW = Math.min(width - 40, Math.max(220, labelText.length * 8 + 36));
@@ -379,6 +388,7 @@ export function renderCover(post, options = {}) {
       ${washiTapeSvg}
       ${tinyDoodlesSvg}
       ${underlineSvg}
+      ${accentBand}
       ${mastheadLabelSvg}
       ${textOverlay}
       <rect width="${width}" height="${height}" filter="url(#${uid}-grain)" opacity="0.18" pointer-events="none" />

@@ -7,17 +7,32 @@
   <meta name="description" content="Short, speaking-first reads for language learners: words, grammar made cosy, sentence frames and a podcast. In 14 languages, with full editions in English, French and Russian.">
   <link rel="icon" href="images/favicon.png" type="image/png" sizes="192x192">
   <link rel="canonical" href="https://cosylanguages.github.io/COSYmagazine/">
+  <link rel="preconnect" href="https://cosylanguages.github.io" crossorigin>
   <link rel="preload" href="index.json" as="fetch" crossorigin="anonymous">
   <meta property="og:title" content="COSYmagazine">
   <meta property="og:description" content="Short, speaking-first reads for language learners: words, grammar made cosy, sentence frames and a podcast.">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="COSYmagazine">
+  <meta property="og:locale" content="en_GB">
   <meta property="og:url" content="https://cosylanguages.github.io/COSYmagazine/">
-  <meta property="og:image" content="https://cosylanguages.github.io/COSYmagazine/images/logo.png">
+  <meta property="og:image" content="https://cosylanguages.github.io/COSYmagazine/og/home.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="COSYmagazine — short, speaking-first language reads">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="COSYmagazine">
+  <meta name="twitter:description" content="Short, speaking-first reads for language learners: words, grammar made cosy, sentence frames and a podcast.">
+  <meta name="twitter:image" content="https://cosylanguages.github.io/COSYmagazine/og/home.jpg">
   <meta name="theme-color" content="#FAF7F2">
-  <script src="js/theme-init.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"COSYmagazine","url":"https://cosylanguages.github.io/COSYmagazine/","description":"Short, speaking-first language reads for learners: words, grammar made cosy, sentence frames and a podcast.","inLanguage":["en","fr","ru","it","el"],"publisher":{"@type":"Organization","name":"COSYlanguages","url":"https://cosylanguages.github.io/"}}</script>
+  <script>try{var r=document.documentElement;r.setAttribute("data-theme","light");r.style.colorScheme="light";r.classList.remove("theme-dark");localStorage.removeItem("cosy.theme");localStorage.removeItem("cosy_theme");localStorage.removeItem("ce-theme")}catch(e){}</script>
   <link rel="preload" href="fonts/fraunces-latin-soft-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/commissioner-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/core.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/shared-tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/shell.css">
   <link rel="stylesheet" href="css/newsstand.css">
   <style>
@@ -25,11 +40,18 @@
     @media (prefers-reduced-motion: reduce) { ::view-transition-old(post-cover), ::view-transition-new(post-cover) { animation-duration: 0s; } }
   </style>
   <link rel="stylesheet" href="https://cosylanguages.github.io/COSYlanguages/css/ecosystem-strip.css?v=20261202-3">
-  <link rel="stylesheet" href="css/dark-fixes.css">
   <noscript><style>.ns-latest, [data-ecosystem-strip] { display: none; }</style></noscript>
 </head>
 <body class="ns-page" data-product="editorial">
   <a class="ns-skip" href="#main" data-i18n="index.skip_to_content">Skip to content</a>
+  <noscript>
+    <nav class="ns-noscript-nav" aria-label="COSYmagazine">
+      <a href="index.html">Stories</a>
+      <a href="issues-catalog.html">Magazine</a>
+      <a href="podcast.html">Podcast</a>
+      <a href="https://cosylanguages.github.io/COSYpractice/">Practice</a>
+    </nav>
+  </noscript>
   <div data-ecosystem-strip data-self="magazine"></div>
   <nav id="cosy-nav" class="bn"></nav>
 
@@ -47,13 +69,15 @@
 
     <noscript>
       <p class="ns-noscript">The story feed needs JavaScript. You can still browse <a href="issues-catalog.html">the magazine</a> or listen to <a href="podcast.html">the podcast</a>.</p>
+      <p class="ns-noscript">Start with <a href="top-10-verbs.html">Top 10 verbs</a>, <a href="top-100-a1.html">Top 100 A1</a>, <a href="top-10-verbs-part-3.html">Top 10 verbs, part 3</a>, or <a href="saturday-mistakes-5-english-mistakes.html">Saturday Mistakes</a>.</p>
     </noscript>
 
     <!-- Featured stories: one lead article and a short must-read rail -->
     <section class="ns-hero" id="ns-hero" aria-label="Featured stories" data-i18n-aria-label="index.featured_stories" hidden>
       <article class="ns-hero-lead" id="ns-hero-lead"></article>
       <aside class="ns-hero-rail" id="ns-hero-rail" aria-labelledby="ns-rail-title">
-        <h2 class="ns-rail-title" id="ns-rail-title" data-i18n="index.must_read">Must read</h2>
+        <h2 class="ns-rail-title" id="ns-rail-title" data-i18n="index.must_read">More stories</h2>
+        <a class="ns-rail-issue" id="ns-rail-issue" href="issues-catalog.html" hidden></a>
         <ol class="ns-rail-list" id="ns-rail-list"></ol>
       </aside>
     </section>
@@ -63,7 +87,7 @@
       <div class="ns-section-head">
         <h2 id="ns-contents-title" data-i18n="index.contents_title">Contents</h2>
         <span class="ns-contents-meta" data-i18n="index.contents_meta">The edit</span>
-        <a class="ns-section-link" href="#ns-latest" data-i18n="index.contents_all">All stories</a>
+        <a class="ns-section-link" href="#ns-latest" data-i18n="index.contents_all">Browse the archive</a>
       </div>
       <ol class="ns-contents-list" id="ns-contents-list"></ol>
     </section>
@@ -72,18 +96,19 @@
     <section class="ns-magazine" id="ns-magazine" aria-labelledby="ns-magazine-title" hidden>
       <div class="ns-magazine-art" id="ns-magazine-art"></div>
       <div class="ns-magazine-copy">
-        <p class="ns-kicker" data-i18n="index.magazine_kicker">The magazine</p>
+        <p class="ns-kicker" id="ns-mag-kicker" data-i18n="index.magazine_kicker">The magazine</p>
         <h2 id="ns-magazine-title" data-i18n="index.magazine_title">Every issue, in one place.</h2>
         <p data-i18n="index.magazine_lede">Each issue is published in separate English, French and Russian editions, sold as PDFs and collected in the issue catalog with every article inside.</p>
         <p class="ns-mag-meta" id="ns-mag-meta"></p>
         <a class="ns-btn" href="issues-catalog.html" data-i18n="index.magazine_cta">Browse all issues →</a>
+        <a class="ns-mag-alert" href="mailto:cosylanguages@gmail.com?subject=Notify%20me%20about%20the%20next%20COSYmagazine%20issue" data-i18n="index.magazine_alert">Get the next issue by email</a>
       </div>
     </section>
 
     <!-- Free articles: searchable, filterable feed -->
-    <section class="ns-latest" id="ns-latest" aria-labelledby="ns-latest-title">
+    <section class="ns-latest" id="ns-latest" aria-labelledby="ns-latest-title" aria-busy="true">
       <div class="ns-section-head">
-        <h2 id="ns-latest-title" data-i18n="index.latest_stories">Latest stories</h2>
+        <h2 id="ns-latest-title" data-i18n="index.latest_stories">The archive</h2>
         <span class="ns-free" data-i18n="index.free_to_read">Free to read</span>
         <span class="ns-count" id="ns-count" aria-live="polite"></span>
       </div>
@@ -91,8 +116,13 @@
         <div class="ns-row">
           <label class="visually-hidden" for="ns-q" data-i18n="index.search_label">Search articles</label>
           <input id="ns-q" class="ns-search" type="search" placeholder="Search articles…" data-i18n="index.search_placeholder" autocomplete="off">
-          <label class="visually-hidden" for="ns-lang" data-i18n="index.read_in_label">Read in</label>
-          <select id="ns-lang" class="ns-select" data-language-menu data-language-more-label="+ 9 languages"></select>
+          <div class="ns-lang-control">
+            <span class="ns-lang-label" data-i18n="index.read_in_label">Read in</span>
+            <label class="visually-hidden" for="ns-lang" data-i18n="index.read_in_label">Read in</label>
+            <select id="ns-lang" class="ns-select" data-language-menu data-language-more-label="+ 9 languages"></select>
+            <label class="visually-hidden" for="ns-lang-mobile" data-i18n="index.read_in_label">Read in</label>
+            <select id="ns-lang-mobile" class="ns-select ns-lang-mobile" aria-label="Read in" data-i18n-aria-label="index.read_in_label"></select>
+          </div>
         </div>
         <div class="ns-row">
           <div class="ns-chips" id="ns-desks" role="group" aria-label="Desks" data-i18n-aria-label="index.desks_label"></div>
@@ -104,6 +134,9 @@
             <span data-i18n="index.show_fallbacks">Show English fallbacks</span>
           </label>
         </div>
+        <p class="ns-loading" id="ns-loading" role="status" data-i18n="index.loading_stories">Loading stories…</p>
+        <p class="ns-empty" id="ns-empty" role="status" aria-live="polite" data-i18n="index.empty_msg" hidden>No articles match. Try another desk or clear the filters.</p>
+        <p class="ns-error" id="ns-error" role="alert" hidden><span id="ns-error-msg" data-i18n="index.load_error">The magazine could not be loaded.</span> <button type="button" class="ns-retry" id="ns-retry" data-i18n="index.retry">Try again</button></p>
       </div>
       <div class="ns-skeleton" id="ns-skeleton" aria-hidden="true">
         <div class="ns-skeleton-card"></div>
@@ -111,8 +144,6 @@
         <div class="ns-skeleton-card"></div>
       </div>
       <div class="ns-grid" id="ns-grid"></div>
-      <p class="ns-loading" id="ns-loading" role="status" data-i18n="index.loading_stories">Loading stories…</p>
-      <p class="ns-empty" id="ns-empty" role="status" aria-live="polite" data-i18n="index.empty_msg" hidden>No articles match. Try another desk or clear the filters.</p>
     </section>
 
 
@@ -120,15 +151,24 @@
       <summary data-i18n="index.about_title">About COSYmagazine</summary>
       <div class="ns-about-grid">
         <div><h3 data-i18n="index.about_speaking_first_title">Speaking first</h3><p data-i18n="index.about_speaking_first_body">Every piece is built around what you can say tomorrow: sentence frames, circumlocution, and thinking in the language rather than translating.</p></div>
-        <div><h3 data-i18n="index.about_podcast_title">Podcast and stage mode</h3><p data-i18n="index.about_podcast_body">Open any article with <code>?stage=1</code> for a 16:9 presentation view or <code>?script=1</code> for a teleprompter script.</p></div>
+        <div><h3 data-i18n="index.about_podcast_title">Listen or present</h3><p data-i18n="index.about_podcast_body">Every article also has a listening view and a presentation view, so you can read along or share it with a class.</p></div>
         <div><h3 data-i18n="index.about_paper_title">Made for paper too</h3><p data-i18n="index.about_paper_body">Articles are laid out to print cleanly, as handouts or a small paper magazine.</p></div>
       </div>
+    </details>
+    <details class="ns-teacher">
+      <summary data-i18n="index.for_teachers">For teachers</summary>
+      <p data-i18n="index.teacher_tip">Open any article with <code>?stage=1</code> for a 16:9 presentation view or <code>?script=1</code> for a teleprompter script.</p>
     </details>
   </main>
 
   <footer id="cosy-footer"></footer>
+  <noscript>
+    <footer class="ns-noscript-footer">
+      <p><strong>COSYmagazine</strong> · Short, speaking-first language reads.</p>
+      <p><a href="issues-catalog.html">Issues</a> · <a href="podcast.html">Podcast</a> · <a href="https://cosylanguages.github.io/COSYpractice/">Practice</a> · <a href="mailto:cosylanguages@gmail.com">Contact</a></p>
+    </footer>
+  </noscript>
 
-  <script src="js/cms-auth.js"></script>
   <script src="js/languages.js"></script>
   <script src="shared/vendor/language-menu.js" defer></script>
 <script src="js/shell.js"></script>
@@ -175,9 +215,19 @@
 
     /* ── Groups: one card per article, with its translations ──── */
     function buildGroups(posts) {
+      const bySlug = new Map(posts.map((p) => [p.slug, p]));
+      const twinSlugs = new Set();
+      posts.forEach((p) => {
+        if (!p.translationOf) return;
+        const hub = bySlug.get(p.translationOf);
+        if (hub && !hub.translationOf && hub.language === p.language) twinSlugs.add(p.slug);
+      });
+      const hubSlugs = new Set([...twinSlugs].map((slug) => bySlug.get(slug).translationOf));
       const map = new Map();
       posts.forEach((p) => {
-        const key = p.translationOf || p.slug;
+        let key = p.translationOf || p.slug;
+        if (twinSlugs.has(p.slug)) key = `twin:${p.slug}`;
+        else if (hubSlugs.has(p.translationOf || p.slug)) key = `hub:${p.translationOf || p.slug}`;
         if (!map.has(key)) map.set(key, []);
         map.get(key).push(p);
       });
@@ -200,7 +250,9 @@
       const q = state.q.trim().toLowerCase();
       return buildGroups(DATA.posts).map((g) => {
         const want = effLang();
-        const exact = state.lang === 'all' ? g.base : g.variants.find((v) => v.language === want);
+        const exact = state.lang === 'all'
+          ? (g.variants.find((v) => v.language === 'en') || g.base)
+          : g.variants.find((v) => v.language === want);
         // No version in the chosen language yet: fall back to the original, and say so on the card.
         const shown = exact || g.base;
         return { ...g, shown, fallback: !exact };
@@ -252,7 +304,7 @@
       return 'other';
     }
 
-    function langPills(g) {
+    function langLinks(g) {
       const p = g.shown;
       return g.variants.map((v) => {
         const langName = LANG_NAMES[v.language] || v.language.toUpperCase();
@@ -261,25 +313,62 @@
       }).join('');
     }
 
+    function langPicker(g) {
+      const codes = g.variants.map((v) => v.language.toUpperCase());
+      const active = g.shown.language.toUpperCase();
+      const visible = [active, ...codes.filter((code) => code !== active)].slice(0, 2);
+      const more = Math.max(0, codes.length - visible.length);
+      const summary = `${visible.join(' · ')}${more ? ` · +${more}` : ''}`;
+      return `<details class="ns-lang-picker">
+        <summary class="ns-lang-summary" aria-label="${esc(tr('index.languages_label', 'Languages'))}: ${codes.length}"><span>${esc(summary)}</span><span class="ns-lang-caret" aria-hidden="true">▾</span></summary>
+        <div class="ns-lang-menu" role="group" aria-label="${esc(tr('index.languages_label', 'Languages'))}">${langLinks(g)}</div>
+      </details>`;
+    }
+
+    function fallbackBadge(g) {
+      if (!g.fallback) return '';
+      const p = g.shown;
+      const langName = LANG_NAMES[p.language] || p.language.toUpperCase();
+      const label = p.language === 'en'
+        ? tr('index.only_in_english', 'Only in English')
+        : tr('index.only_in_language', 'Only in {lang}').replace('{lang}', langName);
+      return `<span class="ns-fallback">${esc(label)}</span>`;
+    }
+
+    function isFutureIssue(issue) {
+      const m = /(\d{4})\.(\d{2})/.exec(issue?.number || '');
+      if (!m) return false;
+      const now = new Date();
+      const year = Number(m[1]);
+      const month = Number(m[2]);
+      return year > now.getFullYear() || (year === now.getFullYear() && month > now.getMonth() + 1);
+    }
+
+    function futureBadge(post) {
+      return isFutureIssue(post?.issue)
+        ? `<span class="ns-future">${esc(tr('index.next_issue', 'Next issue'))}</span>`
+        : '';
+    }
+
     /* ── Rendering ─────────────────────────────────────────────── */
-    function renderHero(groups) {
+    function renderHero(selection) {
       const hero = $('ns-hero');
-      if (isFiltering() || !groups.length) { hero.hidden = true; return; }
-      const lead = groups[0];
-      const rail = groups.slice(1, 5);
+      const lead = selection.lead;
+      const rail = selection.rail;
+      if (isFiltering() || !lead) { hero.hidden = true; return; }
       hero.hidden = false;
 
       const p = lead.shown;
       $('ns-hero-lead').innerHTML = `
         <a class="ns-hero-art" href="${url(p)}" data-cover aria-hidden="true" tabindex="-1">${renderCover(p, { width: 960, height: 540, showText: false })}</a>
         <div class="ns-hero-body">
-          <p class="ns-hero-eyebrow">${esc(deskLabel(lead.base.desk))} · ${esc(p.level || '')}</p>
+          <p class="ns-hero-eyebrow">${esc(deskLabel(lead.base.desk))} · ${esc(p.level || '')} ${futureBadge(p)} ${fallbackBadge(lead)}</p>
           <h2><a href="${url(p)}" data-cover lang="${p.language}">${esc(p.title)}</a></h2>
           <p class="ns-dek" lang="${p.language}">${esc(p.dek)}</p>
           <a class="ns-btn ns-hero-cta" href="${url(p)}" data-cover>${esc(tr('index.read_story', 'Read the story →'))}</a>
           <div class="ns-hero-foot">
             <span><time datetime="${esc(lead.base.date)}">${fmtDate(lead.base.date)}</time> · ${p.readingTime || 5} ${esc(tr('blog.min_read', 'min read'))}</span>
-            <div class="ns-langs-pills" role="group" aria-label="${esc(tr('index.languages_label', 'Languages'))}">${langPills(lead)}</div>
+            <div class="ns-langs-pills" role="group" aria-label="${esc(tr('index.languages_label', 'Languages'))}">${langPicker(lead)}</div>
           </div>
         </div>`;
 
@@ -290,17 +379,38 @@
         return `<li class="ns-rail-item">
           <a class="ns-rail-art" href="${url(r)}" data-cover aria-hidden="true" tabindex="-1">${renderCover(r, { width: 320, height: 200, showText: false })}</a>
           <div class="ns-rail-copy">
-            <span class="ns-rail-meta">${esc(deskLabel(g.base.desk))}</span>
+            <span class="ns-rail-meta">${esc(deskLabel(g.base.desk))} ${futureBadge(r)} ${fallbackBadge(g)}</span>
             <h3><a href="${url(r)}" data-cover lang="${r.language}">${esc(r.title)}</a></h3>
           </div>
         </li>`;
       }).join('');
     }
 
+    function homepageSelection(groups) {
+      if (isFiltering()) return { lead: null, rail: [], contents: [], feed: groups };
+      if (!groups.length) return { lead: null, rail: [], contents: [], feed: [] };
+      const short = groups.filter((g) => (g.shown.readingTime || 5) <= 10);
+      const lead = short[0] || groups[0];
+      const rail = [];
+      for (const g of [...short.filter((g) => g !== lead), ...groups.filter((g) => g !== lead)]) {
+        if (rail.length >= 4) break;
+        if (!rail.includes(g)) rail.push(g);
+      }
+      const used = new Set([lead, ...rail]);
+      const remaining = groups.filter((g) => !used.has(g));
+      const contents = remaining.length > 1
+        ? remaining.slice(0, Math.min(6, remaining.length - 1))
+        : [];
+      return { lead, rail, contents, feed: remaining.slice(contents.length) };
+    }
+
     function renderLanguageSelect() {
-      $('ns-lang').innerHTML = SUPPORTED.map((l) => `<option value="${l}">${esc(LANG_NAMES[l])} · ${esc(LANG_LEVELS[l])}</option>`).join('') +
+      const options = SUPPORTED.map((l) => `<option value="${l}">${esc(LANG_NAMES[l])} · ${esc(LANG_LEVELS[l])}</option>`).join('') +
         `<option value="all">${esc(tr('index.all_languages', 'All languages'))}</option>`;
+      $('ns-lang').innerHTML = options;
+      $('ns-lang-mobile').innerHTML = options;
       $('ns-lang').value = effLang();
+      $('ns-lang-mobile').value = effLang();
       $('ns-lang').dataset.languageMoreLabel = tr('index.more_languages', '+ {n} languages');
       if (window.COSYLanguageMenu) window.COSYLanguageMenu.rebuild($('ns-lang'));
     }
@@ -334,14 +444,14 @@
       <article class="ns-card" data-issue="${issueKey(p)}">
         <a class="ns-card-art" href="${url(p)}" data-cover aria-hidden="true" tabindex="-1">${renderCover(p, { width: 480, height: 270, showText: false })}</a>
         <div class="ns-card-body">
-          <div class="ns-meta">${esc(deskLabel(g.base.desk))} <i>· ${esc(p.level || '')}</i></div>
+          <div class="ns-meta">${esc(deskLabel(g.base.desk))} <i>· ${esc(p.level || '')}</i> ${futureBadge(p)}</div>
           <h3><a href="${url(p)}" data-cover lang="${p.language}">${esc(p.title)}</a></h3>
           <p class="ns-dek" lang="${p.language}">${esc(p.dek)}</p>
 
           <div class="ns-card-langs">
-            <span class="ns-langs-badge">${esc(tr('index.languages_label', 'Languages'))}: ${totalLangs}</span>${g.fallback && p.language === 'en' ? `<span class="ns-fallback">${esc(tr('index.only_in_english', 'Only in English'))}</span>` : ''}
+            <span class="ns-langs-badge">${esc(tr('index.languages_label', 'Languages'))}: ${totalLangs}</span>${fallbackBadge(g)}
             <div class="ns-langs-pills" role="group" aria-label="${esc(tr('index.languages_label', 'Languages'))}">
-              ${langPills(g)}
+              ${langPicker(g)}
             </div>
           </div>
 
@@ -352,19 +462,10 @@
       </article>`;
     }
 
-    // The cover story and the must-read rail take the first five stories. The
-    // contents page then takes up to six, always leaving at least one story for
-    // the feed, and is skipped entirely when a filter leaves too few stories.
-    function contentsCount(groups) {
-      if (isFiltering() || groups.length < 9) return 0;
-      return Math.min(6, groups.length - 6);
-    }
-
-    function renderContents(groups) {
+    function renderContents(selection) {
       const el = $('ns-contents');
-      const count = contentsCount(groups);
-      if (!count) { el.hidden = true; return; }
-      const picks = groups.slice(5, 5 + count);
+      const picks = selection.contents;
+      if (!picks.length) { el.hidden = true; return; }
       el.hidden = false;
       $('ns-contents-list').innerHTML = picks.map((g, i) => {
         const p = g.shown;
@@ -372,7 +473,7 @@
           <span class="ns-contents-num" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span>
           <a class="ns-contents-art" href="${url(p)}" data-cover aria-hidden="true" tabindex="-1">${renderCover(p, { width: 320, height: 200, showText: false })}</a>
           <div class="ns-contents-copy">
-            <p class="ns-contents-kicker">${esc(deskLabel(g.base.desk))} · ${esc(p.level || '')}</p>
+            <p class="ns-contents-kicker">${esc(deskLabel(g.base.desk))} · ${esc(p.level || '')} ${futureBadge(p)} ${fallbackBadge(g)}</p>
             <h3><a href="${url(p)}" data-cover lang="${p.language}">${esc(p.title)}</a></h3>
             <p class="ns-dek" lang="${p.language}">${esc(p.dek)}</p>
           </div>
@@ -380,15 +481,13 @@
       }).join('');
     }
 
-    function renderGrid(groups) {
-      // The cover story, the rail and the contents page take the first stories;
-      // the feed continues after them. Filtering always searches the whole list.
-      const offset = isFiltering() ? 0 : 5 + contentsCount(groups);
-      const rest = groups.slice(offset);
-      $('ns-grid').innerHTML = rest.map(renderCard).join('');
+    function renderGrid(groups, selection) {
+      $('ns-grid').innerHTML = selection.feed.map(renderCard).join('');
       $('ns-skeleton').hidden = true;
       $('ns-loading').hidden = true;
       $('ns-empty').hidden = groups.length > 0;
+      $('ns-error').hidden = true;
+      $('ns-latest').setAttribute('aria-busy', 'false');
       $('ns-count').textContent = `${tr('index.articles_label', 'Articles')}: ${groups.length}`;
       $('ns-reset').hidden = !isFiltering();
       document.querySelectorAll('#ns-desks .ns-chip').forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.desk === state.desk)));
@@ -401,12 +500,24 @@
       const latest = [...DATA.issues]
         .filter((i) => i.number !== 'Podcast Special')
         .sort((a, b) => b.number.localeCompare(a.number))[0];
-      if (!latest) { el.hidden = true; return; }
+      if (!latest) { el.hidden = true; const teaser = $('ns-rail-issue'); if (teaser) teaser.hidden = true; return; }
 
       const m = /(\d{4})\.(\d{2})/.exec(latest.number || '');
       const photo = m ? `images/covers/${m[1]}-${m[2]}.jpg` : '';
+      const future = isFutureIssue(latest);
+      const monthName = m ? new Date(Number(m[1]), Number(m[2]) - 1, 1).toLocaleDateString(uiLang(), { month: 'long' }) : (latest.month || '');
+      $('ns-mag-kicker').textContent = future
+        ? `${tr('index.next_issue', 'Next issue')} · ${monthName} ${m ? m[1] : ''}`.trim()
+        : tr('index.magazine_kicker', 'The magazine');
       const meta = issueMeta(latest);
       const title = issueTitle(latest);
+      const teaser = $('ns-rail-issue');
+      if (teaser) {
+        const issueLabel = future ? tr('index.next_issue', 'Next issue') : tr('index.latest_issue', 'Latest issue');
+        teaser.hidden = false;
+        teaser.setAttribute('aria-label', `${issueLabel}: ${title}`);
+        teaser.innerHTML = `${photo ? `<img src="${photo}" alt="" loading="lazy" width="54" height="72">` : ''}<span><small>${esc(issueLabel)}</small><strong>${esc(title)}</strong></span>`;
+      }
       const issueGroups = buildGroups(DATA.posts).filter((g) => g.base.issue?.number === latest.number);
       const issueLangs = new Set(issueGroups.flatMap((g) => g.variants.map((v) => v.language))).size;
       const articleCount = issueGroups.length === 1
@@ -444,12 +555,13 @@
 
     function render() {
       const groups = visibleGroups();
+      const selection = homepageSelection(groups);
       // Keep the filter's containing block tall enough that a zero-result search
       // cannot collapse the page and clamp the reader to the footer.
       $('ns-latest').classList.toggle('is-filtering', isFiltering());
-      renderHero(groups);
-      renderContents(groups);
-      renderGrid(groups);
+      renderHero(selection);
+      renderContents(selection);
+      renderGrid(groups, selection);
       writeUrl();
       // The browser clamps the document scroll after the feed collapses; wait for
       // that clamp before deciding whether the filter has scrolled away.
@@ -464,10 +576,17 @@
       clearTimeout(searchTimer);
       searchTimer = setTimeout(() => { render(); settleFilter(); }, 160);
     });
-    $('ns-lang').addEventListener('change', (e) => { state.lang = e.target.value === uiLang() ? 'ui' : e.target.value; renderFilters(); render(); settleFilter(); });
+    const onLanguageChange = (value) => {
+      state.lang = value === uiLang() ? 'ui' : value;
+      renderFilters();
+      render();
+      settleFilter();
+    };
+    $('ns-lang').addEventListener('change', (e) => onLanguageChange(e.target.value));
+    $('ns-lang-mobile').addEventListener('change', (e) => onLanguageChange(e.target.value));
     $('ns-desks').addEventListener('click', (e) => { const b = e.target.closest('.ns-chip'); if (b) { state.desk = b.dataset.desk; render(); settleFilter(); } });
     $('ns-show-fallbacks').addEventListener('change', (e) => { state.fallbacks = e.target.checked; render(); settleFilter(); });
-    $('ns-reset').addEventListener('click', () => { Object.assign(state, { q: '', desk: 'all', lang: 'ui', fallbacks: true }); $('ns-q').value = ''; $('ns-lang').value = effLang(); $('ns-show-fallbacks').checked = true; renderFilters(); render(); settleFilter(); });
+    $('ns-reset').addEventListener('click', () => { Object.assign(state, { q: '', desk: 'all', lang: 'ui', fallbacks: true }); $('ns-q').value = ''; $('ns-lang').value = effLang(); $('ns-lang-mobile').value = effLang(); $('ns-show-fallbacks').checked = true; renderFilters(); render(); settleFilter(); });
     document.addEventListener('click', (e) => {
       const a = e.target.closest('a[data-cover]');
       if (!a || e.ctrlKey || e.metaKey || e.shiftKey || !document.startViewTransition) return;
@@ -510,7 +629,7 @@
     Promise.all([fetch('index.json', { credentials: 'same-origin' }).then((r) => r.json()), i18nReady]).then(([d]) => {
       DATA = {
         posts: (d.posts || []).filter((p) =>
-          !p.draft && SUPPORTED.includes(p.language) && p.desk !== 'Saturday Mistakes' && p.issue?.number !== 'Podcast Special'
+          !p.draft && SUPPORTED.includes(p.language) && (p.issue?.number !== 'Podcast Special' || p.desk === 'Saturday Mistakes')
         ),
         desks: d.desks || [],
         issues: d.issues || []
@@ -519,10 +638,12 @@
     }).catch(() => {
       $('ns-skeleton').hidden = true;
       $('ns-loading').hidden = true;
-      $('ns-empty').hidden = false;
-      $('ns-empty').removeAttribute('data-i18n');
-      $('ns-empty').textContent = tr('index.load_error', 'The magazine could not be loaded. Please refresh.');
+      $('ns-empty').hidden = true;
+      $('ns-error').hidden = false;
+      $('ns-latest').setAttribute('aria-busy', 'false');
+      $('ns-error-msg').textContent = tr('index.load_error', 'The magazine could not be loaded. Please refresh.');
     });
+    $('ns-retry').addEventListener('click', () => location.reload());
   </script>
   <script src="https://cosylanguages.github.io/COSYlanguages/js/ecosystem-strip.js?v=20261202-3" defer></script>
 </body>
