@@ -116,6 +116,9 @@
 
 .ns-foot { padding-top: .5rem; display: flex; gap: .4rem; align-items: center; flex-wrap: wrap; font-size: .85rem; color: var(--ink-muted, #5a5a50); }
 .ns-foot-meta { margin-top: auto; }
+.ns-feed-loading { margin: 1.5rem 0 0; padding: 2rem 1rem; text-align: center; color: var(--ink-muted, #5a5a50); }
+.ns-feed-loading[hidden] { display: none; }
+.ns-feed-pending #ns-hero, .ns-feed-pending #ns-contents, .ns-feed-pending #ns-magazine, .ns-feed-pending #ns-latest, .ns-feed-pending #about, .ns-feed-pending .ns-teacher { visibility: hidden; }
 .ns-loading { padding: 3rem 1rem; text-align: center; color: var(--ink-muted, #5a5a50); }
 .ns-loading[hidden] { display: none; }
 .ns-empty { padding: 3rem 1rem; text-align: center; color: var(--ink-muted, #5a5a50); }

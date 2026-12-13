@@ -16,6 +16,15 @@ test('homepage carries a numbered contents page before the feed', () => {
   assert.match(html, /function renderContents/);
 });
 
+test('homepage reserves its feed layout while the index loads', () => {
+  const html = read('index.html');
+  const css = read('css/newsstand.css');
+  assert.match(html, /<body class="ns-page ns-feed-pending"/);
+  assert.match(html, /id="ns-feed-loading"/);
+  assert.match(html, /classList\.remove\('ns-feed-pending'\)/);
+  assert.match(css, /\.ns-feed-pending #ns-hero/);
+});
+
 test('catalog opens with a cover wall and folds the archive', () => {
   const html = read('issues-catalog.html');
   assert.match(html, /class="cat-wall"/);
