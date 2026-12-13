@@ -322,7 +322,7 @@
       const more = Math.max(0, codes.length - visible.length);
       const summary = `${visible.join(' · ')}${more ? ` · +${more}` : ''}`;
       return `<details class="ns-lang-picker">
-        <summary class="ns-lang-summary" aria-label="${esc(tr('index.languages_label', 'Languages'))}: ${codes.length}"><span>${esc(summary)}</span><span class="ns-lang-caret" aria-hidden="true">▾</span></summary>
+        <summary class="ns-lang-summary"><span class="visually-hidden">${esc(tr('index.languages_label', 'Languages'))}: </span><span>${esc(summary)}</span><span class="ns-lang-caret" aria-hidden="true">▾</span></summary>
         <div class="ns-lang-menu" role="group" aria-label="${esc(tr('index.languages_label', 'Languages'))}">${langLinks(g)}</div>
       </details>`;
     }
@@ -520,8 +520,7 @@
       if (teaser) {
         const issueLabel = future ? tr('index.next_issue', 'Next issue') : tr('index.latest_issue', 'Latest issue');
         teaser.hidden = false;
-        teaser.setAttribute('aria-label', `${issueLabel}: ${title}`);
-        teaser.innerHTML = `${photo ? `<img src="${photoSmall}" alt="" loading="lazy" width="54" height="72">` : ''}<span><small>${esc(issueLabel)}</small><strong>${esc(title)}</strong></span>`;
+        teaser.innerHTML = `${photo ? `<img src="${photoSmall}" alt="" loading="lazy" width="54" height="72">` : ''}<span><small>${esc(issueLabel)}</small> <strong>${esc(title)}</strong></span>`;
       }
       const issueGroups = buildGroups(DATA.posts).filter((g) => g.base.issue?.number === latest.number);
       const issueLangs = new Set(issueGroups.flatMap((g) => g.variants.map((v) => v.language))).size;
