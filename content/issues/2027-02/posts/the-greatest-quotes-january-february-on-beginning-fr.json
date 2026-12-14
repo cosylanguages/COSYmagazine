@@ -1,0 +1,94 @@
+{
+  "id": "post-the-greatest-quotes-january-february-on-beginning-fr",
+  "slug": "the-greatest-quotes-january-february-on-beginning-fr",
+  "language": "fr",
+  "desk": "Culture & Quotes",
+  "section": "greatest_quotes",
+  "format": "quote-wall",
+  "level": "B1–C2",
+  "issue": {
+    "number": "Vol. 2027.02",
+    "title": "Recommencer",
+    "label": "Numéro 01"
+  },
+  "date": "2027-02-01",
+  "title": "Les plus grandes citations : sur le commencement",
+  "kicker": "THE GREATEST QUOTES · LA SORTIE",
+  "dek": "Quatre lignes qui survivent à la lecture à voix haute — et la seule chose qu’elles oublient toutes.",
+  "tags": [
+    "Citations",
+    "Philosophie",
+    "Commencement",
+    "Janvier–février",
+    "Recommencer"
+  ],
+  "readingTime": 3,
+  "printOrder": 180,
+  "artDirection": {
+    "palette": [
+      "#0F6E56",
+      "#FAF7F2",
+      "#993C1D",
+      "#D97706"
+    ],
+    "fonts": {
+      "display": "Fraunces",
+      "text": "Commissioner",
+      "accent": "Caveat"
+    },
+    "layout": "magazine-spread",
+    "motif": "notebook-handwritten",
+    "seed": "the-greatest-quotes-january-february-on-beginning-fr",
+    "coverOverride": null
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Lues ensemble, ces quatre lignes s’accordent sur une chose : une langue n’est pas une matière, c’est un territoire. Elles ne sont d’accord sur presque rien d’autre — Wittgenstein en fait une frontière, Smith un couloir, Lewis une seconde façon de penser, Mandela une porte vers quelqu’un d’autre.",
+      "say": "Lues ensemble, ces quatre lignes s’accordent sur une chose : une langue n’est pas une matière, c’est un territoire. Elles ne sont d’accord sur presque rien d’autre — Wittgenstein en fait une frontière, Smith un couloir, Lewis une seconde façon de penser, Mandela une porte vers quelqu’un d’autre."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ce que les quatre oublient, c’est la salle. Aucune ne mentionne les dix minutes avant un premier cours, la personne qui décide de parler ou non, ou le professeur qui doit rendre cette décision plus facile. Ce numéro parle de cette salle : celle du fondateur, de l’étudiant, du professeur et la vôtre.",
+      "say": "Ce que les quatre oublient, c’est la salle. Aucune ne mentionne les dix minutes avant un premier cours, la personne qui décide de parler ou non, ou le professeur qui doit rendre cette décision plus facile. Ce numéro parle de cette salle : celle du fondateur, de l’étudiant, du professeur et la vôtre."
+    },
+    {
+      "type": "paragraph",
+      "text": "Les quatre lignes ne sont pas non plus d’accord sur qui fait le travail. La frontière de Wittgenstein est héritée ; le couloir de Smith est choisi ; la seconde façon de penser de Lewis s’acquiert lentement ; la porte de Mandela est ouverte par quelqu’un d’autre. La plupart des apprenants ont besoin des quatre à des moments différents : la frontière pour savoir contre quoi ils se battent, le couloir pour continuer à marcher, la seconde façon de penser comme récompense, et une autre personne pour ouvrir la porte.",
+      "say": "Les quatre lignes ne sont pas non plus d’accord sur qui fait le travail. La frontière de Wittgenstein est héritée ; le couloir de Smith est choisi ; la seconde façon de penser de Lewis s’acquiert lentement ; la porte de Mandela est ouverte par quelqu’un d’autre. La plupart des apprenants ont besoin des quatre à des moments différents : la frontière pour savoir contre quoi ils se battent, le couloir pour continuer à marcher, la seconde façon de penser comme récompense, et une autre personne pour ouvrir la porte."
+    },
+    {
+      "type": "list-item",
+      "ordered": false,
+      "items": [
+        "B1–B2 : Laquelle des quatre est votre raison d’apprendre, ce mois-ci ? Dites-le en une phrase."
+      ]
+    },
+    {
+      "type": "culture-bite",
+      "title": "Ce pourrait être une bonne question de recherche",
+      "content": "Les apprenants qui tiennent un journal écrit de leurs raisons d’apprendre — dans leurs propres mots, relu chaque mois — parlent-ils plus souvent en classe que ceux qui fixent seulement des objectifs de niveau ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "La discussion principale s’arrête ici. Ce qui suit, c’est la liste du mois, les recettes et le crossword — les parties du magazine que l’on utilise plutôt que l’on lit.",
+      "say": "La discussion principale s’arrête ici. Ce qui suit, c’est la liste du mois, les recettes et le crossword — les parties du magazine que l’on utilise plutôt que l’on lit."
+    }
+  ],
+  "draft": false,
+  "status": "published",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "Adaptation française du proof anglais.",
+    "ledger": {
+      "quotesVerified": "todo",
+      "claimsAttributed": "todo",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "todo"
+    }
+  },
+  "translationOf": "the-greatest-quotes-january-february-on-beginning"
+}

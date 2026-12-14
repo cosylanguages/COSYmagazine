@@ -1,0 +1,108 @@
+{
+  "id": "post-idiom-detective-january-february-beginning-again-fr",
+  "slug": "idiom-detective-january-february-beginning-again-fr",
+  "language": "fr",
+  "desk": "Words",
+  "section": "idiom_detective",
+  "format": "essay",
+  "level": "B1–C2",
+  "issue": {
+    "number": "Vol. 2027.02",
+    "title": "Recommencer",
+    "label": "Numéro 01"
+  },
+  "date": "2027-02-01",
+  "title": "Détective des expressions : l’affaire du recommencement",
+  "kicker": "IDIOM DETECTIVE · B1–C2",
+  "dek": "Cinq langues, cinq façons de dire « retour au départ » — et le détail que chacune cache.",
+  "tags": [
+    "Idiomes",
+    "Détective",
+    "Langues",
+    "Janvier–février",
+    "Recommencer"
+  ],
+  "readingTime": 3,
+  "printOrder": 160,
+  "artDirection": {
+    "palette": [
+      "#0F6E56",
+      "#FAF7F2",
+      "#993C1D",
+      "#D97706"
+    ],
+    "fonts": {
+      "display": "Fraunces",
+      "text": "Commissioner",
+      "accent": "Caveat"
+    },
+    "layout": "magazine-spread",
+    "motif": "notebook-handwritten",
+    "seed": "idiom-detective-january-february-beginning-again-fr",
+    "coverOverride": null
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "L’affaire : chaque langue a une expression pour recommencer, et aucune ne veut dire la même chose.",
+      "say": "L’affaire : chaque langue a une expression pour recommencer, et aucune ne veut dire la même chose."
+    },
+    {
+      "type": "paragraph",
+      "text": "Français : <em>reprendre à zéro</em> — reprendre depuis zéro. Le verbe est <em>reprendre</em>, qui suppose que vous l’avez déjà tenu. Italien : <em>ricominciare da capo</em> — recommencer depuis la tête, depuis le haut de la page. Russe : <em>начать с чистого листа</em> — commencer à partir d’une feuille propre, la feuille que vous avez arrachée. Grec : <em>ξαναρχίζω από την αρχή</em> — je recommence depuis le début, avec la répétition intégrée dans le verbe. Anglais : <em>back to square one</em>, qui est un jeu de plateau, pas une page.",
+      "say": "Français : <em>reprendre à zéro</em> — reprendre depuis zéro. Le verbe est <em>reprendre</em>, qui suppose que vous l’avez déjà tenu. Italien : <em>ricominciare da capo</em> — recommencer depuis la tête, depuis le haut de la page. Russe : <em>начать с чистого листа</em> — commencer à partir d’une feuille propre, la feuille que vous avez arrachée. Grec : <em>ξαναρχίζω από την αρχή</em> — je recommence depuis le début, avec la répétition intégrée dans le verbe. Anglais : <em>back to square one</em>, qui est un jeu de plateau, pas une page."
+    },
+    {
+      "type": "paragraph",
+      "text": "Lues ensemble, les langues ne sont pas d’accord sur ce qu’est un commencement : une page, un jeu, une possession que vous avez perdue.",
+      "say": "Lues ensemble, les langues ne sont pas d’accord sur ce qu’est un commencement : une page, un jeu, une possession que vous avez perdue."
+    },
+    {
+      "type": "paragraph",
+      "text": "La règle du détective : ne faites pas confiance à la traduction, faites confiance à l’image. Demandez à quoi ressemblerait l’expression si vous la dessiniez. <em>Feuille propre</em> vous donne du papier. <em>Case départ</em> vous donne un plateau. <em>Da capo</em> vous donne une page que vous avez déjà tournée. L’image vous dit ce que la langue croit du temps — si un commencement est un retour, une remise à zéro ou une petite humiliation — et cette croyance apparaîtra dans la façon dont les gens utilisent l’expression à leur propre sujet.",
+      "say": "La règle du détective : ne faites pas confiance à la traduction, faites confiance à l’image. Demandez à quoi ressemblerait l’expression si vous la dessiniez. <em>Feuille propre</em> vous donne du papier. <em>Case départ</em> vous donne un plateau. <em>Da capo</em> vous donne une page que vous avez déjà tournée. L’image vous dit ce que la langue croit du temps — si un commencement est un retour, une remise à zéro ou une petite humiliation — et cette croyance apparaîtra dans la façon dont les gens utilisent l’expression à leur propre sujet."
+    },
+    {
+      "type": "heading",
+      "text": "Notes d’enquête",
+      "level": 3,
+      "say": "Notes d’enquête"
+    },
+    {
+      "type": "list-item",
+      "ordered": false,
+      "items": [
+        "B1–B2 : Laquelle des cinq images correspond à votre façon réelle de recommencer ?",
+        "B1–B2 : Traduisez « back to square one » dans votre langue. Quelle image avez-vous utilisée, et que suppose-t-elle ?",
+        "C1–C2 : L’expression française suppose que vous avez déjà tenu la chose. Cela rend-il le retour plus facile ou plus difficile que de partir de rien ?",
+        "B1–B2 : Dessinez une des cinq expressions. Montrez-la à votre partenaire sans dire de quelle langue elle vient."
+      ]
+    },
+    {
+      "type": "culture-bite",
+      "title": "Ce pourrait être une bonne question de recherche",
+      "content": "Les apprenants capables d’expliquer l’image littérale derrière un idiome de la langue cible l’utilisent-ils avec plus de précision que ceux qui mémorisent seulement le sens ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ensuite : les mêmes mots, rencontrés dans la rue.",
+      "say": "Ensuite : les mêmes mots, rencontrés dans la rue."
+    }
+  ],
+  "draft": false,
+  "status": "published",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "Adaptation française du proof anglais.",
+    "ledger": {
+      "quotesVerified": "todo",
+      "claimsAttributed": "todo",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "todo"
+    }
+  },
+  "translationOf": "idiom-detective-january-february-beginning-again"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "post-grammar-made-cosy-january-february-comparative-aspect-fr",
+  "slug": "grammar-made-cosy-january-february-comparative-aspect-fr",
+  "language": "fr",
+  "desk": "Grammar Made COSY",
+  "section": "grammar_made_cosy",
+  "format": "essay",
+  "level": "B1–C2",
+  "issue": {
+    "number": "Vol. 2027.02",
+    "title": "Recommencer",
+    "label": "Numéro 01"
+  },
+  "date": "2027-02-01",
+  "title": "Aspect comparé : comment cinq langues commencent",
+  "kicker": "GRAMMAR MADE COSY · EN · FR · IT · RU · EL",
+  "dek": "Chaque famille de langues traite les « commencements » avec une lentille psychologique distincte. Cinq verbes, cinq façons d’imaginer le moment où quelque chose commence.",
+  "tags": [
+    "Grammaire",
+    "Aspect",
+    "Cinq langues",
+    "Janvier–février",
+    "Recommencer"
+  ],
+  "readingTime": 4,
+  "printOrder": 100,
+  "artDirection": {
+    "palette": [
+      "#0F6E56",
+      "#FAF7F2",
+      "#993C1D",
+      "#D97706"
+    ],
+    "fonts": {
+      "display": "Fraunces",
+      "text": "Commissioner",
+      "accent": "Caveat"
+    },
+    "layout": "magazine-spread",
+    "motif": "notebook-handwritten",
+    "seed": "grammar-made-cosy-january-february-comparative-aspect-fr",
+    "coverOverride": null
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Le tableau ci-dessous n’est pas un exercice de conjugaison. C’est une petite carte de ce que chaque langue met dans le verbe : un début, un événement accompli, un interrupteur, un point de bascule.",
+      "say": "Le tableau ci-dessous n’est pas un exercice de conjugaison. C’est une petite carte de ce que chaque langue met dans le verbe : un début, un événement accompli, un interrupteur, un point de bascule."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Langue",
+        "Comment elle dit « j’ai commencé »",
+        "La lentille"
+      ],
+      "rows": [
+        [
+          "Anglais",
+          "I began studying",
+          "Met l’accent sur l’initiation dynamique."
+        ],
+        [
+          "Français",
+          "j’ai commencé",
+          "Scelle le commencement comme un événement distinct (passé composé)."
+        ],
+        [
+          "Italien",
+          "ho cominciato",
+          "Porte la même pulsation narrative chaleureuse."
+        ],
+        [
+          "Russe",
+          "заговорить",
+          "Le préfixe за- transforme говорить (parler) en interrupteur qui s’allume."
+        ],
+        [
+          "Grec",
+          "άρχισα",
+          "L’aoriste cristallise le point de bascule exact."
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Remarquez ce qui change : l’anglais et le français regardent le début de l’extérieur, comme un événement ; l’italien garde l’histoire chaude et en mouvement ; le russe met le commencement dans le préfixe ; le grec coupe le temps au point exact du départ. Aucune de ces solutions n’est plus logique que les autres. Chacune est une habitude d’attention.",
+      "say": "Remarquez ce qui change : l’anglais et le français regardent le début de l’extérieur, comme un événement ; l’italien garde l’histoire chaude et en mouvement ; le russe met le commencement dans le préfixe ; le grec coupe le temps au point exact du départ. Aucune de ces solutions n’est plus logique que les autres. Chacune est une habitude d’attention."
+    },
+    {
+      "type": "pullquote",
+      "quote": "Les grammaires ne sont pas des livres de règles ; ce sont des philosophies culturelles du temps.",
+      "attribution": "Le cahier Grammaire de COSYmagazine",
+      "say": "Les grammaires ne sont pas des livres de règles ; ce sont des philosophies culturelles du temps."
+    }
+  ],
+  "draft": false,
+  "status": "published",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "Adaptation française du proof anglais.",
+    "ledger": {
+      "quotesVerified": "todo",
+      "claimsAttributed": "todo",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "todo"
+    }
+  },
+  "translationOf": "grammar-made-cosy-january-february-comparative-aspect"
+}

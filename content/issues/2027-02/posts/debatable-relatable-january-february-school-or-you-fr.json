@@ -1,0 +1,103 @@
+{
+  "id": "post-debatable-relatable-january-february-school-or-you-fr",
+  "slug": "debatable-relatable-january-february-school-or-you-fr",
+  "language": "fr",
+  "desk": "Long Reads",
+  "section": "debatable_relatable",
+  "format": "essay",
+  "level": "B1–C2",
+  "issue": {
+    "number": "Vol. 2027.02",
+    "title": "Recommencer",
+    "label": "Numéro 01"
+  },
+  "date": "2027-02-01",
+  "title": "Débat & Vécu : l’école, ou vous ?",
+  "kicker": "SPEAKING CLUB · B1–C2 · OUVRE LA CONVERSATION ÉTUDIANTE",
+  "dek": "Deux positions défendables sur un même souvenir. Choisissez un camp, puis cherchez l’histoire en dessous.",
+  "tags": [
+    "Débat",
+    "École",
+    "Langues",
+    "Janvier–février",
+    "Recommencer"
+  ],
+  "readingTime": 3,
+  "printOrder": 40,
+  "artDirection": {
+    "palette": [
+      "#0F6E56",
+      "#FAF7F2",
+      "#993C1D",
+      "#D97706"
+    ],
+    "fonts": {
+      "display": "Fraunces",
+      "text": "Commissioner",
+      "accent": "Caveat"
+    },
+    "layout": "magazine-spread",
+    "motif": "notebook-handwritten",
+    "seed": "debatable-relatable-january-february-school-or-you-fr",
+    "coverOverride": null
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Le débat est facile quand l’autre camp est un inconnu. Il devient plus difficile quand l’autre camp est votre propre mémoire. Ce mois-ci, la motion est simple et injuste : la classe vous a fait, ou vous avez fait la classe.",
+      "say": "Le débat est facile quand l’autre camp est un inconnu. Il devient plus difficile quand l’autre camp est votre propre mémoire. Ce mois-ci, la motion est simple et injuste : la classe vous a fait, ou vous avez fait la classe."
+    },
+    {
+      "type": "paragraph",
+      "text": "Le côté défendable : l’école est une machine à classer les enfants en public, et une classe de langue en est la version la plus pure — chaque cours est une performance, avec un public et une note. Si vous avez quitté l’école convaincu d’être mauvais en langues, c’est la machine qui l’a fait. Le côté vécu : beaucoup de gens ont été dans la même salle, avec le même professeur, et sont partis capables de parler. Quelque chose en vous a choisi le fond de la classe. Les deux sont vrais assez souvent pour mériter le débat.",
+      "say": "Le côté défendable : l’école est une machine à classer les enfants en public, et une classe de langue en est la version la plus pure — chaque cours est une performance, avec un public et une note. Si vous avez quitté l’école convaincu d’être mauvais en langues, c’est la machine qui l’a fait. Le côté vécu : beaucoup de gens ont été dans la même salle, avec le même professeur, et sont partis capables de parler. Quelque chose en vous a choisi le fond de la classe. Les deux sont vrais assez souvent pour mériter le débat."
+    },
+    {
+      "type": "paragraph",
+      "text": "La motion compte parce que les deux réponses mènent à des avenirs différents. Si c’est l’école, vous attendez une meilleure école — une meilleure méthode, un meilleur professeur, une meilleure application. Si c’est vous, vous attendez un meilleur moment, qui n’arrive jamais tout seul. La plupart des gens tiennent les deux croyances à la fois et n’agissent sur aucune, ce qui est la position la plus confortable et la moins utile.",
+      "say": "La motion compte parce que les deux réponses mènent à des avenirs différents. Si c’est l’école, vous attendez une meilleure école — une meilleure méthode, un meilleur professeur, une meilleure application. Si c’est vous, vous attendez un meilleur moment, qui n’arrive jamais tout seul. La plupart des gens tiennent les deux croyances à la fois et n’agissent sur aucune, ce qui est la position la plus confortable et la moins utile."
+    },
+    {
+      "type": "heading",
+      "text": "Choisissez un camp",
+      "level": 3,
+      "say": "Choisissez un camp"
+    },
+    {
+      "type": "list-item",
+      "ordered": false,
+      "items": [
+        "B1–B2 : Décrivez la salle où vous avez appris votre première langue étrangère. Où étiez-vous assis, et qui vous regardait ?",
+        "B1–B2 : Dites à votre partenaire une chose que l’école a bien faite. C’est plus difficile que de se plaindre, et plus utile.",
+        "C1–C2 : « Un mauvais professeur de langue est une histoire que l’on raconte pour expliquer une décision que l’on continue de prendre. » D’accord, pas d’accord, ou à nuancer ?",
+        "C1–C2 : Quelle réponse préféreriez-vous être vraie, et de quoi cette préférence vous protège-t-elle ?"
+      ]
+    },
+    {
+      "type": "culture-bite",
+      "title": "Ce pourrait être une bonne question de recherche",
+      "content": "Parmi les adultes qui décrivent une expérience scolaire décourageante, le fait de raconter un souvenir de classe dans la langue cible change-t-il leur envie de parler lors de la séance suivante — et dans quel sens ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "La conversation qui suit est la réponse d’une personne, racontée depuis le fond de la classe. Il a fondé ce magazine, et avant d’enseigner à quiconque, il était un élève qui aimait l’anglais, séchait les matières qui l’ennuyaient et apprenait surtout ce qu’il voulait apprendre.",
+      "say": "La conversation qui suit est la réponse d’une personne, racontée depuis le fond de la classe. Il a fondé ce magazine, et avant d’enseigner à quiconque, il était un élève qui aimait l’anglais, séchait les matières qui l’ennuyaient et apprenait surtout ce qu’il voulait apprendre."
+    }
+  ],
+  "draft": false,
+  "status": "published",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "Adaptation française du proof anglais.",
+    "ledger": {
+      "quotesVerified": "todo",
+      "claimsAttributed": "todo",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "todo"
+    }
+  },
+  "translationOf": "debatable-relatable-january-february-school-or-you"
+}

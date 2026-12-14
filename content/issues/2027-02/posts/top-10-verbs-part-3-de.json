@@ -9,7 +9,8 @@
   "level": "A1 / A2",
   "issue": {
     "number": "Vol. 2027.02",
-    "title": "Februargrammatik & häufige Verben"
+    "title": "Neu anfangen",
+    "label": "Ausgabe 01"
   },
   "date": "2027-02-01",
   "title": "Die 10 wichtigsten Verben im Deutschen, Teil 3 (A1 / A2)",
@@ -1677,5 +1678,6 @@
       "refs": true
     }
   ],
-  "draft": false
+  "draft": true,
+  "status": "in-review"
 }

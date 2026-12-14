@@ -1,0 +1,78 @@
+{
+  "id": "post-wonder-writing-contest-january-february-red-schoolbag",
+  "slug": "wonder-writing-contest-january-february-red-schoolbag",
+  "language": "en",
+  "desk": "Words",
+  "section": "wonder_contest_showcase",
+  "format": "essay",
+  "level": "B1–B2",
+  "issue": {
+    "number": "Vol. 2027.02",
+    "title": "Start Over",
+    "label": "Issue 01"
+  },
+  "date": "2027-02-01",
+  "title": "The Red Schoolbag",
+  "kicker": "WONDER WRITING CONTEST SHOWCASE",
+  "dek": "This month’s showcase winner is a poignant micro-essay submitted by Elena M. (learner of Italian & French, B1).",
+  "tags": [
+    "Wonder Writing Contest",
+    "Reader story",
+    "Languages",
+    "School",
+    "January–February",
+    "Start Over"
+  ],
+  "readingTime": 2,
+  "printOrder": 120,
+  "artDirection": {
+    "palette": [
+      "#0F6E56",
+      "#FAF7F2",
+      "#993C1D",
+      "#D97706"
+    ],
+    "fonts": {
+      "display": "Fraunces",
+      "text": "Commissioner",
+      "accent": "Caveat"
+    },
+    "layout": "magazine-spread",
+    "motif": "notebook-handwritten",
+    "seed": "wonder-writing-contest-january-february-red-schoolbag",
+    "coverOverride": null
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Some language memories arrive as objects. This month’s winning entry is a red schoolbag, a pocket dictionary and a note from a grandfather — a whole language journey in three sentences.",
+      "say": "Some language memories arrive as objects. This month’s winning entry is a red schoolbag, a pocket dictionary and a note from a grandfather — a whole language journey in three sentences."
+    },
+    {
+      "type": "pullquote",
+      "quote": "My grandfather bought me a burgundy leather school satchel in 1994. Inside, he slipped an Italian pocket dictionary with a note: Learn the words of strangers, Elena, so that you never meet an enemy in this world.",
+      "attribution": "Elena M.",
+      "say": "My grandfather bought me a burgundy leather school satchel in 1994. Inside, he slipped an Italian pocket dictionary with a note: Learn the words of strangers, Elena, so that you never meet an enemy in this world."
+    },
+    {
+      "type": "paragraph",
+      "text": "Today, Elena speaks four languages and runs cross-border community kitchens.",
+      "say": "Today, Elena speaks four languages and runs cross-border community kitchens."
+    }
+  ],
+  "draft": false,
+  "status": "published",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "Reader submission supplied in the proof; consent handled editorially.",
+    "ledger": {
+      "quotesVerified": "todo",
+      "claimsAttributed": "todo",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "todo"
+    }
+  }
+}

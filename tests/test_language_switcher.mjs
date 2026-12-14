@@ -33,9 +33,9 @@ test('a hub and its English twin produce one EN pill', () => {
   }
 });
 
-test('real August hubs and twins have one pill per language', () => {
+test('real January–February hubs and twins have one pill per language', () => {
   const posts = listPostFiles().map((file) => JSON.parse(fs.readFileSync(file, 'utf8')));
-  for (const slug of ['top-10-verbs', 'top-10-verbs-en', 'top-10-verbs-fr', 'top-100-a1', 'top-100-a1-english']) {
+  for (const slug of ['top-10-verbs-january-february', 'top-10-verbs-en', 'top-10-verbs-fr-january-february', 'top-100-a1-january-february']) {
     const current = posts.find((post) => post.slug === slug);
     assert.ok(current, `missing fixture post ${slug}`);
     const html = renderLanguageSwitcherHtml(current, posts, langDict);

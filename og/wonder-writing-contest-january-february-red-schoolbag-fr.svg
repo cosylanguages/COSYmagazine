@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" class="cosy-cover-art" data-motif="notebook-handwritten" data-seed="wonder-writing-contest-january-february-red-schoolbag-fr" data-lang="fr">
+      <defs>
+        <filter id="cover-162-shadow" x="-20%" y="-20%" width="140%" height="140%">
+          <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#3C281E" flood-opacity="0.10" />
+        </filter>
+        <filter id="cover-162-grain" x="0%" y="0%" width="100%" height="100%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" result="noise" />
+          <feColorMatrix type="saturate" values="0" />
+          <feComponentTransfer>
+            <feFuncA type="linear" slope="0.05" />
+          </feComponentTransfer>
+          <feBlend mode="multiply" in="SourceGraphic" result="blend" />
+        </filter>
+      </defs>
+      <style>
+        @media (prefers-reduced-motion: reduce) {
+          .cosy-cover-art * { animation: none !important; transition: none !important; }
+        }
+      </style>
+      
+    <rect width="1200" height="630" fill="#f4faef" />
+    <line x1="0" y1="35" x2="1200" y2="35" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="63" x2="1200" y2="63" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="91" x2="1200" y2="91" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="119" x2="1200" y2="119" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="147" x2="1200" y2="147" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="175" x2="1200" y2="175" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="203" x2="1200" y2="203" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="231" x2="1200" y2="231" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="259" x2="1200" y2="259" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="287" x2="1200" y2="287" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="315" x2="1200" y2="315" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="343" x2="1200" y2="343" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="371" x2="1200" y2="371" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="399" x2="1200" y2="399" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="427" x2="1200" y2="427" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="455" x2="1200" y2="455" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="483" x2="1200" y2="483" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="511" x2="1200" y2="511" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="539" x2="1200" y2="539" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="567" x2="1200" y2="567" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="595" x2="1200" y2="595" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="623" x2="1200" y2="623" stroke="#bee9aa" stroke-width="1" opacity="0.22" />
+    <line x1="168" y1="0" x2="168" y2="630" stroke="#6bbd7f" stroke-width="2" opacity="0.35" />
+    <path d="M 596 144 Q 623 117 650 144 T 677 144" fill="none" stroke="#2c7a45" stroke-width="2" stroke-linecap="round" opacity="0.25" /><path d="M 457 442 Q 491 408 525 442 T 559 442" fill="none" stroke="#2c7a45" stroke-width="2" stroke-linecap="round" opacity="0.25" /><path d="M 993 348 Q 1022 319 1051 348 T 1080 348" fill="none" stroke="#2c7a45" stroke-width="2" stroke-linecap="round" opacity="0.25" /><path d="M 253 369 Q 283 339 313 369 T 343 369" fill="none" stroke="#2c7a45" stroke-width="2" stroke-linecap="round" opacity="0.25" />
+  
+      
+      <g transform="rotate(-3 548.5 415)">
+        <rect x="342" y="253" width="413" height="324" rx="6" fill="#FFFFFF" opacity="0.3" stroke="#6bbd7f" stroke-width="1" filter="url(#cover-162-shadow)" />
+      </g>
+    
+      <g transform="rotate(5 784 230.5)">
+        <rect x="557" y="81" width="454" height="299" rx="6" fill="#6bbd7f" opacity="0.3" stroke="#6bbd7f" stroke-width="1" filter="url(#cover-162-shadow)" />
+      </g>
+    
+      
+    <g class="cover-torn-paper" filter="url(#cover-162-shadow)">
+      <polygon points="956,0 1200,0 1200,283.5 1185,264.59999999999997 1165,289.8 1140,239.4 1110,258.3 1080,220.5 1050,245.70000000000002 1020,201.6 976,157.5 956,0" fill="#FCF9F2" opacity="0.9" stroke="#6bbd7f" stroke-width="0.8" stroke-dasharray="3 2" />
+    </g>
+  
+      
+    <g transform="rotate(1 780 32)" filter="url(#cover-162-shadow)">
+      <rect x="720" y="20" width="120" height="24" rx="2" fill="#bee9aa" opacity="0.45" />
+      <line x1="720" y1="20" x2="720" y2="44" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="2 2" opacity="0.7" />
+      <line x1="840" y1="20" x2="840" y2="44" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="2 2" opacity="0.7" />
+    </g>
+  
+      
+    <g class="cover-tiny-doodles" stroke="#6bbd7f" stroke-width="1.5" fill="none" opacity="0.7">
+      <!-- Four-pointed sparkle doodle -->
+      <path d="M 1065 75 Q 1065 87 1077 87 Q 1065 87 1065 99 Q 1065 87 1053 87 Q 1065 87 1065 75 Z" fill="#bee9aa" opacity="0.3" />
+      <path d="M 1110 117 Q 1110 125 1118 125 Q 1110 125 1110 133 Q 1110 125 1102 125 Q 1110 125 1110 117 Z" stroke="#bee9aa" stroke-width="1" />
+      <!-- Botanical sprig doodle -->
+      <path d="M 56 95 C 66 80, 51 60, 71 45" />
+      <circle cx="60" cy="80" r="3" fill="#6bbd7f" opacity="0.5" />
+      <circle cx="66" cy="63" r="3" fill="#bee9aa" opacity="0.5" />
+    </g>
+  
+      
+    <g class="cover-sketchy-underline">
+      <path d="M 58 581 Q 166 582 274 578" stroke="#bee9aa" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.75" />
+      <path d="M 68 584 Q 166 585 264 583" stroke="#6bbd7f" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.5" />
+    </g>
+  
+      
+      
+    <g class="cover-masthead-label" filter="url(#cover-162-shadow)">
+      <rect x="20" y="20" width="220" height="30" rx="4" fill="#FCF9F2" opacity="0.95" stroke="#bee9aa" stroke-width="1.2" />
+      <text x="34" y="40" fill="#2c7a45" font-family="Fraunces, 'Lora', Georgia, serif" font-size="11" font-weight="bold" letter-spacing="1.4">COSYMAGAZINE • WORDS</text>
+    </g>
+  
+      
+      <g class="cover-text-overlay" filter="url(#cover-162-shadow)">
+        <!-- Warm paper card overlay -->
+        <rect class="cover-overlay-box" x="24" y="490" width="1152" height="116" rx="8" fill="#FCF9F2" opacity="0.96" stroke="#6bbd7f" stroke-width="1.2" />
+        <text x="54" y="528" fill="#274B7D" font-family="Fraunces, 'Lora', Georgia, serif" font-size="17" font-weight="bold" letter-spacing="1.5">CONCOURS D’ÉCRITURE WONDER • Vol. 2027.02</text>
+        <text x="54" y="571" fill="#2c7a45" font-family="Fraunces, 'Lora', Georgia, serif" font-size="33" font-weight="bold">Le cartable rouge</text>
+      </g>
+    
+      <rect width="1200" height="630" filter="url(#cover-162-grain)" opacity="0.18" pointer-events="none" />
+    </svg>

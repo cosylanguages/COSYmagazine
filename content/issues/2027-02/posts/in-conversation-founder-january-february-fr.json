@@ -1,0 +1,163 @@
+{
+  "id": "post-in-conversation-founder-january-february-fr",
+  "slug": "in-conversation-founder-january-february-fr",
+  "language": "fr",
+  "translationOf": "in-conversation-founder-january-february",
+  "desk": "COSYtalks",
+  "section": "founder_interview",
+  "format": "qa",
+  "level": "A2–C1",
+  "issue": {
+    "number": "Vol. 2027.02",
+    "title": "Recommencer",
+    "label": "Numéro 01"
+  },
+  "date": "2027-02-01",
+  "title": "Entretien avec James : bad trips, nouveaux départs et pourquoi nous avons créé ce magazine",
+  "kicker": "ENTRETIEN · A2–C1 · ENTRETIEN AVEC LE FONDATEUR",
+  "dek": "Nous avons posé au fondateur de COSYlanguages la question qui ouvre ce numéro, et lui avons demandé pourquoi une simple idée de blog est devenue un magazine.",
+  "tags": [
+    "Fondateur",
+    "Bad trip",
+    "Nouveau numéro",
+    "COSYlanguages"
+  ],
+  "readingTime": 9,
+  "status": "published",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "Founder/publisher material; no third-party consent ledger required.",
+    "ledger": {
+      "quotesVerified": "todo",
+      "claimsAttributed": "todo",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "todo"
+    }
+  },
+  "artDirection": {
+    "palette": [
+      "#059669",
+      "#ecfdf5",
+      "#064e3b"
+    ],
+    "fonts": {
+      "display": "Fraunces",
+      "text": "Commissioner",
+      "accent": "Caveat"
+    },
+    "layout": "magazine-spread",
+    "motif": "editorial-stars",
+    "seed": "in-conversation-founder-january-february",
+    "coverOverride": null
+  },
+  "draft": false,
+  "printOrder": 30,
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Le Nouvel An est un bon moment pour une question difficile. Nous avons rencontré James (JY DM), fondateur de COSYlanguages, pour poser la question par laquelle ce numéro commence — et pour comprendre pourquoi un blog est devenu un magazine.",
+      "say": "Le nouvel an est un bon moment pour une question difficile. Nous avons rencontré James (JY DM), fondateur de COSYlanguages, pour poser la question par laquelle ce numéro commence — et pour comprendre pourquoi un blog est devenu un magazine."
+    },
+    {
+      "type": "paragraph",
+      "text": "*(James boit une gorgée de café et s’assoit en face.)*",
+      "say": "(James boit une gorgée de café et s’assoit en face.)"
+    },
+    {
+      "type": "paragraph",
+      "text": "*(Cet entretien a été enregistré en russe. Le texte français est une adaptation.)*",
+      "say": "(Cet entretien a été enregistré en russe. Le texte français est une adaptation.)"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Partie I : La question",
+      "say": "Partie I : La question"
+    },
+    {
+      "type": "paragraph",
+      "text": "**ALFINUR M. :** Vous ouvrez le numéro par ces mots : « Je ne peux pas m’empêcher de me demander : qui a décidé que les langues n’étaient pas pour vous ? » Pourquoi cette question ?",
+      "say": "ALFINUR M. : Vous ouvrez le numéro par ces mots : « Je ne peux pas m’empêcher de me demander : qui a décidé que les langues n’étaient pas pour vous ? » Pourquoi cette question ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "**JAMES** *(réfléchit) :* Bonne question. D’abord, pourquoi « Je ne peux pas m’empêcher de me demander » vient avant la réponse du fondateur. C’est le nom d’un club de conversation. Il vient de la phrase « I couldn’t help but wonder » dans Sex and the City, où l’héroïne se pose sans cesse des questions et cherche des réponses. Je suis ce genre de personne moi aussi : je pose des questions et je cherche des réponses. Alors j’ai pensé : pourquoi ne pas transformer cela en club de conversation et chercher des réponses avec les étudiants — pratiquer la langue et élargir notre pensée philosophique ? Nous ne sommes pas limités par un programme. Et la question « qui a décidé que les langues n’étaient pas pour vous ? » est celle que les étudiants et les enseignants se posent sans cesse. Pourquoi les étudiants ressentent-ils cette auto-limitation, croient-ils qu’une langue demande du talent, ou que cette langue n’est tout simplement pas pour eux ? Si vous avez déjà appris une langue — votre langue maternelle — vous y êtes arrivé d’une manière ou d’une autre, donc vous n’avez pas besoin de talent. Et si le talent existe, pourquoi ne pas continuer avec d’autres langues ? « Qui a décidé » est une vraie question ouverte : quelqu’un nous a influencés, ou nous avons décidé nous-mêmes. Dans ce numéro, nous l’abordons aussi d’un point de vue scientifique et nous essayons de trouver une réponse. Qui sait — peut-être que nous en proposerons une un peu plus loin.",
+      "say": "JAMES (réfléchit) :* Bonne question. D’abord, pourquoi « Je ne peux pas m’empêcher de me demander » vient avant la réponse du fondateur. C’est le nom d’un club de conversation. Il vient de la phrase « I couldn’t help but wonder » dans Sex and the City, où l’héroïne se pose sans cesse des questions et cherche des réponses. Je suis ce genre de personne moi aussi : je pose des questions et je cherche des réponses. Alors j’ai pensé : pourquoi ne pas transformer cela en club de conversation et chercher des réponses avec les étudiants — pratiquer la langue et élargir notre pensée philosophique ? Nous ne sommes pas limités par un programme. Et la question « qui a décidé que les langues n’étaient pas pour vous ? » est celle que les étudiants et les enseignants se posent sans cesse. Pourquoi les étudiants ressentent-ils cette auto-limitation, croient-ils qu’une langue demande du talent, ou que cette langue n’est tout simplement pas pour eux ? Si vous avez déjà appris une langue — votre langue maternelle — vous y êtes arrivé d’une manière ou d’une autre, donc vous n’avez pas besoin de talent. Et si le talent existe, pourquoi ne pas continuer avec d’autres langues ? « Qui a décidé » est une vraie question ouverte : quelqu’un nous a influencés, ou nous avons décidé nous-mêmes. Dans ce numéro, nous l’abordons aussi d’un point de vue scientifique et nous essayons de trouver une réponse. Qui sait — peut-être que nous en proposerons une un peu plus loin."
+    },
+    {
+      "type": "paragraph",
+      "text": "**ALFINUR M. :** Vous parlez aussi de bad trip. Qu’entendez-vous par là ?",
+      "say": "ALFINUR M. : Vous parlez aussi de bad trip. Qu’entendez-vous par là ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "**JAMES :** Ce terme est difficile à traduire en russe. Appelons-le une mauvaise expérience. C’est un mot populaire aujourd’hui. Nous parlons d’une expérience avec la langue — en cours, à un examen, dans une conversation ou à l’étranger — après laquelle on a eu peur ou honte et on s’est éloigné de la langue. Une mauvaise expérience nous fait faire une pause, et ce n’est pas l’idéal quand on apprend une langue.",
+      "say": "JAMES : Ce terme est difficile à traduire en russe. Appelons-le une mauvaise expérience. C’est un mot populaire aujourd’hui. Nous parlons d’une expérience avec la langue — en cours, à un examen, dans une conversation ou à l’étranger — après laquelle on a eu peur ou honte et on s’est éloigné de la langue. Une mauvaise expérience nous fait faire une pause, et ce n’est pas l’idéal quand on apprend une langue."
+    },
+    {
+      "type": "paragraph",
+      "text": "**ALFINUR M. :** Peut-on surmonter un bad trip ?",
+      "say": "ALFINUR M. : Peut-on surmonter un bad trip ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "**JAMES** *(soupire, puis sourit) :* Bien sûr. Le moment psychologique est central. Je crois que c’est possible, et c’est le cœur de ce numéro : surmonter les traumatismes et les peurs du passé et revenir sur le chemin. Nous n’avons pas de preuve, mais nous aimerions voir comment ces passages vers l’apprentissage d’une langue peuvent être testés. Autrement, c’est assez simple : dites-vous « je peux », « je vais traverser cela », « je vais franchir cette mauvaise expérience et revenir à la langue ». La barrière psychologique est une porte, et la clé est dans votre main. Il ne reste qu’à la mettre dans la serrure.",
+      "say": "JAMES : Bien sûr. Le moment psychologique est central. Je crois que c’est possible, et c’est le cœur de ce numéro : surmonter les traumatismes et les peurs du passé et revenir sur le chemin. Nous n’avons pas de preuve, mais nous aimerions voir comment ces passages vers l’apprentissage d’une langue peuvent être testés. Autrement, c’est assez simple : dites-vous « je peux », « je vais traverser cela », « je vais franchir cette mauvaise expérience et revenir à la langue ». La barrière psychologique est une porte, et la clé est dans votre main. Il ne reste qu’à la mettre dans la serrure."
+    },
+    {
+      "type": "pullquote",
+      "quote": "Apprendre une langue est avant tout une aventure.",
+      "attribution": "James (JY DM), fondateur de COSYlanguages",
+      "say": "Apprendre une langue est avant tout une aventure."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Partie II : Pourquoi un magazine",
+      "say": "Partie II : Pourquoi un magazine"
+    },
+    {
+      "type": "paragraph",
+      "text": "**ALFINUR M. :** COSYlanguages a commencé comme un blog. Pourquoi un magazine ?",
+      "say": "ALFINUR M. : COSYlanguages a commencé comme un blog. Pourquoi un magazine ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "**JAMES** *(rit) :* Vous m’avez fait rire. Je me demande parfois moi aussi pourquoi un magazine. COSYlanguages a commencé comme un blog — c’est vrai. Au début, nous pensions simplement qu’il serait bon d’avoir un blog : tout le monde a un blog, tout le monde en tient un. Mais après réflexion et expérience, j’ai compris qu’un blog demande une activité constante ; il faut publier tout le temps. Un magazine demande aussi de l’activité, mais pas aussi souvent. Ensuite, j’ai trop de choses en tête que je veux partager. Et j’aime Vogue — c’est mon magazine préféré, et notre style vient de là. Un magazine garde le projet linguistique en mémoire et le transfère même sur un support physique ; il permet de tout rassembler au même endroit et de classer par thème. Nous avons donc décidé de faire un magazine.",
+      "say": "JAMES (rit) :* Vous m’avez fait rire. Je me demande parfois moi aussi pourquoi un magazine. COSYlanguages a commencé comme un blog — c’est vrai. Au début, nous pensions simplement qu’il serait bon d’avoir un blog : tout le monde a un blog, tout le monde en tient un. Mais après réflexion et expérience, j’ai compris qu’un blog demande une activité constante ; il faut publier tout le temps. Un magazine demande aussi de l’activité, mais pas aussi souvent. Ensuite, j’ai trop de choses en tête que je veux partager. Et j’aime Vogue — c’est mon magazine préféré, et notre style vient de là. Un magazine garde le projet linguistique en mémoire et le transfère même sur un support physique ; il permet de tout rassembler au même endroit et de classer par thème. Nous avons donc décidé de faire un magazine."
+    },
+    {
+      "type": "paragraph",
+      "text": "**ALFINUR M. :** Qu’est-ce qui rend ce premier numéro particulier ?",
+      "say": "ALFINUR M. : Qu’est-ce qui rend ce premier numéro particulier ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "**JAMES :** D’abord, c’est le premier numéro. À l’origine, le numéro de janvier-février était prévu pour août 2026, quand l’idée de tout transformer est arrivée. Beaucoup de ce qui est ici était prévu pour août 2026, mais nous devions travailler, nous entraîner et voir comment la conception fonctionnerait. Il est très symbolique que notre premier numéro paraisse au début de 2027 : une nouvelle année, un nouveau numéro, une nouvelle branche de notre projet linguistique. Et ce sont des questions que les apprenants comme les enseignants doivent se poser, car le magazine s’adresse aux deux. Ces questions sont infinies — pourquoi ne pas faire cette réflexion ?",
+      "say": "JAMES : D’abord, c’est le premier numéro. À l’origine, le numéro de janvier-février était prévu pour août 2026, quand l’idée de tout transformer est arrivée. Beaucoup de ce qui est ici était prévu pour août 2026, mais nous devions travailler, nous entraîner et voir comment la conception fonctionnerait. Il est très symbolique que notre premier numéro paraisse au début de 2027 : une nouvelle année, un nouveau numéro, une nouvelle branche de notre projet linguistique. Et ce sont des questions que les apprenants comme les enseignants doivent se poser, car le magazine s’adresse aux deux. Ces questions sont infinies — pourquoi ne pas faire cette réflexion ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "**ALFINUR M. :** Qu’espérez-vous que les lecteurs en fassent ?",
+      "say": "ALFINUR M. : Qu’espérez-vous que les lecteurs en fassent ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "**JAMES** *(sourit) :* D’abord, j’espère qu’ils ne le brûleront pas — ce serait du gaspillage. Pourquoi acheter quelque chose pour le brûler ensuite ? Mais nous espérons que le premier numéro donnera aux étudiants quelques réponses et la possibilité de pratiquer la langue, de la lire et d’interagir dans le format du magazine. Nous espérons que dans les années et les numéros à venir, nous grandirons et nous développerons, et que les lecteurs nous diront comment ils se sentent avec le magazine. Nous espérons que notre projet linguistique grandira aussi avec le magazine. Et nous espérons des émotions positives pour tous les lecteurs, et de l’interaction entre eux, car il est merveilleux que les gens puissent s’écouter et s’aider. Nous espérons que ce numéro aidera au moins un lecteur.",
+      "say": "JAMES (sourit) :* D’abord, j’espère qu’ils ne le brûleront pas — ce serait du gaspillage. Pourquoi acheter quelque chose pour le brûler ensuite ? Mais nous espérons que le premier numéro donnera aux étudiants quelques réponses et la possibilité de pratiquer la langue, de la lire et d’interagir dans le format du magazine. Nous espérons que dans les années et les numéros à venir, nous grandirons et nous développerons, et que les lecteurs nous diront comment ils se sentent avec le magazine. Nous espérons que notre projet linguistique grandira aussi avec le magazine. Et nous espérons des émotions positives pour tous les lecteurs, et de l’interaction entre eux, car il est merveilleux que les gens puissent s’écouter et s’aider. Nous espérons que ce numéro aidera au moins un lecteur."
+    },
+    {
+      "type": "paragraph",
+      "text": "*(James termine son café.)*",
+      "say": "(James termine son café.)"
+    },
+    {
+      "type": "culture-bite",
+      "title": "Une bonne question de recherche",
+      "content": "Si des adultes qui décrivent un souvenir scolaire décourageant racontent un souvenir de classe dans la langue cible, ce récit change-t-il leur envie de parler lors de la séance suivante — et dans quel sens ?"
+    }
+  ]
+}

@@ -9,7 +9,8 @@
   "level": "A1 / A2",
   "issue": {
     "number": "Vol. 2027.02",
-    "title": "February Grammar & High Frequency Verbs"
+    "title": "Start Over",
+    "label": "Issue 01"
   },
   "date": "2027-02-01",
   "title": "Top 10 Essential Verbs in English, Part 3 (CEFR A1 / A2)",
@@ -1682,5 +1683,6 @@
       "refs": true
     }
   ],
-  "draft": false
+  "draft": true,
+  "status": "in-review"
 }

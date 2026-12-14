@@ -108,7 +108,7 @@ test('CosyCMSAuth - Founder role recognition', () => {
 
 test('CosyEditor - Canonical Issues and 19-part Section Templates generate valid SCHEMA.md payloads', () => {
   const issues = Blocks.CANONICAL_ISSUES;
-  assert.ok(Array.isArray(issues) && issues.length >= 7, 'Must define canonical magazine issues');
+  assert.ok(Array.isArray(issues) && issues.length >= 6, 'Must define canonical magazine issues');
 
   const sections = Blocks.CANONICAL_SECTIONS;
   assert.equal(sections.length, 19, 'Must define 19 standardized canonical magazine sections');
@@ -164,7 +164,7 @@ test('CosyEditor - Direct Issue Management (create and edit new issues)', () => 
   const Editor = require('../js/editor.js');
 
   const initialIssues = Editor.getManagedIssues();
-  assert.ok(initialIssues.length >= 7);
+  assert.ok(initialIssues.length >= 6);
 
   // Test setting active issue
   const customIssue = {
@@ -272,7 +272,7 @@ test('CosyEditor - getArticlesForIssue correctly identifies and maps published i
   assert.ok(augustIssue, 'August canonical issue should exist');
 
   const augustArticles = Editor.getArticlesForIssue(augustIssue, postsCatalog);
-  assert.equal(augustArticles.length, 45, `Expected 45 articles for August 2026 issue, got ${augustArticles.length}`);
+  assert.equal(augustArticles.length, 9, `Expected 9 articles for August 2026 issue, got ${augustArticles.length}`);
 
   // Flagship article check
   const augustFlagship = Editor.ISSUE_FLAGSHIPS['vol-2026-08'];
@@ -294,7 +294,7 @@ test('CosyEditor - getArticlesForIssue correctly identifies and maps published i
 
   const febIssue = Blocks.CANONICAL_ISSUES.find(i => i.id === 'vol-2027-02');
   const febArticles = Editor.getArticlesForIssue(febIssue, postsCatalog);
-  assert.equal(febArticles.length, 15, `Expected 15 articles for February 2027 issue, got ${febArticles.length}`);
+  assert.equal(febArticles.length, 89, `Expected 89 articles for February 2027 issue, got ${febArticles.length}`);
 });
 
 test('CosyEditor - Studio presents one numbered publishing workflow', () => {

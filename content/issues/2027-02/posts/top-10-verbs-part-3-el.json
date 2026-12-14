@@ -9,7 +9,8 @@
   "level": "A1 / A2",
   "issue": {
     "number": "Vol. 2027.02",
-    "title": "February Grammar & High Frequency Verbs"
+    "title": "Ξεκινώ από την αρχή",
+    "label": "Τεύχος 01"
   },
   "date": "2027-02-01",
   "title": "Τα 10 βασικά ρήματα στα Ελληνικά, Μέρος 3 (A1 / A2)",
@@ -1714,5 +1715,6 @@
       "refs": true
     }
   ],
-  "draft": false
+  "draft": true,
+  "status": "in-review"
 }

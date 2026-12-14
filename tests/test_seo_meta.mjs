@@ -74,7 +74,7 @@ test('every post page has a valid title, description, canonical and social image
 });
 
 test('translated articles expose one hreflang per language plus x-default', () => {
-  const html = fs.readFileSync(path.join(ROOT, 'top-10-verbs.html'), 'utf8');
+  const html = fs.readFileSync(path.join(ROOT, 'top-10-verbs-january-february.html'), 'utf8');
   const links = [...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">/g)]
     .map((match) => ({ lang: match[1], href: match[2] }));
   const languages = new Set(links.map((link) => link.lang));

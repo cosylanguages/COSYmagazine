@@ -16,7 +16,6 @@
 const fs = require('fs');
 const path = require('path');
 const { pathToFileURL } = require('url');
-const { chromium } = require('playwright');
 
 const { renderBlockToHtml } = require('../build/lib/blocks.js');
 const { escapeHtml } = require('../build/lib/text.js');
@@ -207,9 +206,267 @@ function fontFaceCss() {
 
 const SANS_STACK = "Commissioner, 'DejaVu Sans', 'Helvetica Neue', Arial, sans-serif";
 
+/**
+ * The print-spec proof is set in Bodoni Moda, Fraunces, EB Garamond, Jost and Caveat.
+ * Keep those files under fonts/proof/ and embed them as data URIs so Chromium does
+ * not silently fall back to DejaVu when the PDF is rendered on another machine.
+ */
+const PROOF_FONT_FACES = [
+  { family: 'EB Garamond', style: 'normal', files: ['EBGaramond.ttf'] },
+  { family: 'EB Garamond', style: 'italic', files: ['EBGaramond-Italic.ttf'] },
+  { family: 'Jost', style: 'normal', files: ['Jost.ttf'] },
+  { family: 'Jost', style: 'italic', files: ['Jost-Italic.ttf'] },
+  { family: 'Bodoni Moda', style: 'normal', files: ['BodoniModa.ttf'] },
+  { family: 'Bodoni Moda', style: 'italic', files: ['BodoniModa-Italic.ttf'] },
+  { family: 'Fraunces', style: 'normal', files: ['Fraunces.ttf'] },
+  { family: 'Fraunces', style: 'italic', files: ['Fraunces-Italic.ttf'] }
+];
+
+function proofFontFaceCss() {
+  const rules = [];
+  for (const { family, style, files } of PROOF_FONT_FACES) {
+    for (const file of files) {
+      const filePath = path.join(ROOT, 'fonts', 'proof', file);
+      if (!fs.existsSync(filePath)) continue;
+      const base64 = fs.readFileSync(filePath).toString('base64');
+      rules.push(`@font-face { font-family: '${family}'; font-style: ${style}; font-weight: 100 900;`
+        + ` font-display: block; src: url(data:font/ttf;base64,${base64}) format('truetype'); }`);
+    }
+  }
+  return rules.join('\n');
+}
+
+const PROOF_SERIF_STACK = "'EB Garamond', 'Literata', 'DejaVu Serif', Georgia, serif";
+const PROOF_DISPLAY_STACK = "'Fraunces', 'EB Garamond', 'Literata', 'DejaVu Serif', Georgia, serif";
+const PROOF_SANS_STACK = "'Jost', 'Commissioner', 'DejaVu Sans', Helvetica, Arial, sans-serif";
+const PROOF_NUMERAL_STACK = "'Bodoni Moda', 'EB Garamond', 'DejaVu Serif', Georgia, serif";
+
+const ASSET_CACHE = new Map();
+
+function assetDataUri(relativePath, mime) {
+  const file = path.join(ROOT, relativePath);
+  if (!ASSET_CACHE.has(file)) {
+    if (!fs.existsSync(file)) return '';
+    ASSET_CACHE.set(file, `data:${mime};base64,${fs.readFileSync(file).toString('base64')}`);
+  }
+  return ASSET_CACHE.get(file);
+}
+
+const iconUri = (name) => assetDataUri(`images/icons/${name}.png`, 'image/png');
+const illustrationUri = (name) => assetDataUri(`images/illustrations/${name}.svg`, 'image/svg+xml');
+
+const ARTICLE_ILLUSTRATIONS = {
+  editor_letter: 'editor-letter-fall',
+  debatable_relatable: 'debatable-run',
+  mind_matters: 'mind-matters-read',
+  if_you_were: 'if-you-were-sit',
+  grammar_made_cosy: 'grammar-dance',
+  life_with_without: 'idioms-jump',
+  greatest_quotes: 'quotes-read',
+  cultural_salon: 'culinary-calm',
+  thematic_crossword: 'crossword-sit',
+  culinary_salon: 'culinary-chef'
+};
+
+function illustrationFor(post) {
+  if (post.section === 'words_desk' && /top-100/i.test(post.slug) && !/semantic|sémantique|мастер-список/i.test(post.title || '')) return 'top-100-phone';
+  return ARTICLE_ILLUSTRATIONS[post.section] || '';
+}
+
+function articleDoodleHtml(post) {
+  const name = illustrationFor(post);
+  if (!name) return '';
+  return `<figure class="article-doodle" aria-hidden="true"><img src="${illustrationUri(name)}" alt=""></figure>`;
+}
+
+function articleBodyHtml(post, volume) {
+  const html = renderBlocks(post, volume);
+  const doodle = articleDoodleHtml(post);
+  if (!doodle) return html;
+  // The 100-word master list runs for many pages, so its landscape doodle belongs beside
+  // the opening spread; placing it at the end would leave a sheet holding only the image.
+  if (post.section === 'words_desk' && /top-100/i.test(post.slug)) {
+    const firstEnd = html.indexOf('</p>');
+    if (firstEnd > 0) return `${html.slice(0, firstEnd + 4)}${doodle}${html.slice(firstEnd + 4)}`;
+    return `${doodle}${html}`;
+  }
+  // Otherwise place the doodle before the closing paragraph so a full page hands the
+  // overflow to text, not to a sheet containing nothing but the illustration.
+  const anchor = html.lastIndexOf('<p');
+  return anchor > 0 ? `${html.slice(0, anchor)}${doodle}${html.slice(anchor)}` : `${html}${doodle}`;
+}
+
+const HEADING_ICONS = [
+  { icon: 'eye', rx: /^(watch for|à regarder|смотреть)$/i },
+  { icon: 'headphones', rx: /^(listen for|à écouter|слушать)$/i },
+  { icon: 'book-open', rx: /^(read for|à lire|читать)$/i },
+  { icon: 'microphone', rx: /^(discuss|talk about it|parlons-en|parlez-en|поговорим|обсудите)$/i },
+  { icon: 'pencil', rx: /^(write it|écrivez|напишите)$/i }
+];
+
+function addIconClass(attrs, classes) {
+  if (/class="/.test(attrs)) return attrs.replace(/class="([^"]*)"/, `class="$1 ${classes}"`);
+  return `${attrs} class="${classes}"`;
+}
+
+function decorateArticleHtml(html) {
+  let out = html.replace(/<h([2-4])([^>]*)>([^<]*)<\/h\1>/g, (match, tag, attrs, text) => {
+    const label = text.trim();
+    const found = HEADING_ICONS.find((entry) => entry.rx.test(label));
+    if (!found) return match;
+    return `<h${tag}${addIconClass(attrs, `icon-head icon-${found.icon}`)}>${text}</h${tag}>`;
+  });
+  out = out.replace(/<strong>(Talk about it|Parlons-en|Parlez-en|Поговорим|Обсудите|Say it|Dites-le|Скажите|Write it|Écrivez|Напишите):<\/strong>/gi,
+    (match, label) => {
+      const icon = /^(say it|dites-le|скажите)$/i.test(label) ? 'microphone'
+        : /^(write it|écrivez|напишите)$/i.test(label) ? 'pencil'
+          : 'microphone';
+      return `<strong class="icon-head icon-${icon}">${label}:</strong>`;
+    });
+  return out.replace(/<aside class="gazette-marginalia">(\s*<div class="gazette-marginalia-title">[^<]*(?:research question|question de recherche|исследовательск)[^<]*<\/div>)/gi,
+    '<aside class="gazette-marginalia research-question">$1');
+}
+
+const LEGEND_LABELS = {
+  en: {
+    title: 'How to read this issue',
+    say: 'Say it', listen: 'Listen', write: 'Write it',
+    words: 'Words to take away', research: 'Research question',
+    note: 'Level badge: one dot = A (easy), two = B (medium), three = C (hard). Highlighted words are explained after each article and indexed at the back.'
+  },
+  fr: {
+    title: 'Comment lire ce numéro',
+    say: 'Dites-le', listen: 'Écoutez', write: 'Écrivez',
+    words: 'Mots à emporter', research: 'Question de recherche',
+    note: 'Niveau\u00A0: un point = A (facile), deux = B (moyen), trois = C (difficile). Les mots surlignés sont expliqués après chaque article et indexés à la fin.'
+  },
+  ru: {
+    title: 'Как читать этот номер',
+    say: 'Скажите', listen: 'Слушайте', write: 'Напишите',
+    words: 'Слова, которые стоит забрать', research: 'Вопрос для исследования',
+    note: 'Уровень: одна точка = A (просто), две = B (средне), три = C (сложно). Выделенные слова объяснены после каждой статьи и собраны в указателе в конце.'
+  }
+};
+
+function proofArtCss() {
+  const icon = (name, size = '3.8mm') => `content:"";display:inline-block;width:${size};height:${size};`
+    + `flex:0 0 ${size};background:url("${iconUri(name)}") center/contain no-repeat;`;
+  return `
+.article-level-row {
+  display: flex; align-items: center; gap: 7mm; flex-wrap: wrap;
+  margin: 1.5mm 0 0; font-family: __PROOF_SANS__;
+}
+.level-pill {
+  display: inline-flex; align-items: center; gap: 2.4mm;
+  border: .7pt solid var(--proof-teal); border-radius: 999px;
+  padding: 1.1mm 3.2mm; color: var(--proof-teal);
+  font-size: 6.6pt; font-weight: 500; letter-spacing: .08em;
+}
+.level-dots { display: inline-flex; gap: 1.1mm; }
+.level-dot { width: 1.4mm; height: 1.4mm; border-radius: 50%; background: var(--proof-teal); }
+.level-dot.is-empty { background: transparent; border: .5pt solid var(--proof-teal); }
+.article-byline, .article-readtime {
+  font-size: 6.4pt; font-weight: 500; letter-spacing: .12em;
+  text-transform: uppercase; color: var(--proof-muted);
+}
+.article-body > h2.editorial-heading { color: var(--proof-ink); }
+.article-doodle {
+  break-inside: avoid; page-break-inside: avoid;
+  width: 58mm; max-width: 72%; margin: 5mm 0 0 auto;
+}
+.article-doodle img { display: block; width: 100%; height: auto; }
+.dark-opener { position: relative; }
+.dark-doodle { position: absolute; right: 22mm; bottom: 22mm; width: 62mm; margin: 0; }
+.dark-doodle img { display: block; width: 100%; height: auto; }
+.study-takeaway .study-label, .research-question .gazette-marginalia-title,
+.icon-head { display: inline-flex; align-items: center; gap: 2mm; }
+.study-takeaway .study-label::before { ${icon('lightbulb', '3.9mm')} }
+.research-question .gazette-marginalia-title::before { ${icon('flask', '3.5mm')} }
+.icon-eye::before { ${icon('eye', '3.3mm')} }
+.icon-headphones::before { ${icon('headphones', '3.3mm')} }
+.icon-book-open::before { ${icon('book-open', '3.3mm')} }
+.icon-microphone::before { ${icon('microphone', '3.3mm')} }
+.icon-pencil::before { ${icon('pencil', '3.3mm')} }
+.icon-lightbulb::before { ${icon('lightbulb', '3.3mm')} }
+.icon-flask::before { ${icon('flask', '3.3mm')} }
+.toc-legend {
+  margin-top: 7mm; padding-top: 4mm; border-top: .8pt solid var(--proof-rule);
+  break-inside: avoid;
+}
+.toc-legend-title {
+  font-family: __PROOF_SANS__; font-size: 6.2pt; font-weight: 500;
+  letter-spacing: .16em; text-transform: uppercase; color: var(--proof-teal);
+  margin: 0 0 3mm;
+}
+.toc-legend-items { display: flex; flex-wrap: wrap; gap: 2.4mm 7mm; align-items: center; }
+.toc-legend-item {
+  display: inline-flex; align-items: center; gap: 1.8mm;
+  font-family: __PROOF_SANS__; font-size: 6.4pt; color: var(--proof-ink);
+}
+.toc-legend-note {
+  font-family: __PROOF_SERIF__; font-style: italic; font-size: 8.2pt;
+  line-height: 1.4; color: var(--proof-muted); margin: 3mm 0 0; max-width: 160mm;
+}
+/* French titles run longer than the English ones; tighten the contents so the legend
+   stays on the same page instead of becoming a page of its own. */
+html[lang="fr"] .contents-page { padding-top: 12mm; }
+html[lang="fr"] .contents-title { font-size: 38pt; }
+html[lang="fr"] .contents-intro { font-size: 11.5pt; margin-bottom: 4mm; }
+html[lang="fr"] .toc-item { padding: .9mm 0; }
+html[lang="fr"] .toc-title { font-size: 9.1pt; line-height: 1.08; }
+html[lang="fr"] .toc-legend { margin-top: 4mm; padding-top: 3mm; }
+html[lang="fr"] .toc-legend-note { font-size: 7.4pt; line-height: 1.3; }
+html[lang="fr"] .article-doodle { width: 50mm; }
+.notes-page { padding-top: 16mm; }
+.notes-page .wi-title, .word-index .wi-title { color: var(--proof-ink); }
+.note-lines { margin-top: 7mm; }
+.note-line { height: 8.8mm; border-bottom: .5pt solid #CDE9E1; }
+.colophon-section { margin: 0 0 5mm; }
+.colophon-section h3 {
+  margin: 0 0 2mm; padding-bottom: 1.4mm; border-bottom: .5pt solid var(--proof-rule);
+}
+.colophon-copy {
+  font-family: __PROOF_SERIF__; font-size: 9.4pt; line-height: 1.42;
+  color: var(--proof-ink); margin: 0;
+}
+.colophon-logo { width: 44mm; height: auto; display: block; margin-top: 8mm; }
+.page.back-cover { position: relative; }
+.back-logo { width: 44mm; height: auto; display: block; margin: 0 auto 10mm; }
+.back-brand {
+  font-family: __PROOF_DISPLAY__; font-weight: 500; font-size: 30pt;
+  line-height: 1; letter-spacing: -.015em; color: var(--proof-cream);
+}
+.back-issue {
+  font-family: __PROOF_SANS__; font-size: 6.4pt; font-weight: 500;
+  letter-spacing: .22em; text-transform: uppercase; color: var(--proof-gold);
+  margin: 5mm 0 0;
+}
+.back-url {
+  position: absolute; left: 19mm; right: 19mm; bottom: 16mm;
+  font-family: __PROOF_SANS__; font-size: 6pt; font-weight: 500;
+  letter-spacing: .16em; text-transform: uppercase; color: var(--proof-mint);
+}
+`;
+}
+
 function printCss(lang) {
   const serif = MULTISCRIPT_LANGS.has(lang) ? MULTISCRIPT_SERIF_STACK : LATIN_SERIF_STACK;
-  return PRINT_CSS.replaceAll('__SERIF__', serif).replaceAll('__SANS__', SANS_STACK);
+  const display = lang === 'ru' ? PROOF_SERIF_STACK : PROOF_DISPLAY_STACK;
+  const base = PRINT_CSS
+    .replaceAll('#A2532F', '#0F6E56')
+    .replaceAll('#1E1A17', '#1F2333')
+    .replaceAll('#8A7A6D', '#6B6B66')
+    .replaceAll('#D9CFC4', '#D8E3DF')
+    .replaceAll('#FAF7F2', '#F9F6F2')
+    .replaceAll('#F4EFE8', '#EDF7F3')
+    .replaceAll('#4A3E35', '#3A3F4A')
+    .replaceAll('#6B5B4E', '#6B6B66');
+  return base.replaceAll('__SERIF__', serif).replaceAll('__SANS__', SANS_STACK)
+    + (PROOF_CSS + proofArtCss())
+      .replaceAll('__PROOF_SERIF__', PROOF_SERIF_STACK)
+      .replaceAll('__PROOF_DISPLAY__', display)
+      .replaceAll('__PROOF_SANS__', PROOF_SANS_STACK)
+      .replaceAll('__PROOF_NUMERAL__', PROOF_NUMERAL_STACK);
 }
 
 const PRINT_CSS = `
@@ -295,10 +552,10 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
 }
 
 /* ---- Contents ---- */
-.contents-page { display: flex; flex-direction: column; min-height: 261mm; }
+.contents-page { display: flex; flex-direction: column; }
 .contents-title { font-size: 26pt; margin: 0 0 4mm; }
-.contents-intro { font-size: 10.2pt; line-height: 1.5; color: #4A3E35; margin: 0 0 7mm; max-width: 152mm; }
-.toc-zone { margin-bottom: 8mm; break-inside: avoid; }
+.contents-intro { font-size: 10.2pt; line-height: 1.5; color: #4A3E35; margin: 0 0 5mm; max-width: 152mm; }
+.toc-zone { margin-bottom: 6mm; break-inside: avoid; }
 .toc-zone-note { font-size: 9.2pt; font-style: italic; color: #6B5B4E; margin: 1.6mm 0 0; }
 .toc-zone-head {
   display: flex; justify-content: space-between; align-items: baseline;
@@ -307,7 +564,7 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
   border-bottom: .9pt solid #1E1A17; padding-bottom: 1.4mm; margin-bottom: 1.2mm;
 }
 .toc-zone-pages { color: #8A7A6D; font-weight: 400; }
-.toc-item { display: flex; gap: 4mm; align-items: baseline; padding: 2.2mm 0; border-bottom: .5pt dotted #D9CFC4; }
+.toc-item { display: flex; gap: 4mm; align-items: baseline; padding: 1.4mm 0; border-bottom: .5pt dotted #D9CFC4; }
 .toc-sec {
   font-family: __SANS__; font-size: 6.6pt; font-weight: 700;
   letter-spacing: .1em; text-transform: uppercase; color: #0F6E56;
@@ -318,11 +575,14 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
   font-family: __SANS__; font-size: 7.6pt; color: #1E1A17; text-align: right;
   width: 16mm; flex-shrink: 0;
 }
-.colophon {
-  margin-top: auto; border-top: .6pt solid #D9CFC4; padding-top: 3mm;
-  font-family: __SANS__; font-size: 6.6pt; line-height: 1.6;
-  letter-spacing: .04em; color: #8A7A6D;
-}
+.colophon-page { display: flex; flex-direction: column; min-height: 261mm; }
+.colophon-title { font-size: 26pt; margin: 0 0 4mm; }
+.colophon-lede { font-size: 10.2pt; line-height: 1.5; color: #4A3E35; margin: 0 0 10mm; }
+.colophon-list { margin: 0; padding: 0; }
+.colophon-list > div { display: grid; grid-template-columns: 55mm 1fr; gap: 6mm; padding: 3mm 0; border-bottom: .5pt dotted #D9CFC4; }
+.colophon-list dt { font-family: __SANS__; font-size: 7pt; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #A2532F; }
+.colophon-list dd { margin: 0; font-size: 10pt; }
+.colophon-foot { margin-top: auto; border-top: .6pt solid #D9CFC4; padding-top: 3mm; font-family: __SANS__; font-size: 6.6pt; line-height: 1.6; letter-spacing: .04em; color: #8A7A6D; }
 
 /* ---- Zone openers: a full page that is mostly air ---- */
 .zone-opener { display: flex; flex-direction: column; height: 261mm; }
@@ -439,17 +699,17 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
 /* ---- Editorial blueprint (back matter) ---- */
 .bp-intro { font-size: 9.6pt; line-height: 1.45; color: #4A3E35; margin: 0 0 5mm; max-width: 168mm; }
 .bp-list { column-count: 3; column-gap: 6mm; }
-.bp-item { break-inside: avoid; margin: 0 0 2.2mm; }
+.bp-item { break-inside: avoid; margin: 0 0 1.4mm; }
 .bp-num {
   font-family: __SANS__; font-size: 6.4pt; font-weight: 700; letter-spacing: .14em;
   text-transform: uppercase; color: #A2532F;
 }
 .bp-title { font-size: 9.6pt; font-weight: 700; margin: .4mm 0 .5mm; }
-.bp-desc { font-size: 7.7pt; line-height: 1.3; color: #4A3E35; margin: 0; }
+.bp-desc { font-size: 7.6pt; line-height: 1.24; color: #4A3E35; margin: 0; }
 
 /* ---- Lexicon cards (the A1 vocabulary chains) ---- */
 .lex-card {
-  border-left: 1.6pt solid #0F6E56; padding: 1.4mm 0 1.4mm 2.6mm; margin: 2.2mm 0;
+  border-left: 1.6pt solid #0F6E56; padding: 1.2mm 0 1.2mm 2.6mm; margin: 1.7mm 0;
   break-inside: avoid; text-align: left;
 }
 .lex-theme {
@@ -715,6 +975,257 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
 .editorial-list { padding-left: 5.5mm; }
 `;
 
+/**
+ * Print-spec overrides. The proof is a cream/navy/mint magazine: Bodoni numerals,
+ * Fraunces or EB Garamond headlines, EB Garamond body copy, Jost labels. These
+ * rules sit after the legacy print sheet so the content markup does not change.
+ */
+const PROOF_CSS = `
+:root {
+  --proof-ink: #1F2333;
+  --proof-cream: #F9F6F2;
+  --proof-teal: #0F6E56;
+  --proof-mint: #BFE6DF;
+  --proof-gold: #C9A227;
+  --proof-rule: #D8E3DF;
+  --proof-muted: #6B6B66;
+}
+@page { size: 216mm 303mm; margin: 0; }
+html, body { background: var(--proof-cream); }
+body {
+  font-family: __PROOF_SERIF__;
+  font-size: 10.2pt; line-height: 1.46; color: var(--proof-ink);
+}
+.page {
+  width: 216mm; min-height: 303mm; padding: 18mm 19mm 23mm;
+  background: var(--proof-cream);
+  page-break-after: always; break-after: page;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+.page.article {
+  min-height: 0; padding: 12mm 19mm 18mm;
+  page-break-after: auto; break-after: auto;
+  page-break-before: always; break-before: page;
+}
+.page.article + .page.article { margin-top: 0; }
+.page:last-child { page-break-after: auto; break-after: auto; }
+.page > .mast { margin-bottom: 6mm; }
+
+/* ---- Running head, folios, article heads ---- */
+.mast, .folio {
+  border: 0; padding: 0; color: var(--proof-teal);
+  font-family: __PROOF_SANS__; font-size: 6.4pt; font-weight: 500;
+  letter-spacing: .16em; text-transform: uppercase;
+}
+.mast { margin: 0 0 6mm; }
+.folio { margin: 6mm 0 0; color: var(--proof-muted); }
+.kicker {
+  font-family: __PROOF_SANS__; font-size: 6.8pt; font-weight: 500;
+  letter-spacing: .2em; color: var(--proof-teal); margin: 0 0 3mm;
+}
+h1, h2, h3, h4 { color: var(--proof-ink); }
+h1 { font-family: __PROOF_DISPLAY__; font-weight: 600; font-size: 34pt; line-height: 1.02; letter-spacing: -.02em; }
+h2 { font-family: __PROOF_DISPLAY__; font-weight: 600; font-size: 16pt; line-height: 1.2; }
+h3 { font-family: __PROOF_SANS__; font-size: 7.4pt; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--proof-teal); }
+h4 { font-family: __PROOF_SANS__; font-size: 8.4pt; font-weight: 500; letter-spacing: .08em; }
+.article-head { border: 0; padding: 0; margin: 0 0 5mm; }
+.article-head h1::after {
+  content: ""; display: block; width: 60mm; margin-top: 4mm;
+  border-top: 1.2pt solid var(--proof-gold);
+}
+.article-head .dek {
+  font-family: __PROOF_SERIF__; font-style: italic; font-size: 15.6pt;
+  line-height: 1.3; color: var(--proof-ink); margin: 5mm 0 3mm;
+}
+.article-meta {
+  font-family: __PROOF_SANS__; font-size: 6.2pt; font-weight: 500;
+  letter-spacing: .13em; color: var(--proof-muted); margin-top: 3mm;
+}
+
+/* ---- Two-column body ---- */
+.article-body { column-gap: 7mm; text-align: justify; hyphens: auto; }
+.article-body p { margin: 0 0 3.4mm; }
+.article-body > h2 { margin-top: 6mm; }
+.article-body > h2, .article-body > h3 { column-span: none; }
+.article-body a { color: var(--proof-teal); }
+mark { background: #E8F3EF; color: inherit; }
+
+/* ---- Drop cap: the proof sets it in Bodoni, in the issue teal ---- */
+.gazette-drop-cap::first-letter {
+  font-family: __PROOF_NUMERAL__; font-weight: 500; color: var(--proof-teal);
+  font-size: 3.35em; line-height: .78; padding: .08em .12em 0 0;
+}
+.gazette-drop-cap::first-line { font-variant: normal; letter-spacing: 0; }
+
+/* ---- Pull quotes and boxes ---- */
+.gazette-pullquote, blockquote.gazette-pullquote {
+  border-color: var(--proof-gold);
+  font-family: __PROOF_SERIF__; font-size: 18pt; line-height: 1.25;
+  color: var(--proof-ink); margin: 7mm 0; padding: 4mm 0;
+}
+.gazette-pullquote cite {
+  font-family: __PROOF_SANS__; font-size: 6.2pt; font-weight: 500;
+  letter-spacing: .16em; color: var(--proof-teal);
+}
+.gazette-example-box, .gazette-marginalia, .example, .culture-bite, .gazette-quiz-card {
+  background: #EDF7F3; border: 0; border-left: 2.2pt solid var(--proof-teal);
+  padding: 3mm 3.4mm; margin: 4mm 0;
+}
+.gazette-marginalia-title, .example-target, .mc-num, .vcard-num, .toc-sec {
+  color: var(--proof-teal);
+}
+.example-target { font-family: __PROOF_SERIF__; font-style: italic; font-size: 12pt; font-weight: 600; }
+.example-context { color: var(--proof-muted); }
+.gazette-marginalia-title { font-family: __PROOF_SANS__; font-size: 6.6pt; letter-spacing: .14em; }
+.marginalia-body { font-family: __PROOF_SERIF__; font-style: italic; font-size: 10pt; line-height: 1.4; }
+
+/* ---- Study apparatus: highlighted words, take-away box, word index ---- */
+mark.study-mark {
+  background: #CDE9E1; color: inherit; padding: 0 .08em;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+.study-takeaway {
+  break-inside: avoid; page-break-inside: avoid;
+  margin: 0 0 5mm; padding: 4mm 5mm 3.4mm;
+  background: #EDF7F3; border-left: 2.4pt solid var(--proof-teal);
+}
+.study-label, .wi-title {
+  font-family: __PROOF_SANS__; font-size: 6.4pt; font-weight: 500;
+  letter-spacing: .17em; text-transform: uppercase; color: var(--proof-teal);
+}
+.study-label { margin: 0 0 2.6mm; }
+.study-list {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.4mm 8mm; margin: 0; padding: 0;
+}
+.study-entry { display: grid; grid-template-columns: 30mm minmax(0, 1fr); gap: 3mm; break-inside: avoid; }
+.study-entry dt { font-family: __PROOF_SANS__; font-size: 7.2pt; font-weight: 600; color: var(--proof-teal); }
+.study-entry dd { margin: 0; font-family: __PROOF_SERIF__; font-size: 8.6pt; line-height: 1.35; }
+.study-definition {
+  break-inside: avoid; margin: 4mm 0; padding: 3.6mm 4mm;
+  background: #F7EFE2; border-left: 2.4pt solid var(--proof-gold);
+}
+.study-definition .study-label { color: var(--proof-ink); margin-bottom: 2mm; }
+.study-definition p { margin: 0; font-style: italic; }
+
+.word-index { padding-top: 16mm; }
+.wi-title { font-family: __PROOF_DISPLAY__; font-size: 25pt; line-height: 1.05; letter-spacing: -.015em; text-transform: none; margin: 0 0 4mm; }
+.wi-intro { font-family: __PROOF_SERIF__; font-style: italic; font-size: 10pt; line-height: 1.4; color: var(--proof-muted); margin: 0 0 7mm; max-width: 130mm; }
+.wi-grid { column-count: 3; column-gap: 8mm; font-family: __PROOF_SANS__; font-size: 7pt; }
+.wi-item { display: flex; align-items: baseline; justify-content: space-between; gap: 3mm; break-inside: avoid; border-bottom: .4pt solid var(--proof-rule); padding: 1.15mm 0; }
+.wi-term { font-weight: 500; color: var(--proof-ink); }
+.wi-page { color: var(--proof-teal); font-size: 6.5pt; white-space: nowrap; }
+
+/* ---- Tables: thin rules, no grid boxes ---- */
+table { font-family: __PROOF_SERIF__; font-size: 9pt; line-height: 1.36; }
+th, td { border: 0; border-bottom: .5pt solid var(--proof-rule); padding: 2mm 1.4mm; }
+th {
+  background: transparent; font-family: __PROOF_SANS__; font-size: 6.4pt;
+  font-weight: 500; letter-spacing: .12em; color: var(--proof-teal);
+}
+caption { font-family: __PROOF_SANS__; color: var(--proof-muted); }
+.fulllist-bar { border-bottom: .8pt solid var(--proof-gold); color: var(--proof-teal); font-family: __PROOF_SANS__; }
+
+/* ---- Lexicon/chains/cards ---- */
+.lex-card, .chain-card { border-top: .5pt solid var(--proof-rule); }
+.lex-arrow, .chain-rel { color: var(--proof-teal); }
+.lex-theme, .chain-head, .cat-badge { font-family: __PROOF_SANS__; color: var(--proof-teal); }
+.chain-head { color: var(--proof-teal); }
+.lex-pair { font-family: __PROOF_SERIF__; }
+.lex-ex { font-family: __PROOF_SERIF__; font-style: italic; color: var(--proof-muted); }
+
+/* ---- Contents: the proof's visual index ---- */
+.contents-page { padding: 18mm 19mm 23mm; }
+.contents-title {
+  font-family: __PROOF_DISPLAY__; font-weight: 500; font-size: 46pt;
+  line-height: .98; letter-spacing: -.025em; margin: 0 0 2mm;
+}
+.contents-issue {
+  font-family: __PROOF_SANS__; font-size: 6.6pt; font-weight: 500;
+  letter-spacing: .2em; text-transform: uppercase; color: var(--proof-teal);
+  margin: 0 0 8mm;
+}
+.contents-intro {
+  font-family: __PROOF_SERIF__; font-style: italic; font-size: 13pt;
+  line-height: 1.35; color: var(--proof-ink); margin: 0 0 7mm; max-width: 150mm;
+}
+.toc-grid { column-count: 2; column-gap: 12mm; }
+.toc-zone { margin: 0; break-inside: auto; }
+.toc-zone-head, .toc-zone-note { display: none; }
+.toc-item {
+  display: grid; grid-template-columns: 14mm 1fr; column-gap: 3.5mm;
+  align-items: start; padding: 1.65mm 0; border-bottom: .5pt solid var(--proof-rule);
+  break-inside: avoid;
+}
+.toc-pages {
+  font-family: __PROOF_NUMERAL__; font-size: 17pt; line-height: .95;
+  color: var(--proof-teal); text-align: left; width: auto;
+}
+.toc-sec {
+  display: block; font-family: __PROOF_SANS__; font-size: 5.4pt;
+  font-weight: 500; letter-spacing: .13em; text-transform: uppercase;
+  color: var(--proof-teal); margin: 0 0 .7mm;
+}
+.toc-title { display: block; font-family: __PROOF_DISPLAY__; font-size: 9.9pt; line-height: 1.14; color: var(--proof-ink); }
+.toc-backmatter { margin-top: 1mm; }
+
+/* ---- Full-bleed dark section cards ---- */
+.page.dark-opener {
+  padding: 0; background: var(--proof-ink); color: var(--proof-cream);
+  display: flex; align-items: center;
+}
+.dark-inner { width: 100%; padding: 0 30mm; }
+.dark-kicker {
+  font-family: __PROOF_SANS__; font-size: 6.6pt; font-weight: 500;
+  letter-spacing: .24em; text-transform: uppercase; color: var(--proof-mint);
+  margin: 0 0 10mm;
+}
+.dark-quote {
+  font-family: __PROOF_DISPLAY__; font-style: italic; font-weight: 500;
+  font-size: 38pt; line-height: 1.08; letter-spacing: -.02em;
+  color: var(--proof-cream); margin: 0;
+}
+.dark-rule { width: 62mm; border-top: .9pt solid var(--proof-gold); margin: 9mm 0; }
+.dark-src {
+  font-family: __PROOF_SANS__; font-size: 6.2pt; font-weight: 500;
+  letter-spacing: .16em; text-transform: uppercase; color: var(--proof-mint);
+}
+
+/* ---- Colophon and back cover ---- */
+.colophon-page { min-height: 303mm; }
+.colophon-title { font-family: __PROOF_DISPLAY__; font-size: 46pt; font-weight: 500; }
+.colophon-lede { font-family: __PROOF_SERIF__; font-style: italic; font-size: 14pt; }
+.colophon-list > div { border-bottom: .5pt solid var(--proof-rule); }
+.colophon-list dt { font-family: __PROOF_SANS__; color: var(--proof-teal); }
+.colophon-foot { border-top: .5pt solid var(--proof-rule); font-family: __PROOF_SANS__; color: var(--proof-muted); }
+.page.back-cover {
+  padding: 0; background: var(--proof-ink); color: var(--proof-cream);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center;
+}
+.back-kicker {
+  font-family: __PROOF_SANS__; font-size: 6.6pt; font-weight: 500;
+  letter-spacing: .24em; text-transform: uppercase; color: var(--proof-mint);
+  margin: 0 0 6mm;
+}
+.back-title {
+  font-family: __PROOF_DISPLAY__; font-style: italic; font-weight: 500;
+  font-size: 38pt; line-height: 1.08; color: var(--proof-cream);
+  margin: 0 0 8mm; max-width: 150mm;
+}
+.back-rule { width: 62mm; border-top: .9pt solid var(--proof-gold); margin: 0 0 22mm; }
+.back-brand { font-family: __PROOF_DISPLAY__; font-weight: 900; font-size: 27pt; letter-spacing: -.03em; color: var(--proof-cream); }
+.back-url {
+  margin-top: 5mm; font-family: __PROOF_SANS__; font-size: 6.2pt;
+  letter-spacing: .18em; text-transform: uppercase; color: var(--proof-mint);
+}
+
+/* ---- Proof folios are lighter and closer to the edge ---- */
+.zone-opener { height: auto; min-height: 303mm; }
+.zone-open-name, .zone-open-note { font-family: __PROOF_DISPLAY__; }
+`;
+
+
 async function renderIssueCover(volume, lang, title) {
   const { renderIssueCover: render } = await import(
     pathToFileURL(path.join(ROOT, 'js', 'art', 'vogue-cover.js')).href
@@ -779,17 +1290,147 @@ function stripEmoji(html) {
 // on the site. Both are excluded here so the printed edition matches the press spec.
 const PRINT_SKIP_BLOCKS = new Set(['links']);
 
-function renderBlocks(post) {
+const STUDY_LABELS = {
+  en: {
+    box: 'Words to take away',
+    indexTitle: 'Words to take away',
+    indexIntro: 'Every word highlighted in this issue, in alphabetical order, with the page where it first appears. Say each one aloud, then use it in a sentence of your own.',
+    pagePrefix: 'p.'
+  },
+  fr: {
+    box: 'Mots à emporter',
+    indexTitle: 'Mots à emporter',
+    indexIntro: 'Chaque mot mis en évidence dans ce numéro, par ordre alphabétique, avec la page où il apparaît pour la première fois. Dites-le à voix haute, puis employez-le dans une phrase à vous.',
+    pagePrefix: 'p.'
+  },
+  ru: {
+    box: 'Слова, которые стоит забрать',
+    indexTitle: 'Слова, которые стоит забрать',
+    indexIntro: 'Каждое выделенное слово этого номера — по алфавиту и с номером страницы, где оно впервые встречается. Произнесите его вслух, а затем употребите в собственном предложении.',
+    pagePrefix: 'с.'
+  }
+};
+
+const studyCache = new Map();
+
+function loadStudy(volume) {
+  if (!studyCache.has(volume)) {
+    const file = path.join(issueDir(volume), 'study.js');
+    studyCache.set(volume, fs.existsSync(file) ? require(file) : {});
+  }
+  return studyCache.get(volume);
+}
+
+function studyKey(slug) {
+  return String(slug || '').replace(/-(en|fr|ru)$/, '');
+}
+
+function studyFor(volume, slug, lang) {
+  const issue = loadStudy(volume);
+  return (issue[studyKey(slug)] && issue[studyKey(slug)][lang]) || [];
+}
+
+function escapeRegExp(value) {
+  return String(value).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+/**
+ * Marks the first printed occurrence of each glossary word. The source copy is the
+ * authority; a term that has been reworded simply stays unmarked rather than producing
+ * a highlight around the wrong phrase.
+ */
+function markStudyTerms(html, entries, marked) {
+  if (!entries.length) return html;
+  return String(html).replace(/>([^<]*)</g, (match, text) => {
+    let out = text;
+    for (const entry of entries) {
+      if (marked.has(entry.term)) continue;
+      const needle = entry.match || entry.term;
+      if (!needle) continue;
+      const rx = new RegExp(`(${escapeRegExp(needle)})`, 'iu');
+      if (rx.test(out)) {
+        out = out.replace(rx, '<mark class="study-mark">$1</mark>');
+        marked.add(entry.term);
+      }
+    }
+    return `>${out}<`;
+  });
+}
+
+function studyBoxHtml(entries, lang) {
+  if (!entries.length) return '';
+  const L = STUDY_LABELS[lang] || STUDY_LABELS.en;
+  return `<aside class="study-takeaway" aria-label="${escapeHtml(L.box)}">
+  <p class="study-label">${escapeHtml(L.box)}</p>
+  <dl class="study-list">
+    ${entries.map((entry) => `<div class="study-entry"><dt>${escapeHtml(entry.term)}</dt><dd>${escapeHtml(entry.def)}</dd></div>`).join('\n    ')}
+  </dl>
+</aside>`;
+}
+
+function levelBadgeHtml(post, lang) {
+  if (post.section === 'editor_letter') return '';
+  const level = String(post.level || '').trim();
+  const highest = (level.match(/[ABC]/g) || []).sort().pop() || '';
+  const filled = { A: 1, B: 2, C: 3 }[highest] || 0;
+  const dots = [1, 2, 3].map((n) => `<span class="level-dot${n > filled ? ' is-empty' : ''}"></span>`).join('');
+  const readLabel = { en: 'min read', fr: 'min de lecture', ru: 'мин чтения' }[lang] || 'min read';
+  const minutes = Number(post.readingTime) || 0;
+  const byline = post.section === 'founder_interview' ? 'Alfinur M. with James (JY DM)' : '';
+  return `<div class="article-level-row">
+    ${level ? `<span class="level-pill">${escapeHtml(level)}<span class="level-dots">${dots}</span></span>` : ''}
+    ${byline ? `<span class="article-byline">${escapeHtml(byline)}</span>` : ''}
+    ${minutes ? `<span class="article-readtime">${minutes} ${escapeHtml(readLabel)}</span>` : ''}
+  </div>`;
+}
+
+function collectStudyEntries(volume, posts, lang) {
+  const seen = new Map();
+  for (const post of posts) {
+    for (const entry of studyFor(volume, post.slug, lang)) {
+      const key = entry.term.toLocaleLowerCase(lang);
+      if (!seen.has(key)) seen.set(key, { ...entry, slug: post.slug });
+    }
+  }
+  return [...seen.values()].sort((a, b) => a.term.localeCompare(b.term, lang));
+}
+
+function wordIndexHtml(entries, lang, label) {
+  if (!entries.length) return '';
+  const L = STUDY_LABELS[lang] || STUDY_LABELS.en;
+  return `<section class="page word-index" data-word-index="true">
+  <div class="mast"><span>${escapeHtml(L.indexTitle)}</span><span>${escapeHtml(label)}</span></div>
+  <h2 class="wi-title">${escapeHtml(L.indexTitle)}</h2>
+  <p class="wi-intro">${escapeHtml(L.indexIntro)}</p>
+  <div class="wi-grid">
+    ${entries.map((entry) => `<div class="wi-item"><span class="wi-term">${escapeHtml(entry.term)}</span><span class="wi-page" data-wi-term="${escapeHtml(entry.term)}">—</span></div>`).join('\n    ')}
+  </div>
+</section>`;
+}
+
+function renderBlocks(post, volume) {
   const state = { isFirstParagraph: true, slug: post.slug, lang: post.language };
-  return stripEmoji((post.blocks || [])
+  const entries = studyFor(volume, post.slug, post.language);
+  const marked = new Set();
+  const html = stripEmoji((post.blocks || [])
     .filter((block) => block && block.medium !== 'digital' && !PRINT_SKIP_BLOCKS.has(block.type))
     .map((block, index) => {
       // The drop cap belongs to the opening paragraph only. An article that opens with
       // a rich HTML block would otherwise drop-cap whichever paragraph came first.
       if (index > 0) state.isFirstParagraph = false;
-      return renderBlockToHtml(block, state);
+      const rendered = renderBlockToHtml(block, state);
+      if (entries.length && !['heading', 'pullquote'].includes(block.type)) {
+        return markStudyTerms(rendered, entries, marked);
+      }
+      return rendered;
     })
     .join('\n'));
+  // A "working definition" is a study box, not a section heading. Wrapping the label
+  // and its explanation keeps the definition beside the term it defines.
+  return decorateArticleHtml(html.replace(
+    /<h[2-4] class="editorial-heading">((?:Working definition|Définition de travail|Рабочее определение)[^<]*)<\/h[2-4]>\s*<p>([\s\S]*?)<\/p>/,
+    '<aside class="study-definition"><p class="study-label">$1</p><p>$2</p></aside>'
+  ));
 }
 
 /**
@@ -841,29 +1482,145 @@ function inlineCoverPhoto(svg) {
  * made every body page render at 91% scale. A separate document with zero page margins
  * prints the cover edge to edge and leaves the body at its true measure.
  */
+function splitCoverTitle(title) {
+  const words = String(title).trim().split(/\s+/);
+  if (words.length === 1) return `<span class="cover-title-word">${escapeHtml(words[0])}</span>`;
+  return words.map((word, index) => `<span class="cover-title-word${index ? ' italic' : ''}">${escapeHtml(word)}</span>`).join('');
+}
+
+function shortCoverLine(text, max = 66) {
+  const clean = String(text || '').replace(/[ \t\n\r]+/g, ' ').trim();
+  if (clean.length <= max) return clean;
+  const cut = clean.slice(0, max).replace(/[\s,.;:—-]+$/, '');
+  return `${cut}…`;
+}
+
+function openingSentence(text, max = 150) {
+  const clean = String(text || '').replace(/[ \t\n\r]+/g, ' ').trim();
+  if (clean.length <= max) return clean;
+  const window = clean.slice(0, max);
+  const end = Math.max(window.lastIndexOf('. '), window.lastIndexOf('? '), window.lastIndexOf('! '));
+  if (end > 40) return window.slice(0, end + 1);
+  return `${window.replace(/\s+\S*$/, '').replace(/[\s,.;:—-]+$/, '')}…`;
+}
+
 async function buildCoverHtml(volume, lang, title) {
-  const svg = inlineCoverPhoto(await renderIssueCover(volume, lang, title));
+  const posts = loadEdition(volume, lang);
+  const dict = i18nDict(lang);
+  const catalog = dict.catalog || {};
+  const meta = issueMetaFor(issueVolume(volume)) || {};
+  const issueTag = {
+    en: 'THE NEW YEAR ISSUE',
+    fr: 'LE NUMÉRO DU NOUVEL AN',
+    ru: 'НОВОГОДНИЙ НОМЕР'
+  }[lang] || ((catalog.issue_meta || {})[volume.replace('.', '_')] || {}).tag || meta.tag || 'THE NEW YEAR ISSUE';
+  const sectionDict = dict.section || {};
+  const sectionName = (post) => sectionDict[post.section]
+    || String(post.section || '').replace(/_/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+  const pick = (section) => posts.find((post) => post.section === section) || posts[0];
+  const coverCopy = {
+    en: {
+      wonder_column: 'Who decided you were bad at languages?',
+      founder_interview: 'The founder on bad trips and fresh starts',
+      if_you_were: 'A gentler first lesson',
+      mind_matters: 'Questions worth a research paper'
+    },
+    fr: {
+      wonder_column: 'Qui a décidé que vous étiez mauvais en langues\u00A0?',
+      founder_interview: 'Le fondateur\u00A0: bad trips et nouveaux départs',
+      if_you_were: 'Une première leçon plus douce',
+      mind_matters: 'Des questions qui méritent une étude'
+    },
+    ru: {
+      wonder_column: 'Кто решил, что языки — не для вас?',
+      founder_interview: 'Основатель о bad trip и новых началах',
+      if_you_were: 'Более мягкий первый урок',
+      mind_matters: 'Вопросы, достойные исследования'
+    }
+  }[lang] || {};
+  const teasers = ['wonder_column', 'founder_interview', 'if_you_were', 'mind_matters']
+    .map((section) => ({ post: pick(section), kicker: sectionName(pick(section)), line: coverCopy[section] }))
+    .filter((teaser) => teaser.post);
+  const months = {
+    en: 'JANUARY–FEBRUARY 2027', fr: 'JANVIER–FÉVRIER 2027', ru: 'ЯНВАРЬ–ФЕВРАЛЬ 2027'
+  }[lang] || 'JANUARY–FEBRUARY 2027';
+  const issueWord = { en: 'ISSUE', fr: 'NUMÉRO', ru: 'НОМЕР' }[lang] || 'ISSUE';
+  const footLabel = editionLabel(volume, lang);
 
   return `<!doctype html>
 <html lang="${escapeHtml(lang)}"><head><meta charset="utf-8"><title>${escapeHtml(title)}</title>
-<style>${fontFaceCss()}</style>
+<style>${proofFontFaceCss()}</style>
 <style>
-@page { size: A4; margin: 0; }
-html, body { margin: 0; padding: 0; background: #1E1A17; }
-.cover { position: relative; width: 210mm; height: 297mm; overflow: hidden; background: #1E1A17; }
-.cover-art { position: absolute; inset: 0; }
-.cover-art svg { display: block; width: 100%; height: 100%; }
+@page { size: 216mm 303mm; margin: 0; }
+html, body { margin: 0; padding: 0; background: #1F2333; }
+.cover {
+  position: relative; width: 216mm; height: 303mm; overflow: hidden;
+  background: #1F2333; color: #F9F6F2; font-family: ${PROOF_SERIF_STACK};
+}
+.cover-top {
+  position: absolute; top: 22mm; left: 19mm; right: 19mm;
+  font-family: ${PROOF_SANS_STACK}; font-size: 6.6pt; font-weight: 500;
+  letter-spacing: .18em; text-transform: uppercase; color: #C9A227;
+  line-height: 1.7;
+}
+.cover-mast {
+  position: absolute; top: 33mm; left: 0; right: 0; margin: 0;
+  font-family: ${PROOF_DISPLAY_STACK}; font-weight: 900;
+  font-size: 24.6mm; line-height: .88; letter-spacing: -.06em;
+  text-align: center; white-space: nowrap; color: #F9F6F2;
+}
+.cover-tag {
+  position: absolute; top: 63mm; left: 0; right: 0; margin: 0;
+  text-align: center; font-family: ${PROOF_SANS_STACK}; font-size: 6.6pt;
+  font-weight: 500; letter-spacing: .32em; text-transform: uppercase; color: #C9A227;
+}
+.cover-lines {
+  position: absolute; top: 137mm; left: 19mm; right: 19mm;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 22mm 12mm;
+}
+.cover-line { max-width: 82mm; }
+.cover-line:nth-child(2), .cover-line:nth-child(4) { text-align: right; justify-self: end; }
+.cover-kicker {
+  display: block; font-family: ${PROOF_SANS_STACK}; font-size: 6.2pt;
+  font-weight: 500; letter-spacing: .2em; text-transform: uppercase;
+  color: #C9A227; margin-bottom: 2.4mm;
+}
+.cover-line p {
+  margin: 0; font-family: ${PROOF_SERIF_STACK}; font-style: italic;
+  font-size: 16.2pt; line-height: 1.18; color: #F9F6F2;
+}
+.cover-rule {
+  position: absolute; left: 50%; bottom: 83mm; width: 29mm; height: 0;
+  border-top: .9pt solid #C9A227; transform: translateX(-50%);
+}
+.cover-title {
+  position: absolute; left: 19mm; right: 19mm; bottom: 30mm;
+  text-align: center; font-family: ${PROOF_DISPLAY_STACK};
+  font-size: 47pt; line-height: .98; letter-spacing: -.025em;
+  color: #F9F6F2;
+}
+.cover-title .cover-title-word { display: block; }
+.cover-title .italic { font-style: italic; }
 .cover-foot {
-  position: absolute; left: 18mm; right: 18mm; bottom: 7mm; z-index: 2;
+  position: absolute; left: 19mm; right: 19mm; bottom: 12mm;
   display: flex; justify-content: space-between; align-items: baseline;
-  font-family: ${SANS_STACK}; font-size: 6.4pt; letter-spacing: .18em;
-  text-transform: uppercase; color: #FCF9F2; opacity: .88;
-  text-shadow: 0 0 3px rgba(0,0,0,.65);
+  font-family: ${PROOF_SANS_STACK}; font-size: 5.8pt; font-weight: 500;
+  letter-spacing: .17em; text-transform: uppercase; color: #BFE6DF;
 }
 </style></head><body>
 <div class="cover">
-  <div class="cover-art">${svg}</div>
-  <div class="cover-foot"><span>COSYmagazine</span><span>${escapeHtml(editionLabel(volume, lang))}</span></div>
+  <div class="cover-top"><span>${escapeHtml(issueWord)} 01<br>${escapeHtml(months)}</span></div>
+  <div class="cover-mast">COSYMAGAZINE</div>
+  <div class="cover-tag">${escapeHtml(issueTag)}</div>
+  <div class="cover-lines">
+    ${teasers.map((teaser) => `<div class="cover-line">
+      <span class="cover-kicker">${escapeHtml(teaser.kicker)}</span>
+      <p>${escapeHtml(teaser.line || shortCoverLine(teaser.post.dek || teaser.post.title))}</p>
+    </div>`).join('')}
+  </div>
+  <div class="cover-rule"></div>
+  <div class="cover-title">${splitCoverTitle(title)}</div>
+  <div class="cover-foot"><span>COSYmagazine</span><span>${escapeHtml(footLabel)}</span></div>
 </div>
 </body></html>`;
 }
@@ -872,6 +1629,7 @@ async function buildHtml(volume, lang) {
   const blueprint = blueprintFor(lang);
   const posts = loadEdition(volume, lang);
   if (!posts.length) throw new Error(`No published ${lang} posts for ${volume}`);
+  const studyEntries = collectStudyEntries(volume, posts, lang);
 
   const dict = i18nDict(lang);
   const catalog = dict.catalog || {};
@@ -924,34 +1682,86 @@ async function buildHtml(volume, lang) {
   const totalWords = plan.reduce((sum, group) => sum + group.words, 0);
 
   const issueVibe = ((((catalog.issue_meta || {})[volume.replace('.', '_')]) || {}).vibe) || '';
+  const credits = ({
+    en: { title: 'Colophon', editorial: 'Editorial', images: 'Image credits', rights: 'Rights', editor: 'Editor-in-Chief', translation: 'Translation', review: 'Review', publisher: 'Published by', typefaces: 'Typefaces' },
+    fr: { title: 'Colophon', editorial: 'Éditorial', images: 'Crédits images', rights: 'Droits', editor: 'Rédacteur en chef', translation: 'Traduction', review: 'Révision', publisher: 'Publié par', typefaces: 'Caractères' },
+    ru: { title: 'Колофон', editorial: 'Редакция', images: 'Иллюстрации', rights: 'Права', editor: 'Главный редактор', translation: 'Перевод', review: 'Редактура', publisher: 'Издатель', typefaces: 'Шрифты' }
+  })[lang] || { title: 'Colophon', editorial: 'Editorial', images: 'Image credits', rights: 'Rights', editor: 'Editor-in-Chief', translation: 'Translation', review: 'Review', publisher: 'Published by', typefaces: 'Typefaces' };
+
+  const contentsHeading = { en: 'In this issue', fr: 'Dans ce numéro', ru: 'В этом номере' }[lang] || 'In this issue';
+  const issueMonths = {
+    en: 'JANUARY–FEBRUARY 2027', fr: 'JANVIER–FÉVRIER 2027', ru: 'ЯНВАРЬ–ФЕВРАЛЬ 2027'
+  }[lang] || 'JANUARY–FEBRUARY 2027';
+  const issueWord = { en: 'ISSUE', fr: 'NUMÉRO', ru: 'НОМЕР' }[lang] || 'ISSUE';
+  const tocItems = plan.flatMap((group) => group.articles);
+  const legend = LEGEND_LABELS[lang] || LEGEND_LABELS.en;
+  const wordIndexLabel = (STUDY_LABELS[lang] || STUDY_LABELS.en).indexTitle;
 
   pages.push(`<section class="page contents-page">
   <div class="mast"><span>${escapeHtml(contentsLabel)}</span><span>${escapeHtml(label)}</span></div>
-  <h2 class="contents-title">${escapeHtml(title)}</h2>
+  <h2 class="contents-title">${escapeHtml(contentsHeading)}</h2>
+  <p class="contents-issue">${escapeHtml(issueWord)} 01 · ${escapeHtml(issueMonths)} · ${escapeHtml(title)}</p>
   ${issueVibe ? `<p class="contents-intro">${escapeHtml(issueVibe)}</p>` : ''}
-  ${plan.map((group) => `<div class="toc-zone">
-    ${group.zone === 'sequence' ? '' : `<div class="toc-zone-head">
-      <span class="toc-zone-name">${escapeHtml(zoneName(group.zone))}</span>
-      <span class="toc-zone-pages">${group.words.toLocaleString('en-US')} ${escapeHtml(wordsUnit)}</span>
-    </div>`}
-    ${group.zone !== 'sequence' && zoneNote(group.zone) ? `<p class="toc-zone-note">${escapeHtml(zoneNote(group.zone))}</p>` : ''}
-    ${group.articles.map((item) => `<div class="toc-item">
-      <span class="toc-sec">${escapeHtml(sectionName(item.post))}</span>
-      <span class="toc-title">${escapeHtml(item.post.title)}</span>
-      <span data-toc-page="${escapeHtml(item.post.slug)}" class="toc-pages">${item.words.toLocaleString('en-US')} ${escapeHtml(wordsUnit)}</span>
+  <div class="toc-grid">
+    ${tocItems.map((item) => `<div class="toc-item">
+      <span data-toc-page="${escapeHtml(item.post.slug)}" data-toc-pad="2" class="toc-pages">${item.words.toLocaleString('en-US')} ${escapeHtml(wordsUnit)}</span>
+      <div>
+        <span class="toc-sec">${escapeHtml(sectionName(item.post))}</span>
+        <span class="toc-title">${escapeHtml(item.post.title)}</span>
+      </div>
     </div>`).join('')}
-  </div>`).join('')}
-  <div class="toc-item toc-backmatter">
-    <span class="toc-sec">${escapeHtml(blueprintLabel)}</span>
-    <span class="toc-title">${escapeHtml(blueprint.title)}</span>
-    <span data-toc-page="__backmatter__" class="toc-pages">${blueprint.elements.length} ${escapeHtml(countWord(blueprint.elements.length, countArticles))}</span>
+    <div class="toc-item toc-backmatter">
+      <span data-toc-page="__backmatter__" data-toc-pad="2" class="toc-pages">—</span>
+      <div>
+        <span class="toc-sec">${escapeHtml(blueprintLabel)}</span>
+        <span class="toc-title">${escapeHtml(blueprint.title)}</span>
+      </div>
+    </div>
+    ${studyEntries.length ? `<div class="toc-item toc-backmatter">
+      <span data-toc-page="__wordindex__" data-toc-pad="2" class="toc-pages">—</span>
+      <div>
+        <span class="toc-sec">${escapeHtml(wordIndexLabel)}</span>
+        <span class="toc-title">${escapeHtml(wordIndexLabel)}</span>
+      </div>
+    </div>` : ''}
   </div>
-  <div class="colophon">
-    COSYmagazine · ${escapeHtml(label)} · ${escapeHtml(title)}<br>
-    ${articleCount} ${escapeHtml(countWord(articleCount, countArticles))} · ${totalWords.toLocaleString('en-US')} ${escapeHtml(wordsUnit)} ·
-    © ${escapeHtml(volume.slice(0, 4))} COSYlanguages
+  <div class="toc-legend">
+    <p class="toc-legend-title">${escapeHtml(legend.title)}</p>
+    <div class="toc-legend-items">
+      <span class="toc-legend-item icon-head icon-microphone">${escapeHtml(legend.say)}</span>
+      <span class="toc-legend-item icon-head icon-headphones">${escapeHtml(legend.listen)}</span>
+      <span class="toc-legend-item icon-head icon-pencil">${escapeHtml(legend.write)}</span>
+      <span class="toc-legend-item icon-head icon-lightbulb">${escapeHtml(legend.words)}</span>
+      <span class="toc-legend-item icon-head icon-flask">${escapeHtml(legend.research)}</span>
+    </div>
+    <p class="toc-legend-note">${escapeHtml(legend.note)}</p>
   </div>
 </section>`);
+
+  const darkSections = new Set(['wonder_column', 'culinary_salon']);
+  const seenDark = new Set();
+  const founderQuote = {
+    en: 'Language learning is, above all, a fascinating journey.',
+    fr: 'Apprendre une langue est, avant tout, un voyage fascinant.',
+    ru: 'Изучение языка — это прежде всего увлекательное путешествие.'
+  }[lang] || 'Language learning is, above all, a fascinating journey.';
+  const culinaryQuote = {
+    en: 'One dish for each kitchen the magazine speaks, tied to a January date.',
+    fr: 'Un plat pour chaque cuisine dont parle le magazine, lié à une date de janvier.',
+    ru: 'Одно блюдо для каждой кухни, о которой говорит журнал, — и своя январская дата.'
+  }[lang] || '';
+  const darkOpener = (post) => `<section class="page dark-opener">
+  <div class="dark-inner">
+    <p class="dark-kicker">${escapeHtml(sectionName(post))}</p>
+    <h2 class="dark-quote">${escapeHtml(post.section === 'culinary_salon'
+      ? culinaryQuote
+      : post.section === 'founder_interview'
+        ? founderQuote
+        : openingSentence(post.dek || post.title, 150))}</h2>
+    <div class="dark-rule"></div>
+    <p class="dark-src">COSYmagazine · ${escapeHtml(issueWord)} 01</p>
+  </div>
+</section>`;
 
   plan.forEach((group) => {
     if (group.zone !== 'sequence') pages.push(`<section class="page zone-opener">
@@ -965,15 +1775,20 @@ async function buildHtml(volume, lang) {
 
     group.articles.forEach((item) => {
       const post = item.post;
+      if (darkSections.has(post.section) && !seenDark.has(post.section)) {
+        seenDark.add(post.section);
+        pages.push(darkOpener(post));
+      }
       pages.push(`<section class="page article${item.longRead ? ' long-read' : ''}${post.printPageBreak ? ' print-new-page' : ''}">
   <header class="article-head">
     <div class="mast"><span>${escapeHtml(sectionName(post))}</span><span>${escapeHtml(label)}</span></div>
     <p class="kicker">${escapeHtml(post.kicker || sectionName(post))}</p>
     <h1>${escapeHtml(post.title)}</h1>
     ${post.dek ? `<p class="dek">${escapeHtml(post.dek)}</p>` : ''}
-    <p class="article-meta">${escapeHtml(label)} · ${item.words} ${escapeHtml(wordsUnit)}${post.level ? ` · ${escapeHtml(post.level)}` : ''}</p>
+    ${levelBadgeHtml(post, lang)}
   </header>
-  <div class="article-body">${renderBlocks(post)}</div>
+  ${studyBoxHtml(studyFor(volume, post.slug, lang), lang)}
+  <div class="article-body">${articleBodyHtml(post, volume)}</div>
 </section>`);
     });
   });
@@ -994,6 +1809,51 @@ async function buildHtml(volume, lang) {
   </div>
 </section>`);
 
+  if (studyEntries.length) pages.push(wordIndexHtml(studyEntries, lang, label));
+
+  const notesLabel = { en: 'Your notes', fr: 'Vos notes', ru: 'Ваши заметки' }[lang] || 'Your notes';
+  const notesTitle = {
+    en: 'Words I want to say out loud',
+    fr: 'Les mots que je veux dire à voix haute',
+    ru: 'Слова, которые я хочу сказать вслух'
+  }[lang] || 'Words I want to say out loud';
+  pages.push(`<section class="page notes-page">
+  <div class="mast"><span>${escapeHtml(notesLabel)}</span><span>${escapeHtml(label)}</span></div>
+  <h2 class="wi-title">${escapeHtml(notesTitle)}</h2>
+  <div class="note-lines">${Array.from({ length: 21 }, () => '<div class="note-line"></div>').join('')}</div>
+</section>`);
+
+  pages.push(`<section class="page colophon-page">
+  <div class="mast"><span>${escapeHtml(credits.title)}</span><span>${escapeHtml(label)}</span></div>
+  <h2 class="colophon-title">${escapeHtml(credits.title)}</h2>
+  <p class="colophon-lede">${escapeHtml(title)} · COSYmagazine · ${escapeHtml(label)}</p>
+  <div class="colophon-section">
+    <h3>${escapeHtml(credits.editorial)}</h3>
+    <p class="colophon-copy">COSYMAGAZINE · Published by COSYlanguages Group · Editor-in-Chief &amp; Founder: James (JY DM) · Art direction &amp; layout: Atelier COSY · Issue 01: January–February 2027 · Conversations: Alfinur M. with James (JY DM). All rights reserved.</p>
+  </div>
+  <div class="colophon-section">
+    <h3>${escapeHtml(credits.typefaces)}</h3>
+    <p class="colophon-copy"><strong>Bodoni Moda</strong> · Fraunces · EB Garamond · JOST · <em>Caveat</em></p>
+  </div>
+  <div class="colophon-section">
+    <h3>${escapeHtml(credits.images)}</h3>
+    <p class="colophon-copy">This proof contains no photographs. Doodles: <em>Open Doodles</em> by Pablo Stanley (CC0), opendoodles.com. Icons: Lucide (ISC), lucide.dev. Each image added later is listed here with its source, licence and author.</p>
+  </div>
+  <div class="colophon-section">
+    <h3>${escapeHtml(credits.rights)}</h3>
+    <p class="colophon-copy">© 2020–2026 COSYlanguages. All rights reserved.</p>
+  </div>
+  <img class="colophon-logo" src="${iconUri('cosy-languages')}" alt="COSYlanguages">
+  <p class="colophon-foot">${articleCount} ${escapeHtml(countWord(articleCount, countArticles))} · ${totalWords.toLocaleString('en-US')} ${escapeHtml(wordsUnit)} · © ${escapeHtml(volume.slice(0, 4))} COSYlanguages</p>
+</section>`);
+
+  pages.push(`<section class="page back-cover">
+  <img class="back-logo" src="${iconUri('cosy-languages')}" alt="COSYlanguages">
+  <div class="back-brand">COSYMAGAZINE</div>
+  <p class="back-issue">${escapeHtml(issueWord)} 01 · ${escapeHtml(issueMonths)}</p>
+  <p class="back-url">cosylanguages.github.io/COSYmagazine</p>
+</section>`);
+
   // Body copy carries its own volume strings ("Vol. 2026 — ..."), and a bare year would
   // print a different volume on every edition. Normalise them the way the web build does.
   const volumeMonth = volume.split('.')[1] || '';
@@ -1007,7 +1867,7 @@ async function buildHtml(volume, lang) {
 <meta name="description" content="${escapeHtml(`${title}. ${label}. ${articleCount} ${countWord(articleCount, countArticles)}, ${totalWords} ${wordsUnit}.`)}">
 <meta name="keywords" content="${escapeHtml(`COSYmagazine, language learning, ${title}, ${label}`)}">
 <meta name="generator" content="COSYmagazine print edition">
-<style>${fontFaceCss()}</style>
+<style>${proofFontFaceCss()}</style>
 <style>${printCss(lang)}</style>
 </head><body>
 ${bodyHtml}
@@ -1098,7 +1958,7 @@ function normaliseForSearch(text) {
  * Returns `{ [slug]: page, __backmatter__: page }` in physical page numbers (the cover
  * is page 1), or null when any headline cannot be found.
  */
-async function locateArticles(bodyBytes, articles, backTitle) {
+async function locateArticles(bodyBytes, articles, backTitle, contentsLabel) {
   const pdfjs = await import('pdfjs-dist/legacy/build/pdf.mjs');
   const loadingTask = pdfjs.getDocument({
     data: new Uint8Array(bodyBytes),
@@ -1113,7 +1973,17 @@ async function locateArticles(bodyBytes, articles, backTitle) {
       pages.push(normaliseForSearch(content.items.map((item) => item.str).join('')));
     }
     const located = {};
-    let cursor = 1; // page 1 of the body is the contents page; never match it
+    const titleNeedles = articles.map((article) => normaliseForSearch(article.title));
+    const contentsNeedle = normaliseForSearch(contentsLabel || '');
+    // The contents page repeats every headline, so searching from it would map every
+    // article to page 3. Skip the contents pages before looking for article pages.
+    let cursor = 0;
+    while (cursor < pages.length) {
+      const text = pages[cursor];
+      const headlineHits = titleNeedles.filter((needle) => text.includes(needle)).length;
+      if (text.includes(contentsNeedle) || headlineHits >= 5) cursor += 1;
+      else break;
+    }
     for (const article of [...articles, { slug: '__backmatter__', title: backTitle }]) {
       const needle = normaliseForSearch(article.title);
       let found = -1;
@@ -1127,7 +1997,7 @@ async function locateArticles(bodyBytes, articles, backTitle) {
     // Zone openers are near-empty pages, and they name their own zone, so the running
     // foot must not repeat the previous article's desk over them.
     const sparse = pages.map((text) => text.length < 400);
-    return { located, sparse };
+    return { located, sparse, pages, cursor };
   } finally {
     await loadingTask.destroy();
   }
@@ -1137,7 +2007,7 @@ function applyContentsPages(map) {
   document.querySelectorAll('[data-toc-page]').forEach((el) => {
     const target = map[el.dataset.tocPage];
     if (el.dataset.tocFallback == null) el.dataset.tocFallback = el.textContent;
-    if (target) el.textContent = String(target);
+    if (target) el.textContent = String(target).padStart(Number(el.dataset.tocPad || 0), '0');
   });
 }
 
@@ -1145,6 +2015,46 @@ function restoreContentsFallback() {
   document.querySelectorAll('[data-toc-page]').forEach((el) => {
     if (el.dataset.tocFallback != null) el.textContent = el.dataset.tocFallback;
   });
+}
+
+function applyWordIndexPages({ map, prefix }) {
+  document.querySelectorAll('[data-wi-term]').forEach((el) => {
+    if (el.dataset.wiFallback == null) el.dataset.wiFallback = el.textContent;
+    const page = map[el.dataset.wiTerm];
+    el.textContent = page ? `${prefix} ${page}` : '—';
+  });
+}
+
+function restoreWordIndexFallback() {
+  document.querySelectorAll('[data-wi-term]').forEach((el) => {
+    if (el.dataset.wiFallback != null) el.textContent = el.dataset.wiFallback;
+  });
+}
+
+function findWordIndexPage(inspection, indexTitle) {
+  if (!inspection) return 0;
+  const needle = normaliseForSearch(indexTitle);
+  for (let i = inspection.pages.length - 1; i >= inspection.cursor; i -= 1) {
+    if (inspection.pages[i].includes(needle)) return i + 2;
+  }
+  return 0;
+}
+
+/** Physical page of the first printed occurrence of each glossary term. */
+function wordIndexPageMap(inspection, entries, indexTitle) {
+  const map = {};
+  if (!inspection) return map;
+  const indexPage = findWordIndexPage(inspection, indexTitle);
+  const stop = indexPage ? indexPage - 2 : inspection.pages.length;
+  for (const entry of entries) {
+    const termNeedle = normaliseForSearch(entry.match || entry.term);
+    let page = 0;
+    for (let i = inspection.cursor; i < stop; i += 1) {
+      if (inspection.pages[i].includes(termNeedle)) { page = i + 2; break; }
+    }
+    map[entry.term] = page || inspection.located[entry.slug] || 0;
+  }
+  return map;
 }
 
 /** A Unicode face for the desk names: the editions print in Cyrillic as well as Latin. */
@@ -1174,43 +2084,80 @@ async function embedRunningFont(pdfDoc) {
  * continuation page of a long article would otherwise carry nothing but a number.
  */
 async function drawFolios(pdfDoc, font, color, running) {
+  const { rgb } = require('pdf-lib');
   const deskFont = running && running.font ? running.font : font;
+  const darkPages = (running && running.darkPages) || new Set();
+  const startPages = (running && running.startPages) || new Set();
+  const backmatterPage = running && running.backmatterPage;
+  const darkColor = (running && running.darkColor) || color;
   const tracking = 0.55;
   const size = 6.5;
   const pages = pdfDoc.getPages();
   pages.forEach((page, index) => {
     if (index === 0) return; // the cover carries no folio
-    const { width } = page.getSize();
+    if (index === pages.length - 1) return; // the back cover carries its own URL
+    const { width, height } = page.getSize();
     const baseline = 10 * (72 / 25.4);
-    const inset = 18 * (72 / 25.4);
+    const inset = 19 * (72 / 25.4);
     const number = String(index + 1);
+    const dark = darkPages.has(index + 1);
+    const ink = dark ? darkColor : color;
     page.drawLine({
       start: { x: inset, y: baseline + 4 * (72 / 25.4) },
       end: { x: width - inset, y: baseline + 4 * (72 / 25.4) },
       thickness: 0.4,
-      color,
-      opacity: 0.45
+      color: ink,
+      opacity: dark ? 0.55 : 0.35
     });
-    page.drawText('COSYmagazine', { x: inset, y: baseline, size, font, color });
+    page.drawText('COSYmagazine', { x: inset, y: baseline, size, font, color: ink });
     page.drawText(number, {
       x: width - inset - font.widthOfTextAtSize(number, size),
       y: baseline,
       size,
       font,
-      color
+      color: ink
     });
+
     const desk = running && running.desks.get(index + 1);
-    if (!desk) return;
-    const text = desk.toLocaleUpperCase();
-    const deskWidth = deskFont.widthOfTextAtSize(text, size) + tracking * (text.length - 1);
-    page.drawText(text, {
-      x: (width - deskWidth) / 2,
-      y: baseline,
-      size,
-      font: deskFont,
-      color,
-      characterSpacing: tracking
-    });
+    if (desk) {
+      const text = desk.toLocaleUpperCase();
+      const deskWidth = deskFont.widthOfTextAtSize(text, size) + tracking * (text.length - 1);
+      page.drawText(text, {
+        x: (width - deskWidth) / 2,
+        y: baseline,
+        size,
+        font: deskFont,
+        color: ink,
+        characterSpacing: tracking
+      });
+    }
+
+    if (!dark && !startPages.has(index + 1)
+      && !(backmatterPage && index + 1 >= backmatterPage)) {
+      const top = height - 12 * (72 / 25.4);
+      const topText = desk ? desk.toLocaleUpperCase() : 'COSYmagazine';
+      page.drawText(topText, {
+        x: inset,
+        y: top,
+        size: 5.9,
+        font: deskFont,
+        color: rgb(0.06, 0.43, 0.34),
+        characterSpacing: tracking
+      });
+      const issue = (running && running.label) || '';
+      if (issue) {
+        const issueWidth = deskFont.widthOfTextAtSize(issue.toLocaleUpperCase(), 5.9)
+          + tracking * (issue.length - 1);
+        page.drawText(issue.toLocaleUpperCase(), {
+          x: width - inset - issueWidth,
+          y: top,
+          size: 5.9,
+          font: deskFont,
+          color: rgb(0.42, 0.42, 0.40),
+          characterSpacing: tracking
+        });
+      }
+    }
   });
 }
 
@@ -1237,6 +2184,9 @@ function runningDesks(volume, lang, posts, located, sparse, pageCount) {
   if (located.__backmatter__) {
     starts.push({ page: located.__backmatter__, desk: catalog.blueprint_label || 'Editorial blueprint' });
   }
+  if (located.__wordindex__) {
+    starts.push({ page: located.__wordindex__, desk: (STUDY_LABELS[lang] || STUDY_LABELS.en).indexTitle });
+  }
   starts.sort((a, b) => a.page - b.page);
   starts.forEach((start, index) => {
     const end = index + 1 < starts.length ? starts[index + 1].page - 1 : pageCount;
@@ -1252,6 +2202,7 @@ function runningDesks(volume, lang, posts, located, sparse, pageCount) {
 async function buildPdf(volume, lang, outPath, keepHtml) {
   const title = localizedIssueTitle(volume, lang) || volume;
   const label = editionLabel(volume, lang);
+  const { chromium } = require('playwright');
   const html = await buildHtml(volume, lang);
   const coverHtml = await buildCoverHtml(volume, lang, title);
   const htmlPath = outPath.replace(/\.pdf$/i, '.html');
@@ -1261,7 +2212,10 @@ async function buildPdf(volume, lang, outPath, keepHtml) {
   fs.writeFileSync(coverPath, coverHtml);
 
   const posts = loadEdition(volume, lang);
+  const studyEntries = collectStudyEntries(volume, posts, lang);
+  const studyLabels = STUDY_LABELS[lang] || STUDY_LABELS.en;
   const backTitle = blueprintFor(lang).title;
+  const contentsLabel = (i18nDict(lang).catalog || {}).contents || 'Contents';
   let locatedPages = null;
   let sparsePages = null;
 
@@ -1288,16 +2242,21 @@ async function buildPdf(volume, lang, outPath, keepHtml) {
     // read back from that PDF and written in. The second print keeps the same pagination
     // because the numbers occupy a fixed-width column, and the page count is checked to
     // prove it; if anything moved, the word counts stay rather than print wrong numbers.
-    const inspection = await locateArticles(bodyBytes, posts, backTitle);
+    const inspection = await locateArticles(bodyBytes, posts, backTitle, contentsLabel);
     if (inspection) {
       const { located } = inspection;
       const before = countPdfPages(bodyBytes);
+      const wiMap = wordIndexPageMap(inspection, studyEntries, studyLabels.indexTitle);
+      const wiPage = findWordIndexPage(inspection, studyLabels.indexTitle);
+      if (wiPage) located.__wordindex__ = wiPage;
       await page.evaluate(applyContentsPages, located);
+      await page.evaluate(applyWordIndexPages, { map: wiMap, prefix: studyLabels.pagePrefix });
       const numbered = await page.pdf(printOptions);
       if (countPdfPages(numbered) === before) {
         bodyBytes = numbered;
       } else {
         await page.evaluate(restoreContentsFallback);
+        await page.evaluate(restoreWordIndexFallback);
       }
       locatedPages = located;
       sparsePages = inspection.sparse;
@@ -1316,9 +2275,23 @@ async function buildPdf(volume, lang, outPath, keepHtml) {
   }
   const folioFont = await merged.embedFont(StandardFonts.Helvetica);
   const runningFont = await embedRunningFont(merged);
-  await drawFolios(merged, folioFont, rgb(0.54, 0.48, 0.43), {
+  const darkPages = new Set();
+  if (locatedPages) {
+    for (const post of posts) {
+      if ((post.section === 'wonder_column' || post.section === 'culinary_salon')
+        && locatedPages[post.slug]) darkPages.add(locatedPages[post.slug] - 1);
+    }
+  }
+  darkPages.add(merged.getPageCount()); // back cover
+  const startPages = new Set([2, ...(locatedPages ? Object.values(locatedPages) : [])]);
+  await drawFolios(merged, folioFont, rgb(0.42, 0.42, 0.40), {
     font: runningFont,
-    desks: runningDesks(volume, lang, posts, locatedPages, sparsePages, merged.getPageCount())
+    desks: runningDesks(volume, lang, posts, locatedPages, sparsePages, merged.getPageCount()),
+    darkPages,
+    startPages,
+    backmatterPage: locatedPages && locatedPages.__backmatter__,
+    darkColor: rgb(0.75, 0.90, 0.87),
+    label
   });
 
   merged.setTitle(`${title} — ${label}`);

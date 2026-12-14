@@ -343,7 +343,7 @@ function validatePostSchema(postObj, sourceName = 'object') {
           if (new Set(block.grid.map((row) => row.length)).size > 1) {
             errors.push(`[${blockRef}] Block "crossword" rows must all be the same length.`);
           }
-          if (!/^[A-Za-z#.]+$/.test(block.grid.join(''))) {
+          if (!/^[A-Za-zА-Яа-яЁё#.]+$/.test(block.grid.join(''))) {
             errors.push(`[${blockRef}] Block "crossword" grid may only hold letters, "#" for blocked cells and "." for open space.`);
           }
           for (const dir of ['across', 'down']) {

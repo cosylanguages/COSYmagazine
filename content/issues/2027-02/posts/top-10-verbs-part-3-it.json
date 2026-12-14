@@ -9,7 +9,8 @@
   "level": "A1 / A2",
   "issue": {
     "number": "Vol. 2027.02",
-    "title": "February Grammar & High Frequency Verbs"
+    "title": "Ricominciare",
+    "label": "Numero 01"
   },
   "date": "2027-02-01",
   "title": "I 10 verbi essenziali in italiano, Parte 3 (A1 / A2)",
@@ -1666,5 +1667,6 @@
       "refs": true
     }
   ],
-  "draft": false
+  "draft": true,
+  "status": "in-review"
 }

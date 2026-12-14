@@ -1,0 +1,124 @@
+{
+  "source": "COSYmagazine January–February 2027 English print proof (CMS-2027-01-EN)",
+  "illustrations": {
+    "license": "CC0 1.0",
+    "credit": "Open Doodles by Pablo Stanley",
+    "url": "https://www.opendoodles.com/",
+    "files": {
+      "editor-letter-fall": {
+        "page": 3,
+        "box": [
+          395,
+          662,
+          575,
+          785
+        ]
+      },
+      "debatable-run": {
+        "page": 8,
+        "box": [
+          395,
+          642,
+          575,
+          790
+        ]
+      },
+      "mind-matters-read": {
+        "page": 11,
+        "box": [
+          310,
+          587,
+          495,
+          792
+        ]
+      },
+      "if-you-were-sit": {
+        "page": 14,
+        "box": [
+          292,
+          625,
+          475,
+          792
+        ]
+      },
+      "grammar-dance": {
+        "page": 17,
+        "box": [
+          392,
+          638,
+          578,
+          792
+        ]
+      },
+      "top-100-phone": {
+        "page": 20,
+        "box": [
+          356,
+          138,
+          486,
+          212
+        ]
+      },
+      "idioms-jump": {
+        "page": 23,
+        "box": [
+          310,
+          642,
+          490,
+          790
+        ]
+      },
+      "quotes-read": {
+        "page": 26,
+        "box": [
+          292,
+          672,
+          475,
+          792
+        ]
+      },
+      "culinary-calm": {
+        "page": 29,
+        "box": [
+          395,
+          650,
+          575,
+          792
+        ]
+      },
+      "culinary-chef": {
+        "page": 32,
+        "box": [
+          195,
+          683,
+          300,
+          769
+        ]
+      },
+      "crossword-sit": {
+        "page": 35,
+        "box": [
+          421,
+          414,
+          556,
+          505
+        ]
+      }
+    }
+  },
+  "icons": {
+    "license": "ISC",
+    "credit": "Lucide",
+    "url": "https://lucide.dev/",
+    "files": [
+      "book-open",
+      "cosy-languages",
+      "eye",
+      "flask",
+      "headphones",
+      "lightbulb",
+      "microphone",
+      "pencil"
+    ]
+  }
+}

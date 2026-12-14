@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" class="cosy-cover-art" data-motif="editorial-stars" data-seed="top-100-a1-january-february" data-lang="en">
+      <defs>
+        <filter id="cover-150-shadow" x="-20%" y="-20%" width="140%" height="140%">
+          <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#3C281E" flood-opacity="0.10" />
+        </filter>
+        <filter id="cover-150-grain" x="0%" y="0%" width="100%" height="100%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" result="noise" />
+          <feColorMatrix type="saturate" values="0" />
+          <feComponentTransfer>
+            <feFuncA type="linear" slope="0.05" />
+          </feComponentTransfer>
+          <feBlend mode="multiply" in="SourceGraphic" result="blend" />
+        </filter>
+      </defs>
+      <style>
+        @media (prefers-reduced-motion: reduce) {
+          .cosy-cover-art * { animation: none !important; transition: none !important; }
+        }
+      </style>
+      
+    <rect width="1200" height="630" fill="#f4faef" />
+    
+      <polygon points="1177,111 1080,420 770,313 679,134 759,-123 1098,-147" fill="#bee9aa" opacity="0.75" style="filter: drop-shadow(2px 3px 3px rgba(60,40,30,0.08));" />
+    
+      <polygon points="464,127 285,414 42,315 -72,97 33,-131 232,-45" fill="#D5E2D9" opacity="0.75" style="filter: drop-shadow(2px 3px 3px rgba(60,40,30,0.08));" />
+    
+      <polygon points="553,292 331,437 330,187" fill="#6bbd7f" opacity="0.75" style="filter: drop-shadow(2px 3px 3px rgba(60,40,30,0.08));" />
+    
+      <polygon points="916,37 861,168 709,155 648,31 717,-100 842,-104" fill="#E8D2C2" opacity="0.75" style="filter: drop-shadow(2px 3px 3px rgba(60,40,30,0.08));" />
+    
+      <polygon points="1085,605 892,773 618,708 685,516 873,442" fill="#bee9aa" opacity="0.75" style="filter: drop-shadow(2px 3px 3px rgba(60,40,30,0.08));" />
+    
+      <polygon points="685,280 599,386 464,414 433,296 455,170 604,208" fill="#E8D2C2" opacity="0.75" style="filter: drop-shadow(2px 3px 3px rgba(60,40,30,0.08));" />
+    
+      <polygon points="526,617 440,755 241,763 140,608 280,456 451,437" fill="#6bbd7f" opacity="0.75" style="filter: drop-shadow(2px 3px 3px rgba(60,40,30,0.08));" />
+    
+      <polygon points="282,49 195,167 115,41 201,-18" fill="#E8D2C2" opacity="0.75" style="filter: drop-shadow(2px 3px 3px rgba(60,40,30,0.08));" />
+    
+  
+      
+      <g transform="rotate(0 629.5 274.5)">
+        <rect x="418" y="102" width="423" height="345" rx="6" fill="#6bbd7f" opacity="0.3" stroke="#6bbd7f" stroke-width="1" filter="url(#cover-150-shadow)" />
+      </g>
+    
+      <g transform="rotate(-4 788.5 224.5)">
+        <rect x="618" y="94" width="341" height="261" rx="6" fill="#6bbd7f" opacity="0.3" stroke="#6bbd7f" stroke-width="1" filter="url(#cover-150-shadow)" />
+      </g>
+    
+      
+    <g class="cover-torn-paper" filter="url(#cover-150-shadow)">
+      <polygon points="947,0 1200,0 1200,283.5 1185,264.59999999999997 1165,289.8 1140,239.4 1110,258.3 1080,220.5 1050,245.70000000000002 1020,201.6 967,157.5 947,0" fill="#FCF9F2" opacity="0.9" stroke="#6bbd7f" stroke-width="0.8" stroke-dasharray="3 2" />
+    </g>
+  
+      
+    <g transform="rotate(-8 305 30)" filter="url(#cover-150-shadow)">
+      <rect x="245" y="18" width="120" height="24" rx="2" fill="#bee9aa" opacity="0.45" />
+      <line x1="245" y1="18" x2="245" y2="42" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="2 2" opacity="0.7" />
+      <line x1="365" y1="18" x2="365" y2="42" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="2 2" opacity="0.7" />
+    </g>
+  
+      
+    <g class="cover-tiny-doodles" stroke="#6bbd7f" stroke-width="1.5" fill="none" opacity="0.7">
+      <!-- Four-pointed sparkle doodle -->
+      <path d="M 934 87 Q 934 99 946 99 Q 934 99 934 111 Q 934 99 922 99 Q 934 99 934 87 Z" fill="#bee9aa" opacity="0.3" />
+      <path d="M 979 129 Q 979 137 987 137 Q 979 137 979 145 Q 979 137 971 137 Q 979 137 979 129 Z" stroke="#bee9aa" stroke-width="1" />
+      <!-- Botanical sprig doodle -->
+      <path d="M 65 98 C 75 83, 60 63, 80 48" />
+      <circle cx="69" cy="83" r="3" fill="#6bbd7f" opacity="0.5" />
+      <circle cx="75" cy="66" r="3" fill="#bee9aa" opacity="0.5" />
+    </g>
+  
+      
+    <g class="cover-sketchy-underline">
+      <path d="M 45 580 Q 184 585 323 581" stroke="#bee9aa" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.75" />
+      <path d="M 55 583 Q 184 588 313 582" stroke="#6bbd7f" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.5" />
+    </g>
+  
+      
+      
+    <g class="cover-masthead-label" filter="url(#cover-150-shadow)">
+      <rect x="20" y="20" width="236" height="30" rx="4" fill="#FCF9F2" opacity="0.95" stroke="#bee9aa" stroke-width="1.2" />
+      <text x="34" y="40" fill="#2c7a45" font-family="Fraunces, 'Lora', Georgia, serif" font-size="11" font-weight="bold" letter-spacing="1.4">COSYMAGAZINE • LONG READS</text>
+    </g>
+  
+      
+      <g class="cover-text-overlay" filter="url(#cover-150-shadow)">
+        <!-- Warm paper card overlay -->
+        <rect class="cover-overlay-box" x="24" y="460" width="1152" height="146" rx="8" fill="#FCF9F2" opacity="0.96" stroke="#6bbd7f" stroke-width="1.2" />
+        <text x="54" y="498" fill="#225B58" font-family="Fraunces, 'Lora', Georgia, serif" font-size="17" font-weight="bold" letter-spacing="1.5">SEMANTIC MASTER TREE • Vol. 2027.02</text>
+        <text x="54" y="536" fill="#2c7a45" font-family="Fraunces, 'Lora', Georgia, serif" font-size="27" font-weight="bold">Top 100 A1 Semantic Master</text>
+<text x="54" y="572" fill="#2c7a45" font-family="Fraunces, 'Lora', Georgia, serif" font-size="27" font-weight="bold">List (14 Languages)</text>
+      </g>
+    
+      <rect width="1200" height="630" filter="url(#cover-150-grain)" opacity="0.18" pointer-events="none" />
+    </svg>

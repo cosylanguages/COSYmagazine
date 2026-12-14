@@ -235,16 +235,16 @@ test('renderIssueCover - the hero is the issue name, in a reflowing HTML block',
   // a foreignObject so it wraps, and so shell.js's textContent swap re-wraps per language.
   const svg = renderIssueCover({
     number: 'Vol. 2027.02',
-    title: 'February Grammar & High Frequency Verbs',
-    hero: 'February Grammar & High Frequency Verbs',
+    title: 'Start Over',
+    hero: 'Start Over',
     heroI18nKey: 'blog.issue_february_title',
-    fitTexts: { hero: ['February Grammar & High Frequency Verbs'] }
+    fitTexts: { hero: ['Start Over'] }
   });
   assert.match(svg, /<foreignObject[^>]*>[\s\S]*class="vc-hero-text"/,
     'hero must live in a foreignObject so it can wrap');
   assert.match(svg, /class="vc-hero-text"[^>]*data-i18n="blog\.issue_february_title"/,
     'hero must be translated from the issue-name key, not a cover headline');
-  assert.ok(svg.includes('February Grammar &amp; High Frequency Verbs'));
+  assert.ok(svg.includes('Start Over'));
   assert.ok(!/<g class="vc-hero">[\s\S]*?<text/.test(svg),
     'hero must not be a single SVG text line');
 });
