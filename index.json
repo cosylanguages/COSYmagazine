@@ -1,8 +1,8 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-12-14T18:08:59.745Z",
+  "generatedAt": "2026-12-14T18:46:24.178Z",
   "stats": {
-    "totalPosts": 177,
+    "totalPosts": 164,
     "totalDesks": 13,
     "totalIssues": 7
   },
@@ -220,7 +220,7 @@
         "label": "Numéro 01"
       },
       "date": "2027-02-01",
-      "title": "COSYlanguages Sightings : la langue du Nouvel An",
+      "title": "Observations COSYlanguages : la langue du Nouvel An",
       "kicker": "COSYLANGUAGES SIGHTINGS · A1–C1",
       "dek": "Où les mots de la saison apparaissent dans des lieux ordinaires : une vitrine, une porte de salle de sport, un comptoir de boulangerie, une carte de vœux.",
       "tags": [
@@ -280,7 +280,7 @@
         "label": "Номер 01"
       },
       "date": "2027-02-01",
-      "title": "COSYlanguages Sightings: язык Нового года",
+      "title": "Наблюдения COSYlanguages: язык Нового года",
       "kicker": "COSYlanguages SIGHTINGS · A1–C1",
       "dek": "Где слова этого сезона встречаются в обычных местах: на витрине, на двери спортзала, у прилавка булочной, на открытке.",
       "tags": [
@@ -398,7 +398,7 @@
         "label": "Numéro 01"
       },
       "date": "2027-02-01",
-      "title": "Le crossword du Nouvel An : recommencer",
+      "title": "Les mots croisés du Nouvel An : recommencer",
       "kicker": "LE CROSSWORD THÉMATIQUE · A2–C1 · DOUBLE PAGE",
       "dek": "Dix-huit mots pour un nouveau départ. Résolvez-le avec un partenaire, et gardez la clé à portée de main.",
       "tags": [
@@ -1411,7 +1411,7 @@
         "label": "Numéro 01"
       },
       "date": "2027-02-01",
-      "title": "Idiom Detective : l’affaire du recommencement",
+      "title": "Détective des expressions : l’affaire du recommencement",
       "kicker": "IDIOM DETECTIVE · B1–C2",
       "dek": "Cinq langues, cinq façons de dire « retour au départ » — et le détail que chacune cache.",
       "tags": [
@@ -1471,7 +1471,7 @@
         "label": "Номер 01"
       },
       "date": "2027-02-01",
-      "title": "Idiom Detective: дело о начале заново",
+      "title": "Детектив идиом: дело о начале заново",
       "kicker": "IDIOM DETECTIVE · B1–C2",
       "dek": "Пять языков, пять способов сказать «снова с начала» — и одна деталь, которую каждый скрывает.",
       "tags": [
@@ -2287,7 +2287,7 @@
         "label": "Numéro 01"
       },
       "date": "2027-02-01",
-      "title": "Keeping Up with Science : pourquoi les cent premiers mots valent plus que les mille suivants",
+      "title": "La Science au quotidien : pourquoi les cent premiers mots valent plus que les mille suivants",
       "kicker": "SPEAKING CLUB · B1–C2 · OUVRE LE CAHIER DU TOP 100",
       "dek": "La fréquence n’est pas un raccourci. C’est la forme de la langue, et c’est pourquoi la section de ce numéro se termine avec cent mots plutôt qu’un millier.",
       "tags": [
@@ -2347,7 +2347,7 @@
         "label": "Номер 01"
       },
       "date": "2027-02-01",
-      "title": "Keeping Up with Science: почему первые сто слов стоят больше следующих тысячи",
+      "title": "Наука рядом: почему первые сто слов стоят больше следующих тысячи",
       "kicker": "РАЗГОВОРНЫЙ КЛУБ · B1–C2 · ОТКРЫВАЕТ СТОЛ TOP 100",
       "dek": "Частотность — не короткий путь. Это форма языка, и поэтому раздел этого номера заканчивается сотней слов, а не тысячей.",
       "tags": [
@@ -2466,7 +2466,7 @@
         "label": "Numéro 01"
       },
       "date": "2027-02-01",
-      "title": "Mind Matters : l’imposteur au tableau",
+      "title": "L’Esprit en question : l’imposteur au tableau",
       "kicker": "SPEAKING CLUB · B1–C2 · OUVRE LE CAHIER DES MOTS",
       "dek": "Pourquoi le premier jour d’un cours de langue ressemble à une imposture — et ce que le cahier qui suit est construit pour y faire.",
       "tags": [
@@ -2526,7 +2526,7 @@
         "label": "Номер 01"
       },
       "date": "2027-02-01",
-      "title": "Mind Matters: самозванец у доски",
+      "title": "Ум и сознание: самозванец у доски",
       "kicker": "РАЗГОВОРНЫЙ КЛУБ · B1–C2 · ОТКРЫВАЕТ СТОЛ СЛОВ",
       "dek": "Почему первый день языкового курса похож на разоблачение — и что следующий стол должен с этим сделать.",
       "tags": [
@@ -3349,6 +3349,320 @@
       "printOrder": 190
     },
     {
+      "id": "post-top-10-verbs-ba",
+      "slug": "top-10-verbs-ba",
+      "language": "ba",
+      "translationOf": "top-10-verbs-january-february",
+      "desk": "Words",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Яңынан башлау",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Башҡорт теле буйынса иң мөһим 10 ҡылым (A1 / A2)",
+      "kicker": "БАШҠОРТ ТЕЛЕ МӘҒАРИФЫ — 1-СЕ ӨЛӨШ (БАРАЛЫҒЫ 2 ӨЛӨШ)",
+      "dek": "Төп 10 ҡылымды өйрәнегеҙ (булыу, бар булыу, уйлау, белеү, яратыу/оҡшатыу, теләү, эшләү/уҡыу/өйрәнеү, барыу, булдырыу/алыу, ашау/эсеү). Ҡылымдарҙы үҙгәртеү таблицалары COSYtools битендә.",
+      "tags": [
+        "Verbs",
+        "Bashkir",
+        "A1",
+        "14Languages"
+      ],
+      "readingTime": 6,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e3a8a",
+          "#f59e0b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "top-10-verbs-ba",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 70
+    },
+    {
+      "id": "post-top-10-verbs-br",
+      "slug": "top-10-verbs-br",
+      "language": "br",
+      "translationOf": "top-10-verbs-january-february",
+      "desk": "Words",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Kregiñ en-dro",
+        "label": "Niverenn 01"
+      },
+      "date": "2027-02-01",
+      "title": "Ar 10 verb pennañ e brezhoneg evit ar re dhazerañ (A1 / A2)",
+      "kicker": "KAVLEVR BREZHONEG — RANN 1 EUS 2",
+      "dek": "Deskit ar 10 verb pennañ e brezhoneg (bezañ, kaout, soñjal, gouzout/anavezout, plijout, c'hoant kaout, labourat/studiñ/deskiñ, mont, gallout, debriñ/evañ). Taolennoù conjugazhon war COSYtools.",
+      "tags": [
+        "Verbs",
+        "Breton",
+        "A1",
+        "14Languages"
+      ],
+      "readingTime": 7,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e3a8a",
+          "#f59e0b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "top-10-verbs-br",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 70
+    },
+    {
+      "id": "post-top-10-verbs-cv",
+      "slug": "top-10-verbs-cv",
+      "language": "cv",
+      "translationOf": "top-10-verbs-january-february",
+      "desk": "Words",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Ҫӗнӗрен пуҫла",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Чӑваш чӗлхинчи чи кирлӗ 10 глагол (A1 / A2)",
+      "kicker": "ЧӐВАШ ЧӖЛХИН СУМЛӐ ГИДӖ — 1-МӖШ ПАЙ (ПӖТӖМПЕ 2 ПАЙ)",
+      "dek": "Тӗп 10 глагола вӗренӗр (пулма, пур пулма, шухӑшлама, пӗлме, кӑмӑллама, тӑвас килме, ӗҫлеме/вӗренме, кайма, пултарасси, ҫиме/ӗҫме). Глагол формисен таблицисем COSYtools битенче.",
+      "tags": [
+        "Глаголсем",
+        "Чӑвашла",
+        "A1",
+        "14 чӗлхе"
+      ],
+      "readingTime": 6,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e3a8a",
+          "#f59e0b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "top-10-verbs-cv",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 70
+    },
+    {
+      "id": "post-top-10-verbs-de",
+      "slug": "top-10-verbs-de",
+      "language": "de",
+      "translationOf": "top-10-verbs-january-february",
+      "desk": "Words",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Neu anfangen",
+        "label": "Ausgabe 01"
+      },
+      "date": "2027-02-01",
+      "title": "Die 10 wichtigsten Verben im Deutschen für Anfänger (A1 / A2)",
+      "kicker": "DEUTSCHER VERBEN-LEITFADEN — TEIL 1 VON 2",
+      "dek": "Lernen Sie die ersten 10 Grundverben im Deutschen (sein, haben, denken, wissen/kennen, mögen/gefallen, wollen/möchte, arbeiten/studieren/lernen, gehen, können, essen/trinken). Konjugationstabellen sind auf COSYtools abrufbar.",
+      "tags": [
+        "Verbs",
+        "German",
+        "A1",
+        "14Languages"
+      ],
+      "readingTime": 36,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e3a8a",
+          "#f59e0b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "top-10-verbs-de",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 70
+    },
+    {
+      "id": "post-top-10-verbs-el",
+      "slug": "top-10-verbs-el",
+      "language": "el",
+      "translationOf": "top-10-verbs-january-february",
+      "desk": "Words",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Ξεκινώ από την αρχή",
+        "label": "Τεύχος 01"
+      },
+      "date": "2027-02-01",
+      "title": "Τα 10 Βασικά Ρήματα στην Ελληνική Γλώσσα για Αρχάριους (A1 / A2)",
+      "kicker": "ΟΔΗΓΟΣ ΕΛΛΗΝΙΚΩΝ — ΜΕΡΟΣ 1 ΑΠΟ 2",
+      "dek": "Μάθετε τα πρώτα 10 βασικά ρήματα (είμαι, έχω, νομίζω/σκέφτομαι, ξέρω/γνωρίζω, μου αρέσει/αγαπώ, θέλω/θα ήθελα, δουλεύω/σπουδάζω/μαθαίνω, πηγαίνω/πάω, μπορώ, τρώω/πίνω). Πίνακες κλίσης στο COSYtools.",
+      "tags": [
+        "Verbs",
+        "Greek",
+        "A1",
+        "14Languages"
+      ],
+      "readingTime": 37,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e3a8a",
+          "#f59e0b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "top-10-verbs-el",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 70
+    },
+    {
+      "id": "post-top-10-verbs-en",
+      "slug": "top-10-verbs-en",
+      "language": "en",
+      "translationOf": "top-10-verbs-january-february",
+      "desk": "Words",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Start Over",
+        "label": "Issue 01"
+      },
+      "date": "2027-02-01",
+      "title": "Top 10 Essential English Verbs for Absolute Beginners (A1 / A2 Master Guide)",
+      "kicker": "ENGLISH CORE GUIDE — PART 1 OF 2",
+      "dek": "A complete magazine spread for absolute beginners discovering English. Master the top 10 core verbs step-by-step (be, have, think, know, like, want/would like, work/study/learn, go/be going to, can, eat/drink) with full conjugations, usage patterns, and real-world sentence frames.",
+      "tags": [
+        "Verbs",
+        "English",
+        "A1",
+        "14Languages"
+      ],
+      "readingTime": 44,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e3a8a",
+          "#f59e0b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "top-10-verbs-en",
+        "coverOverride": null
+      },
+      "printOrder": 71
+    },
+    {
+      "id": "post-top-10-verbs-es",
+      "slug": "top-10-verbs-es",
+      "language": "es",
+      "translationOf": "top-10-verbs-january-february",
+      "desk": "Words",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Empezar de nuevo",
+        "label": "Número 01"
+      },
+      "date": "2027-02-01",
+      "title": "Los 10 verbos esenciales en español para principiantes (A1 / A2)",
+      "kicker": "GUÍA DE ESPAÑOL — PARTE 1 DE 2",
+      "dek": "Aprende los primeros 10 verbos fundamentales en español (ser/estar, tener, pensar, saber/conocer, gustar, querer/quisiera, trabajar/estudiar/aprender, ir/ir a, poder, comer/beber). Conjugaciones consultables en COSYtools.",
+      "tags": [
+        "Verbs",
+        "Spanish",
+        "A1",
+        "14Languages"
+      ],
+      "readingTime": 40,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e3a8a",
+          "#f59e0b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "top-10-verbs-es",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 70
+    },
+    {
       "id": "post-top-10-verbs-fr-january-february",
       "slug": "top-10-verbs-fr-january-february",
       "language": "fr",
@@ -3405,7 +3719,98 @@
           "noProtectedLyrics": "na",
           "proofread": "todo"
         }
-      }
+      },
+      "translationOf": "top-10-verbs-january-february"
+    },
+    {
+      "id": "post-top-10-verbs-hy",
+      "slug": "top-10-verbs-hy",
+      "language": "hy",
+      "translationOf": "top-10-verbs-january-february",
+      "desk": "Words",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Սկսել նորից",
+        "label": "Համար 01"
+      },
+      "date": "2027-02-01",
+      "title": "Հայերենի 10 հիմնական բայերը սկսնակների համար (A1 / A2)",
+      "kicker": "ՀԱՅԵՐԵՆԻ ՈՒՂԵՑՈՒՅՑ — ՄԱՍ 1 (ԸՆԴՀԱՆՈՒՐ 2 ՄԱՍ)",
+      "dek": "Սովորեք առաջին 10 հիմնական բայերը (լինել, ունենալ, մտածել, իմանալ/ճանաչել, սիրել, ուզել, աշխատել/սովորել, գնալ, կարողանալ, ուտել/խմել)։ Խոնարհման աղյուսակները հասանելի են COSYtools-ում։",
+      "tags": [
+        "Verbs",
+        "Armenian",
+        "A1",
+        "14Languages"
+      ],
+      "readingTime": 11,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e3a8a",
+          "#f59e0b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "top-10-verbs-hy",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 70
+    },
+    {
+      "id": "post-top-10-verbs-it",
+      "slug": "top-10-verbs-it",
+      "language": "it",
+      "translationOf": "top-10-verbs-january-february",
+      "desk": "Words",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Ricominciare",
+        "label": "Numero 01"
+      },
+      "date": "2027-02-01",
+      "title": "I 10 verbi essenziali in italiano per principianti (A1 / A2)",
+      "kicker": "GUIDA ALL'ITALIANO — PARTE 1 DI 2",
+      "dek": "Impara i primi 10 verbi fondamentali della lingua italiana (essere, avere, pensare, sapere/conoscere, piacere, volere/vorrei, lavorare/studiare/imparare, andare, potere, mangiare/bere). Coniugazioni consultabili su COSYtools.",
+      "tags": [
+        "Verbs",
+        "Italian",
+        "A1",
+        "14Languages"
+      ],
+      "readingTime": 29,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e3a8a",
+          "#f59e0b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "top-10-verbs-it",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 70
     },
     {
       "id": "post-top-10-verbs-january-february",
@@ -3475,6 +3880,96 @@
       }
     },
     {
+      "id": "post-top-10-verbs-ka",
+      "slug": "top-10-verbs-ka",
+      "language": "ka",
+      "translationOf": "top-10-verbs-january-february",
+      "desk": "Words",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "დაწყება თავიდან",
+        "label": "ნომერი 01"
+      },
+      "date": "2027-02-01",
+      "title": "10 ძირითადი ზმნა ქართულ ენაში დამწყებთათვის (A1 / A2)",
+      "kicker": "ქართული ენის სახელმძღვანელო — ნაწილი 1 (სულ 2 ნაწილი)",
+      "dek": "ისწავლეთ პირველი 10 ძირითადი ზმნა (ყოფნა, ქონა/ყოლა, ფიქრი, ცოდნა/ცნობა, მოწონება/სიყვარული, ნდომა, მუშაობა/სწავლა, წასვლა, შეძლება, ჭამა/სმა). უღვლილების ცხრილები იხილეთ COSYtools-ზე.",
+      "tags": [
+        "Verbs",
+        "Georgian",
+        "A1",
+        "14Languages"
+      ],
+      "readingTime": 9,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e3a8a",
+          "#f59e0b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "top-10-verbs-ka",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 70
+    },
+    {
+      "id": "post-top-10-verbs-pt",
+      "slug": "top-10-verbs-pt",
+      "language": "pt",
+      "translationOf": "top-10-verbs-january-february",
+      "desk": "Words",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Recomeçar",
+        "label": "Edição 01"
+      },
+      "date": "2027-02-01",
+      "title": "Os 10 verbos essenciais em português para principiantes (A1 / A2)",
+      "kicker": "GUIA DE PORTUGUÊS — PARTE 1 DE 2",
+      "dek": "Aprenda os primeiros 10 verbos fundamentais em português (ser/estar, ter, pensar, saber/conhecer, gostar, querer/gostaria, trabalhar/estudar/aprender, ir/ir a, poder, comer/beber). Tabelas de conjugação no COSYtools.",
+      "tags": [
+        "Verbs",
+        "Portuguese",
+        "A1",
+        "14Languages"
+      ],
+      "readingTime": 39,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e3a8a",
+          "#f59e0b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "top-10-verbs-pt",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 70
+    },
+    {
       "id": "post-top-10-verbs-ru-january-february",
       "slug": "top-10-verbs-ru-january-february",
       "language": "ru",
@@ -3517,7 +4012,225 @@
       },
       "draft": false,
       "printOrder": 70,
-      "status": "published"
+      "status": "published",
+      "translationOf": "top-10-verbs-january-february"
+    },
+    {
+      "id": "post-top-10-verbs-tt",
+      "slug": "top-10-verbs-tt",
+      "language": "tt",
+      "translationOf": "top-10-verbs-january-february",
+      "desk": "Words",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Яңадан башлау",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Татар теле буенча иң мөһим 10 фигыль (A1 / A2)",
+      "kicker": "ТАТАР ТЕЛЕ МӘГАРИФЕ — 1 ӨЛЕШ (БАРЛЫҒЫ 2 ӨЛЕШ)",
+      "dek": "Алдан килгән 10 төп фигыльне өйрәнегез (булу, бар булу, уйлау, белү, ярату/ошату, теләү, эшләү/уку/өйрәнү, бару, булдыру/алу, ашау/эчү). Фигыльләрне төрләндерү җадвәле COSYtools битендә.",
+      "tags": [
+        "Verbs",
+        "Tatar",
+        "A1",
+        "14Languages"
+      ],
+      "readingTime": 6,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e3a8a",
+          "#f59e0b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "top-10-verbs-tt",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 70
+    },
+    {
+      "id": "guide-top-100-a1-armenian",
+      "slug": "top-100-a1-armenian",
+      "language": "hy",
+      "translationOf": "top-100-a1-january-february",
+      "desk": "Long Reads",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Սկսել նորից",
+        "label": "Համար 01"
+      },
+      "date": "2027-02-01",
+      "title": "Հայերենի 100 հիմնականները (A1)",
+      "kicker": "ՀԱՅԵՐԵՆԻ A1 ՑԱՆԿ",
+      "dek": "A1 գոյականներ, բայեր, ածականներ և արտահայտություններ՝ հայերեն միալեզու սահմանումներով։",
+      "tags": [
+        "Հայերեն",
+        "Բառապաշար",
+        "A1"
+      ],
+      "readingTime": 9,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e293b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Fraunces"
+        },
+        "layout": "magazine-spread",
+        "motif": "editorial-stars",
+        "seed": "top-100-a1-armenian",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 120
+    },
+    {
+      "id": "guide-top-100-a1-bashkir",
+      "slug": "top-100-a1-bashkir",
+      "language": "ba",
+      "translationOf": "top-100-a1-january-february",
+      "desk": "Long Reads",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Яңынан башлау",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Башҡорт теленең 100 төп нигеҙе (A1)",
+      "kicker": "БАШҠОРТ A1 ИСЕМЛЕГЕ",
+      "dek": "A1 исемдәр, ҡылымдар, сифаттар һәм әйтемдәр башҡорт телендә бер телле аңлатмалар менән.",
+      "tags": [
+        "Башҡортса",
+        "Һүҙлек",
+        "A1"
+      ],
+      "readingTime": 9,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e293b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Fraunces"
+        },
+        "layout": "magazine-spread",
+        "motif": "editorial-stars",
+        "seed": "top-100-a1-bashkir",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 120
+    },
+    {
+      "id": "guide-top-100-a1-breton",
+      "slug": "top-100-a1-breton",
+      "language": "br",
+      "translationOf": "top-100-a1-january-february",
+      "desk": "Long Reads",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Kregiñ en-dro",
+        "label": "Niverenn 01"
+      },
+      "date": "2027-02-01",
+      "title": "100 diazez ar brezhoneg (A1)",
+      "kicker": "ROLL PENNAÑ BREZHONEG A1",
+      "dek": "Anvioù-kadarn, verboù, anvioù-gwan hag eztaolioù A1 gant termenadurioù unyezhek e brezhoneg.",
+      "tags": [
+        "Brezhoneg",
+        "Geriaoueg",
+        "A1"
+      ],
+      "readingTime": 7,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e293b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Fraunces"
+        },
+        "layout": "magazine-spread",
+        "motif": "editorial-stars",
+        "seed": "top-100-a1-breton",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 120
+    },
+    {
+      "id": "guide-top-100-a1-chuvash",
+      "slug": "top-100-a1-chuvash",
+      "language": "cv",
+      "translationOf": "top-100-a1-january-february",
+      "desk": "Long Reads",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Ҫӗнӗрен пуҫла",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Чӑваш чӗлхин 100 тӗп сӑмахӗ (A1)",
+      "kicker": "ЧӐВАШ A1 СӐМАХ ЙЫШӖ",
+      "dek": "A1 шайӗнчи тӗп ятсем, глаголсем, паллӑ ятсем тата пурнӑҫ валли сӑмах майлашӗвӗсем — чӑваш чӗлхинче пӗр чӗлхеллӗ ӑнлантарнисемпе.",
+      "tags": [
+        "Чӑвашла",
+        "Сӑмахсар",
+        "A1"
+      ],
+      "readingTime": 11,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e293b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Fraunces"
+        },
+        "layout": "magazine-spread",
+        "motif": "editorial-stars",
+        "seed": "top-100-a1-chuvash",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 120
     },
     {
       "id": "post-top-100-a1-english-january-february",
@@ -3634,6 +4347,178 @@
           "proofread": "todo"
         }
       }
+    },
+    {
+      "id": "guide-top-100-a1-georgian",
+      "slug": "top-100-a1-georgian",
+      "language": "ka",
+      "translationOf": "top-100-a1-january-february",
+      "desk": "Long Reads",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "დაწყება თავიდან",
+        "label": "ნომერი 01"
+      },
+      "date": "2027-02-01",
+      "title": "ქართული ენის 100 ძირითადი საფუძველი (A1)",
+      "kicker": "ქართული A1 სია",
+      "dek": "A1 არსებითი სახელები, ზმნები, ზედსართავები და გამოთქმები ქართული ერთენოვანი განმარტებებით.",
+      "tags": [
+        "ქართული",
+        "ლექსიკა",
+        "A1"
+      ],
+      "readingTime": 8,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e293b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Fraunces"
+        },
+        "layout": "magazine-spread",
+        "motif": "editorial-stars",
+        "seed": "top-100-a1-georgian",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 120
+    },
+    {
+      "id": "guide-top-100-a1-german",
+      "slug": "top-100-a1-german",
+      "language": "de",
+      "translationOf": "top-100-a1-january-february",
+      "desk": "Long Reads",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Neu anfangen",
+        "label": "Ausgabe 01"
+      },
+      "date": "2027-02-01",
+      "title": "Die 100 wichtigsten Grundlagen des Deutschen (A1)",
+      "kicker": "DEUTSCHE A1-MEISTERLISTE",
+      "dek": "A1-Substantive, Verben, Adjektive und Ausdrücke mit einsprachigen deutschen Definitionen.",
+      "tags": [
+        "Deutsch",
+        "Wortschatz",
+        "A1"
+      ],
+      "readingTime": 9,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e293b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Fraunces"
+        },
+        "layout": "magazine-spread",
+        "motif": "editorial-stars",
+        "seed": "top-100-a1-german",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 120
+    },
+    {
+      "id": "guide-top-100-a1-greek",
+      "slug": "top-100-a1-greek",
+      "language": "el",
+      "translationOf": "top-100-a1-january-february",
+      "desk": "Long Reads",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Ξεκινώ από την αρχή",
+        "label": "Τεύχος 01"
+      },
+      "date": "2027-02-01",
+      "title": "Τα 100 βασικά των ελληνικών (A1)",
+      "kicker": "ΕΛΛΗΝΙΚΗ ΛΙΣΤΑ A1",
+      "dek": "Ουσιαστικά, ρήματα, επίθετα και εκφράσεις A1 με μονόγλωσσους ορισμούς στα ελληνικά.",
+      "tags": [
+        "Ελληνικά",
+        "Λεξιλόγιο",
+        "A1"
+      ],
+      "readingTime": 16,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e293b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Fraunces"
+        },
+        "layout": "magazine-spread",
+        "motif": "editorial-stars",
+        "seed": "top-100-a1-greek",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 120
+    },
+    {
+      "id": "guide-top-100-a1-italian",
+      "slug": "top-100-a1-italian",
+      "language": "it",
+      "translationOf": "top-100-a1-january-february",
+      "desk": "Long Reads",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Ricominciare",
+        "label": "Numero 01"
+      },
+      "date": "2027-02-01",
+      "title": "I 100 essenziali dell'italiano (A1)",
+      "kicker": "LISTA MAESTRA ITALIANO A1",
+      "dek": "Sostantivi, verbi, aggettivi ed espressioni A1 con definizioni monolingui in italiano.",
+      "tags": [
+        "Italiano",
+        "Vocabolario",
+        "A1"
+      ],
+      "readingTime": 17,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e293b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Fraunces"
+        },
+        "layout": "magazine-spread",
+        "motif": "editorial-stars",
+        "seed": "top-100-a1-italian",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 120
     },
     {
       "id": "post-top-100-a1-january-february-fr",
@@ -3815,6 +4700,49 @@
       }
     },
     {
+      "id": "guide-top-100-a1-portuguese",
+      "slug": "top-100-a1-portuguese",
+      "language": "pt",
+      "translationOf": "top-100-a1-january-february",
+      "desk": "Long Reads",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Recomeçar",
+        "label": "Edição 01"
+      },
+      "date": "2027-02-01",
+      "title": "Os 100 essenciais do português (A1)",
+      "kicker": "LISTA MESTRA PORTUGUÊS A1",
+      "dek": "Substantivos, verbos, adjetivos e expressões A1 com definições monolíngues em português.",
+      "tags": [
+        "Português",
+        "Vocabulário",
+        "A1"
+      ],
+      "readingTime": 10,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e293b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Fraunces"
+        },
+        "layout": "magazine-spread",
+        "motif": "editorial-stars",
+        "seed": "top-100-a1-portuguese",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 120
+    },
+    {
       "id": "guide-top-100-a1-russian-january-february",
       "slug": "top-100-a1-russian-january-february",
       "language": "ru",
@@ -3856,6 +4784,92 @@
       "draft": false,
       "printOrder": 130,
       "status": "published"
+    },
+    {
+      "id": "guide-top-100-a1-spanish",
+      "slug": "top-100-a1-spanish",
+      "language": "es",
+      "translationOf": "top-100-a1-january-february",
+      "desk": "Long Reads",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Empezar de nuevo",
+        "label": "Número 01"
+      },
+      "date": "2027-02-01",
+      "title": "Los 100 esenciales del español (A1)",
+      "kicker": "LISTA MAESTRA ESPAÑOL A1",
+      "dek": "Sustantivos, verbos, adjetivos y expresiones A1 con definiciones monolingües en español.",
+      "tags": [
+        "Español",
+        "Vocabulario",
+        "A1"
+      ],
+      "readingTime": 7,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e293b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Fraunces"
+        },
+        "layout": "magazine-spread",
+        "motif": "editorial-stars",
+        "seed": "top-100-a1-spanish",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 120
+    },
+    {
+      "id": "guide-top-100-a1-tatar",
+      "slug": "top-100-a1-tatar",
+      "language": "tt",
+      "translationOf": "top-100-a1-january-february",
+      "desk": "Long Reads",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Яңадан башлау",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Татар теленең 100 төп нигезе (A1)",
+      "kicker": "ТАТАР A1 ИСЕМЛЕГЕ",
+      "dek": "A1 исемнәр, фигыльләр, сыйфатлар һәм әйтемнәр татар телендә бертелле аңлатмалар белән.",
+      "tags": [
+        "Татарча",
+        "Сүзлек",
+        "A1"
+      ],
+      "readingTime": 9,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e293b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Fraunces"
+        },
+        "layout": "magazine-spread",
+        "motif": "editorial-stars",
+        "seed": "top-100-a1-tatar",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 120
     },
     {
       "id": "post-wonder-writing-contest-january-february-red-schoolbag-fr",
@@ -6931,636 +7945,6 @@
       "draft": false
     },
     {
-      "id": "guide-top-100-a1-armenian",
-      "slug": "top-100-a1-armenian",
-      "language": "hy",
-      "translationOf": "top-100-a1",
-      "desk": "Long Reads",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Պատրաստվեք դպրոցին"
-      },
-      "date": "2026-09-01",
-      "title": "Հայերենի 100 հիմնականները (A1)",
-      "kicker": "ՀԱՅԵՐԵՆԻ A1 ՑԱՆԿ",
-      "dek": "A1 գոյականներ, բայեր, ածականներ և արտահայտություններ՝ հայերեն միալեզու սահմանումներով։",
-      "tags": [
-        "Հայերեն",
-        "Բառապաշար",
-        "A1"
-      ],
-      "readingTime": 9,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e293b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-100-a1-armenian",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 120
-    },
-    {
-      "id": "guide-top-100-a1-bashkir",
-      "slug": "top-100-a1-bashkir",
-      "language": "ba",
-      "translationOf": "top-100-a1",
-      "desk": "Long Reads",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Мәктәпкә әҙерләнегеҙ"
-      },
-      "date": "2026-09-01",
-      "title": "Башҡорт теленең 100 төп нигеҙе (A1)",
-      "kicker": "БАШҠОРТ A1 ИСЕМЛЕГЕ",
-      "dek": "A1 исемдәр, ҡылымдар, сифаттар һәм әйтемдәр башҡорт телендә бер телле аңлатмалар менән.",
-      "tags": [
-        "Башҡортса",
-        "Һүҙлек",
-        "A1"
-      ],
-      "readingTime": 9,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e293b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-100-a1-bashkir",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 120
-    },
-    {
-      "id": "guide-top-100-a1-breton",
-      "slug": "top-100-a1-breton",
-      "language": "br",
-      "translationOf": "top-100-a1",
-      "desk": "Long Reads",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Prest evit ar skol"
-      },
-      "date": "2026-09-01",
-      "title": "100 diazez ar brezhoneg (A1)",
-      "kicker": "ROLL PENNAÑ BREZHONEG A1",
-      "dek": "Anvioù-kadarn, verboù, anvioù-gwan hag eztaolioù A1 gant termenadurioù unyezhek e brezhoneg.",
-      "tags": [
-        "Brezhoneg",
-        "Geriaoueg",
-        "A1"
-      ],
-      "readingTime": 7,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e293b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-100-a1-breton",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 120
-    },
-    {
-      "id": "guide-top-100-a1-chuvash",
-      "slug": "top-100-a1-chuvash",
-      "language": "cv",
-      "translationOf": "top-100-a1",
-      "desk": "Long Reads",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Шкула хатӗрленӗр"
-      },
-      "date": "2026-09-01",
-      "title": "Чӑваш чӗлхин 100 тӗп сӑмахӗ (A1)",
-      "kicker": "ЧӐВАШ A1 СӐМАХ ЙЫШӖ",
-      "dek": "A1 шайӗнчи тӗп ятсем, глаголсем, паллӑ ятсем тата пурнӑҫ валли сӑмах майлашӗвӗсем — чӑваш чӗлхинче пӗр чӗлхеллӗ ӑнлантарнисемпе.",
-      "tags": [
-        "Чӑвашла",
-        "Сӑмахсар",
-        "A1"
-      ],
-      "readingTime": 11,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e293b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-100-a1-chuvash",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 120
-    },
-    {
-      "id": "guide-top-100-a1-english",
-      "slug": "top-100-a1-english",
-      "language": "en",
-      "translationOf": "top-100-a1",
-      "desk": "Long Reads",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Get ready for school"
-      },
-      "date": "2026-09-01",
-      "title": "Top 100 English A1 Master Guide",
-      "kicker": "ENGLISH A1 MASTER LIST",
-      "dek": "The ultimate Top 100 A1 English vocabulary blueprint: essential nouns, action verbs, descriptive adjectives, and survival phrase patterns for beginners.",
-      "tags": [
-        "English",
-        "Vocabulary",
-        "A1"
-      ],
-      "readingTime": 10,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e293b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-100-a1-english",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 110
-    },
-    {
-      "id": "guide-top-100-a1-french",
-      "slug": "top-100-a1-french",
-      "language": "fr",
-      "translationOf": "top-100-a1",
-      "desk": "Long Reads",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Get ready for school"
-      },
-      "date": "2026-09-01",
-      "title": "Les 100 essentiels du français (A1)",
-      "kicker": "LISTE MAÎTRESSE FRANÇAIS A1",
-      "dek": "Noms, verbes, adjectifs et expressions A1 avec définitions monolingues en français.",
-      "tags": [
-        "Français",
-        "Vocabulaire",
-        "A1"
-      ],
-      "readingTime": 18,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e293b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-100-a1-french",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 120
-    },
-    {
-      "id": "guide-top-100-a1-georgian",
-      "slug": "top-100-a1-georgian",
-      "language": "ka",
-      "translationOf": "top-100-a1",
-      "desk": "Long Reads",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "მოემზადეთ სკოლისთვის"
-      },
-      "date": "2026-09-01",
-      "title": "ქართული ენის 100 ძირითადი საფუძველი (A1)",
-      "kicker": "ქართული A1 სია",
-      "dek": "A1 არსებითი სახელები, ზმნები, ზედსართავები და გამოთქმები ქართული ერთენოვანი განმარტებებით.",
-      "tags": [
-        "ქართული",
-        "ლექსიკა",
-        "A1"
-      ],
-      "readingTime": 8,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e293b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-100-a1-georgian",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 120
-    },
-    {
-      "id": "guide-top-100-a1-german",
-      "slug": "top-100-a1-german",
-      "language": "de",
-      "translationOf": "top-100-a1",
-      "desk": "Long Reads",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Mach dich bereit für die Schule"
-      },
-      "date": "2026-09-01",
-      "title": "Die 100 wichtigsten Grundlagen des Deutschen (A1)",
-      "kicker": "DEUTSCHE A1-MEISTERLISTE",
-      "dek": "A1-Substantive, Verben, Adjektive und Ausdrücke mit einsprachigen deutschen Definitionen.",
-      "tags": [
-        "Deutsch",
-        "Wortschatz",
-        "A1"
-      ],
-      "readingTime": 9,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e293b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-100-a1-german",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 120
-    },
-    {
-      "id": "guide-top-100-a1-greek",
-      "slug": "top-100-a1-greek",
-      "language": "el",
-      "translationOf": "top-100-a1",
-      "desk": "Long Reads",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Get ready for school"
-      },
-      "date": "2026-09-01",
-      "title": "Τα 100 βασικά των ελληνικών (A1)",
-      "kicker": "ΕΛΛΗΝΙΚΗ ΛΙΣΤΑ A1",
-      "dek": "Ουσιαστικά, ρήματα, επίθετα και εκφράσεις A1 με μονόγλωσσους ορισμούς στα ελληνικά.",
-      "tags": [
-        "Ελληνικά",
-        "Λεξιλόγιο",
-        "A1"
-      ],
-      "readingTime": 16,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e293b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-100-a1-greek",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 120
-    },
-    {
-      "id": "guide-top-100-a1-italian",
-      "slug": "top-100-a1-italian",
-      "language": "it",
-      "translationOf": "top-100-a1",
-      "desk": "Long Reads",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Get ready for school"
-      },
-      "date": "2026-09-01",
-      "title": "I 100 essenziali dell'italiano (A1)",
-      "kicker": "LISTA MAESTRA ITALIANO A1",
-      "dek": "Sostantivi, verbi, aggettivi ed espressioni A1 con definizioni monolingui in italiano.",
-      "tags": [
-        "Italiano",
-        "Vocabolario",
-        "A1"
-      ],
-      "readingTime": 17,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e293b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-100-a1-italian",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 120
-    },
-    {
-      "id": "guide-top-100-a1-portuguese",
-      "slug": "top-100-a1-portuguese",
-      "language": "pt",
-      "translationOf": "top-100-a1",
-      "desk": "Long Reads",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Prepare-se para a escola"
-      },
-      "date": "2026-09-01",
-      "title": "Os 100 essenciais do português (A1)",
-      "kicker": "LISTA MESTRA PORTUGUÊS A1",
-      "dek": "Substantivos, verbos, adjetivos e expressões A1 com definições monolíngues em português.",
-      "tags": [
-        "Português",
-        "Vocabulário",
-        "A1"
-      ],
-      "readingTime": 10,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e293b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-100-a1-portuguese",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 120
-    },
-    {
-      "id": "guide-top-100-a1-russian",
-      "slug": "top-100-a1-russian",
-      "language": "ru",
-      "translationOf": "top-100-a1",
-      "desk": "Long Reads",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Get ready for school"
-      },
-      "date": "2026-09-01",
-      "title": "100 главных основ русского языка (A1)",
-      "kicker": "РУССКИЙ СПИСОК A1",
-      "dek": "Существительные, глаголы, прилагательные и выражения уровня A1 с одноязычными определениями на русском.",
-      "tags": [
-        "Русский",
-        "Лексика",
-        "A1"
-      ],
-      "readingTime": 22,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e293b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-100-a1-russian",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 120
-    },
-    {
-      "id": "guide-top-100-a1-spanish",
-      "slug": "top-100-a1-spanish",
-      "language": "es",
-      "translationOf": "top-100-a1",
-      "desk": "Long Reads",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Prepárate para la escuela"
-      },
-      "date": "2026-09-01",
-      "title": "Los 100 esenciales del español (A1)",
-      "kicker": "LISTA MAESTRA ESPAÑOL A1",
-      "dek": "Sustantivos, verbos, adjetivos y expresiones A1 con definiciones monolingües en español.",
-      "tags": [
-        "Español",
-        "Vocabulario",
-        "A1"
-      ],
-      "readingTime": 7,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e293b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-100-a1-spanish",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 120
-    },
-    {
-      "id": "guide-top-100-a1-tatar",
-      "slug": "top-100-a1-tatar",
-      "language": "tt",
-      "translationOf": "top-100-a1",
-      "desk": "Long Reads",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Мәктәпкә әзерләнегез"
-      },
-      "date": "2026-09-01",
-      "title": "Татар теленең 100 төп нигезе (A1)",
-      "kicker": "ТАТАР A1 ИСЕМЛЕГЕ",
-      "dek": "A1 исемнәр, фигыльләр, сыйфатлар һәм әйтемнәр татар телендә бертелле аңлатмалар белән.",
-      "tags": [
-        "Татарча",
-        "Сүзлек",
-        "A1"
-      ],
-      "readingTime": 9,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e293b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-100-a1-tatar",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 120
-    },
-    {
-      "id": "guide-top-100-a1",
-      "slug": "top-100-a1",
-      "language": "en",
-      "desk": "Long Reads",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Get ready for school"
-      },
-      "date": "2026-09-01",
-      "title": "Top 100 A1 Semantic Master List (14 Languages)",
-      "kicker": "SEMANTIC MASTER TREE",
-      "dek": "100 progressive semantic chains across 10 ordered domains with milestone goals, monolingual definitions, and direct live links to COSYdata vocabulary repositories.",
-      "tags": [
-        "Top100",
-        "Vocabulary",
-        "Beginners",
-        "Curriculum"
-      ],
-      "readingTime": 7,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e293b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-100-a1",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 115
-    },
-    {
       "id": "post-cosy-sightings-august-first-day",
       "slug": "cosy-sightings-august-first-day",
       "language": "en",
@@ -7775,91 +8159,6 @@
       "draft": false
     },
     {
-      "id": "post-idiom-detective-august-beginning-again",
-      "slug": "idiom-detective-august-beginning-again",
-      "language": "en",
-      "desk": "Words",
-      "section": "idiom_detective",
-      "format": "essay",
-      "level": "B1–C2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Get ready for school"
-      },
-      "date": "2026-08-01",
-      "title": "Idiom Detective: The Case of Beginning Again",
-      "kicker": "IDIOM DETECTIVE · B1–C2",
-      "dek": "Five languages, five ways of saying “back to the start” — and the one detail each of them hides.",
-      "tags": [
-        "Idiom Detective",
-        "August",
-        "Idioms"
-      ],
-      "readingTime": 2,
-      "printOrder": 140,
-      "artDirection": {
-        "palette": [
-          "#993C1D",
-          "#FAF7F2",
-          "#0F6E56",
-          "#D97706"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Caveat"
-        },
-        "layout": "magazine-spread",
-        "motif": "notebook-handwritten",
-        "seed": "idiom-detective-august-beginning-again",
-        "coverOverride": null
-      },
-      "draft": false
-    },
-    {
-      "id": "post-if-you-were-august-teacher-of-frightened-adults",
-      "slug": "if-you-were-august-teacher-of-frightened-adults",
-      "language": "en",
-      "desk": "Long Reads",
-      "section": "if_you_were",
-      "format": "essay",
-      "level": "B1–C2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Get ready for school"
-      },
-      "date": "2026-08-01",
-      "title": "If You Were the Teacher of a Room of Frightened Adults",
-      "kicker": "SPEAKING CLUB · B1–C2 · OPENS THE TEACHER CONVERSATION",
-      "dek": "A hypothetical with teeth: ninety minutes, twelve adults, and a room that has already decided not to speak.",
-      "tags": [
-        "Speaking Club",
-        "If You Were",
-        "August",
-        "Pedagogy"
-      ],
-      "readingTime": 2,
-      "printOrder": 80,
-      "artDirection": {
-        "palette": [
-          "#993C1D",
-          "#FAF7F2",
-          "#0F6E56",
-          "#D97706"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Caveat"
-        },
-        "layout": "magazine-spread",
-        "motif": "notebook-handwritten",
-        "seed": "if-you-were-august-teacher-of-frightened-adults",
-        "coverOverride": null
-      },
-      "draft": false
-    },
-    {
       "id": "post-in-conversation-founder-august-school-fr",
       "slug": "in-conversation-founder-august-school-fr",
       "language": "fr",
@@ -7994,177 +8293,6 @@
       "printOrder": 20
     },
     {
-      "id": "post-keeping-up-with-science-august-first-hundred-words",
-      "slug": "keeping-up-with-science-august-first-hundred-words",
-      "language": "en",
-      "desk": "Words",
-      "section": "science_expander",
-      "format": "essay",
-      "level": "B1–C2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Get ready for school"
-      },
-      "date": "2026-08-01",
-      "title": "Keeping Up with Science: Why the First Hundred Words Are Worth More Than the Next Thousand",
-      "kicker": "SPEAKING CLUB · B1–C2 · OPENS THE TOP 100 DESK",
-      "dek": "Frequency is not a shortcut. It is the shape of the language, and it is why the teaching section of this issue ends with a hundred words rather than a thousand.",
-      "tags": [
-        "Speaking Club",
-        "Science",
-        "August",
-        "Frequency"
-      ],
-      "readingTime": 2,
-      "printOrder": 100,
-      "artDirection": {
-        "palette": [
-          "#993C1D",
-          "#FAF7F2",
-          "#0F6E56",
-          "#D97706"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Caveat"
-        },
-        "layout": "magazine-spread",
-        "motif": "notebook-handwritten",
-        "seed": "keeping-up-with-science-august-first-hundred-words",
-        "coverOverride": null
-      },
-      "draft": false
-    },
-    {
-      "id": "post-mind-matters-august-imposter-at-the-front",
-      "slug": "mind-matters-august-imposter-at-the-front",
-      "language": "en",
-      "desk": "Long Reads",
-      "section": "mind_matters",
-      "format": "essay",
-      "level": "B1–C2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Get ready for school"
-      },
-      "date": "2026-08-01",
-      "title": "Mind Matters: The Imposter at the Front of the Room",
-      "kicker": "SPEAKING CLUB · B1–C2 · OPENS THE WORDS DESK",
-      "dek": "Why the first day of a language course feels like being found out — and what the desk that follows is built to do about it.",
-      "tags": [
-        "Speaking Club",
-        "Mind Matters",
-        "August",
-        "Psychology"
-      ],
-      "readingTime": 2,
-      "printOrder": 50,
-      "artDirection": {
-        "palette": [
-          "#993C1D",
-          "#FAF7F2",
-          "#0F6E56",
-          "#D97706"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Caveat"
-        },
-        "layout": "magazine-spread",
-        "motif": "notebook-handwritten",
-        "seed": "mind-matters-august-imposter-at-the-front",
-        "coverOverride": null
-      },
-      "draft": false
-    },
-    {
-      "id": "post-my-life-with-without-august-idioms",
-      "slug": "my-life-with-without-august-idioms",
-      "language": "en",
-      "desk": "Words",
-      "section": "life_with_without",
-      "format": "essay",
-      "level": "B1–C2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Get ready for school"
-      },
-      "date": "2026-08-01",
-      "title": "My Life With & Without: Idioms",
-      "kicker": "SPEAKING CLUB · B1–C2 · OPENS IDIOM DETECTIVE AND COSYlanguages SIGHTINGS",
-      "dek": "With them you sound like a person. Without them you sound like a phrasebook that has been very well behaved.",
-      "tags": [
-        "Speaking Club",
-        "With & Without",
-        "August",
-        "Idioms"
-      ],
-      "readingTime": 2,
-      "printOrder": 130,
-      "artDirection": {
-        "palette": [
-          "#993C1D",
-          "#FAF7F2",
-          "#0F6E56",
-          "#D97706"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Caveat"
-        },
-        "layout": "magazine-spread",
-        "motif": "notebook-handwritten",
-        "seed": "my-life-with-without-august-idioms",
-        "coverOverride": null
-      },
-      "draft": false
-    },
-    {
-      "id": "post-the-greatest-quotes-august-on-beginning",
-      "slug": "the-greatest-quotes-august-on-beginning",
-      "language": "en",
-      "desk": "Culture & Quotes",
-      "section": "greatest_quotes",
-      "format": "quote-wall",
-      "level": "B1–C2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Get ready for school"
-      },
-      "date": "2026-08-01",
-      "title": "The Greatest Quotes: On Beginning",
-      "kicker": "THE GREATEST QUOTES · THE OUTRO",
-      "dek": "Four lines that survive being read aloud — and the one thing all of them leave out.",
-      "tags": [
-        "Greatest Quotes",
-        "August",
-        "Outro"
-      ],
-      "readingTime": 2,
-      "printOrder": 160,
-      "artDirection": {
-        "palette": [
-          "#993C1D",
-          "#FAF7F2",
-          "#0F6E56",
-          "#D97706"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Caveat"
-        },
-        "layout": "magazine-spread",
-        "motif": "notebook-handwritten",
-        "seed": "the-greatest-quotes-august-on-beginning",
-        "coverOverride": null
-      },
-      "draft": false
-    },
-    {
       "id": "post-the-months-list-august",
       "slug": "the-months-list-august",
       "language": "en",
@@ -8207,671 +8335,6 @@
         "coverOverride": null
       },
       "draft": false
-    },
-    {
-      "id": "post-top-10-verbs-ba",
-      "slug": "top-10-verbs-ba",
-      "language": "ba",
-      "translationOf": "top-10-verbs",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Мәктәпкә әҙерләнегеҙ"
-      },
-      "date": "2026-03-01",
-      "title": "Башҡорт теле буйынса иң мөһим 10 ҡылым (A1 / A2)",
-      "kicker": "БАШҠОРТ ТЕЛЕ МӘҒАРИФЫ — 1-СЕ ӨЛӨШ (БАРАЛЫҒЫ 2 ӨЛӨШ)",
-      "dek": "Төп 10 ҡылымды өйрәнегеҙ (булыу, бар булыу, уйлау, белеү, яратыу/оҡшатыу, теләү, эшләү/уҡыу/өйрәнеү, барыу, булдырыу/алыу, ашау/эсеү). Ҡылымдарҙы үҙгәртеү таблицалары COSYtools битендә.",
-      "tags": [
-        "Verbs",
-        "Bashkir",
-        "A1",
-        "14Languages"
-      ],
-      "readingTime": 6,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e3a8a",
-          "#f59e0b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Caveat"
-        },
-        "layout": "magazine-spread",
-        "motif": "notebook-handwritten",
-        "seed": "top-10-verbs-ba",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 70
-    },
-    {
-      "id": "post-top-10-verbs-br",
-      "slug": "top-10-verbs-br",
-      "language": "br",
-      "translationOf": "top-10-verbs",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Prest evit ar skol"
-      },
-      "date": "2026-03-01",
-      "title": "Ar 10 verb pennañ e brezhoneg evit ar re dhazerañ (A1 / A2)",
-      "kicker": "KAVLEVR BREZHONEG — RANN 1 EUS 2",
-      "dek": "Deskit ar 10 verb pennañ e brezhoneg (bezañ, kaout, soñjal, gouzout/anavezout, plijout, c'hoant kaout, labourat/studiñ/deskiñ, mont, gallout, debriñ/evañ). Taolennoù conjugazhon war COSYtools.",
-      "tags": [
-        "Verbs",
-        "Breton",
-        "A1",
-        "14Languages"
-      ],
-      "readingTime": 7,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e3a8a",
-          "#f59e0b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Caveat"
-        },
-        "layout": "magazine-spread",
-        "motif": "notebook-handwritten",
-        "seed": "top-10-verbs-br",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 70
-    },
-    {
-      "id": "post-top-10-verbs-cv",
-      "slug": "top-10-verbs-cv",
-      "language": "cv",
-      "translationOf": "top-10-verbs",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Шкула хатӗрленӗр"
-      },
-      "date": "2026-03-01",
-      "title": "Чӑваш чӗлхинчи чи кирлӗ 10 глагол (A1 / A2)",
-      "kicker": "ЧӐВАШ ЧӖЛХИН СУМЛӐ ГИДӖ — 1-МӖШ ПАЙ (ПӖТӖМПЕ 2 ПАЙ)",
-      "dek": "Тӗп 10 глагола вӗренӗр (пулма, пур пулма, шухӑшлама, пӗлме, кӑмӑллама, тӑвас килме, ӗҫлеме/вӗренме, кайма, пултарасси, ҫиме/ӗҫме). Глагол формисен таблицисем COSYtools битенче.",
-      "tags": [
-        "Глаголсем",
-        "Чӑвашла",
-        "A1",
-        "14 чӗлхе"
-      ],
-      "readingTime": 6,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e3a8a",
-          "#f59e0b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Caveat"
-        },
-        "layout": "magazine-spread",
-        "motif": "notebook-handwritten",
-        "seed": "top-10-verbs-cv",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 70
-    },
-    {
-      "id": "post-top-10-verbs-de",
-      "slug": "top-10-verbs-de",
-      "language": "de",
-      "translationOf": "top-10-verbs",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Mach dich bereit für die Schule"
-      },
-      "date": "2026-03-01",
-      "title": "Die 10 wichtigsten Verben im Deutschen für Anfänger (A1 / A2)",
-      "kicker": "DEUTSCHER VERBEN-LEITFADEN — TEIL 1 VON 2",
-      "dek": "Lernen Sie die ersten 10 Grundverben im Deutschen (sein, haben, denken, wissen/kennen, mögen/gefallen, wollen/möchte, arbeiten/studieren/lernen, gehen, können, essen/trinken). Konjugationstabellen sind auf COSYtools abrufbar.",
-      "tags": [
-        "Verbs",
-        "German",
-        "A1",
-        "14Languages"
-      ],
-      "readingTime": 36,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e3a8a",
-          "#f59e0b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Caveat"
-        },
-        "layout": "magazine-spread",
-        "motif": "notebook-handwritten",
-        "seed": "top-10-verbs-de",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 70
-    },
-    {
-      "id": "post-top-10-verbs-el",
-      "slug": "top-10-verbs-el",
-      "language": "el",
-      "translationOf": "top-10-verbs",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Get ready for school"
-      },
-      "date": "2026-03-01",
-      "title": "Τα 10 Βασικά Ρήματα στην Ελληνική Γλώσσα για Αρχάριους (A1 / A2)",
-      "kicker": "ΟΔΗΓΟΣ ΕΛΛΗΝΙΚΩΝ — ΜΕΡΟΣ 1 ΑΠΟ 2",
-      "dek": "Μάθετε τα πρώτα 10 βασικά ρήματα (είμαι, έχω, νομίζω/σκέφτομαι, ξέρω/γνωρίζω, μου αρέσει/αγαπώ, θέλω/θα ήθελα, δουλεύω/σπουδάζω/μαθαίνω, πηγαίνω/πάω, μπορώ, τρώω/πίνω). Πίνακες κλίσης στο COSYtools.",
-      "tags": [
-        "Verbs",
-        "Greek",
-        "A1",
-        "14Languages"
-      ],
-      "readingTime": 37,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e3a8a",
-          "#f59e0b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Caveat"
-        },
-        "layout": "magazine-spread",
-        "motif": "notebook-handwritten",
-        "seed": "top-10-verbs-el",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 70
-    },
-    {
-      "id": "post-top-10-verbs-en",
-      "slug": "top-10-verbs-en",
-      "language": "en",
-      "translationOf": "top-10-verbs",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Get ready for school"
-      },
-      "date": "2026-03-01",
-      "title": "Top 10 Essential English Verbs for Absolute Beginners (A1 / A2 Master Guide)",
-      "kicker": "ENGLISH CORE GUIDE — PART 1 OF 2",
-      "dek": "A complete magazine spread for absolute beginners discovering English. Master the top 10 core verbs step-by-step (be, have, think, know, like, want/would like, work/study/learn, go/be going to, can, eat/drink) with full conjugations, usage patterns, and real-world sentence frames.",
-      "tags": [
-        "Verbs",
-        "English",
-        "A1",
-        "14Languages"
-      ],
-      "readingTime": 44,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e3a8a",
-          "#f59e0b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Caveat"
-        },
-        "layout": "magazine-spread",
-        "motif": "notebook-handwritten",
-        "seed": "top-10-verbs-en",
-        "coverOverride": null
-      },
-      "printOrder": 60
-    },
-    {
-      "id": "post-top-10-verbs-es",
-      "slug": "top-10-verbs-es",
-      "language": "es",
-      "translationOf": "top-10-verbs",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Prepárate para la escuela"
-      },
-      "date": "2026-03-01",
-      "title": "Los 10 verbos esenciales en español para principiantes (A1 / A2)",
-      "kicker": "GUÍA DE ESPAÑOL — PARTE 1 DE 2",
-      "dek": "Aprende los primeros 10 verbos fundamentales en español (ser/estar, tener, pensar, saber/conocer, gustar, querer/quisiera, trabajar/estudiar/aprender, ir/ir a, poder, comer/beber). Conjugaciones consultables en COSYtools.",
-      "tags": [
-        "Verbs",
-        "Spanish",
-        "A1",
-        "14Languages"
-      ],
-      "readingTime": 40,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e3a8a",
-          "#f59e0b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Caveat"
-        },
-        "layout": "magazine-spread",
-        "motif": "notebook-handwritten",
-        "seed": "top-10-verbs-es",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 70
-    },
-    {
-      "id": "post-top-10-verbs-fr",
-      "slug": "top-10-verbs-fr",
-      "language": "fr",
-      "translationOf": "top-10-verbs",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Get ready for school"
-      },
-      "date": "2026-03-01",
-      "title": "Les 10 verbes essentiels en français pour débutants (A1 / A2)",
-      "kicker": "GUIDE DU FRANÇAIS — PARTIE 1 SUR 2",
-      "dek": "Apprenez les 10 premiers verbes fondamentaux en français (être, avoir, penser, savoir/connaître, aimer, vouloir/aimerait, travailler/étudier/apprendre, aller/futur proche, pouvoir, manger/boire). Conjugaisons consultables sur COSYtools. Avec mini-dialogues, exercices corrigés, la négation, les questions et la combinaison de deux verbes.",
-      "tags": [
-        "Verbs",
-        "French",
-        "A1",
-        "14Languages"
-      ],
-      "readingTime": 52,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e3a8a",
-          "#f59e0b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Caveat"
-        },
-        "layout": "magazine-spread",
-        "motif": "notebook-handwritten",
-        "seed": "top-10-verbs-fr",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 70
-    },
-    {
-      "id": "post-top-10-verbs-hy",
-      "slug": "top-10-verbs-hy",
-      "language": "hy",
-      "translationOf": "top-10-verbs",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Պատրաստվեք դպրոցին"
-      },
-      "date": "2026-03-01",
-      "title": "Հայերենի 10 հիմնական բայերը սկսնակների համար (A1 / A2)",
-      "kicker": "ՀԱՅԵՐԵՆԻ ՈՒՂԵՑՈՒՅՑ — ՄԱՍ 1 (ԸՆԴՀԱՆՈՒՐ 2 ՄԱՍ)",
-      "dek": "Սովորեք առաջին 10 հիմնական բայերը (լինել, ունենալ, մտածել, իմանալ/ճանաչել, սիրել, ուզել, աշխատել/սովորել, գնալ, կարողանալ, ուտել/խմել)։ Խոնարհման աղյուսակները հասանելի են COSYtools-ում։",
-      "tags": [
-        "Verbs",
-        "Armenian",
-        "A1",
-        "14Languages"
-      ],
-      "readingTime": 11,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e3a8a",
-          "#f59e0b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Caveat"
-        },
-        "layout": "magazine-spread",
-        "motif": "notebook-handwritten",
-        "seed": "top-10-verbs-hy",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 70
-    },
-    {
-      "id": "post-top-10-verbs-it",
-      "slug": "top-10-verbs-it",
-      "language": "it",
-      "translationOf": "top-10-verbs",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Get ready for school"
-      },
-      "date": "2026-03-01",
-      "title": "I 10 verbi essenziali in italiano per principianti (A1 / A2)",
-      "kicker": "GUIDA ALL'ITALIANO — PARTE 1 DI 2",
-      "dek": "Impara i primi 10 verbi fondamentali della lingua italiana (essere, avere, pensare, sapere/conoscere, piacere, volere/vorrei, lavorare/studiare/imparare, andare, potere, mangiare/bere). Coniugazioni consultabili su COSYtools.",
-      "tags": [
-        "Verbs",
-        "Italian",
-        "A1",
-        "14Languages"
-      ],
-      "readingTime": 29,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e3a8a",
-          "#f59e0b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Caveat"
-        },
-        "layout": "magazine-spread",
-        "motif": "notebook-handwritten",
-        "seed": "top-10-verbs-it",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 70
-    },
-    {
-      "id": "post-top-10-verbs-ka",
-      "slug": "top-10-verbs-ka",
-      "language": "ka",
-      "translationOf": "top-10-verbs",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "მოემზადეთ სკოლისთვის"
-      },
-      "date": "2026-03-01",
-      "title": "10 ძირითადი ზმნა ქართულ ენაში დამწყებთათვის (A1 / A2)",
-      "kicker": "ქართული ენის სახელმძღვანელო — ნაწილი 1 (სულ 2 ნაწილი)",
-      "dek": "ისწავლეთ პირველი 10 ძირითადი ზმნა (ყოფნა, ქონა/ყოლა, ფიქრი, ცოდნა/ცნობა, მოწონება/სიყვარული, ნდომა, მუშაობა/სწავლა, წასვლა, შეძლება, ჭამა/სმა). უღვლილების ცხრილები იხილეთ COSYtools-ზე.",
-      "tags": [
-        "Verbs",
-        "Georgian",
-        "A1",
-        "14Languages"
-      ],
-      "readingTime": 9,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e3a8a",
-          "#f59e0b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Caveat"
-        },
-        "layout": "magazine-spread",
-        "motif": "notebook-handwritten",
-        "seed": "top-10-verbs-ka",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 70
-    },
-    {
-      "id": "post-top-10-verbs-pt",
-      "slug": "top-10-verbs-pt",
-      "language": "pt",
-      "translationOf": "top-10-verbs",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Prepare-se para a escola"
-      },
-      "date": "2026-03-01",
-      "title": "Os 10 verbos essenciais em português para principiantes (A1 / A2)",
-      "kicker": "GUIA DE PORTUGUÊS — PARTE 1 DE 2",
-      "dek": "Aprenda os primeiros 10 verbos fundamentais em português (ser/estar, ter, pensar, saber/conhecer, gostar, querer/gostaria, trabalhar/estudar/aprender, ir/ir a, poder, comer/beber). Tabelas de conjugação no COSYtools.",
-      "tags": [
-        "Verbs",
-        "Portuguese",
-        "A1",
-        "14Languages"
-      ],
-      "readingTime": 39,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e3a8a",
-          "#f59e0b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Caveat"
-        },
-        "layout": "magazine-spread",
-        "motif": "notebook-handwritten",
-        "seed": "top-10-verbs-pt",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 70
-    },
-    {
-      "id": "post-top-10-verbs-ru",
-      "slug": "top-10-verbs-ru",
-      "language": "ru",
-      "translationOf": "top-10-verbs",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Get ready for school"
-      },
-      "date": "2026-03-01",
-      "title": "Топ-10 главных глаголов русского языка для начинающих (A1 / A2)",
-      "kicker": "ГИД ПО РУССКОМУ ЯЗЫКУ — ЧАСТЬ 1 ИЗ 2",
-      "dek": "Освойте первые 10 базовых глаголов русского языка (быть, иметь/у меня есть, думать, знать, нравиться, хотеть, работать/учиться/изучать, идти/ехать, мочь, есть/пить). Таблицы спряжения доступны на COSYtools.",
-      "tags": [
-        "Verbs",
-        "Russian",
-        "A1",
-        "14Languages"
-      ],
-      "readingTime": 24,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e3a8a",
-          "#f59e0b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Caveat"
-        },
-        "layout": "magazine-spread",
-        "motif": "notebook-handwritten",
-        "seed": "top-10-verbs-ru",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 70
-    },
-    {
-      "id": "post-top-10-verbs-tt",
-      "slug": "top-10-verbs-tt",
-      "language": "tt",
-      "translationOf": "top-10-verbs",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Мәктәпкә әзерләнегез"
-      },
-      "date": "2026-03-01",
-      "title": "Татар теле буенча иң мөһим 10 фигыль (A1 / A2)",
-      "kicker": "ТАТАР ТЕЛЕ МӘГАРИФЕ — 1 ӨЛЕШ (БАРЛЫҒЫ 2 ӨЛЕШ)",
-      "dek": "Алдан килгән 10 төп фигыльне өйрәнегез (булу, бар булу, уйлау, белү, ярату/ошату, теләү, эшләү/уку/өйрәнү, бару, булдыру/алу, ашау/эчү). Фигыльләрне төрләндерү җадвәле COSYtools битендә.",
-      "tags": [
-        "Verbs",
-        "Tatar",
-        "A1",
-        "14Languages"
-      ],
-      "readingTime": 6,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e3a8a",
-          "#f59e0b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Caveat"
-        },
-        "layout": "magazine-spread",
-        "motif": "notebook-handwritten",
-        "seed": "top-10-verbs-tt",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 70
-    },
-    {
-      "id": "guide-top-10-verbs",
-      "slug": "top-10-verbs",
-      "language": "en",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2026.08",
-        "title": "Get ready for school"
-      },
-      "date": "2026-03-01",
-      "title": "Top 10 Essential Verbs for Absolute Beginners (A1) across All 14 Languages",
-      "kicker": "14-LANGUAGE CORE GUIDE",
-      "dek": "The 10 essential verbs every beginner needs first: be, have, think, know, like, want/would like, work/study (learn), go/be going to, can, eat/drink, linked directly across all 14 target languages with rich usages and sentence frames.",
-      "tags": [
-        "ResourceList",
-        "Verbs",
-        "A1",
-        "14Languages"
-      ],
-      "readingTime": 4,
-      "podcast": {
-        "episode": 2,
-        "duration": 750,
-        "audioLength": 12005458,
-        "audioUrl": "https://anchor.fm/s/f931c12c/podcast/play/89733577/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-6-27%2F383908675-44100-2-eafbc55432c38.mp3",
-        "externalUrl": "https://podcasters.spotify.com/pod/show/james-york6/episodes/2-TOP-10-verbs-e2mgv09"
-      },
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e3a8a",
-          "#f59e0b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Caveat"
-        },
-        "layout": "magazine-spread",
-        "motif": "notebook-handwritten",
-        "seed": "top-10-verbs",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 65
     }
   ]
 }

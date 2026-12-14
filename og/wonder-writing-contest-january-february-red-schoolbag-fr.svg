@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" class="cosy-cover-art" data-motif="notebook-handwritten" data-seed="wonder-writing-contest-january-february-red-schoolbag-fr" data-lang="fr">
       <defs>
-        <filter id="cover-175-shadow" x="-20%" y="-20%" width="140%" height="140%">
+        <filter id="cover-162-shadow" x="-20%" y="-20%" width="140%" height="140%">
           <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#3C281E" flood-opacity="0.10" />
         </filter>
-        <filter id="cover-175-grain" x="0%" y="0%" width="100%" height="100%">
+        <filter id="cover-162-grain" x="0%" y="0%" width="100%" height="100%">
           <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" result="noise" />
           <feColorMatrix type="saturate" values="0" />
           <feComponentTransfer>
@@ -25,20 +25,20 @@
   
       
       <g transform="rotate(-3 548.5 415)">
-        <rect x="342" y="253" width="413" height="324" rx="6" fill="#FFFFFF" opacity="0.3" stroke="#6bbd7f" stroke-width="1" filter="url(#cover-175-shadow)" />
+        <rect x="342" y="253" width="413" height="324" rx="6" fill="#FFFFFF" opacity="0.3" stroke="#6bbd7f" stroke-width="1" filter="url(#cover-162-shadow)" />
       </g>
     
       <g transform="rotate(5 784 230.5)">
-        <rect x="557" y="81" width="454" height="299" rx="6" fill="#6bbd7f" opacity="0.3" stroke="#6bbd7f" stroke-width="1" filter="url(#cover-175-shadow)" />
+        <rect x="557" y="81" width="454" height="299" rx="6" fill="#6bbd7f" opacity="0.3" stroke="#6bbd7f" stroke-width="1" filter="url(#cover-162-shadow)" />
       </g>
     
       
-    <g class="cover-torn-paper" filter="url(#cover-175-shadow)">
+    <g class="cover-torn-paper" filter="url(#cover-162-shadow)">
       <polygon points="956,0 1200,0 1200,283.5 1185,264.59999999999997 1165,289.8 1140,239.4 1110,258.3 1080,220.5 1050,245.70000000000002 1020,201.6 976,157.5 956,0" fill="#FCF9F2" opacity="0.9" stroke="#6bbd7f" stroke-width="0.8" stroke-dasharray="3 2" />
     </g>
   
       
-    <g transform="rotate(1 780 32)" filter="url(#cover-175-shadow)">
+    <g transform="rotate(1 780 32)" filter="url(#cover-162-shadow)">
       <rect x="720" y="20" width="120" height="24" rx="2" fill="#bee9aa" opacity="0.45" />
       <line x1="720" y1="20" x2="720" y2="44" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="2 2" opacity="0.7" />
       <line x1="840" y1="20" x2="840" y2="44" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="2 2" opacity="0.7" />
@@ -63,18 +63,18 @@
   
       
       
-    <g class="cover-masthead-label" filter="url(#cover-175-shadow)">
+    <g class="cover-masthead-label" filter="url(#cover-162-shadow)">
       <rect x="20" y="20" width="220" height="30" rx="4" fill="#FCF9F2" opacity="0.95" stroke="#bee9aa" stroke-width="1.2" />
       <text x="34" y="40" fill="#2c7a45" font-family="Fraunces, 'Lora', Georgia, serif" font-size="11" font-weight="bold" letter-spacing="1.4">COSYMAGAZINE • WORDS</text>
     </g>
   
       
-      <g class="cover-text-overlay" filter="url(#cover-175-shadow)">
+      <g class="cover-text-overlay" filter="url(#cover-162-shadow)">
         <!-- Warm paper card overlay -->
         <rect class="cover-overlay-box" x="24" y="490" width="1152" height="116" rx="8" fill="#FCF9F2" opacity="0.96" stroke="#6bbd7f" stroke-width="1.2" />
         <text x="54" y="528" fill="#274B7D" font-family="Fraunces, 'Lora', Georgia, serif" font-size="17" font-weight="bold" letter-spacing="1.5">CONCOURS D’ÉCRITURE WONDER • Vol. 2027.02</text>
         <text x="54" y="571" fill="#2c7a45" font-family="Fraunces, 'Lora', Georgia, serif" font-size="33" font-weight="bold">Le cartable rouge</text>
       </g>
     
-      <rect width="1200" height="630" filter="url(#cover-175-grain)" opacity="0.18" pointer-events="none" />
+      <rect width="1200" height="630" filter="url(#cover-162-grain)" opacity="0.18" pointer-events="none" />
     </svg>

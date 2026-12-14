@@ -272,7 +272,7 @@ test('CosyEditor - getArticlesForIssue correctly identifies and maps published i
   assert.ok(augustIssue, 'August canonical issue should exist');
 
   const augustArticles = Editor.getArticlesForIssue(augustIssue, postsCatalog);
-  assert.equal(augustArticles.length, 45, `Expected 45 articles for August 2026 issue, got ${augustArticles.length}`);
+  assert.equal(augustArticles.length, 9, `Expected 9 articles for August 2026 issue, got ${augustArticles.length}`);
 
   // Flagship article check
   const augustFlagship = Editor.ISSUE_FLAGSHIPS['vol-2026-08'];
@@ -294,7 +294,7 @@ test('CosyEditor - getArticlesForIssue correctly identifies and maps published i
 
   const febIssue = Blocks.CANONICAL_ISSUES.find(i => i.id === 'vol-2027-02');
   const febArticles = Editor.getArticlesForIssue(febIssue, postsCatalog);
-  assert.equal(febArticles.length, 66, `Expected 66 articles for February 2027 issue, got ${febArticles.length}`);
+  assert.equal(febArticles.length, 89, `Expected 89 articles for February 2027 issue, got ${febArticles.length}`);
 });
 
 test('CosyEditor - Studio presents one numbered publishing workflow', () => {

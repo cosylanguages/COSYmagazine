@@ -59,6 +59,10 @@ changes; the JPEGs are committed and used by `og:image`.
   Add new content roots there rather than re-globbing the tree.
 - `readingTime` is recomputed at build from visible prose at 200 wpm. The value in a
   post source is only a fallback; do not trust it on long list articles.
+- `content/issues/<YYYY-MM>/study.js` is the printed edition's glossary. The PDF builder
+  highlights the first occurrence of each `term`, prints the Words to take away box and
+  builds the closing word index. Keep it CommonJS, not `.json`: the content validator
+  walks every JSON file under `content/` as an article source.
 - `artDirection.fonts` are normalized to faces the site actually loads
   (`Fraunces`, `Commissioner`, `Caveat`, `Literata`) by `scripts/build/lib/fonts.js`.
   Legacy names (`DM Sans`, `Fraunces Italic`) are aliases, not separate faces.
@@ -248,6 +252,9 @@ changes; the JPEGs are committed and used by `og:image`.
   two-column list can start without wasting paper. Hand-splitting it into "balanced halves"
   was worse — two `column-count` containers do not flow into each other, so the second half
   jumped to a new page and left one 15% full.
+- The edition closes with a dedicated **colophon page** (`colophon-page`), not a colophon
+  block inside the contents flex column. A colophon in the contents flow overflows the page
+  and pushes the whole TOC to a blank second sheet; keep the contents page to the TOC alone.
 - Chromium cannot print a per-page running head, so the desk name is stamped into the
   footer with pdf-lib (`runningDesks()` + `drawFolios()`), in the edition language. That
   needs a Unicode face — `@pdf-lib/fontkit` plus a system DejaVu — because the Russian desks

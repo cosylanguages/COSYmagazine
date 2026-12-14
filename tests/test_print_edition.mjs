@@ -20,18 +20,18 @@ test('a hub and its same-language translation are one printed article', () => {
   assert.deepEqual(selectEditionPosts(posts, 'fr').map((p) => p.slug), ['hub-fr']);
 });
 
-test('August English edition prints the longer member of each family once', () => {
+test('January–February English edition prints the longer member of each family once', () => {
   const posts = listPostFiles()
     .map((file) => JSON.parse(fs.readFileSync(file, 'utf8')))
-    .filter((post) => /2026\.08/.test(String((post.issue && post.issue.number) || '')));
+    .filter((post) => /2027\.02/.test(String((post.issue && post.issue.number) || '')));
 
   const english = selectEditionPosts(posts, 'en');
   const slugs = english.map((post) => post.slug);
 
   assert.ok(slugs.includes('top-10-verbs-en'), 'the full English deep dive should print');
-  assert.ok(!slugs.includes('top-10-verbs'), 'the short multilingual hub must not replace it');
-  assert.ok(slugs.includes('top-100-a1-english'), 'the full English guide should print');
-  assert.ok(!slugs.includes('top-100-a1'), 'the short multilingual hub must not replace it');
+  assert.ok(!slugs.includes('top-10-verbs-january-february'), 'the short multilingual hub must not replace it');
+  assert.ok(slugs.includes('top-100-a1-english-january-february'), 'the full English guide should print');
+  assert.ok(slugs.includes('top-100-a1-january-february'), 'the semantic master list is a separate piece');
 
   const families = english.map((post) => post.translationOf || post.slug);
   assert.equal(new Set(families).size, families.length, 'one printed article per translation family');

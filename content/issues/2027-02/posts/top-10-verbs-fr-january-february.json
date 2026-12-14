@@ -2673,7 +2673,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Pratiquez vos connaissances sur [COSYpractice](https://cosylanguages.github.io/COSYpractice/), lisez la [Partie 1](top-10-verbs-fr.html) et la [Partie 2](top-10-verbs-part-2-fr.html), et consultez les conjugaisons sur [COSYtools](https://cosylanguages.github.io/COSYtools/).",
+      "text": "Pratiquez vos connaissances sur [COSYpractice](https://cosylanguages.github.io/COSYpractice/), lisez la [Partie 1](top-10-verbs-fr-january-february.html) et la [Partie 2](top-10-verbs-part-2-fr.html), et consultez les conjugaisons sur [COSYtools](https://cosylanguages.github.io/COSYtools/).",
       "say": "Pratiquez vos connaissances sur COSYpractice, lisez la Partie 1 et la Partie 2, et consultez les conjugaisons sur COSYtools."
     },
     {
@@ -2722,5 +2722,6 @@
       "noProtectedLyrics": "na",
       "proofread": "todo"
     }
-  }
+  },
+  "translationOf": "top-10-verbs-january-february"
 }

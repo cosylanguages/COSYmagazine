@@ -49,7 +49,7 @@
   },
   {
     "slug": "cosy-sightings-january-february-new-year-fr",
-    "title": "COSYlanguages Sightings : la langue du Nouvel An",
+    "title": "Observations COSYlanguages : la langue du Nouvel An",
     "date": "2027-02-01",
     "updated": null,
     "category": "Words",
@@ -96,7 +96,7 @@
   },
   {
     "slug": "cosy-sightings-january-february-new-year",
-    "title": "COSYlanguages Sightings: язык Нового года",
+    "title": "Наблюдения COSYlanguages: язык Нового года",
     "date": "2027-02-01",
     "updated": null,
     "category": "Words",
@@ -189,7 +189,7 @@
   },
   {
     "slug": "crossword-january-february-start-over-fr",
-    "title": "Le crossword du Nouvel An : recommencer",
+    "title": "Les mots croisés du Nouvel An : recommencer",
     "date": "2027-02-01",
     "updated": null,
     "category": "Culture & Quotes",
@@ -987,7 +987,7 @@
   },
   {
     "slug": "idiom-detective-january-february-beginning-again-fr",
-    "title": "Idiom Detective : l’affaire du recommencement",
+    "title": "Détective des expressions : l’affaire du recommencement",
     "date": "2027-02-01",
     "updated": null,
     "category": "Words",
@@ -1034,7 +1034,7 @@
   },
   {
     "slug": "idiom-detective-january-february-beginning-again-ru",
-    "title": "Idiom Detective: дело о начале заново",
+    "title": "Детектив идиом: дело о начале заново",
     "date": "2027-02-01",
     "updated": null,
     "category": "Words",
@@ -1673,7 +1673,7 @@
   },
   {
     "slug": "keeping-up-with-science-january-february-first-hundred-words-fr",
-    "title": "Keeping Up with Science : pourquoi les cent premiers mots valent plus que les mille suivants",
+    "title": "La Science au quotidien : pourquoi les cent premiers mots valent plus que les mille suivants",
     "date": "2027-02-01",
     "updated": null,
     "category": "Words",
@@ -1720,7 +1720,7 @@
   },
   {
     "slug": "keeping-up-with-science-january-february-first-hundred-words-ru",
-    "title": "Keeping Up with Science: почему первые сто слов стоят больше следующих тысячи",
+    "title": "Наука рядом: почему первые сто слов стоят больше следующих тысячи",
     "date": "2027-02-01",
     "updated": null,
     "category": "Words",
@@ -1814,7 +1814,7 @@
   },
   {
     "slug": "mind-matters-january-february-imposter-at-the-front-fr",
-    "title": "Mind Matters : l’imposteur au tableau",
+    "title": "L’Esprit en question : l’imposteur au tableau",
     "date": "2027-02-01",
     "updated": null,
     "category": "Long Reads",
@@ -1861,7 +1861,7 @@
   },
   {
     "slug": "mind-matters-january-february-imposter-at-the-front-ru",
-    "title": "Mind Matters: самозванец у доски",
+    "title": "Ум и сознание: самозванец у доски",
     "date": "2027-02-01",
     "updated": null,
     "category": "Long Reads",
@@ -2519,6 +2519,328 @@
     }
   },
   {
+    "slug": "top-10-verbs-ba",
+    "title": "Башҡорт теле буйынса иң мөһим 10 ҡылым (A1 / A2)",
+    "date": "2027-02-01",
+    "updated": null,
+    "category": "Words",
+    "summary": "Төп 10 ҡылымды өйрәнегеҙ (булыу, бар булыу, уйлау, белеү, яратыу/оҡшатыу, теләү, эшләү/уҡыу/өйрәнеү, барыу, булдырыу/алыу, ашау/эсеү). Ҡылымдарҙы үҙгәртеү таблицалары COSYtools битендә.",
+    "author": "JY DM",
+    "reading_time": 6,
+    "cover_image": "",
+    "tags": [
+      "Verbs",
+      "Bashkir",
+      "A1",
+      "14Languages"
+    ],
+    "featured": false,
+    "type": "post",
+    "url": "top-10-verbs-ba.html",
+    "issue_volume": "Vol. 2027.02",
+    "issue_title": "Яңынан башлау",
+    "language": "ba",
+    "translationOf": "top-10-verbs-january-february",
+    "content_type": "issue-article",
+    "cefr_level": "A1 / A2",
+    "vibe": "Editorial Vibe",
+    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Яңынан башлау edition.",
+    "audio_podcast": false,
+    "artDirection": {
+      "palette": [
+        "#0d9488",
+        "#faf7f2",
+        "#1e3a8a",
+        "#f59e0b"
+      ],
+      "fonts": {
+        "display": "Fraunces",
+        "text": "Commissioner",
+        "accent": "Caveat"
+      },
+      "layout": "magazine-spread",
+      "motif": "notebook-handwritten",
+      "seed": "top-10-verbs-ba",
+      "coverOverride": null
+    }
+  },
+  {
+    "slug": "top-10-verbs-br",
+    "title": "Ar 10 verb pennañ e brezhoneg evit ar re dhazerañ (A1 / A2)",
+    "date": "2027-02-01",
+    "updated": null,
+    "category": "Words",
+    "summary": "Deskit ar 10 verb pennañ e brezhoneg (bezañ, kaout, soñjal, gouzout/anavezout, plijout, c'hoant kaout, labourat/studiñ/deskiñ, mont, gallout, debriñ/evañ). Taolennoù conjugazhon war COSYtools.",
+    "author": "JY DM",
+    "reading_time": 7,
+    "cover_image": "",
+    "tags": [
+      "Verbs",
+      "Breton",
+      "A1",
+      "14Languages"
+    ],
+    "featured": false,
+    "type": "post",
+    "url": "top-10-verbs-br.html",
+    "issue_volume": "Vol. 2027.02",
+    "issue_title": "Kregiñ en-dro",
+    "language": "br",
+    "translationOf": "top-10-verbs-january-february",
+    "content_type": "issue-article",
+    "cefr_level": "A1 / A2",
+    "vibe": "Editorial Vibe",
+    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Kregiñ en-dro edition.",
+    "audio_podcast": false,
+    "artDirection": {
+      "palette": [
+        "#0d9488",
+        "#faf7f2",
+        "#1e3a8a",
+        "#f59e0b"
+      ],
+      "fonts": {
+        "display": "Fraunces",
+        "text": "Commissioner",
+        "accent": "Caveat"
+      },
+      "layout": "magazine-spread",
+      "motif": "notebook-handwritten",
+      "seed": "top-10-verbs-br",
+      "coverOverride": null
+    }
+  },
+  {
+    "slug": "top-10-verbs-cv",
+    "title": "Чӑваш чӗлхинчи чи кирлӗ 10 глагол (A1 / A2)",
+    "date": "2027-02-01",
+    "updated": null,
+    "category": "Words",
+    "summary": "Тӗп 10 глагола вӗренӗр (пулма, пур пулма, шухӑшлама, пӗлме, кӑмӑллама, тӑвас килме, ӗҫлеме/вӗренме, кайма, пултарасси, ҫиме/ӗҫме). Глагол формисен таблицисем COSYtools битенче.",
+    "author": "JY DM",
+    "reading_time": 6,
+    "cover_image": "",
+    "tags": [
+      "Глаголсем",
+      "Чӑвашла",
+      "A1",
+      "14 чӗлхе"
+    ],
+    "featured": false,
+    "type": "post",
+    "url": "top-10-verbs-cv.html",
+    "issue_volume": "Vol. 2027.02",
+    "issue_title": "Ҫӗнӗрен пуҫла",
+    "language": "cv",
+    "translationOf": "top-10-verbs-january-february",
+    "content_type": "issue-article",
+    "cefr_level": "A1 / A2",
+    "vibe": "Editorial Vibe",
+    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Ҫӗнӗрен пуҫла edition.",
+    "audio_podcast": false,
+    "artDirection": {
+      "palette": [
+        "#0d9488",
+        "#faf7f2",
+        "#1e3a8a",
+        "#f59e0b"
+      ],
+      "fonts": {
+        "display": "Fraunces",
+        "text": "Commissioner",
+        "accent": "Caveat"
+      },
+      "layout": "magazine-spread",
+      "motif": "notebook-handwritten",
+      "seed": "top-10-verbs-cv",
+      "coverOverride": null
+    }
+  },
+  {
+    "slug": "top-10-verbs-de",
+    "title": "Die 10 wichtigsten Verben im Deutschen für Anfänger (A1 / A2)",
+    "date": "2027-02-01",
+    "updated": null,
+    "category": "Words",
+    "summary": "Lernen Sie die ersten 10 Grundverben im Deutschen (sein, haben, denken, wissen/kennen, mögen/gefallen, wollen/möchte, arbeiten/studieren/lernen, gehen, können, essen/trinken). Konjugationstabellen sind auf COSYtools abrufbar.",
+    "author": "JY DM",
+    "reading_time": 36,
+    "cover_image": "",
+    "tags": [
+      "Verbs",
+      "German",
+      "A1",
+      "14Languages"
+    ],
+    "featured": false,
+    "type": "post",
+    "url": "top-10-verbs-de.html",
+    "issue_volume": "Vol. 2027.02",
+    "issue_title": "Neu anfangen",
+    "language": "de",
+    "translationOf": "top-10-verbs-january-february",
+    "content_type": "issue-article",
+    "cefr_level": "A1 / A2",
+    "vibe": "Editorial Vibe",
+    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Neu anfangen edition.",
+    "audio_podcast": false,
+    "artDirection": {
+      "palette": [
+        "#0d9488",
+        "#faf7f2",
+        "#1e3a8a",
+        "#f59e0b"
+      ],
+      "fonts": {
+        "display": "Fraunces",
+        "text": "Commissioner",
+        "accent": "Caveat"
+      },
+      "layout": "magazine-spread",
+      "motif": "notebook-handwritten",
+      "seed": "top-10-verbs-de",
+      "coverOverride": null
+    }
+  },
+  {
+    "slug": "top-10-verbs-el",
+    "title": "Τα 10 Βασικά Ρήματα στην Ελληνική Γλώσσα για Αρχάριους (A1 / A2)",
+    "date": "2027-02-01",
+    "updated": null,
+    "category": "Words",
+    "summary": "Μάθετε τα πρώτα 10 βασικά ρήματα (είμαι, έχω, νομίζω/σκέφτομαι, ξέρω/γνωρίζω, μου αρέσει/αγαπώ, θέλω/θα ήθελα, δουλεύω/σπουδάζω/μαθαίνω, πηγαίνω/πάω, μπορώ, τρώω/πίνω). Πίνακες κλίσης στο COSYtools.",
+    "author": "JY DM",
+    "reading_time": 37,
+    "cover_image": "",
+    "tags": [
+      "Verbs",
+      "Greek",
+      "A1",
+      "14Languages"
+    ],
+    "featured": false,
+    "type": "post",
+    "url": "top-10-verbs-el.html",
+    "issue_volume": "Vol. 2027.02",
+    "issue_title": "Ξεκινώ από την αρχή",
+    "language": "el",
+    "translationOf": "top-10-verbs-january-february",
+    "content_type": "issue-article",
+    "cefr_level": "A1 / A2",
+    "vibe": "Editorial Vibe",
+    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Ξεκινώ από την αρχή edition.",
+    "audio_podcast": false,
+    "artDirection": {
+      "palette": [
+        "#0d9488",
+        "#faf7f2",
+        "#1e3a8a",
+        "#f59e0b"
+      ],
+      "fonts": {
+        "display": "Fraunces",
+        "text": "Commissioner",
+        "accent": "Caveat"
+      },
+      "layout": "magazine-spread",
+      "motif": "notebook-handwritten",
+      "seed": "top-10-verbs-el",
+      "coverOverride": null
+    }
+  },
+  {
+    "slug": "top-10-verbs-en",
+    "title": "Top 10 Essential English Verbs for Absolute Beginners (A1 / A2 Master Guide)",
+    "date": "2027-02-01",
+    "updated": null,
+    "category": "Words",
+    "summary": "A complete magazine spread for absolute beginners discovering English. Master the top 10 core verbs step-by-step (be, have, think, know, like, want/would like, work/study/learn, go/be going to, can, eat/drink) with full conjugations, usage patterns, and real-world sentence frames.",
+    "author": "JY DM",
+    "reading_time": 44,
+    "cover_image": "",
+    "tags": [
+      "Verbs",
+      "English",
+      "A1",
+      "14Languages"
+    ],
+    "featured": false,
+    "type": "post",
+    "url": "top-10-verbs-en.html",
+    "issue_volume": "Vol. 2027.02",
+    "issue_title": "Start Over",
+    "language": "en",
+    "translationOf": "top-10-verbs-january-february",
+    "content_type": "issue-article",
+    "cefr_level": "A1 / A2",
+    "vibe": "Editorial Vibe",
+    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Start Over edition.",
+    "audio_podcast": false,
+    "artDirection": {
+      "palette": [
+        "#0d9488",
+        "#faf7f2",
+        "#1e3a8a",
+        "#f59e0b"
+      ],
+      "fonts": {
+        "display": "Fraunces",
+        "text": "Commissioner",
+        "accent": "Caveat"
+      },
+      "layout": "magazine-spread",
+      "motif": "notebook-handwritten",
+      "seed": "top-10-verbs-en",
+      "coverOverride": null
+    }
+  },
+  {
+    "slug": "top-10-verbs-es",
+    "title": "Los 10 verbos esenciales en español para principiantes (A1 / A2)",
+    "date": "2027-02-01",
+    "updated": null,
+    "category": "Words",
+    "summary": "Aprende los primeros 10 verbos fundamentales en español (ser/estar, tener, pensar, saber/conocer, gustar, querer/quisiera, trabajar/estudiar/aprender, ir/ir a, poder, comer/beber). Conjugaciones consultables en COSYtools.",
+    "author": "JY DM",
+    "reading_time": 40,
+    "cover_image": "",
+    "tags": [
+      "Verbs",
+      "Spanish",
+      "A1",
+      "14Languages"
+    ],
+    "featured": false,
+    "type": "post",
+    "url": "top-10-verbs-es.html",
+    "issue_volume": "Vol. 2027.02",
+    "issue_title": "Empezar de nuevo",
+    "language": "es",
+    "translationOf": "top-10-verbs-january-february",
+    "content_type": "issue-article",
+    "cefr_level": "A1 / A2",
+    "vibe": "Editorial Vibe",
+    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Empezar de nuevo edition.",
+    "audio_podcast": false,
+    "artDirection": {
+      "palette": [
+        "#0d9488",
+        "#faf7f2",
+        "#1e3a8a",
+        "#f59e0b"
+      ],
+      "fonts": {
+        "display": "Fraunces",
+        "text": "Commissioner",
+        "accent": "Caveat"
+      },
+      "layout": "magazine-spread",
+      "motif": "notebook-handwritten",
+      "seed": "top-10-verbs-es",
+      "coverOverride": null
+    }
+  },
+  {
     "slug": "top-10-verbs-fr-january-february",
     "title": "Les 10 verbes essentiels en français pour débutants (A1 / A2)",
     "date": "2027-02-01",
@@ -2541,7 +2863,7 @@
     "issue_volume": "Vol. 2027.02",
     "issue_title": "Recommencer",
     "language": "fr",
-    "translationOf": null,
+    "translationOf": "top-10-verbs-january-february",
     "content_type": "issue-article",
     "cefr_level": "A1 / A2",
     "vibe": "Editorial Vibe",
@@ -2562,6 +2884,98 @@
       "layout": "magazine-spread",
       "motif": "notebook-handwritten",
       "seed": "top-10-verbs-fr-january-february",
+      "coverOverride": null
+    }
+  },
+  {
+    "slug": "top-10-verbs-hy",
+    "title": "Հայերենի 10 հիմնական բայերը սկսնակների համար (A1 / A2)",
+    "date": "2027-02-01",
+    "updated": null,
+    "category": "Words",
+    "summary": "Սովորեք առաջին 10 հիմնական բայերը (լինել, ունենալ, մտածել, իմանալ/ճանաչել, սիրել, ուզել, աշխատել/սովորել, գնալ, կարողանալ, ուտել/խմել)։ Խոնարհման աղյուսակները հասանելի են COSYtools-ում։",
+    "author": "JY DM",
+    "reading_time": 11,
+    "cover_image": "",
+    "tags": [
+      "Verbs",
+      "Armenian",
+      "A1",
+      "14Languages"
+    ],
+    "featured": false,
+    "type": "post",
+    "url": "top-10-verbs-hy.html",
+    "issue_volume": "Vol. 2027.02",
+    "issue_title": "Սկսել նորից",
+    "language": "hy",
+    "translationOf": "top-10-verbs-january-february",
+    "content_type": "issue-article",
+    "cefr_level": "A1 / A2",
+    "vibe": "Editorial Vibe",
+    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Սկսել նորից edition.",
+    "audio_podcast": false,
+    "artDirection": {
+      "palette": [
+        "#0d9488",
+        "#faf7f2",
+        "#1e3a8a",
+        "#f59e0b"
+      ],
+      "fonts": {
+        "display": "Fraunces",
+        "text": "Commissioner",
+        "accent": "Caveat"
+      },
+      "layout": "magazine-spread",
+      "motif": "notebook-handwritten",
+      "seed": "top-10-verbs-hy",
+      "coverOverride": null
+    }
+  },
+  {
+    "slug": "top-10-verbs-it",
+    "title": "I 10 verbi essenziali in italiano per principianti (A1 / A2)",
+    "date": "2027-02-01",
+    "updated": null,
+    "category": "Words",
+    "summary": "Impara i primi 10 verbi fondamentali della lingua italiana (essere, avere, pensare, sapere/conoscere, piacere, volere/vorrei, lavorare/studiare/imparare, andare, potere, mangiare/bere). Coniugazioni consultabili su COSYtools.",
+    "author": "JY DM",
+    "reading_time": 29,
+    "cover_image": "",
+    "tags": [
+      "Verbs",
+      "Italian",
+      "A1",
+      "14Languages"
+    ],
+    "featured": false,
+    "type": "post",
+    "url": "top-10-verbs-it.html",
+    "issue_volume": "Vol. 2027.02",
+    "issue_title": "Ricominciare",
+    "language": "it",
+    "translationOf": "top-10-verbs-january-february",
+    "content_type": "issue-article",
+    "cefr_level": "A1 / A2",
+    "vibe": "Editorial Vibe",
+    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Ricominciare edition.",
+    "audio_podcast": false,
+    "artDirection": {
+      "palette": [
+        "#0d9488",
+        "#faf7f2",
+        "#1e3a8a",
+        "#f59e0b"
+      ],
+      "fonts": {
+        "display": "Fraunces",
+        "text": "Commissioner",
+        "accent": "Caveat"
+      },
+      "layout": "magazine-spread",
+      "motif": "notebook-handwritten",
+      "seed": "top-10-verbs-it",
       "coverOverride": null
     }
   },
@@ -2614,6 +3028,98 @@
     }
   },
   {
+    "slug": "top-10-verbs-ka",
+    "title": "10 ძირითადი ზმნა ქართულ ენაში დამწყებთათვის (A1 / A2)",
+    "date": "2027-02-01",
+    "updated": null,
+    "category": "Words",
+    "summary": "ისწავლეთ პირველი 10 ძირითადი ზმნა (ყოფნა, ქონა/ყოლა, ფიქრი, ცოდნა/ცნობა, მოწონება/სიყვარული, ნდომა, მუშაობა/სწავლა, წასვლა, შეძლება, ჭამა/სმა). უღვლილების ცხრილები იხილეთ COSYtools-ზე.",
+    "author": "JY DM",
+    "reading_time": 9,
+    "cover_image": "",
+    "tags": [
+      "Verbs",
+      "Georgian",
+      "A1",
+      "14Languages"
+    ],
+    "featured": false,
+    "type": "post",
+    "url": "top-10-verbs-ka.html",
+    "issue_volume": "Vol. 2027.02",
+    "issue_title": "დაწყება თავიდან",
+    "language": "ka",
+    "translationOf": "top-10-verbs-january-february",
+    "content_type": "issue-article",
+    "cefr_level": "A1 / A2",
+    "vibe": "Editorial Vibe",
+    "founder_notes": "Target-language guidance by JY DM for COSYmagazine დაწყება თავიდან edition.",
+    "audio_podcast": false,
+    "artDirection": {
+      "palette": [
+        "#0d9488",
+        "#faf7f2",
+        "#1e3a8a",
+        "#f59e0b"
+      ],
+      "fonts": {
+        "display": "Fraunces",
+        "text": "Commissioner",
+        "accent": "Caveat"
+      },
+      "layout": "magazine-spread",
+      "motif": "notebook-handwritten",
+      "seed": "top-10-verbs-ka",
+      "coverOverride": null
+    }
+  },
+  {
+    "slug": "top-10-verbs-pt",
+    "title": "Os 10 verbos essenciais em português para principiantes (A1 / A2)",
+    "date": "2027-02-01",
+    "updated": null,
+    "category": "Words",
+    "summary": "Aprenda os primeiros 10 verbos fundamentais em português (ser/estar, ter, pensar, saber/conhecer, gostar, querer/gostaria, trabalhar/estudar/aprender, ir/ir a, poder, comer/beber). Tabelas de conjugação no COSYtools.",
+    "author": "JY DM",
+    "reading_time": 39,
+    "cover_image": "",
+    "tags": [
+      "Verbs",
+      "Portuguese",
+      "A1",
+      "14Languages"
+    ],
+    "featured": false,
+    "type": "post",
+    "url": "top-10-verbs-pt.html",
+    "issue_volume": "Vol. 2027.02",
+    "issue_title": "Recomeçar",
+    "language": "pt",
+    "translationOf": "top-10-verbs-january-february",
+    "content_type": "issue-article",
+    "cefr_level": "A1 / A2",
+    "vibe": "Editorial Vibe",
+    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Recomeçar edition.",
+    "audio_podcast": false,
+    "artDirection": {
+      "palette": [
+        "#0d9488",
+        "#faf7f2",
+        "#1e3a8a",
+        "#f59e0b"
+      ],
+      "fonts": {
+        "display": "Fraunces",
+        "text": "Commissioner",
+        "accent": "Caveat"
+      },
+      "layout": "magazine-spread",
+      "motif": "notebook-handwritten",
+      "seed": "top-10-verbs-pt",
+      "coverOverride": null
+    }
+  },
+  {
     "slug": "top-10-verbs-ru-january-february",
     "title": "Топ-10 главных глаголов русского языка для начинающих (A1 / A2)",
     "date": "2027-02-01",
@@ -2635,7 +3141,7 @@
     "issue_volume": "Vol. 2027.02",
     "issue_title": "Начать заново",
     "language": "ru",
-    "translationOf": null,
+    "translationOf": "top-10-verbs-january-february",
     "content_type": "issue-article",
     "cefr_level": "A1 / A2",
     "vibe": "Editorial Vibe",
@@ -2656,6 +3162,228 @@
       "layout": "magazine-spread",
       "motif": "notebook-handwritten",
       "seed": "top-10-verbs-ru-january-february",
+      "coverOverride": null
+    }
+  },
+  {
+    "slug": "top-10-verbs-tt",
+    "title": "Татар теле буенча иң мөһим 10 фигыль (A1 / A2)",
+    "date": "2027-02-01",
+    "updated": null,
+    "category": "Words",
+    "summary": "Алдан килгән 10 төп фигыльне өйрәнегез (булу, бар булу, уйлау, белү, ярату/ошату, теләү, эшләү/уку/өйрәнү, бару, булдыру/алу, ашау/эчү). Фигыльләрне төрләндерү җадвәле COSYtools битендә.",
+    "author": "JY DM",
+    "reading_time": 6,
+    "cover_image": "",
+    "tags": [
+      "Verbs",
+      "Tatar",
+      "A1",
+      "14Languages"
+    ],
+    "featured": false,
+    "type": "post",
+    "url": "top-10-verbs-tt.html",
+    "issue_volume": "Vol. 2027.02",
+    "issue_title": "Яңадан башлау",
+    "language": "tt",
+    "translationOf": "top-10-verbs-january-february",
+    "content_type": "issue-article",
+    "cefr_level": "A1 / A2",
+    "vibe": "Editorial Vibe",
+    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Яңадан башлау edition.",
+    "audio_podcast": false,
+    "artDirection": {
+      "palette": [
+        "#0d9488",
+        "#faf7f2",
+        "#1e3a8a",
+        "#f59e0b"
+      ],
+      "fonts": {
+        "display": "Fraunces",
+        "text": "Commissioner",
+        "accent": "Caveat"
+      },
+      "layout": "magazine-spread",
+      "motif": "notebook-handwritten",
+      "seed": "top-10-verbs-tt",
+      "coverOverride": null
+    }
+  },
+  {
+    "slug": "top-100-a1-armenian",
+    "title": "Հայերենի 100 հիմնականները (A1)",
+    "date": "2027-02-01",
+    "updated": null,
+    "category": "Long Reads",
+    "summary": "A1 գոյականներ, բայեր, ածականներ և արտահայտություններ՝ հայերեն միալեզու սահմանումներով։",
+    "author": "JY DM",
+    "reading_time": 9,
+    "cover_image": "",
+    "tags": [
+      "Հայերեն",
+      "Բառապաշար",
+      "A1"
+    ],
+    "featured": false,
+    "type": "post",
+    "url": "top-100-a1-armenian.html",
+    "issue_volume": "Vol. 2027.02",
+    "issue_title": "Սկսել նորից",
+    "language": "hy",
+    "translationOf": "top-100-a1-january-february",
+    "content_type": "issue-article",
+    "cefr_level": "A1 / A2",
+    "vibe": "Editorial Vibe",
+    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Սկսել նորից edition.",
+    "audio_podcast": false,
+    "artDirection": {
+      "palette": [
+        "#0d9488",
+        "#faf7f2",
+        "#1e293b"
+      ],
+      "fonts": {
+        "display": "Fraunces",
+        "text": "Commissioner",
+        "accent": "Fraunces"
+      },
+      "layout": "magazine-spread",
+      "motif": "editorial-stars",
+      "seed": "top-100-a1-armenian",
+      "coverOverride": null
+    }
+  },
+  {
+    "slug": "top-100-a1-bashkir",
+    "title": "Башҡорт теленең 100 төп нигеҙе (A1)",
+    "date": "2027-02-01",
+    "updated": null,
+    "category": "Long Reads",
+    "summary": "A1 исемдәр, ҡылымдар, сифаттар һәм әйтемдәр башҡорт телендә бер телле аңлатмалар менән.",
+    "author": "JY DM",
+    "reading_time": 9,
+    "cover_image": "",
+    "tags": [
+      "Башҡортса",
+      "Һүҙлек",
+      "A1"
+    ],
+    "featured": false,
+    "type": "post",
+    "url": "top-100-a1-bashkir.html",
+    "issue_volume": "Vol. 2027.02",
+    "issue_title": "Яңынан башлау",
+    "language": "ba",
+    "translationOf": "top-100-a1-january-february",
+    "content_type": "issue-article",
+    "cefr_level": "A1 / A2",
+    "vibe": "Editorial Vibe",
+    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Яңынан башлау edition.",
+    "audio_podcast": false,
+    "artDirection": {
+      "palette": [
+        "#0d9488",
+        "#faf7f2",
+        "#1e293b"
+      ],
+      "fonts": {
+        "display": "Fraunces",
+        "text": "Commissioner",
+        "accent": "Fraunces"
+      },
+      "layout": "magazine-spread",
+      "motif": "editorial-stars",
+      "seed": "top-100-a1-bashkir",
+      "coverOverride": null
+    }
+  },
+  {
+    "slug": "top-100-a1-breton",
+    "title": "100 diazez ar brezhoneg (A1)",
+    "date": "2027-02-01",
+    "updated": null,
+    "category": "Long Reads",
+    "summary": "Anvioù-kadarn, verboù, anvioù-gwan hag eztaolioù A1 gant termenadurioù unyezhek e brezhoneg.",
+    "author": "JY DM",
+    "reading_time": 7,
+    "cover_image": "",
+    "tags": [
+      "Brezhoneg",
+      "Geriaoueg",
+      "A1"
+    ],
+    "featured": false,
+    "type": "post",
+    "url": "top-100-a1-breton.html",
+    "issue_volume": "Vol. 2027.02",
+    "issue_title": "Kregiñ en-dro",
+    "language": "br",
+    "translationOf": "top-100-a1-january-february",
+    "content_type": "issue-article",
+    "cefr_level": "A1 / A2",
+    "vibe": "Editorial Vibe",
+    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Kregiñ en-dro edition.",
+    "audio_podcast": false,
+    "artDirection": {
+      "palette": [
+        "#0d9488",
+        "#faf7f2",
+        "#1e293b"
+      ],
+      "fonts": {
+        "display": "Fraunces",
+        "text": "Commissioner",
+        "accent": "Fraunces"
+      },
+      "layout": "magazine-spread",
+      "motif": "editorial-stars",
+      "seed": "top-100-a1-breton",
+      "coverOverride": null
+    }
+  },
+  {
+    "slug": "top-100-a1-chuvash",
+    "title": "Чӑваш чӗлхин 100 тӗп сӑмахӗ (A1)",
+    "date": "2027-02-01",
+    "updated": null,
+    "category": "Long Reads",
+    "summary": "A1 шайӗнчи тӗп ятсем, глаголсем, паллӑ ятсем тата пурнӑҫ валли сӑмах майлашӗвӗсем — чӑваш чӗлхинче пӗр чӗлхеллӗ ӑнлантарнисемпе.",
+    "author": "JY DM",
+    "reading_time": 11,
+    "cover_image": "",
+    "tags": [
+      "Чӑвашла",
+      "Сӑмахсар",
+      "A1"
+    ],
+    "featured": false,
+    "type": "post",
+    "url": "top-100-a1-chuvash.html",
+    "issue_volume": "Vol. 2027.02",
+    "issue_title": "Ҫӗнӗрен пуҫла",
+    "language": "cv",
+    "translationOf": "top-100-a1-january-february",
+    "content_type": "issue-article",
+    "cefr_level": "A1 / A2",
+    "vibe": "Editorial Vibe",
+    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Ҫӗнӗрен пуҫла edition.",
+    "audio_podcast": false,
+    "artDirection": {
+      "palette": [
+        "#0d9488",
+        "#faf7f2",
+        "#1e293b"
+      ],
+      "fonts": {
+        "display": "Fraunces",
+        "text": "Commissioner",
+        "accent": "Fraunces"
+      },
+      "layout": "magazine-spread",
+      "motif": "editorial-stars",
+      "seed": "top-100-a1-chuvash",
       "coverOverride": null
     }
   },
@@ -2748,6 +3476,182 @@
       "layout": "magazine-spread",
       "motif": "editorial-stars",
       "seed": "top-100-a1-french-january-february",
+      "coverOverride": null
+    }
+  },
+  {
+    "slug": "top-100-a1-georgian",
+    "title": "ქართული ენის 100 ძირითადი საფუძველი (A1)",
+    "date": "2027-02-01",
+    "updated": null,
+    "category": "Long Reads",
+    "summary": "A1 არსებითი სახელები, ზმნები, ზედსართავები და გამოთქმები ქართული ერთენოვანი განმარტებებით.",
+    "author": "JY DM",
+    "reading_time": 8,
+    "cover_image": "",
+    "tags": [
+      "ქართული",
+      "ლექსიკა",
+      "A1"
+    ],
+    "featured": false,
+    "type": "post",
+    "url": "top-100-a1-georgian.html",
+    "issue_volume": "Vol. 2027.02",
+    "issue_title": "დაწყება თავიდან",
+    "language": "ka",
+    "translationOf": "top-100-a1-january-february",
+    "content_type": "issue-article",
+    "cefr_level": "A1 / A2",
+    "vibe": "Editorial Vibe",
+    "founder_notes": "Target-language guidance by JY DM for COSYmagazine დაწყება თავიდან edition.",
+    "audio_podcast": false,
+    "artDirection": {
+      "palette": [
+        "#0d9488",
+        "#faf7f2",
+        "#1e293b"
+      ],
+      "fonts": {
+        "display": "Fraunces",
+        "text": "Commissioner",
+        "accent": "Fraunces"
+      },
+      "layout": "magazine-spread",
+      "motif": "editorial-stars",
+      "seed": "top-100-a1-georgian",
+      "coverOverride": null
+    }
+  },
+  {
+    "slug": "top-100-a1-german",
+    "title": "Die 100 wichtigsten Grundlagen des Deutschen (A1)",
+    "date": "2027-02-01",
+    "updated": null,
+    "category": "Long Reads",
+    "summary": "A1-Substantive, Verben, Adjektive und Ausdrücke mit einsprachigen deutschen Definitionen.",
+    "author": "JY DM",
+    "reading_time": 9,
+    "cover_image": "",
+    "tags": [
+      "Deutsch",
+      "Wortschatz",
+      "A1"
+    ],
+    "featured": false,
+    "type": "post",
+    "url": "top-100-a1-german.html",
+    "issue_volume": "Vol. 2027.02",
+    "issue_title": "Neu anfangen",
+    "language": "de",
+    "translationOf": "top-100-a1-january-february",
+    "content_type": "issue-article",
+    "cefr_level": "A1 / A2",
+    "vibe": "Editorial Vibe",
+    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Neu anfangen edition.",
+    "audio_podcast": false,
+    "artDirection": {
+      "palette": [
+        "#0d9488",
+        "#faf7f2",
+        "#1e293b"
+      ],
+      "fonts": {
+        "display": "Fraunces",
+        "text": "Commissioner",
+        "accent": "Fraunces"
+      },
+      "layout": "magazine-spread",
+      "motif": "editorial-stars",
+      "seed": "top-100-a1-german",
+      "coverOverride": null
+    }
+  },
+  {
+    "slug": "top-100-a1-greek",
+    "title": "Τα 100 βασικά των ελληνικών (A1)",
+    "date": "2027-02-01",
+    "updated": null,
+    "category": "Long Reads",
+    "summary": "Ουσιαστικά, ρήματα, επίθετα και εκφράσεις A1 με μονόγλωσσους ορισμούς στα ελληνικά.",
+    "author": "JY DM",
+    "reading_time": 16,
+    "cover_image": "",
+    "tags": [
+      "Ελληνικά",
+      "Λεξιλόγιο",
+      "A1"
+    ],
+    "featured": false,
+    "type": "post",
+    "url": "top-100-a1-greek.html",
+    "issue_volume": "Vol. 2027.02",
+    "issue_title": "Ξεκινώ από την αρχή",
+    "language": "el",
+    "translationOf": "top-100-a1-january-february",
+    "content_type": "issue-article",
+    "cefr_level": "A1 / A2",
+    "vibe": "Editorial Vibe",
+    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Ξεκινώ από την αρχή edition.",
+    "audio_podcast": false,
+    "artDirection": {
+      "palette": [
+        "#0d9488",
+        "#faf7f2",
+        "#1e293b"
+      ],
+      "fonts": {
+        "display": "Fraunces",
+        "text": "Commissioner",
+        "accent": "Fraunces"
+      },
+      "layout": "magazine-spread",
+      "motif": "editorial-stars",
+      "seed": "top-100-a1-greek",
+      "coverOverride": null
+    }
+  },
+  {
+    "slug": "top-100-a1-italian",
+    "title": "I 100 essenziali dell'italiano (A1)",
+    "date": "2027-02-01",
+    "updated": null,
+    "category": "Long Reads",
+    "summary": "Sostantivi, verbi, aggettivi ed espressioni A1 con definizioni monolingui in italiano.",
+    "author": "JY DM",
+    "reading_time": 17,
+    "cover_image": "",
+    "tags": [
+      "Italiano",
+      "Vocabolario",
+      "A1"
+    ],
+    "featured": false,
+    "type": "post",
+    "url": "top-100-a1-italian.html",
+    "issue_volume": "Vol. 2027.02",
+    "issue_title": "Ricominciare",
+    "language": "it",
+    "translationOf": "top-100-a1-january-february",
+    "content_type": "issue-article",
+    "cefr_level": "A1 / A2",
+    "vibe": "Editorial Vibe",
+    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Ricominciare edition.",
+    "audio_podcast": false,
+    "artDirection": {
+      "palette": [
+        "#0d9488",
+        "#faf7f2",
+        "#1e293b"
+      ],
+      "fonts": {
+        "display": "Fraunces",
+        "text": "Commissioner",
+        "accent": "Fraunces"
+      },
+      "layout": "magazine-spread",
+      "motif": "editorial-stars",
+      "seed": "top-100-a1-italian",
       "coverOverride": null
     }
   },
@@ -2893,6 +3797,50 @@
     }
   },
   {
+    "slug": "top-100-a1-portuguese",
+    "title": "Os 100 essenciais do português (A1)",
+    "date": "2027-02-01",
+    "updated": null,
+    "category": "Long Reads",
+    "summary": "Substantivos, verbos, adjetivos e expressões A1 com definições monolíngues em português.",
+    "author": "JY DM",
+    "reading_time": 10,
+    "cover_image": "",
+    "tags": [
+      "Português",
+      "Vocabulário",
+      "A1"
+    ],
+    "featured": false,
+    "type": "post",
+    "url": "top-100-a1-portuguese.html",
+    "issue_volume": "Vol. 2027.02",
+    "issue_title": "Recomeçar",
+    "language": "pt",
+    "translationOf": "top-100-a1-january-february",
+    "content_type": "issue-article",
+    "cefr_level": "A1 / A2",
+    "vibe": "Editorial Vibe",
+    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Recomeçar edition.",
+    "audio_podcast": false,
+    "artDirection": {
+      "palette": [
+        "#0d9488",
+        "#faf7f2",
+        "#1e293b"
+      ],
+      "fonts": {
+        "display": "Fraunces",
+        "text": "Commissioner",
+        "accent": "Fraunces"
+      },
+      "layout": "magazine-spread",
+      "motif": "editorial-stars",
+      "seed": "top-100-a1-portuguese",
+      "coverOverride": null
+    }
+  },
+  {
     "slug": "top-100-a1-russian-january-february",
     "title": "100 главных основ русского языка (A1)",
     "date": "2027-02-01",
@@ -2933,6 +3881,94 @@
       "layout": "magazine-spread",
       "motif": "editorial-stars",
       "seed": "top-100-a1-russian-january-february",
+      "coverOverride": null
+    }
+  },
+  {
+    "slug": "top-100-a1-spanish",
+    "title": "Los 100 esenciales del español (A1)",
+    "date": "2027-02-01",
+    "updated": null,
+    "category": "Long Reads",
+    "summary": "Sustantivos, verbos, adjetivos y expresiones A1 con definiciones monolingües en español.",
+    "author": "JY DM",
+    "reading_time": 7,
+    "cover_image": "",
+    "tags": [
+      "Español",
+      "Vocabulario",
+      "A1"
+    ],
+    "featured": false,
+    "type": "post",
+    "url": "top-100-a1-spanish.html",
+    "issue_volume": "Vol. 2027.02",
+    "issue_title": "Empezar de nuevo",
+    "language": "es",
+    "translationOf": "top-100-a1-january-february",
+    "content_type": "issue-article",
+    "cefr_level": "A1 / A2",
+    "vibe": "Editorial Vibe",
+    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Empezar de nuevo edition.",
+    "audio_podcast": false,
+    "artDirection": {
+      "palette": [
+        "#0d9488",
+        "#faf7f2",
+        "#1e293b"
+      ],
+      "fonts": {
+        "display": "Fraunces",
+        "text": "Commissioner",
+        "accent": "Fraunces"
+      },
+      "layout": "magazine-spread",
+      "motif": "editorial-stars",
+      "seed": "top-100-a1-spanish",
+      "coverOverride": null
+    }
+  },
+  {
+    "slug": "top-100-a1-tatar",
+    "title": "Татар теленең 100 төп нигезе (A1)",
+    "date": "2027-02-01",
+    "updated": null,
+    "category": "Long Reads",
+    "summary": "A1 исемнәр, фигыльләр, сыйфатлар һәм әйтемнәр татар телендә бертелле аңлатмалар белән.",
+    "author": "JY DM",
+    "reading_time": 9,
+    "cover_image": "",
+    "tags": [
+      "Татарча",
+      "Сүзлек",
+      "A1"
+    ],
+    "featured": false,
+    "type": "post",
+    "url": "top-100-a1-tatar.html",
+    "issue_volume": "Vol. 2027.02",
+    "issue_title": "Яңадан башлау",
+    "language": "tt",
+    "translationOf": "top-100-a1-january-february",
+    "content_type": "issue-article",
+    "cefr_level": "A1 / A2",
+    "vibe": "Editorial Vibe",
+    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Яңадан башлау edition.",
+    "audio_podcast": false,
+    "artDirection": {
+      "palette": [
+        "#0d9488",
+        "#faf7f2",
+        "#1e293b"
+      ],
+      "fonts": {
+        "display": "Fraunces",
+        "text": "Commissioner",
+        "accent": "Fraunces"
+      },
+      "layout": "magazine-spread",
+      "motif": "editorial-stars",
+      "seed": "top-100-a1-tatar",
       "coverOverride": null
     }
   },
@@ -6140,667 +7176,6 @@
     }
   },
   {
-    "slug": "top-100-a1-armenian",
-    "title": "Հայերենի 100 հիմնականները (A1)",
-    "date": "2026-09-01",
-    "updated": null,
-    "category": "Long Reads",
-    "summary": "A1 գոյականներ, բայեր, ածականներ և արտահայտություններ՝ հայերեն միալեզու սահմանումներով։",
-    "author": "JY DM",
-    "reading_time": 9,
-    "cover_image": "",
-    "tags": [
-      "Հայերեն",
-      "Բառապաշար",
-      "A1"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-100-a1-armenian.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Պատրաստվեք դպրոցին",
-    "language": "hy",
-    "translationOf": "top-100-a1",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Պատրաստվեք դպրոցին edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e293b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Fraunces"
-      },
-      "layout": "magazine-spread",
-      "motif": "editorial-stars",
-      "seed": "top-100-a1-armenian",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-100-a1-bashkir",
-    "title": "Башҡорт теленең 100 төп нигеҙе (A1)",
-    "date": "2026-09-01",
-    "updated": null,
-    "category": "Long Reads",
-    "summary": "A1 исемдәр, ҡылымдар, сифаттар һәм әйтемдәр башҡорт телендә бер телле аңлатмалар менән.",
-    "author": "JY DM",
-    "reading_time": 9,
-    "cover_image": "",
-    "tags": [
-      "Башҡортса",
-      "Һүҙлек",
-      "A1"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-100-a1-bashkir.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Мәктәпкә әҙерләнегеҙ",
-    "language": "ba",
-    "translationOf": "top-100-a1",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Мәктәпкә әҙерләнегеҙ edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e293b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Fraunces"
-      },
-      "layout": "magazine-spread",
-      "motif": "editorial-stars",
-      "seed": "top-100-a1-bashkir",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-100-a1-breton",
-    "title": "100 diazez ar brezhoneg (A1)",
-    "date": "2026-09-01",
-    "updated": null,
-    "category": "Long Reads",
-    "summary": "Anvioù-kadarn, verboù, anvioù-gwan hag eztaolioù A1 gant termenadurioù unyezhek e brezhoneg.",
-    "author": "JY DM",
-    "reading_time": 7,
-    "cover_image": "",
-    "tags": [
-      "Brezhoneg",
-      "Geriaoueg",
-      "A1"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-100-a1-breton.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Prest evit ar skol",
-    "language": "br",
-    "translationOf": "top-100-a1",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Prest evit ar skol edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e293b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Fraunces"
-      },
-      "layout": "magazine-spread",
-      "motif": "editorial-stars",
-      "seed": "top-100-a1-breton",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-100-a1-chuvash",
-    "title": "Чӑваш чӗлхин 100 тӗп сӑмахӗ (A1)",
-    "date": "2026-09-01",
-    "updated": null,
-    "category": "Long Reads",
-    "summary": "A1 шайӗнчи тӗп ятсем, глаголсем, паллӑ ятсем тата пурнӑҫ валли сӑмах майлашӗвӗсем — чӑваш чӗлхинче пӗр чӗлхеллӗ ӑнлантарнисемпе.",
-    "author": "JY DM",
-    "reading_time": 11,
-    "cover_image": "",
-    "tags": [
-      "Чӑвашла",
-      "Сӑмахсар",
-      "A1"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-100-a1-chuvash.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Шкула хатӗрленӗр",
-    "language": "cv",
-    "translationOf": "top-100-a1",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Шкула хатӗрленӗр edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e293b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Fraunces"
-      },
-      "layout": "magazine-spread",
-      "motif": "editorial-stars",
-      "seed": "top-100-a1-chuvash",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-100-a1-english",
-    "title": "Top 100 English A1 Master Guide",
-    "date": "2026-09-01",
-    "updated": null,
-    "category": "Long Reads",
-    "summary": "The ultimate Top 100 A1 English vocabulary blueprint: essential nouns, action verbs, descriptive adjectives, and survival phrase patterns for beginners.",
-    "author": "JY DM",
-    "reading_time": 10,
-    "cover_image": "",
-    "tags": [
-      "English",
-      "Vocabulary",
-      "A1"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-100-a1-english.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Get ready for school",
-    "language": "en",
-    "translationOf": "top-100-a1",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Get ready for school edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e293b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Fraunces"
-      },
-      "layout": "magazine-spread",
-      "motif": "editorial-stars",
-      "seed": "top-100-a1-english",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-100-a1-french",
-    "title": "Les 100 essentiels du français (A1)",
-    "date": "2026-09-01",
-    "updated": null,
-    "category": "Long Reads",
-    "summary": "Noms, verbes, adjectifs et expressions A1 avec définitions monolingues en français.",
-    "author": "JY DM",
-    "reading_time": 18,
-    "cover_image": "",
-    "tags": [
-      "Français",
-      "Vocabulaire",
-      "A1"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-100-a1-french.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Get ready for school",
-    "language": "fr",
-    "translationOf": "top-100-a1",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Get ready for school edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e293b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Fraunces"
-      },
-      "layout": "magazine-spread",
-      "motif": "editorial-stars",
-      "seed": "top-100-a1-french",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-100-a1-georgian",
-    "title": "ქართული ენის 100 ძირითადი საფუძველი (A1)",
-    "date": "2026-09-01",
-    "updated": null,
-    "category": "Long Reads",
-    "summary": "A1 არსებითი სახელები, ზმნები, ზედსართავები და გამოთქმები ქართული ერთენოვანი განმარტებებით.",
-    "author": "JY DM",
-    "reading_time": 8,
-    "cover_image": "",
-    "tags": [
-      "ქართული",
-      "ლექსიკა",
-      "A1"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-100-a1-georgian.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "მოემზადეთ სკოლისთვის",
-    "language": "ka",
-    "translationOf": "top-100-a1",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine მოემზადეთ სკოლისთვის edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e293b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Fraunces"
-      },
-      "layout": "magazine-spread",
-      "motif": "editorial-stars",
-      "seed": "top-100-a1-georgian",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-100-a1-german",
-    "title": "Die 100 wichtigsten Grundlagen des Deutschen (A1)",
-    "date": "2026-09-01",
-    "updated": null,
-    "category": "Long Reads",
-    "summary": "A1-Substantive, Verben, Adjektive und Ausdrücke mit einsprachigen deutschen Definitionen.",
-    "author": "JY DM",
-    "reading_time": 9,
-    "cover_image": "",
-    "tags": [
-      "Deutsch",
-      "Wortschatz",
-      "A1"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-100-a1-german.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Mach dich bereit für die Schule",
-    "language": "de",
-    "translationOf": "top-100-a1",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Mach dich bereit für die Schule edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e293b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Fraunces"
-      },
-      "layout": "magazine-spread",
-      "motif": "editorial-stars",
-      "seed": "top-100-a1-german",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-100-a1-greek",
-    "title": "Τα 100 βασικά των ελληνικών (A1)",
-    "date": "2026-09-01",
-    "updated": null,
-    "category": "Long Reads",
-    "summary": "Ουσιαστικά, ρήματα, επίθετα και εκφράσεις A1 με μονόγλωσσους ορισμούς στα ελληνικά.",
-    "author": "JY DM",
-    "reading_time": 16,
-    "cover_image": "",
-    "tags": [
-      "Ελληνικά",
-      "Λεξιλόγιο",
-      "A1"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-100-a1-greek.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Get ready for school",
-    "language": "el",
-    "translationOf": "top-100-a1",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Get ready for school edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e293b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Fraunces"
-      },
-      "layout": "magazine-spread",
-      "motif": "editorial-stars",
-      "seed": "top-100-a1-greek",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-100-a1-italian",
-    "title": "I 100 essenziali dell'italiano (A1)",
-    "date": "2026-09-01",
-    "updated": null,
-    "category": "Long Reads",
-    "summary": "Sostantivi, verbi, aggettivi ed espressioni A1 con definizioni monolingui in italiano.",
-    "author": "JY DM",
-    "reading_time": 17,
-    "cover_image": "",
-    "tags": [
-      "Italiano",
-      "Vocabolario",
-      "A1"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-100-a1-italian.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Get ready for school",
-    "language": "it",
-    "translationOf": "top-100-a1",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Get ready for school edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e293b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Fraunces"
-      },
-      "layout": "magazine-spread",
-      "motif": "editorial-stars",
-      "seed": "top-100-a1-italian",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-100-a1-portuguese",
-    "title": "Os 100 essenciais do português (A1)",
-    "date": "2026-09-01",
-    "updated": null,
-    "category": "Long Reads",
-    "summary": "Substantivos, verbos, adjetivos e expressões A1 com definições monolíngues em português.",
-    "author": "JY DM",
-    "reading_time": 10,
-    "cover_image": "",
-    "tags": [
-      "Português",
-      "Vocabulário",
-      "A1"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-100-a1-portuguese.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Prepare-se para a escola",
-    "language": "pt",
-    "translationOf": "top-100-a1",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Prepare-se para a escola edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e293b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Fraunces"
-      },
-      "layout": "magazine-spread",
-      "motif": "editorial-stars",
-      "seed": "top-100-a1-portuguese",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-100-a1-russian",
-    "title": "100 главных основ русского языка (A1)",
-    "date": "2026-09-01",
-    "updated": null,
-    "category": "Long Reads",
-    "summary": "Существительные, глаголы, прилагательные и выражения уровня A1 с одноязычными определениями на русском.",
-    "author": "JY DM",
-    "reading_time": 22,
-    "cover_image": "",
-    "tags": [
-      "Русский",
-      "Лексика",
-      "A1"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-100-a1-russian.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Get ready for school",
-    "language": "ru",
-    "translationOf": "top-100-a1",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Get ready for school edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e293b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Fraunces"
-      },
-      "layout": "magazine-spread",
-      "motif": "editorial-stars",
-      "seed": "top-100-a1-russian",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-100-a1-spanish",
-    "title": "Los 100 esenciales del español (A1)",
-    "date": "2026-09-01",
-    "updated": null,
-    "category": "Long Reads",
-    "summary": "Sustantivos, verbos, adjetivos y expresiones A1 con definiciones monolingües en español.",
-    "author": "JY DM",
-    "reading_time": 7,
-    "cover_image": "",
-    "tags": [
-      "Español",
-      "Vocabulario",
-      "A1"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-100-a1-spanish.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Prepárate para la escuela",
-    "language": "es",
-    "translationOf": "top-100-a1",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Prepárate para la escuela edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e293b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Fraunces"
-      },
-      "layout": "magazine-spread",
-      "motif": "editorial-stars",
-      "seed": "top-100-a1-spanish",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-100-a1-tatar",
-    "title": "Татар теленең 100 төп нигезе (A1)",
-    "date": "2026-09-01",
-    "updated": null,
-    "category": "Long Reads",
-    "summary": "A1 исемнәр, фигыльләр, сыйфатлар һәм әйтемнәр татар телендә бертелле аңлатмалар белән.",
-    "author": "JY DM",
-    "reading_time": 9,
-    "cover_image": "",
-    "tags": [
-      "Татарча",
-      "Сүзлек",
-      "A1"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-100-a1-tatar.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Мәктәпкә әзерләнегез",
-    "language": "tt",
-    "translationOf": "top-100-a1",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Мәктәпкә әзерләнегез edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e293b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Fraunces"
-      },
-      "layout": "magazine-spread",
-      "motif": "editorial-stars",
-      "seed": "top-100-a1-tatar",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-100-a1",
-    "title": "Top 100 A1 Semantic Master List (14 Languages)",
-    "date": "2026-09-01",
-    "updated": null,
-    "category": "Long Reads",
-    "summary": "100 progressive semantic chains across 10 ordered domains with milestone goals, monolingual definitions, and direct live links to COSYdata vocabulary repositories.",
-    "author": "JY DM",
-    "reading_time": 7,
-    "cover_image": "",
-    "tags": [
-      "Top100",
-      "Vocabulary",
-      "Beginners",
-      "Curriculum"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-100-a1.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Get ready for school",
-    "language": "en",
-    "translationOf": null,
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Get ready for school edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e293b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Fraunces"
-      },
-      "layout": "magazine-spread",
-      "motif": "editorial-stars",
-      "seed": "top-100-a1",
-      "coverOverride": null
-    }
-  },
-  {
     "slug": "cosy-sightings-august-first-day",
     "title": "COSYlanguages Sightings: The Language of the First Day",
     "date": "2026-08-01",
@@ -7030,97 +7405,6 @@
     }
   },
   {
-    "slug": "idiom-detective-august-beginning-again",
-    "title": "Idiom Detective: The Case of Beginning Again",
-    "date": "2026-08-01",
-    "updated": null,
-    "category": "Words",
-    "summary": "Five languages, five ways of saying “back to the start” — and the one detail each of them hides.",
-    "author": "JY DM",
-    "reading_time": 2,
-    "cover_image": "",
-    "tags": [
-      "Idiom Detective",
-      "August",
-      "Idioms"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "idiom-detective-august-beginning-again.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Get ready for school",
-    "language": "en",
-    "translationOf": null,
-    "content_type": "issue-article",
-    "cefr_level": "B1–C2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Get ready for school edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#993C1D",
-        "#FAF7F2",
-        "#0F6E56",
-        "#D97706"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Caveat"
-      },
-      "layout": "magazine-spread",
-      "motif": "notebook-handwritten",
-      "seed": "idiom-detective-august-beginning-again",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "if-you-were-august-teacher-of-frightened-adults",
-    "title": "If You Were the Teacher of a Room of Frightened Adults",
-    "date": "2026-08-01",
-    "updated": null,
-    "category": "Long Reads",
-    "summary": "A hypothetical with teeth: ninety minutes, twelve adults, and a room that has already decided not to speak.",
-    "author": "JY DM",
-    "reading_time": 2,
-    "cover_image": "",
-    "tags": [
-      "Speaking Club",
-      "If You Were",
-      "August",
-      "Pedagogy"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "if-you-were-august-teacher-of-frightened-adults.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Get ready for school",
-    "language": "en",
-    "translationOf": null,
-    "content_type": "issue-article",
-    "cefr_level": "B1–C2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Get ready for school edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#993C1D",
-        "#FAF7F2",
-        "#0F6E56",
-        "#D97706"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Caveat"
-      },
-      "layout": "magazine-spread",
-      "motif": "notebook-handwritten",
-      "seed": "if-you-were-august-teacher-of-frightened-adults",
-      "coverOverride": null
-    }
-  },
-  {
     "slug": "in-conversation-founder-august-school-fr",
     "title": "Entretien avec le fondateur : la peur du premier cours et désapprendre l'école",
     "date": "2026-08-01",
@@ -7262,189 +7546,6 @@
     }
   },
   {
-    "slug": "keeping-up-with-science-august-first-hundred-words",
-    "title": "Keeping Up with Science: Why the First Hundred Words Are Worth More Than the Next Thousand",
-    "date": "2026-08-01",
-    "updated": null,
-    "category": "Words",
-    "summary": "Frequency is not a shortcut. It is the shape of the language, and it is why the teaching section of this issue ends with a hundred words rather than a thousand.",
-    "author": "JY DM",
-    "reading_time": 2,
-    "cover_image": "",
-    "tags": [
-      "Speaking Club",
-      "Science",
-      "August",
-      "Frequency"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "keeping-up-with-science-august-first-hundred-words.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Get ready for school",
-    "language": "en",
-    "translationOf": null,
-    "content_type": "issue-article",
-    "cefr_level": "B1–C2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Get ready for school edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#993C1D",
-        "#FAF7F2",
-        "#0F6E56",
-        "#D97706"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Caveat"
-      },
-      "layout": "magazine-spread",
-      "motif": "notebook-handwritten",
-      "seed": "keeping-up-with-science-august-first-hundred-words",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "mind-matters-august-imposter-at-the-front",
-    "title": "Mind Matters: The Imposter at the Front of the Room",
-    "date": "2026-08-01",
-    "updated": null,
-    "category": "Long Reads",
-    "summary": "Why the first day of a language course feels like being found out — and what the desk that follows is built to do about it.",
-    "author": "JY DM",
-    "reading_time": 2,
-    "cover_image": "",
-    "tags": [
-      "Speaking Club",
-      "Mind Matters",
-      "August",
-      "Psychology"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "mind-matters-august-imposter-at-the-front.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Get ready for school",
-    "language": "en",
-    "translationOf": null,
-    "content_type": "issue-article",
-    "cefr_level": "B1–C2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Get ready for school edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#993C1D",
-        "#FAF7F2",
-        "#0F6E56",
-        "#D97706"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Caveat"
-      },
-      "layout": "magazine-spread",
-      "motif": "notebook-handwritten",
-      "seed": "mind-matters-august-imposter-at-the-front",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "my-life-with-without-august-idioms",
-    "title": "My Life With & Without: Idioms",
-    "date": "2026-08-01",
-    "updated": null,
-    "category": "Words",
-    "summary": "With them you sound like a person. Without them you sound like a phrasebook that has been very well behaved.",
-    "author": "JY DM",
-    "reading_time": 2,
-    "cover_image": "",
-    "tags": [
-      "Speaking Club",
-      "With & Without",
-      "August",
-      "Idioms"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "my-life-with-without-august-idioms.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Get ready for school",
-    "language": "en",
-    "translationOf": null,
-    "content_type": "issue-article",
-    "cefr_level": "B1–C2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Get ready for school edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#993C1D",
-        "#FAF7F2",
-        "#0F6E56",
-        "#D97706"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Caveat"
-      },
-      "layout": "magazine-spread",
-      "motif": "notebook-handwritten",
-      "seed": "my-life-with-without-august-idioms",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "the-greatest-quotes-august-on-beginning",
-    "title": "The Greatest Quotes: On Beginning",
-    "date": "2026-08-01",
-    "updated": null,
-    "category": "Culture & Quotes",
-    "summary": "Four lines that survive being read aloud — and the one thing all of them leave out.",
-    "author": "JY DM",
-    "reading_time": 2,
-    "cover_image": "",
-    "tags": [
-      "Greatest Quotes",
-      "August",
-      "Outro"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "the-greatest-quotes-august-on-beginning.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Get ready for school",
-    "language": "en",
-    "translationOf": null,
-    "content_type": "issue-article",
-    "cefr_level": "B1–C2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Get ready for school edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#993C1D",
-        "#FAF7F2",
-        "#0F6E56",
-        "#D97706"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Caveat"
-      },
-      "layout": "magazine-spread",
-      "motif": "notebook-handwritten",
-      "seed": "the-greatest-quotes-august-on-beginning",
-      "coverOverride": null
-    }
-  },
-  {
     "slug": "the-months-list-august",
     "title": "The Month’s List: One Film, One Song, One Book",
     "date": "2026-08-01",
@@ -7488,696 +7589,6 @@
       "layout": "magazine-spread",
       "motif": "notebook-handwritten",
       "seed": "the-months-list-august",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-10-verbs-ba",
-    "title": "Башҡорт теле буйынса иң мөһим 10 ҡылым (A1 / A2)",
-    "date": "2026-03-01",
-    "updated": null,
-    "category": "Words",
-    "summary": "Төп 10 ҡылымды өйрәнегеҙ (булыу, бар булыу, уйлау, белеү, яратыу/оҡшатыу, теләү, эшләү/уҡыу/өйрәнеү, барыу, булдырыу/алыу, ашау/эсеү). Ҡылымдарҙы үҙгәртеү таблицалары COSYtools битендә.",
-    "author": "JY DM",
-    "reading_time": 6,
-    "cover_image": "",
-    "tags": [
-      "Verbs",
-      "Bashkir",
-      "A1",
-      "14Languages"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-10-verbs-ba.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Мәктәпкә әҙерләнегеҙ",
-    "language": "ba",
-    "translationOf": "top-10-verbs",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Мәктәпкә әҙерләнегеҙ edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e3a8a",
-        "#f59e0b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Caveat"
-      },
-      "layout": "magazine-spread",
-      "motif": "notebook-handwritten",
-      "seed": "top-10-verbs-ba",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-10-verbs-br",
-    "title": "Ar 10 verb pennañ e brezhoneg evit ar re dhazerañ (A1 / A2)",
-    "date": "2026-03-01",
-    "updated": null,
-    "category": "Words",
-    "summary": "Deskit ar 10 verb pennañ e brezhoneg (bezañ, kaout, soñjal, gouzout/anavezout, plijout, c'hoant kaout, labourat/studiñ/deskiñ, mont, gallout, debriñ/evañ). Taolennoù conjugazhon war COSYtools.",
-    "author": "JY DM",
-    "reading_time": 7,
-    "cover_image": "",
-    "tags": [
-      "Verbs",
-      "Breton",
-      "A1",
-      "14Languages"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-10-verbs-br.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Prest evit ar skol",
-    "language": "br",
-    "translationOf": "top-10-verbs",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Prest evit ar skol edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e3a8a",
-        "#f59e0b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Caveat"
-      },
-      "layout": "magazine-spread",
-      "motif": "notebook-handwritten",
-      "seed": "top-10-verbs-br",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-10-verbs-cv",
-    "title": "Чӑваш чӗлхинчи чи кирлӗ 10 глагол (A1 / A2)",
-    "date": "2026-03-01",
-    "updated": null,
-    "category": "Words",
-    "summary": "Тӗп 10 глагола вӗренӗр (пулма, пур пулма, шухӑшлама, пӗлме, кӑмӑллама, тӑвас килме, ӗҫлеме/вӗренме, кайма, пултарасси, ҫиме/ӗҫме). Глагол формисен таблицисем COSYtools битенче.",
-    "author": "JY DM",
-    "reading_time": 6,
-    "cover_image": "",
-    "tags": [
-      "Глаголсем",
-      "Чӑвашла",
-      "A1",
-      "14 чӗлхе"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-10-verbs-cv.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Шкула хатӗрленӗр",
-    "language": "cv",
-    "translationOf": "top-10-verbs",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Шкула хатӗрленӗр edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e3a8a",
-        "#f59e0b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Caveat"
-      },
-      "layout": "magazine-spread",
-      "motif": "notebook-handwritten",
-      "seed": "top-10-verbs-cv",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-10-verbs-de",
-    "title": "Die 10 wichtigsten Verben im Deutschen für Anfänger (A1 / A2)",
-    "date": "2026-03-01",
-    "updated": null,
-    "category": "Words",
-    "summary": "Lernen Sie die ersten 10 Grundverben im Deutschen (sein, haben, denken, wissen/kennen, mögen/gefallen, wollen/möchte, arbeiten/studieren/lernen, gehen, können, essen/trinken). Konjugationstabellen sind auf COSYtools abrufbar.",
-    "author": "JY DM",
-    "reading_time": 36,
-    "cover_image": "",
-    "tags": [
-      "Verbs",
-      "German",
-      "A1",
-      "14Languages"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-10-verbs-de.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Mach dich bereit für die Schule",
-    "language": "de",
-    "translationOf": "top-10-verbs",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Mach dich bereit für die Schule edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e3a8a",
-        "#f59e0b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Caveat"
-      },
-      "layout": "magazine-spread",
-      "motif": "notebook-handwritten",
-      "seed": "top-10-verbs-de",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-10-verbs-el",
-    "title": "Τα 10 Βασικά Ρήματα στην Ελληνική Γλώσσα για Αρχάριους (A1 / A2)",
-    "date": "2026-03-01",
-    "updated": null,
-    "category": "Words",
-    "summary": "Μάθετε τα πρώτα 10 βασικά ρήματα (είμαι, έχω, νομίζω/σκέφτομαι, ξέρω/γνωρίζω, μου αρέσει/αγαπώ, θέλω/θα ήθελα, δουλεύω/σπουδάζω/μαθαίνω, πηγαίνω/πάω, μπορώ, τρώω/πίνω). Πίνακες κλίσης στο COSYtools.",
-    "author": "JY DM",
-    "reading_time": 37,
-    "cover_image": "",
-    "tags": [
-      "Verbs",
-      "Greek",
-      "A1",
-      "14Languages"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-10-verbs-el.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Get ready for school",
-    "language": "el",
-    "translationOf": "top-10-verbs",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Get ready for school edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e3a8a",
-        "#f59e0b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Caveat"
-      },
-      "layout": "magazine-spread",
-      "motif": "notebook-handwritten",
-      "seed": "top-10-verbs-el",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-10-verbs-en",
-    "title": "Top 10 Essential English Verbs for Absolute Beginners (A1 / A2 Master Guide)",
-    "date": "2026-03-01",
-    "updated": null,
-    "category": "Words",
-    "summary": "A complete magazine spread for absolute beginners discovering English. Master the top 10 core verbs step-by-step (be, have, think, know, like, want/would like, work/study/learn, go/be going to, can, eat/drink) with full conjugations, usage patterns, and real-world sentence frames.",
-    "author": "JY DM",
-    "reading_time": 44,
-    "cover_image": "",
-    "tags": [
-      "Verbs",
-      "English",
-      "A1",
-      "14Languages"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-10-verbs-en.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Get ready for school",
-    "language": "en",
-    "translationOf": "top-10-verbs",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Get ready for school edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e3a8a",
-        "#f59e0b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Caveat"
-      },
-      "layout": "magazine-spread",
-      "motif": "notebook-handwritten",
-      "seed": "top-10-verbs-en",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-10-verbs-es",
-    "title": "Los 10 verbos esenciales en español para principiantes (A1 / A2)",
-    "date": "2026-03-01",
-    "updated": null,
-    "category": "Words",
-    "summary": "Aprende los primeros 10 verbos fundamentales en español (ser/estar, tener, pensar, saber/conocer, gustar, querer/quisiera, trabajar/estudiar/aprender, ir/ir a, poder, comer/beber). Conjugaciones consultables en COSYtools.",
-    "author": "JY DM",
-    "reading_time": 40,
-    "cover_image": "",
-    "tags": [
-      "Verbs",
-      "Spanish",
-      "A1",
-      "14Languages"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-10-verbs-es.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Prepárate para la escuela",
-    "language": "es",
-    "translationOf": "top-10-verbs",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Prepárate para la escuela edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e3a8a",
-        "#f59e0b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Caveat"
-      },
-      "layout": "magazine-spread",
-      "motif": "notebook-handwritten",
-      "seed": "top-10-verbs-es",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-10-verbs-fr",
-    "title": "Les 10 verbes essentiels en français pour débutants (A1 / A2)",
-    "date": "2026-03-01",
-    "updated": null,
-    "category": "Words",
-    "summary": "Apprenez les 10 premiers verbes fondamentaux en français (être, avoir, penser, savoir/connaître, aimer, vouloir/aimerait, travailler/étudier/apprendre, aller/futur proche, pouvoir, manger/boire). Conjugaisons consultables sur COSYtools. Avec mini-dialogues, exercices corrigés, la négation, les questions et la combinaison de deux verbes.",
-    "author": "JY DM",
-    "reading_time": 52,
-    "cover_image": "",
-    "tags": [
-      "Verbs",
-      "French",
-      "A1",
-      "14Languages"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-10-verbs-fr.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Get ready for school",
-    "language": "fr",
-    "translationOf": "top-10-verbs",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Get ready for school edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e3a8a",
-        "#f59e0b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Caveat"
-      },
-      "layout": "magazine-spread",
-      "motif": "notebook-handwritten",
-      "seed": "top-10-verbs-fr",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-10-verbs-hy",
-    "title": "Հայերենի 10 հիմնական բայերը սկսնակների համար (A1 / A2)",
-    "date": "2026-03-01",
-    "updated": null,
-    "category": "Words",
-    "summary": "Սովորեք առաջին 10 հիմնական բայերը (լինել, ունենալ, մտածել, իմանալ/ճանաչել, սիրել, ուզել, աշխատել/սովորել, գնալ, կարողանալ, ուտել/խմել)։ Խոնարհման աղյուսակները հասանելի են COSYtools-ում։",
-    "author": "JY DM",
-    "reading_time": 11,
-    "cover_image": "",
-    "tags": [
-      "Verbs",
-      "Armenian",
-      "A1",
-      "14Languages"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-10-verbs-hy.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Պատրաստվեք դպրոցին",
-    "language": "hy",
-    "translationOf": "top-10-verbs",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Պատրաստվեք դպրոցին edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e3a8a",
-        "#f59e0b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Caveat"
-      },
-      "layout": "magazine-spread",
-      "motif": "notebook-handwritten",
-      "seed": "top-10-verbs-hy",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-10-verbs-it",
-    "title": "I 10 verbi essenziali in italiano per principianti (A1 / A2)",
-    "date": "2026-03-01",
-    "updated": null,
-    "category": "Words",
-    "summary": "Impara i primi 10 verbi fondamentali della lingua italiana (essere, avere, pensare, sapere/conoscere, piacere, volere/vorrei, lavorare/studiare/imparare, andare, potere, mangiare/bere). Coniugazioni consultabili su COSYtools.",
-    "author": "JY DM",
-    "reading_time": 29,
-    "cover_image": "",
-    "tags": [
-      "Verbs",
-      "Italian",
-      "A1",
-      "14Languages"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-10-verbs-it.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Get ready for school",
-    "language": "it",
-    "translationOf": "top-10-verbs",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Get ready for school edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e3a8a",
-        "#f59e0b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Caveat"
-      },
-      "layout": "magazine-spread",
-      "motif": "notebook-handwritten",
-      "seed": "top-10-verbs-it",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-10-verbs-ka",
-    "title": "10 ძირითადი ზმნა ქართულ ენაში დამწყებთათვის (A1 / A2)",
-    "date": "2026-03-01",
-    "updated": null,
-    "category": "Words",
-    "summary": "ისწავლეთ პირველი 10 ძირითადი ზმნა (ყოფნა, ქონა/ყოლა, ფიქრი, ცოდნა/ცნობა, მოწონება/სიყვარული, ნდომა, მუშაობა/სწავლა, წასვლა, შეძლება, ჭამა/სმა). უღვლილების ცხრილები იხილეთ COSYtools-ზე.",
-    "author": "JY DM",
-    "reading_time": 9,
-    "cover_image": "",
-    "tags": [
-      "Verbs",
-      "Georgian",
-      "A1",
-      "14Languages"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-10-verbs-ka.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "მოემზადეთ სკოლისთვის",
-    "language": "ka",
-    "translationOf": "top-10-verbs",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine მოემზადეთ სკოლისთვის edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e3a8a",
-        "#f59e0b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Caveat"
-      },
-      "layout": "magazine-spread",
-      "motif": "notebook-handwritten",
-      "seed": "top-10-verbs-ka",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-10-verbs-pt",
-    "title": "Os 10 verbos essenciais em português para principiantes (A1 / A2)",
-    "date": "2026-03-01",
-    "updated": null,
-    "category": "Words",
-    "summary": "Aprenda os primeiros 10 verbos fundamentais em português (ser/estar, ter, pensar, saber/conhecer, gostar, querer/gostaria, trabalhar/estudar/aprender, ir/ir a, poder, comer/beber). Tabelas de conjugação no COSYtools.",
-    "author": "JY DM",
-    "reading_time": 39,
-    "cover_image": "",
-    "tags": [
-      "Verbs",
-      "Portuguese",
-      "A1",
-      "14Languages"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-10-verbs-pt.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Prepare-se para a escola",
-    "language": "pt",
-    "translationOf": "top-10-verbs",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Prepare-se para a escola edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e3a8a",
-        "#f59e0b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Caveat"
-      },
-      "layout": "magazine-spread",
-      "motif": "notebook-handwritten",
-      "seed": "top-10-verbs-pt",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-10-verbs-ru",
-    "title": "Топ-10 главных глаголов русского языка для начинающих (A1 / A2)",
-    "date": "2026-03-01",
-    "updated": null,
-    "category": "Words",
-    "summary": "Освойте первые 10 базовых глаголов русского языка (быть, иметь/у меня есть, думать, знать, нравиться, хотеть, работать/учиться/изучать, идти/ехать, мочь, есть/пить). Таблицы спряжения доступны на COSYtools.",
-    "author": "JY DM",
-    "reading_time": 24,
-    "cover_image": "",
-    "tags": [
-      "Verbs",
-      "Russian",
-      "A1",
-      "14Languages"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-10-verbs-ru.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Get ready for school",
-    "language": "ru",
-    "translationOf": "top-10-verbs",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Get ready for school edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e3a8a",
-        "#f59e0b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Caveat"
-      },
-      "layout": "magazine-spread",
-      "motif": "notebook-handwritten",
-      "seed": "top-10-verbs-ru",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-10-verbs-tt",
-    "title": "Татар теле буенча иң мөһим 10 фигыль (A1 / A2)",
-    "date": "2026-03-01",
-    "updated": null,
-    "category": "Words",
-    "summary": "Алдан килгән 10 төп фигыльне өйрәнегез (булу, бар булу, уйлау, белү, ярату/ошату, теләү, эшләү/уку/өйрәнү, бару, булдыру/алу, ашау/эчү). Фигыльләрне төрләндерү җадвәле COSYtools битендә.",
-    "author": "JY DM",
-    "reading_time": 6,
-    "cover_image": "",
-    "tags": [
-      "Verbs",
-      "Tatar",
-      "A1",
-      "14Languages"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-10-verbs-tt.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Мәктәпкә әзерләнегез",
-    "language": "tt",
-    "translationOf": "top-10-verbs",
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Мәктәпкә әзерләнегез edition.",
-    "audio_podcast": false,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e3a8a",
-        "#f59e0b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Caveat"
-      },
-      "layout": "magazine-spread",
-      "motif": "notebook-handwritten",
-      "seed": "top-10-verbs-tt",
-      "coverOverride": null
-    }
-  },
-  {
-    "slug": "top-10-verbs",
-    "title": "Top 10 Essential Verbs for Absolute Beginners (A1) across All 14 Languages",
-    "date": "2026-03-01",
-    "updated": null,
-    "category": "Words",
-    "summary": "The 10 essential verbs every beginner needs first: be, have, think, know, like, want/would like, work/study (learn), go/be going to, can, eat/drink, linked directly across all 14 target languages with rich usages and sentence frames.",
-    "author": "JY DM",
-    "reading_time": 4,
-    "cover_image": "",
-    "tags": [
-      "ResourceList",
-      "Verbs",
-      "A1",
-      "14Languages"
-    ],
-    "featured": false,
-    "type": "post",
-    "url": "top-10-verbs.html",
-    "issue_volume": "Vol. 2026.08",
-    "issue_title": "Get ready for school",
-    "language": "en",
-    "translationOf": null,
-    "content_type": "issue-article",
-    "cefr_level": "A1 / A2",
-    "vibe": "Editorial Vibe",
-    "founder_notes": "Target-language guidance by JY DM for COSYmagazine Get ready for school edition.",
-    "audio_podcast": true,
-    "artDirection": {
-      "palette": [
-        "#0d9488",
-        "#faf7f2",
-        "#1e3a8a",
-        "#f59e0b"
-      ],
-      "fonts": {
-        "display": "Fraunces",
-        "text": "Commissioner",
-        "accent": "Caveat"
-      },
-      "layout": "magazine-spread",
-      "motif": "notebook-handwritten",
-      "seed": "top-10-verbs",
       "coverOverride": null
     }
   }
