@@ -13,9 +13,9 @@
     "label": "Numéro 01"
   },
   "date": "2027-02-01",
-  "title": "Entretien avec James : avoir quatorze ans dans une classe de langue",
-  "kicker": "ENTRETIEN · A2–C1 · ANNÉES D’ÉCOLE",
-  "dek": "James revient sur ses quatorze ans : sécher l’algèbre et la géométrie, la pression des notes, les professeurs qui l’ont aidé, l’hésitation d’Irina Viktorovna aux examens d’État et celle qui lui a fait détester les maths.",
+  "title": "Entretien : les années d’école — James sur la classe d’où il vient",
+  "kicker": "CAHIER DES SOUVENIRS D’ÉCOLE",
+  "dek": "Avant d’enseigner à quiconque, il était celui du fond de la classe qui espérait ne pas être interrogé. Le récit du fondateur sur la langue qu’on lui a imposée, la pression qui arrivait avec chaque bulletin, le professeur qui a changé la température de la pièce, et les années passées loin des langues avant son retour. Entretien par Alfinur M.",
   "tags": [
     "Fondateur",
     "École",
@@ -58,8 +58,8 @@
   "blocks": [
     {
       "type": "paragraph",
-      "text": "Avant COSYlanguages, avant l’enseignement, avant tout cela — quel élève James était-il dans une classe de langue à quatorze ans ? Nous sommes revenus aux notes, aux cours particuliers, à l’obsession pour Lady Gaga et aux professeurs restés en mémoire.",
-      "say": "Avant COSYlanguages, avant l’enseignement, avant tout cela — quel élève James était-il dans une classe de langue à quatorze ans ? Nous sommes revenus aux notes, aux cours particuliers, à l’obsession pour Lady Gaga et aux professeurs restés en mémoire."
+      "text": "Avant la méthode, avant le magazine, avant tout cela, il y avait un garçon dans une salle de classe à qui l’on posait une question à laquelle il ne pouvait pas répondre. Cet entretien est le récit du fondateur sur cette salle : la langue qu’on lui a imposée, la pression qui arrivait avec chaque bulletin, le professeur qui a changé la température de la pièce, et les années passées loin des langues avant son retour. Les professeurs ne sont pas nommés ici, et les souvenirs sont les siens — c’est un récit personnel, pas le portrait de quelqu’un d’autre.",
+      "say": "Avant la méthode, avant le magazine, avant tout cela, il y avait un garçon dans une salle de classe à qui l’on posait une question à laquelle il ne pouvait pas répondre. Cet entretien est le récit du fondateur sur cette salle : la langue qu’on lui a imposée, la pression qui arrivait avec chaque bulletin, le professeur qui a changé la température de la pièce, et les années passées loin des langues avant son retour. Les professeurs ne sont pas nommés ici, et les souvenirs sont les siens — c’est un récit personnel, pas le portrait de quelqu’un d’autre."
     },
     {
       "type": "paragraph",
@@ -74,13 +74,13 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Partie I : La classe",
-      "say": "Partie I : La classe"
+      "text": "Partie I : La salle d’où il vient",
+      "say": "Partie I : La salle d’où il vient"
     },
     {
       "type": "paragraph",
-      "text": "**ALFINUR M. :** Avant COSYlanguages, avant l’enseignement, avant tout cela — quel élève étiez-vous dans une classe de langue à quatorze ans ?",
-      "say": "Alfinur M. : Avant COSYlanguages, avant l’enseignement, avant tout cela — quel élève étiez-vous dans une classe de langue à quatorze ans ?"
+      "text": "**ALFINUR M. :** Avant COSYlanguages, avant l’enseignement, avant tout cela — quel élève étiez-vous dans une classe de langue à quatorze ans ?",
+      "say": "Alfinur M. : Avant COSYlanguages, avant l’enseignement, avant tout cela — quel élève étiez-vous dans une classe de langue à quatorze ans ?"
     },
     {
       "type": "paragraph",
@@ -110,18 +110,18 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Partie II : Les professeurs",
-      "say": "Partie II : Les professeurs"
+      "text": "Partie II : Le professeur qui a changé la température",
+      "say": "Partie II : Le professeur qui a changé la température"
     },
     {
       "type": "paragraph",
-      "text": "**ALFINUR M. :** Y a-t-il eu un professeur qui vous a aidé ? Qu’a-t-il fait que les autres ne faisaient pas ?",
-      "say": "Alfinur M. : Y a-t-il eu un professeur qui vous a aidé ? Qu’a-t-il fait que les autres ne faisaient pas ?"
+      "text": "**ALFINUR M. :** Y a-t-il eu un professeur qui vous a aidé ? Qu’a-t-il fait que les autres ne faisaient pas ?",
+      "say": "Alfinur M. : Y a-t-il eu un professeur qui vous a aidé ? Qu’a-t-il fait que les autres ne faisaient pas ?"
     },
     {
       "type": "paragraph",
-      "text": "**JAMES :** Deux professeurs me viennent à l’esprit : Irina Viktorovna, mon professeur d’anglais, et Natalia Gennadievna, mon professeur de littérature russe. Elles m’ont motivé à progresser parce qu’elles étaient douces, d’une certaine manière. Elles m’ont aidé à surmonter mes problèmes et mes limites. D’un autre côté, elles ont aussi essayé de me limiter — mais dans l’ensemble, elles m’ont vraiment aidé.",
-      "say": "James : Deux professeurs me viennent à l’esprit : Irina Viktorovna, mon professeur d’anglais, et Natalia Gennadievna, mon professeur de littérature russe. Elles m’ont motivé à progresser parce qu’elles étaient douces, d’une certaine manière. Elles m’ont aidé à surmonter mes problèmes et mes limites. D’un autre côté, elles ont aussi essayé de me limiter — mais dans l’ensemble, elles m’ont vraiment aidé."
+      "text": "**JAMES :** Deux professeurs me viennent à l’esprit : mon professeur d’anglais et mon professeur de littérature russe. Elles m’ont motivé à progresser parce qu’elles étaient douces, d’une certaine manière. Elles m’ont aidé à surmonter mes problèmes et mes limites. D’un autre côté, elles ont aussi essayé de me limiter — mais dans l’ensemble, elles m’ont vraiment aidé.",
+      "say": "James : Deux professeurs me viennent à l’esprit : mon professeur d’anglais et mon professeur de littérature russe. Elles m’ont motivé à progresser parce qu’elles étaient douces, d’une certaine manière. Elles m’ont aidé à surmonter mes problèmes et mes limites. D’un autre côté, elles ont aussi essayé de me limiter — mais dans l’ensemble, elles m’ont vraiment aidé."
     },
     {
       "type": "paragraph",
@@ -130,14 +130,14 @@
     },
     {
       "type": "paragraph",
-      "text": "**JAMES** *(marque une pause) :* Je me souviens des mots plus que des scènes. Quand j’ai choisi l’anglais pour les examens d’État, Irina Viktorovna a hésité. Je ne l’ai pas vu moi-même ; ce sont mes parents qui me l’ont raconté. Cette hésitation est restée. J’étais un rebelle, alors je me suis poussé et j’ai essayé d’éviter tous les points négatifs. Mais la professeure qui ne m’a vraiment pas aidé, c’est Irina Vladislavovna, ma professeure de maths et de géométrie. C’était une personne extrêmement compliquée. Je peux apprécier certains moments avec elle aujourd’hui, mais honnêtement, elle m’a fait détester les mathématiques et la géométrie.",
-      "say": "James, après une pause : Je me souviens des mots plus que des scènes. Quand j’ai choisi l’anglais pour les examens d’État, Irina Viktorovna a hésité. Je ne l’ai pas vu moi-même ; ce sont mes parents qui me l’ont raconté. Cette hésitation est restée. J’étais un rebelle, alors je me suis poussé et j’ai essayé d’éviter tous les points négatifs. Mais la professeure qui ne m’a vraiment pas aidé, c’est Irina Vladislavovna, ma professeure de maths et de géométrie. C’était une personne extrêmement compliquée. Je peux apprécier certains moments avec elle aujourd’hui, mais honnêtement, elle m’a fait détester les mathématiques et la géométrie."
+      "text": "**JAMES** *(marque une pause) :* Je me souviens des mots plus que des scènes. Quand j’ai choisi l’anglais pour les examens d’État, mon professeur d’anglais a hésité. Je ne l’ai pas vu moi-même ; ce sont mes parents qui me l’ont raconté. Cette hésitation est restée. J’étais un rebelle, alors je me suis poussé et j’ai essayé d’éviter tous les points négatifs. Mais la professeure qui ne m’a vraiment pas aidé, c’est ma professeure de maths et de géométrie. C’était une personne extrêmement compliquée. Je peux apprécier certains moments avec elle aujourd’hui, mais honnêtement, elle m’a fait détester les mathématiques et la géométrie.",
+      "say": "James, après une pause : Je me souviens des mots plus que des scènes. Quand j’ai choisi l’anglais pour les examens d’État, mon professeur d’anglais a hésité. Je ne l’ai pas vu moi-même ; ce sont mes parents qui me l’ont raconté. Cette hésitation est restée. J’étais un rebelle, alors je me suis poussé et j’ai essayé d’éviter tous les points négatifs. Mais la professeure qui ne m’a vraiment pas aidé, c’est ma professeure de maths et de géométrie. C’était une personne extrêmement compliquée. Je peux apprécier certains moments avec elle aujourd’hui, mais honnêtement, elle m’a fait détester les mathématiques et la géométrie."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Partie III : Le monde réel",
-      "say": "Partie III : Le monde réel"
+      "text": "Partie III : Partir, et revenir",
+      "say": "Partie III : Partir, et revenir"
     },
     {
       "type": "paragraph",
@@ -151,8 +151,8 @@
     },
     {
       "type": "paragraph",
-      "text": "**ALFINUR M. :** Vous avez arrêté, et des années plus tard, vous êtes revenu. Qu’est-ce qui a rendu ce retour possible ?",
-      "say": "Alfinur M. : Vous avez arrêté, et des années plus tard, vous êtes revenu. Qu’est-ce qui a rendu ce retour possible ?"
+      "text": "**ALFINUR M. :** Vous avez arrêté, et des années plus tard, vous êtes revenu. Qu’est-ce qui a rendu le retour possible ?",
+      "say": "Alfinur M. : Vous avez arrêté, et des années plus tard, vous êtes revenu. Qu’est-ce qui a rendu le retour possible ?"
     },
     {
       "type": "paragraph",
@@ -171,9 +171,9 @@
     },
     {
       "type": "pullquote",
-      "quote": "La seule vraie limite, c’est ton cerveau et ta propre vision.",
+      "quote": "Je n’ai pas échoué dans cette langue. J’ai échoué dans la façon dont on me l’a enseignée, et j’ai passé des années à croire que c’était la même chose.",
       "attribution": "James (JY DM), fondateur de COSYlanguages",
-      "say": "La seule vraie limite, c’est ton cerveau et ta propre vision."
+      "say": "Je n’ai pas échoué dans cette langue. J’ai échoué dans la façon dont on me l’a enseignée, et j’ai passé des années à croire que c’était la même chose."
     },
     {
       "type": "paragraph",
@@ -183,7 +183,7 @@
     {
       "type": "culture-bite",
       "title": "Une bonne question de recherche",
-      "content": "Un seul enseignant bienveillant dans les premières années d’apprentissage prédit-il le retour à la langue après une longue pause ?"
+      "content": "Si l’on demande à des adultes qui décrivent une expérience scolaire décourageante de raconter un souvenir de classe dans la langue cible, ce récit change-t-il leur envie de parler lors de la séance suivante — et dans quel sens ?"
     }
   ]
 }
