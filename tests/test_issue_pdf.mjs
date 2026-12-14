@@ -121,8 +121,9 @@ test('quiz options print as a list instead of being hidden as interactive chrome
   const html = await buildHtml('2026.08', 'en');
   assert.ok(/\.quiz-option-btn\s*\{[^}]*display:\s*list-item/.test(html),
     'quiz options are study content and must survive print');
-  const hidden = /([^{}]+)\{[^}]*display:\s*none[^}]*\}/g;
-  for (const [, selectors] of html.matchAll(hidden)) {
+  const css = [...html.matchAll(/<style[^>]*>([\s\S]*?)<\/style>/g)].map((m) => m[1]).join('\n');
+  for (const [, selectors, declarations] of css.matchAll(/([^{}]+)\{([^{}]*)\}/g)) {
+    if (!/display:\s*none/.test(declarations)) continue;
     assert.ok(!/(^|,)\s*button\b/.test(selectors),
       `print CSS must not hide every <button>: ${selectors.trim()}`);
   }

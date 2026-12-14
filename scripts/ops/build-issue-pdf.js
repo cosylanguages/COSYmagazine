@@ -16,7 +16,6 @@
 const fs = require('fs');
 const path = require('path');
 const { pathToFileURL } = require('url');
-const { chromium } = require('playwright');
 
 const { renderBlockToHtml } = require('../build/lib/blocks.js');
 const { escapeHtml } = require('../build/lib/text.js');
@@ -1705,21 +1704,21 @@ async function buildHtml(volume, lang) {
   ${issueVibe ? `<p class="contents-intro">${escapeHtml(issueVibe)}</p>` : ''}
   <div class="toc-grid">
     ${tocItems.map((item) => `<div class="toc-item">
-      <span data-toc-page="${escapeHtml(item.post.slug)}" data-toc-pad="2" class="toc-pages">${item.words.toLocaleString('en-US')}</span>
+      <span data-toc-page="${escapeHtml(item.post.slug)}" data-toc-pad="2" class="toc-pages">${item.words.toLocaleString('en-US')} ${escapeHtml(wordsUnit)}</span>
       <div>
         <span class="toc-sec">${escapeHtml(sectionName(item.post))}</span>
         <span class="toc-title">${escapeHtml(item.post.title)}</span>
       </div>
     </div>`).join('')}
     <div class="toc-item toc-backmatter">
-      <span data-toc-page="__backmatter__" data-toc-pad="2" class="toc-pages">${blueprint.elements.length}</span>
+      <span data-toc-page="__backmatter__" data-toc-pad="2" class="toc-pages">—</span>
       <div>
         <span class="toc-sec">${escapeHtml(blueprintLabel)}</span>
         <span class="toc-title">${escapeHtml(blueprint.title)}</span>
       </div>
     </div>
     ${studyEntries.length ? `<div class="toc-item toc-backmatter">
-      <span data-toc-page="__wordindex__" data-toc-pad="2" class="toc-pages">${studyEntries.length}</span>
+      <span data-toc-page="__wordindex__" data-toc-pad="2" class="toc-pages">—</span>
       <div>
         <span class="toc-sec">${escapeHtml(wordIndexLabel)}</span>
         <span class="toc-title">${escapeHtml(wordIndexLabel)}</span>
@@ -2203,6 +2202,7 @@ function runningDesks(volume, lang, posts, located, sparse, pageCount) {
 async function buildPdf(volume, lang, outPath, keepHtml) {
   const title = localizedIssueTitle(volume, lang) || volume;
   const label = editionLabel(volume, lang);
+  const { chromium } = require('playwright');
   const html = await buildHtml(volume, lang);
   const coverHtml = await buildCoverHtml(volume, lang, title);
   const htmlPath = outPath.replace(/\.pdf$/i, '.html');
