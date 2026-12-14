@@ -439,13 +439,13 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
 /* ---- Editorial blueprint (back matter) ---- */
 .bp-intro { font-size: 9.6pt; line-height: 1.45; color: #4A3E35; margin: 0 0 5mm; max-width: 168mm; }
 .bp-list { column-count: 3; column-gap: 6mm; }
-.bp-item { break-inside: avoid; margin: 0 0 2.2mm; }
+.bp-item { break-inside: avoid; margin: 0 0 1.4mm; }
 .bp-num {
   font-family: __SANS__; font-size: 6.4pt; font-weight: 700; letter-spacing: .14em;
   text-transform: uppercase; color: #A2532F;
 }
 .bp-title { font-size: 9.6pt; font-weight: 700; margin: .4mm 0 .5mm; }
-.bp-desc { font-size: 7.7pt; line-height: 1.3; color: #4A3E35; margin: 0; }
+.bp-desc { font-size: 7.6pt; line-height: 1.24; color: #4A3E35; margin: 0; }
 
 /* ---- Lexicon cards (the A1 vocabulary chains) ---- */
 .lex-card {

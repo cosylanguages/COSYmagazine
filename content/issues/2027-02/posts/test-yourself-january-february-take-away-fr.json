@@ -14,7 +14,7 @@
   "date": "2027-02-01",
   "title": "Testez-vous : qu’avez-vous retenu ?",
   "kicker": "TESTEZ-VOUS · A2–C1",
-  "dek": "Six mots, quatre affirmations, deux choix, deux trous et deux choses à dire et à écrire. La clé est imprimée à l’envers au bas de la page.",
+  "dek": "Six mots, quatre affirmations, deux choix, deux trous et deux choses à dire et à écrire. La clé est imprimée au bas de la page.",
   "tags": [
     "Test",
     "Révision",
@@ -44,8 +44,8 @@
   "blocks": [
     {
       "type": "paragraph",
-      "text": "Six mots, quatre affirmations, deux choix, deux trous et deux choses à dire et à écrire. La clé est imprimée à l’envers au bas de la page.",
-      "say": "Six mots, quatre affirmations, deux choix, deux trous et deux choses à dire et à écrire. La clé est imprimée à l’envers au bas de la page."
+      "text": "Ce n’est pas un examen. C’est une façon de découvrir quels mots de ce numéro sont restés avec vous — et lesquels méritent un autre regard. Parcourez les cinq parties dans l’ordre, puis vérifiez la clé au bas de la page.",
+      "say": "Ce n’est pas un examen. C’est une façon de découvrir quels mots de ce numéro sont restés avec vous — et lesquels méritent un autre regard. Parcourez les cinq parties dans l’ordre, puis vérifiez la clé au bas de la page."
     },
     {
       "type": "heading",
