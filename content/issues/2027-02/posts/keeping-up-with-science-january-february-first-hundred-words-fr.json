@@ -1,0 +1,103 @@
+{
+  "id": "post-keeping-up-with-science-january-february-first-hundred-words-fr",
+  "slug": "keeping-up-with-science-january-february-first-hundred-words-fr",
+  "language": "fr",
+  "desk": "Words",
+  "section": "science_expander",
+  "format": "essay",
+  "level": "B1–C2",
+  "issue": {
+    "number": "Vol. 2027.02",
+    "title": "Recommencer",
+    "label": "Numéro 01"
+  },
+  "date": "2027-02-01",
+  "title": "Keeping Up with Science : pourquoi les cent premiers mots valent plus que les mille suivants",
+  "kicker": "SPEAKING CLUB · B1–C2 · OUVRE LE CAHIER DU TOP 100",
+  "dek": "La fréquence n’est pas un raccourci. C’est la forme de la langue, et c’est pourquoi la section de ce numéro se termine avec cent mots plutôt qu’un millier.",
+  "tags": [
+    "Science",
+    "Fréquence",
+    "Vocabulaire",
+    "Janvier–février",
+    "Recommencer"
+  ],
+  "readingTime": 3,
+  "printOrder": 110,
+  "artDirection": {
+    "palette": [
+      "#0F6E56",
+      "#FAF7F2",
+      "#993C1D",
+      "#D97706"
+    ],
+    "fonts": {
+      "display": "Fraunces",
+      "text": "Commissioner",
+      "accent": "Caveat"
+    },
+    "layout": "magazine-spread",
+    "motif": "notebook-handwritten",
+    "seed": "keeping-up-with-science-january-february-first-hundred-words-fr",
+    "coverOverride": null
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "La fréquence des mots dans une langue naturelle est brutalement inégale. Une poignée de mots fait l’essentiel du travail, et la queue est énorme : des milliers d’éléments qui apparaissent une fois sur cent mille. La loi de Zipf décrit la forme ; les professeurs vivent avec la conséquence.",
+      "say": "La fréquence des mots dans une langue naturelle est brutalement inégale. Une poignée de mots fait l’essentiel du travail, et la queue est énorme : des milliers d’éléments qui apparaissent une fois sur cent mille. La loi de Zipf décrit la forme ; les professeurs vivent avec la conséquence."
+    },
+    {
+      "type": "paragraph",
+      "text": "C’est pourquoi la section qui suit imprime cent mots et non mille. Cent éléments bien choisis donnent à un débutant une vraie part du texte et de la parole quotidiens. Les mille suivants donnent un rendement plus faible pour beaucoup plus d’effort — et, surtout, ils retardent le moment où l’apprenant dit quelque chose à voix haute. La liste n’est pas un test. C’est un plancher.",
+      "say": "C’est pourquoi la section qui suit imprime cent mots et non mille. Cent éléments bien choisis donnent à un débutant une vraie part du texte et de la parole quotidiens. Les mille suivants donnent un rendement plus faible pour beaucoup plus d’effort — et, surtout, ils retardent le moment où l’apprenant dit quelque chose à voix haute. La liste n’est pas un test. C’est un plancher."
+    },
+    {
+      "type": "paragraph",
+      "text": "L’arithmétique vaut la peine d’être faite une fois. Si cent éléments couvrent une grande part du texte courant, alors un apprenant qui les possède n’est pas un débutant qui lit du matériel pour débutants — c’est un débutant qui lit la langue. Le vocabulaire restant est surtout constitué de noms qui portent le sujet plutôt que la phrase : les mots que l’on peut chercher sans perdre le fil. C’est pourquoi la liste s’arrête où elle s’arrête, et pourquoi la section qui suit imprime les mots avec des exemples plutôt qu’avec des définitions.",
+      "say": "L’arithmétique vaut la peine d’être faite une fois. Si cent éléments couvrent une grande part du texte courant, alors un apprenant qui les possède n’est pas un débutant qui lit du matériel pour débutants — c’est un débutant qui lit la langue. Le vocabulaire restant est surtout constitué de noms qui portent le sujet plutôt que la phrase : les mots que l’on peut chercher sans perdre le fil. C’est pourquoi la liste s’arrête où elle s’arrête, et pourquoi la section qui suit imprime les mots avec des exemples plutôt qu’avec des définitions."
+    },
+    {
+      "type": "heading",
+      "text": "Vérifiez l’affirmation",
+      "level": 3,
+      "say": "Vérifiez l’affirmation"
+    },
+    {
+      "type": "list-item",
+      "ordered": false,
+      "items": [
+        "B1–B2 : Prenez n’importe quel paragraphe dans votre langue cible. Combien de ses mots figurent sur la liste des cent ?",
+        "B1–B2 : Quels dix mots ajouteriez-vous pour votre propre vie — votre travail, votre famille, votre ville ?",
+        "C1–C2 : « Les listes de fréquence vous apprennent à lire le monde, pas à parler de vous. » Où est-ce vrai, et que faudrait-il pour corriger cela ?",
+        "B1–B2 : Cachez la colonne de droite de n’importe quel article de ce numéro et lisez seulement les cent mots. Combien de l’argument survit ?"
+      ]
+    },
+    {
+      "type": "culture-bite",
+      "title": "Ce pourrait être une bonne question de recherche",
+      "content": "La couverture des cent mots les plus fréquents prédit-elle la volonté de parler dans une conversation non préparée mieux que la taille totale du vocabulaire ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le cahier suit : d’abord les dix verbes, puis les cent mots qu’ils tiennent ensemble.",
+      "say": "Le cahier suit : d’abord les dix verbes, puis les cent mots qu’ils tiennent ensemble."
+    }
+  ],
+  "draft": false,
+  "status": "published",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "Adaptation française du proof anglais.",
+    "ledger": {
+      "quotesVerified": "todo",
+      "claimsAttributed": "todo",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "todo"
+    }
+  },
+  "translationOf": "keeping-up-with-science-january-february-first-hundred-words"
+}

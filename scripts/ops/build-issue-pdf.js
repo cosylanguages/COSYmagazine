@@ -1098,7 +1098,7 @@ function normaliseForSearch(text) {
  * Returns `{ [slug]: page, __backmatter__: page }` in physical page numbers (the cover
  * is page 1), or null when any headline cannot be found.
  */
-async function locateArticles(bodyBytes, articles, backTitle) {
+async function locateArticles(bodyBytes, articles, backTitle, contentsLabel) {
   const pdfjs = await import('pdfjs-dist/legacy/build/pdf.mjs');
   const loadingTask = pdfjs.getDocument({
     data: new Uint8Array(bodyBytes),
@@ -1113,7 +1113,17 @@ async function locateArticles(bodyBytes, articles, backTitle) {
       pages.push(normaliseForSearch(content.items.map((item) => item.str).join('')));
     }
     const located = {};
-    let cursor = 1; // page 1 of the body is the contents page; never match it
+    const titleNeedles = articles.map((article) => normaliseForSearch(article.title));
+    const contentsNeedle = normaliseForSearch(contentsLabel || '');
+    // The contents page repeats every headline, so searching from it would map every
+    // article to page 3. Skip the contents pages before looking for article pages.
+    let cursor = 0;
+    while (cursor < pages.length) {
+      const text = pages[cursor];
+      const headlineHits = titleNeedles.filter((needle) => text.includes(needle)).length;
+      if (text.includes(contentsNeedle) || headlineHits >= 5) cursor += 1;
+      else break;
+    }
     for (const article of [...articles, { slug: '__backmatter__', title: backTitle }]) {
       const needle = normaliseForSearch(article.title);
       let found = -1;
@@ -1262,6 +1272,7 @@ async function buildPdf(volume, lang, outPath, keepHtml) {
 
   const posts = loadEdition(volume, lang);
   const backTitle = blueprintFor(lang).title;
+  const contentsLabel = (i18nDict(lang).catalog || {}).contents || 'Contents';
   let locatedPages = null;
   let sparsePages = null;
 
@@ -1288,7 +1299,7 @@ async function buildPdf(volume, lang, outPath, keepHtml) {
     // read back from that PDF and written in. The second print keeps the same pagination
     // because the numbers occupy a fixed-width column, and the page count is checked to
     // prove it; if anything moved, the word counts stay rather than print wrong numbers.
-    const inspection = await locateArticles(bodyBytes, posts, backTitle);
+    const inspection = await locateArticles(bodyBytes, posts, backTitle, contentsLabel);
     if (inspection) {
       const { located } = inspection;
       const before = countPdfPages(bodyBytes);

@@ -1,0 +1,203 @@
+{
+  "id": "post-crossword-january-february-start-over-en",
+  "slug": "crossword-january-february-start-over-en",
+  "language": "en",
+  "desk": "Culture & Quotes",
+  "section": "thematic_crossword",
+  "format": "quiz",
+  "level": "A2–C1",
+  "issue": {
+    "number": "Vol. 2027.02",
+    "title": "Start Over",
+    "label": "Issue 01"
+  },
+  "date": "2027-02-01",
+  "title": "The New Year Crossword: Begin Again",
+  "kicker": "THE THEMATIC CROSSWORD · A2–C1 · FULL-PAGE SPREAD",
+  "dek": "Eighteen words for a fresh start. Solve it with a partner, and keep the key close by.",
+  "tags": [
+    "Crossword",
+    "Puzzle",
+    "New Year",
+    "Vocabulary",
+    "January–February",
+    "Start Over"
+  ],
+  "readingTime": 10,
+  "printOrder": 210,
+  "artDirection": {
+    "palette": [
+      "#0F6E56",
+      "#FAF7F2",
+      "#993C1D",
+      "#D97706"
+    ],
+    "fonts": {
+      "display": "Fraunces",
+      "text": "Commissioner",
+      "accent": "Caveat"
+    },
+    "layout": "magazine-spread",
+    "motif": "notebook-handwritten",
+    "seed": "crossword-january-february-start-over-en",
+    "coverOverride": null
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Fill the grid together. Read each clue aloud, say the answer before you write it, and notice which words you already trust and which you only half remember.",
+      "say": "Fill the grid together. Read each clue aloud, say the answer before you write it, and notice which words you already trust and which you only half remember."
+    },
+    {
+      "type": "paragraph",
+      "text": "One answer is two words, so its squares run together: it is the experience this issue asks you to name, and the one we hope you will talk about at your speaking club.",
+      "say": "One answer is two words, so its squares run together: it is the experience this issue asks you to name, and the one we hope you will talk about at your speaking club."
+    },
+    {
+      "type": "culture-bite",
+      "title": "This could be a good research question",
+      "content": "Does solving a clue aloud with a partner make a word easier to retrieve a week later than reading the same word silently?"
+    },
+    {
+      "type": "crossword",
+      "title": "The New Year Crossword: Begin Again",
+      "grid": [
+        "########M#########",
+        "#######RETURN#F#L#",
+        "########M####BEGIN",
+        "########O#####A#S#",
+        "###CLASSROOM##R#T#",
+        "####E###Y####B##E#",
+        "####S##R##SPEAKING",
+        "#R##S##E#####D####",
+        "NEUROPLASTICITY###",
+        "#S##N##D#R###R####",
+        "#O#######A#VOICE##",
+        "#L#######U###P####",
+        "#U#C#F###M########",
+        "#T#O#L###ACCENT###",
+        "#I#U#U############",
+        "JOURNEY###########",
+        "#N#A#N############",
+        "###G#T############",
+        "###E##############"
+      ],
+      "across": [
+        {
+          "number": 12,
+          "clue": "What a new language asks of the brain — and why a late start still works",
+          "answer": "NEUROPLASTICITY"
+        },
+        {
+          "number": 6,
+          "clue": "The room this issue keeps returning to",
+          "answer": "CLASSROOM"
+        },
+        {
+          "number": 2,
+          "clue": "What an adult learner does to a language they dropped",
+          "answer": "RETURN"
+        },
+        {
+          "number": 5,
+          "clue": "To start again, badly, today",
+          "answer": "BEGIN"
+        },
+        {
+          "number": 10,
+          "clue": "Half of every conversation, and the half schools skip",
+          "answer": "LISTEN"
+        },
+        {
+          "number": 14,
+          "clue": "The instrument this magazine is built around",
+          "answer": "VOICE"
+        },
+        {
+          "number": 17,
+          "clue": "Not a fault; a place you come from",
+          "answer": "ACCENT"
+        },
+        {
+          "number": 18,
+          "clue": "What language learning is, above all: a fascinating one",
+          "answer": "JOURNEY"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "clue": "Where a word lives until you say it out loud",
+          "answer": "MEMORY"
+        },
+        {
+          "number": 3,
+          "clue": "What the first sentence in a new language so often arrives with",
+          "answer": "FEAR"
+        },
+        {
+          "number": 4,
+          "clue": "Half of every conversation, and the half schools skip",
+          "answer": "LISTEN"
+        },
+        {
+          "number": 7,
+          "clue": "One hour, one page, one idea",
+          "answer": "LESSON"
+        },
+        {
+          "number": 8,
+          "clue": "A language experience that left you humiliated or anxious, so you avoided the language afterwards (3,4)",
+          "answer": "BADTRIP"
+        },
+        {
+          "number": 9,
+          "clue": "Do this aloud in class and nobody hears the accent",
+          "answer": "READ"
+        },
+        {
+          "number": 11,
+          "clue": "A promise made on 1 January: best kept small and kind",
+          "answer": "RESOLUTION"
+        },
+        {
+          "number": 13,
+          "clue": "What one bad lesson can leave behind",
+          "answer": "TRAUMA"
+        },
+        {
+          "number": 15,
+          "clue": "What it takes to say the wrong thing out loud",
+          "answer": "COURAGE"
+        },
+        {
+          "number": 16,
+          "clue": "Not perfect — just willing to keep going",
+          "answer": "FLUENT"
+        }
+      ],
+      "showAnswers": true
+    },
+    {
+      "type": "paragraph",
+      "text": "The key is printed upside down at the foot of the grid. Try not to peek.",
+      "say": "The key is printed upside down at the foot of the grid. Try not to peek."
+    }
+  ],
+  "draft": false,
+  "status": "published",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "Crossword built from the English print proof. Grid regenerated to fit the 18 proof answers.",
+    "ledger": {
+      "quotesVerified": "na",
+      "claimsAttributed": "na",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "todo"
+    }
+  },
+  "translationOf": "crossword-january-february-start-over"
+}

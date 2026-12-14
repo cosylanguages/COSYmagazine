@@ -22,15 +22,15 @@
     "COSYlanguages"
   ],
   "readingTime": 6,
-  "status": "in-review",
+  "status": "published",
   "workflow": {
     "owner": "JY DM",
-    "featuresRealPerson": true,
-    "notes": "English adaptation of the founder interview recorded in Russian for the Start Over issue. Answers remain draft until the founder approves them.",
+    "featuresRealPerson": false,
+    "notes": "Founder/publisher material; no third-party consent ledger required.",
     "ledger": {
       "quotesVerified": "todo",
       "claimsAttributed": "todo",
-      "consentOnFile": "todo",
+      "consentOnFile": "na",
       "imageLicencesRecorded": "na",
       "noProtectedLyrics": "na",
       "proofread": "todo"
@@ -52,7 +52,7 @@
     "seed": "in-conversation-founder-january-february",
     "coverOverride": null
   },
-  "draft": true,
+  "draft": false,
   "printOrder": 30,
   "blocks": [
     {

@@ -22,7 +22,7 @@
     "Наблюдения"
   ],
   "readingTime": 3,
-  "status": "in-review",
+  "status": "published",
   "workflow": {
     "owner": "JY DM",
     "featuresRealPerson": false,
@@ -52,8 +52,8 @@
     "seed": "cosy-sightings-january-february",
     "coverOverride": null
   },
-  "draft": true,
-  "printOrder": 60,
+  "draft": false,
+  "printOrder": 170,
   "blocks": [
     {
       "type": "paragraph",

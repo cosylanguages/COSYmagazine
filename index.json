@@ -1,8 +1,8 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-12-14T16:34:25.517Z",
+  "generatedAt": "2026-12-14T17:14:07.774Z",
   "stats": {
-    "totalPosts": 126,
+    "totalPosts": 177,
     "totalDesks": 13,
     "totalIssues": 7
   },
@@ -146,294 +146,164 @@
   ],
   "posts": [
     {
-      "id": "post-top-10-verbs-part-3-ba",
-      "slug": "top-10-verbs-part-3-ba",
-      "language": "ba",
-      "translationOf": "top-10-verbs-part-3",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2027.02",
-        "title": "Яңынан башлау",
-        "label": "Номер 01"
-      },
-      "date": "2027-02-01",
-      "title": "Башҡорт теле буйынса иң мөһим 10 ҡалыплы ҡылым, 3-се өлөш (A1 / A2)",
-      "kicker": "БАШҠОРТ ТЕЛЕ ГИДЫ — 3-СЕ ӨЛӨШ",
-      "dek": "Иң күп ҡулланылған 10 ҡылым (һайлау/сатып алыу/түләү, истә тотоу/онытыу, һиҙеү, осрашыу, ҡарар итеү, яҙыу/уҡыу/баҫыу, сарф итеү/бушҡа сарф итеү, уйнай, килешеү/килешмәү, ебәреү/алыу). Спряжение таблицалары COSYtools-та.",
-      "tags": [
-        "Verbs",
-        "Bashkir",
-        "A1",
-        "Part3"
-      ],
-      "readingTime": 5,
-      "artDirection": {
-        "palette": [
-          "#059669",
-          "#ecfdf5",
-          "#064e3b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-10-verbs-part-3-ba",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 45
-    },
-    {
-      "id": "post-top-10-verbs-part-3-br",
-      "slug": "top-10-verbs-part-3-br",
-      "language": "br",
-      "translationOf": "top-10-verbs-part-3",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2027.02",
-        "title": "Kregiñ en-dro",
-        "label": "Niverenn 01"
-      },
-      "date": "2027-02-01",
-      "title": "Ar 10 verb pennañ e brezhoneg, Lodennoù 3 (A1 / A2)",
-      "kicker": "KAVADENN AR BREZHONEG — LODENN 3 EUS 3",
-      "dek": "Dizoloit ar 10 verb pennañ war-lerc'h (dibab/prenañ/paeañ, kounaat/ankouaat, santout, kejañ, divizout, skrivañ/lenn/bizskrivañ, dispign/foranañ, c'hoari, bezañ a-du/enep, kas/kaout). Taolennoù treuzfeurmiñ war COSYtools.",
-      "tags": [
-        "Verbs",
-        "Breton",
-        "A1",
-        "Part3"
-      ],
-      "readingTime": 6,
-      "artDirection": {
-        "palette": [
-          "#059669",
-          "#ecfdf5",
-          "#064e3b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-10-verbs-part-3-br",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 45
-    },
-    {
-      "id": "post-top-10-verbs-part-3-cv",
-      "slug": "top-10-verbs-part-3-cv",
-      "language": "cv",
-      "translationOf": "top-10-verbs-part-3",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2027.02",
-        "title": "Ҫӗнӗрен пуҫла",
-        "label": "Номер 01"
-      },
-      "date": "2027-02-01",
-      "title": "Чӑваш чӗлхинчи чи кирлӗ 10 глагол, 3-мӗш пайӗ (A1 / A2)",
-      "kicker": "ЧӐВАШ ЧӖЛХИН ГИДӖ — 3-МӖШ ПАЙӖ",
-      "dek": "Малаллахи 10 тӗп глагол (суйласси/туянасси/тӳлесси, асра тырасси/унтӑрасси, туясси, тӗл пуласси, йышӑнасси, ҫырасси/вуламасси/пичетлесси, тӑкакласси/ахаль тӑкакласси, вылясси, килӗшесси, ярасси/илесси). Глагол формисен таблицисем COSYtools-ра.",
-      "tags": [
-        "Глаголсем",
-        "Чӑвашла",
-        "A1",
-        "3-мӗш пай"
-      ],
-      "readingTime": 5,
-      "artDirection": {
-        "palette": [
-          "#059669",
-          "#ecfdf5",
-          "#064e3b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-10-verbs-part-3-cv",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 45
-    },
-    {
-      "id": "post-top-10-verbs-part-3-de",
-      "slug": "top-10-verbs-part-3-de",
-      "language": "de",
-      "translationOf": "top-10-verbs-part-3",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2027.02",
-        "title": "Neu anfangen",
-        "label": "Ausgabe 01"
-      },
-      "date": "2027-02-01",
-      "title": "Die 10 wichtigsten Verben im Deutschen, Teil 3 (A1 / A2)",
-      "kicker": "DEUTSCHER VERBEN-LEITFADEN — TEIL 3 VON 3",
-      "dek": "Entdecken Sie die nächsten 10 Verben (wählen/kaufen/bezahlen, erinnern/vergessen, sich fühlen, treffen, entscheiden, schreiben/lesen/tippen, ausgeben/verschwenden, spielen, zustimmen/widersprechen, senden/bekommen). Konjugationstabellen auf COSYtools.",
-      "tags": [
-        "Verbs",
-        "German",
-        "A1",
-        "Part3"
-      ],
-      "readingTime": 38,
-      "artDirection": {
-        "palette": [
-          "#059669",
-          "#ecfdf5",
-          "#064e3b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-10-verbs-part-3-de",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 45
-    },
-    {
-      "id": "post-top-10-verbs-part-3-el",
-      "slug": "top-10-verbs-part-3-el",
-      "language": "el",
-      "translationOf": "top-10-verbs-part-3",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2027.02",
-        "title": "Ξεκινώ από την αρχή",
-        "label": "Τεύχος 01"
-      },
-      "date": "2027-02-01",
-      "title": "Τα 10 βασικά ρήματα στα Ελληνικά, Μέρος 3 (A1 / A2)",
-      "kicker": "ΟΔΗΓΟΣ ΕΛΛΗΝΙΚΩΝ — ΜΕΡΟΣ 3 ΑΠΟ 3",
-      "dek": "Ανακαλύψτε τα επόμενα 10 βασικά ρήματα (επιλέγω/αγοράζω/πληρώνω, θυμάμαι/ξεχνώ, νιώθω, συναντώ, αποφασίζω, γράφω/διαβάζω/πληκτρολογώ, ξοδεύω/σπαταλώ, παίζω, συμφωνώ/διαφωνώ, στέλνω/παίρνω). Πίνακες κλίσης στο COSYtools.",
-      "tags": [
-        "Verbs",
-        "Greek",
-        "A1",
-        "Part3"
-      ],
-      "readingTime": 44,
-      "artDirection": {
-        "palette": [
-          "#059669",
-          "#ecfdf5",
-          "#064e3b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-10-verbs-part-3-el",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 45
-    },
-    {
-      "id": "post-top-10-verbs-part-3-en",
-      "slug": "top-10-verbs-part-3-en",
+      "id": "post-cosy-sightings-january-february-new-year-en",
+      "slug": "cosy-sightings-january-february-new-year-en",
       "language": "en",
-      "translationOf": "top-10-verbs-part-3",
       "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
+      "section": "cosy_sightings",
+      "format": "essay",
+      "level": "A1–C1",
       "issue": {
         "number": "Vol. 2027.02",
         "title": "Start Over",
         "label": "Issue 01"
       },
       "date": "2027-02-01",
-      "title": "Top 10 Essential Verbs in English, Part 3 (CEFR A1 / A2)",
-      "kicker": "ENGLISH CORE GUIDE — PART 3 OF 3",
-      "dek": "Master the third 10 high-frequency verbs in English: choose/buy/pay, remember/forget, feel, meet, decide (don't say 'decide a problem'), write/read/type, spend/waste, play (all variations), agree/disagree, and send/get. Conjugation tables on COSYtools.",
+      "title": "COSYlanguages Sightings: The Language of the New Year",
+      "kicker": "COSYLANGUAGES SIGHTINGS · A1–C1",
+      "dek": "Where this season’s words turn up in ordinary places: a shop window, a gym door, a bakery counter, a greetings card.",
       "tags": [
-        "Verbs",
-        "English",
-        "A1",
-        "Part3"
+        "Sightings",
+        "New Year",
+        "Vocabulary",
+        "Street language",
+        "January–February",
+        "Start Over"
       ],
-      "readingTime": 43,
+      "readingTime": 3,
+      "printOrder": 170,
       "artDirection": {
         "palette": [
-          "#059669",
-          "#ecfdf5",
-          "#064e3b"
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
         ],
         "fonts": {
           "display": "Fraunces",
           "text": "Commissioner",
-          "accent": "Fraunces"
+          "accent": "Caveat"
         },
         "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-10-verbs-part-3-en",
+        "motif": "notebook-handwritten",
+        "seed": "cosy-sightings-january-february-new-year-en",
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 45
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Built for the January–February 2027 issue from the English print proof.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "cosy-sightings-january-february-new-year"
     },
     {
-      "id": "post-top-10-verbs-part-3-es",
-      "slug": "top-10-verbs-part-3-es",
-      "language": "es",
-      "translationOf": "top-10-verbs-part-3",
+      "id": "post-cosy-sightings-january-february-new-year-fr",
+      "slug": "cosy-sightings-january-february-new-year-fr",
+      "language": "fr",
       "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
+      "section": "cosy_sightings",
+      "format": "essay",
+      "level": "A1–C1",
       "issue": {
         "number": "Vol. 2027.02",
-        "title": "Empezar de nuevo",
-        "label": "Número 01"
+        "title": "Recommencer",
+        "label": "Numéro 01"
       },
       "date": "2027-02-01",
-      "title": "Los 10 verbos esenciales en español, Parte 3 (A1 / A2)",
-      "kicker": "GUÍA DE ESPAÑOL — PARTE 3 DE 3",
-      "dek": "Descubre los siguientes 10 verbos clave (elegir/comprar/pagar, recordar/olvidar, sentirse, conocer/encontrarse, decidir, escribir/leer/teclear, gastar/desperdiciar, jugar/tocar, estar de acuerdo/discrepar, enviar/recibir). Tablas de conjugación en COSYtools.",
+      "title": "COSYlanguages Sightings : la langue du Nouvel An",
+      "kicker": "COSYLANGUAGES SIGHTINGS · A1–C1",
+      "dek": "Où les mots de la saison apparaissent dans des lieux ordinaires : une vitrine, une porte de salle de sport, un comptoir de boulangerie, une carte de vœux.",
       "tags": [
-        "Verbs",
-        "Spanish",
-        "A1",
-        "Part3"
+        "Sightings",
+        "Nouvel An",
+        "Vocabulaire",
+        "Janvier–février",
+        "Recommencer"
       ],
-      "readingTime": 39,
+      "readingTime": 4,
+      "printOrder": 170,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "cosy-sightings-january-february-new-year-fr",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Adaptation française du proof anglais.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "cosy-sightings-january-february-new-year"
+    },
+    {
+      "id": "post-cosy-sightings-january-february-new-year",
+      "slug": "cosy-sightings-january-february-new-year",
+      "language": "ru",
+      "desk": "Words",
+      "section": "cosy_sightings",
+      "format": "essay",
+      "level": "A1–C1",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Начать заново",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "COSYlanguages Sightings: язык Нового года",
+      "kicker": "COSYlanguages SIGHTINGS · A1–C1",
+      "dek": "Где слова этого сезона встречаются в обычных местах: на витрине, на двери спортзала, у прилавка булочной, на открытке.",
+      "tags": [
+        "COSYlanguages Sightings",
+        "Новый год",
+        "Городской язык",
+        "Наблюдения"
+      ],
+      "readingTime": 3,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Sightings по печатному proof «Начать заново», стр. 22.",
+        "ledger": {
+          "quotesVerified": "na",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
       "artDirection": {
         "palette": [
           "#059669",
@@ -443,21 +313,3045 @@
         "fonts": {
           "display": "Fraunces",
           "text": "Commissioner",
-          "accent": "Fraunces"
+          "accent": "Caveat"
         },
         "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-10-verbs-part-3-es",
+        "motif": "city-signs",
+        "seed": "cosy-sightings-january-february",
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 45
+      "printOrder": 170
     },
     {
-      "id": "post-top-10-verbs-part-3-fr",
-      "slug": "top-10-verbs-part-3-fr",
+      "id": "post-crossword-january-february-start-over-en",
+      "slug": "crossword-january-february-start-over-en",
+      "language": "en",
+      "desk": "Culture & Quotes",
+      "section": "thematic_crossword",
+      "format": "quiz",
+      "level": "A2–C1",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Start Over",
+        "label": "Issue 01"
+      },
+      "date": "2027-02-01",
+      "title": "The New Year Crossword: Begin Again",
+      "kicker": "THE THEMATIC CROSSWORD · A2–C1 · FULL-PAGE SPREAD",
+      "dek": "Eighteen words for a fresh start. Solve it with a partner, and keep the key close by.",
+      "tags": [
+        "Crossword",
+        "Puzzle",
+        "New Year",
+        "Vocabulary",
+        "January–February",
+        "Start Over"
+      ],
+      "readingTime": 3,
+      "printOrder": 210,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "crossword-january-february-start-over-en",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Crossword built from the English print proof. Grid regenerated to fit the 18 proof answers.",
+        "ledger": {
+          "quotesVerified": "na",
+          "claimsAttributed": "na",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "crossword-january-february-start-over"
+    },
+    {
+      "id": "post-crossword-january-february-start-over-fr",
+      "slug": "crossword-january-february-start-over-fr",
       "language": "fr",
-      "translationOf": "top-10-verbs-part-3",
+      "desk": "Culture & Quotes",
+      "section": "thematic_crossword",
+      "format": "quiz",
+      "level": "A2–C1",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Recommencer",
+        "label": "Numéro 01"
+      },
+      "date": "2027-02-01",
+      "title": "Le crossword du Nouvel An : recommencer",
+      "kicker": "LE CROSSWORD THÉMATIQUE · A2–C1 · DOUBLE PAGE",
+      "dek": "Dix-huit mots pour un nouveau départ. Résolvez-le avec un partenaire, et gardez la clé à portée de main.",
+      "tags": [
+        "Crossword",
+        "Jeu",
+        "Nouvel An",
+        "Vocabulaire",
+        "Janvier–février",
+        "Recommencer"
+      ],
+      "readingTime": 3,
+      "printOrder": 210,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "crossword-january-february-start-over-fr",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Grille française construite à partir des réponses du proof anglais.",
+        "ledger": {
+          "quotesVerified": "na",
+          "claimsAttributed": "na",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "crossword-january-february-start-over"
+    },
+    {
+      "id": "post-crossword-january-february-start-over",
+      "slug": "crossword-january-february-start-over",
+      "language": "ru",
+      "desk": "Culture & Quotes",
+      "section": "thematic_crossword",
+      "format": "quiz",
+      "level": "A2–C1",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Начать заново",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Новогодний кроссворд: начать заново",
+      "kicker": "ТЕМАТИЧЕСКИЙ КРОССВОРД · A2–C1 · РАЗВОРОТ",
+      "dek": "Семнадцать слов для нового начала. Решайте вместе с партнёром и держите ключ под рукой.",
+      "tags": [
+        "Кроссворд",
+        "Новый год",
+        "Лексика",
+        "Разговорный клуб"
+      ],
+      "readingTime": 2,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Кроссворд по печатному proof «Начать заново», стр. 30–31. Сетка восстановлена из PDF; ключ совпадает с proof.",
+        "ledger": {
+          "quotesVerified": "na",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "artDirection": {
+        "palette": [
+          "#1E1A17",
+          "#FAF7F2",
+          "#A2532F",
+          "#0F6E56"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "crossword-january-february-start-over",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 210
+    },
+    {
+      "id": "post-culinary-salon-january-february-en",
+      "slug": "culinary-salon-january-february-en",
+      "language": "en",
+      "desk": "Culture & Quotes",
+      "section": "culinary_salon",
+      "format": "list",
+      "level": "A2–B2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Start Over",
+        "label": "Issue 01"
+      },
+      "date": "2027-02-01",
+      "title": "Culinary Salon: Five Winter Tables, Five Languages",
+      "kicker": "CULINARY SALON · A2–B2",
+      "dek": "One dish for each kitchen the magazine speaks, each tied to a date in January: a Greek New Year cake, Italian lentils for luck, a French galette for Epiphany, a Russian Christmas Eve wheat dish and Scottish oats and raspberries for Burns Night.",
+      "tags": [
+        "Culinary Salon",
+        "Recipes",
+        "Winter",
+        "Languages",
+        "January–February",
+        "Start Over"
+      ],
+      "readingTime": 10,
+      "printOrder": 200,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "culinary-salon-january-february-en",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Recipes from the English print proof. Not yet kitchen-tested.",
+        "ledger": {
+          "quotesVerified": "na",
+          "claimsAttributed": "na",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "culinary-salon-january-february"
+    },
+    {
+      "id": "post-culinary-salon-january-february-fr",
+      "slug": "culinary-salon-january-february-fr",
+      "language": "fr",
+      "desk": "Culture & Quotes",
+      "section": "culinary_salon",
+      "format": "list",
+      "level": "A2–B2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Recommencer",
+        "label": "Numéro 01"
+      },
+      "date": "2027-02-01",
+      "title": "Salon culinaire : cinq tables d’hiver, cinq langues",
+      "kicker": "SALON CULINAIRE · A2–B2",
+      "dek": "Un plat pour chaque cuisine dont parle le magazine, chacun lié à une date de janvier : un gâteau grec du Nouvel An, des lentilles italiennes pour la chance, une galette française pour l’Épiphanie, un plat russe de veille de Noël et de l’avoine et des framboises écossaises pour la Burns Night.",
+      "tags": [
+        "Salon culinaire",
+        "Recettes",
+        "Hiver",
+        "Langues",
+        "Janvier–février",
+        "Recommencer"
+      ],
+      "readingTime": 12,
+      "printOrder": 200,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "culinary-salon-january-february-en",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Adaptation française du proof anglais. Recettes non testées en cuisine.",
+        "ledger": {
+          "quotesVerified": "na",
+          "claimsAttributed": "na",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "culinary-salon-january-february"
+    },
+    {
+      "id": "post-culinary-salon-january-february",
+      "slug": "culinary-salon-january-february",
+      "language": "ru",
+      "desk": "Culture & Quotes",
+      "section": "culinary_salon",
+      "format": "list",
+      "level": "A2–B2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Начать заново",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Кулинарный салон: пять зимних столов, пять языков",
+      "kicker": "КУЛИНАРНЫЙ САЛОН · A2–B2",
+      "dek": "Одно блюдо для каждой кухни, на языке которой говорит журнал, и у каждого своя январская дата: греческий новогодний пирог, итальянская чечевица на удачу, французская галета на Богоявление, русское блюдо из пшеницы на Сочельник и шотландские овсяные хлопья с малиной для Ночи Бёрнса.",
+      "tags": [
+        "Кулинарный салон",
+        "Рецепты",
+        "Зима",
+        "Новый год",
+        "Языки"
+      ],
+      "readingTime": 9,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Кулинарный салон по печатному proof «Начать заново», стр. 26–29. Рецепты в proof помечены как черновики, не проверенные на кухне журнала.",
+        "ledger": {
+          "quotesVerified": "na",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "artDirection": {
+        "palette": [
+          "#b45309",
+          "#fffbeb",
+          "#451a03"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "kitchen-table",
+        "seed": "culinary-salon-january-february",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 200
+    },
+    {
+      "id": "post-debatable-relatable-january-february-school-or-you-fr",
+      "slug": "debatable-relatable-january-february-school-or-you-fr",
+      "language": "fr",
+      "desk": "Long Reads",
+      "section": "debatable_relatable",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Recommencer",
+        "label": "Numéro 01"
+      },
+      "date": "2027-02-01",
+      "title": "Débat & Vécu : l’école, ou vous ?",
+      "kicker": "SPEAKING CLUB · B1–C2 · OUVRE LA CONVERSATION ÉTUDIANTE",
+      "dek": "Deux positions défendables sur un même souvenir. Choisissez un camp, puis cherchez l’histoire en dessous.",
+      "tags": [
+        "Débat",
+        "École",
+        "Langues",
+        "Janvier–février",
+        "Recommencer"
+      ],
+      "readingTime": 4,
+      "printOrder": 40,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "debatable-relatable-january-february-school-or-you-fr",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Adaptation française du proof anglais.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "debatable-relatable-january-february-school-or-you"
+    },
+    {
+      "id": "post-debatable-relatable-january-february-school-or-you-ru",
+      "slug": "debatable-relatable-january-february-school-or-you-ru",
+      "language": "ru",
+      "desk": "Long Reads",
+      "section": "debatable_relatable",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Начать заново",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Спорно и близко: школа — или вы?",
+      "kicker": "РАЗГОВОРНЫЙ КЛУБ · B1–C2 · ОТКРЫВАЕТ РАЗГОВОР СО СТУДЕНТОМ",
+      "dek": "Две защитимые позиции об одном воспоминании. Выберите сторону, а потом найдите историю под ней.",
+      "tags": [
+        "Спор",
+        "Школа",
+        "Языки",
+        "Январь–февраль",
+        "Начать заново"
+      ],
+      "readingTime": 3,
+      "printOrder": 40,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "debatable-relatable-january-february-school-or-you-ru",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Русская адаптация статьи из английского proof.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "debatable-relatable-january-february-school-or-you"
+    },
+    {
+      "id": "post-debatable-relatable-january-february-school-or-you",
+      "slug": "debatable-relatable-january-february-school-or-you",
+      "language": "en",
+      "desk": "Long Reads",
+      "section": "debatable_relatable",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Start Over",
+        "label": "Issue 01"
+      },
+      "date": "2027-02-01",
+      "title": "Debatable & Relatable: Was It the School, or Was It You?",
+      "kicker": "SPEAKING CLUB · B1–C2 · OPENS THE STUDENT CONVERSATION",
+      "dek": "Two defensible positions on the same memory. Pick a side, then find the story underneath it.",
+      "tags": [
+        "Speaking Club",
+        "Debatable & Relatable",
+        "School Trauma",
+        "January–February",
+        "Start Over"
+      ],
+      "readingTime": 2,
+      "printOrder": 40,
+      "artDirection": {
+        "palette": [
+          "#993C1D",
+          "#FAF7F2",
+          "#0F6E56",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "debatable-relatable-january-february-school-or-you",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Ported from the August 2026 issue into the January–February 2027 issue to match the English print proof.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "todo",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      }
+    },
+    {
+      "id": "post-editors-letter-january-february-en",
+      "slug": "editors-letter-january-february-en",
+      "language": "en",
+      "desk": "Front Page",
+      "section": "editor_letter",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Start Over",
+        "label": "Issue 01"
+      },
+      "date": "2027-02-01",
+      "title": "Welcome to our first issue",
+      "kicker": "L’ÉDITO · LETTER FROM THE EDITOR",
+      "dek": "The first official issue of COSYmagazine begins with a new year, a new magazine and one word: beginnings.",
+      "tags": [
+        "Editor’s letter",
+        "First issue",
+        "New year",
+        "COSYlanguages",
+        "January–February",
+        "Start Over"
+      ],
+      "readingTime": 2,
+      "printOrder": 10,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "editors-letter-january-february-en",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Built for the January–February 2027 issue from the English print proof.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "editors-letter-january-february"
+    },
+    {
+      "id": "post-editors-letter-january-february-fr",
+      "slug": "editors-letter-january-february-fr",
+      "language": "fr",
+      "desk": "Front Page",
+      "section": "editor_letter",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Recommencer",
+        "label": "Numéro 01"
+      },
+      "date": "2027-02-01",
+      "title": "Bienvenue dans notre premier numéro",
+      "kicker": "L’ÉDITO · MOT DE LA RÉDACTION",
+      "dek": "Le premier numéro officiel de COSYmagazine commence avec une nouvelle année, un nouveau magazine et un mot : commencements.",
+      "tags": [
+        "Mot de la rédaction",
+        "Premier numéro",
+        "Nouvelle année",
+        "Janvier–février",
+        "Recommencer"
+      ],
+      "readingTime": 2,
+      "printOrder": 10,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "editors-letter-january-february-fr",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Adaptation française du proof anglais.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "editors-letter-january-february"
+    },
+    {
+      "id": "post-editors-letter-january-february",
+      "slug": "editors-letter-january-february",
+      "language": "ru",
+      "desk": "Front Page",
+      "section": "editor_letter",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Начать заново",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Добро пожаловать в наш первый номер",
+      "kicker": "L’ÉDITO · СЛОВО РЕДАКТОРА",
+      "dek": "Первый официальный номер COSYmagazine: почему он начинается с нового года, с начал и с вопроса, который многие взрослые носят с собой со школы.",
+      "tags": [
+        "Слово редактора",
+        "Первый номер",
+        "Новый год",
+        "COSYlanguages"
+      ],
+      "readingTime": 2,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Founder/publisher material; no third-party consent ledger required.",
+        "ledger": {
+          "quotesVerified": "na",
+          "claimsAttributed": "na",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "artDirection": {
+        "palette": [
+          "#059669",
+          "#ecfdf5",
+          "#064e3b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "pressed-leaf",
+        "seed": "editors-letter-january-february",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 10
+    },
+    {
+      "id": "post-grammar-made-cosy-january-february-comparative-aspect-fr",
+      "slug": "grammar-made-cosy-january-february-comparative-aspect-fr",
+      "language": "fr",
+      "desk": "Grammar Made COSY",
+      "section": "grammar_made_cosy",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Recommencer",
+        "label": "Numéro 01"
+      },
+      "date": "2027-02-01",
+      "title": "Aspect comparé : comment cinq langues commencent",
+      "kicker": "GRAMMAR MADE COSY · EN · FR · IT · RU · EL",
+      "dek": "Chaque famille de langues traite les « commencements » avec une lentille psychologique distincte. Cinq verbes, cinq façons d’imaginer le moment où quelque chose commence.",
+      "tags": [
+        "Grammaire",
+        "Aspect",
+        "Cinq langues",
+        "Janvier–février",
+        "Recommencer"
+      ],
+      "readingTime": 2,
+      "printOrder": 100,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "grammar-made-cosy-january-february-comparative-aspect-fr",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Adaptation française du proof anglais.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "grammar-made-cosy-january-february-comparative-aspect"
+    },
+    {
+      "id": "post-grammar-made-cosy-january-february-comparative-aspect-ru",
+      "slug": "grammar-made-cosy-january-february-comparative-aspect-ru",
+      "language": "ru",
+      "desk": "Grammar Made COSY",
+      "section": "grammar_made_cosy",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Начать заново",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Сравнительный вид: как начинают пять языков",
+      "kicker": "GRAMMAR MADE COSY · EN · FR · IT · RU · EL",
+      "dek": "Каждая языковая семья смотрит на «начало» через свою психологическую линзу. Пять глаголов, пять способов представить момент, когда что-то начинается.",
+      "tags": [
+        "Грамматика",
+        "Вид",
+        "Пять языков",
+        "Январь–февраль",
+        "Начать заново"
+      ],
+      "readingTime": 2,
+      "printOrder": 100,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "grammar-made-cosy-january-february-comparative-aspect-ru",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Русская адаптация статьи из английского proof январско-февральского номера.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "grammar-made-cosy-january-february-comparative-aspect"
+    },
+    {
+      "id": "post-grammar-made-cosy-january-february-comparative-aspect",
+      "slug": "grammar-made-cosy-january-february-comparative-aspect",
+      "language": "en",
+      "desk": "Grammar Made COSY",
+      "section": "grammar_made_cosy",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Start Over",
+        "label": "Issue 01"
+      },
+      "date": "2027-02-01",
+      "title": "Comparative Aspect: how five languages begin",
+      "kicker": "GRAMMAR MADE COSY · EN · FR · IT · RU · EL",
+      "dek": "Every language family treats “beginnings” with a distinct psychological lens. Five verbs, five ways of imagining the moment something starts.",
+      "tags": [
+        "Grammar",
+        "Aspect",
+        "Beginnings",
+        "Five languages",
+        "January–February",
+        "Start Over"
+      ],
+      "readingTime": 2,
+      "printOrder": 100,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "grammar-made-cosy-january-february-comparative-aspect",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Built for the January–February 2027 issue from the English print proof.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      }
+    },
+    {
+      "id": "post-i-couldnt-help-but-wonder-january-february-who-decided-en",
+      "slug": "i-couldnt-help-but-wonder-january-february-who-decided-en",
+      "language": "en",
+      "desk": "Long Reads",
+      "section": "wonder_column",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Start Over",
+        "label": "Issue 01"
+      },
+      "date": "2027-02-01",
+      "title": "I Couldn’t Help But Wonder: Who Decided You Were Bad at Languages?",
+      "kicker": "I COULDN’T HELP BUT WONDER · B1–C2 · OPENS THE FOUNDER CONVERSATION",
+      "dek": "Learning a language means ups and downs, and behind many of them sits one fear: that someone is judging us. This issue asks where that judge came from.",
+      "tags": [
+        "Wonder column",
+        "Bad trip",
+        "Languages",
+        "January–February",
+        "Start Over"
+      ],
+      "readingTime": 4,
+      "printOrder": 20,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "i-couldnt-help-but-wonder-january-february-who-decided-en",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "January–February adaptation of the Wonder column from the English proof.",
+        "ledger": {
+          "quotesVerified": "na",
+          "claimsAttributed": "na",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "i-couldnt-help-but-wonder-january-february-who-decided"
+    },
+    {
+      "id": "post-i-couldnt-help-but-wonder-january-february-who-decided-fr",
+      "slug": "i-couldnt-help-but-wonder-january-february-who-decided-fr",
+      "language": "fr",
+      "desk": "Long Reads",
+      "section": "wonder_column",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Recommencer",
+        "label": "Numéro 01"
+      },
+      "date": "2027-02-01",
+      "title": "Je ne peux pas m’empêcher de me demander : qui a décidé que vous étiez mauvais en langues ?",
+      "kicker": "JE NE PEUX PAS M’EMPÊCHER DE ME DEMANDER · B1–C2 · OUVRE LA CONVERSATION DU FONDATEUR",
+      "dek": "Apprendre une langue, c’est des hauts et des bas, et derrière beaucoup d’entre eux se tient une même peur : que quelqu’un nous juge. Ce numéro demande d’où vient ce juge.",
+      "tags": [
+        "Chronique Wonder",
+        "Bad trip",
+        "Langues",
+        "Janvier–février",
+        "Recommencer"
+      ],
+      "readingTime": 5,
+      "printOrder": 20,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "i-couldnt-help-but-wonder-january-february-who-decided-fr",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Adaptation française de la chronique Wonder du proof anglais.",
+        "ledger": {
+          "quotesVerified": "na",
+          "claimsAttributed": "na",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "i-couldnt-help-but-wonder-january-february-who-decided"
+    },
+    {
+      "id": "post-i-couldnt-help-but-wonder-january-february-who-decided",
+      "slug": "i-couldnt-help-but-wonder-january-february-who-decided",
+      "language": "ru",
+      "desk": "Long Reads",
+      "section": "wonder_column",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Начать заново",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Не могу не спросить: кто решил, что языки — не для вас?",
+      "kicker": "РАЗГОВОРНЫЙ КЛУБ · B1–C2 · ОТКРЫВАЕТ БЕСЕДУ С ОСНОВАТЕЛЕМ",
+      "dek": "Изучение языка — это взлёты и падения, и за многими из них стоит один страх: что нас кто-то оценивает. Этот номер спрашивает, откуда взялся этот судья.",
+      "tags": [
+        "Разговорный клуб",
+        "Не могу не спросить",
+        "Bad trip",
+        "Новогодний номер"
+      ],
+      "readingTime": 4,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Русская колонка-открытие по печатному proof «Начать заново». Текст сверен с PDF, стр. 2–4.",
+        "ledger": {
+          "quotesVerified": "na",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "artDirection": {
+        "palette": [
+          "#059669",
+          "#ecfdf5",
+          "#064e3b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "pressed-leaf",
+        "seed": "wonder-january-february",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 20
+    },
+    {
+      "id": "post-idiom-detective-january-february-beginning-again-fr",
+      "slug": "idiom-detective-january-february-beginning-again-fr",
+      "language": "fr",
+      "desk": "Words",
+      "section": "idiom_detective",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Recommencer",
+        "label": "Numéro 01"
+      },
+      "date": "2027-02-01",
+      "title": "Idiom Detective : l’affaire du recommencement",
+      "kicker": "IDIOM DETECTIVE · B1–C2",
+      "dek": "Cinq langues, cinq façons de dire « retour au départ » — et le détail que chacune cache.",
+      "tags": [
+        "Idiomes",
+        "Détective",
+        "Langues",
+        "Janvier–février",
+        "Recommencer"
+      ],
+      "readingTime": 3,
+      "printOrder": 160,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "idiom-detective-january-february-beginning-again-fr",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Adaptation française du proof anglais.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "idiom-detective-january-february-beginning-again"
+    },
+    {
+      "id": "post-idiom-detective-january-february-beginning-again-ru",
+      "slug": "idiom-detective-january-february-beginning-again-ru",
+      "language": "ru",
+      "desk": "Words",
+      "section": "idiom_detective",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Начать заново",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Idiom Detective: дело о начале заново",
+      "kicker": "IDIOM DETECTIVE · B1–C2",
+      "dek": "Пять языков, пять способов сказать «снова с начала» — и одна деталь, которую каждый скрывает.",
+      "tags": [
+        "Идиомы",
+        "Детектив",
+        "Языки",
+        "Январь–февраль",
+        "Начать заново"
+      ],
+      "readingTime": 3,
+      "printOrder": 160,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "idiom-detective-january-february-beginning-again-ru",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Русская адаптация статьи из английского proof.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "idiom-detective-january-february-beginning-again"
+    },
+    {
+      "id": "post-idiom-detective-january-february-beginning-again",
+      "slug": "idiom-detective-january-february-beginning-again",
+      "language": "en",
+      "desk": "Words",
+      "section": "idiom_detective",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Start Over",
+        "label": "Issue 01"
+      },
+      "date": "2027-02-01",
+      "title": "Idiom Detective: The Case of Beginning Again",
+      "kicker": "IDIOM DETECTIVE · B1–C2",
+      "dek": "Five languages, five ways of saying “back to the start” — and the one detail each of them hides.",
+      "tags": [
+        "Idiom Detective",
+        "Idioms",
+        "January–February",
+        "Start Over"
+      ],
+      "readingTime": 2,
+      "printOrder": 160,
+      "artDirection": {
+        "palette": [
+          "#993C1D",
+          "#FAF7F2",
+          "#0F6E56",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "idiom-detective-january-february-beginning-again",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Ported from the August 2026 issue into the January–February 2027 issue to match the English print proof.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "todo",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      }
+    },
+    {
+      "id": "post-if-you-were-january-february-teacher-of-frightened-adults-fr",
+      "slug": "if-you-were-january-february-teacher-of-frightened-adults-fr",
+      "language": "fr",
+      "desk": "Long Reads",
+      "section": "if_you_were",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Recommencer",
+        "label": "Numéro 01"
+      },
+      "date": "2027-02-01",
+      "title": "Si vous étiez le professeur d’une salle d’adultes effrayés",
+      "kicker": "SPEAKING CLUB · B1–C2 · OUVRE LA CONVERSATION ENSEIGNANTE",
+      "dek": "Une hypothèse qui mord : quatre-vingt-dix minutes, douze adultes, et une salle qui a déjà décidé de ne pas parler.",
+      "tags": [
+        "Enseignement",
+        "Hypothèse",
+        "Classe",
+        "Janvier–février",
+        "Recommencer"
+      ],
+      "readingTime": 4,
+      "printOrder": 80,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "if-you-were-january-february-teacher-of-frightened-adults-fr",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Adaptation française du proof anglais.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "if-you-were-january-february-teacher-of-frightened-adults"
+    },
+    {
+      "id": "post-if-you-were-january-february-teacher-of-frightened-adults-ru",
+      "slug": "if-you-were-january-february-teacher-of-frightened-adults-ru",
+      "language": "ru",
+      "desk": "Long Reads",
+      "section": "if_you_were",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Начать заново",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Если бы вы были учителем в классе испуганных взрослых",
+      "kicker": "РАЗГОВОРНЫЙ КЛУБ · B1–C2 · ОТКРЫВАЕТ РАЗГОВОР С УЧИТЕЛЕМ",
+      "dek": "Гипотеза с зубами: девяносто минут, двенадцать взрослых и класс, который уже решил не говорить.",
+      "tags": [
+        "Преподавание",
+        "Гипотеза",
+        "Класс",
+        "Январь–февраль",
+        "Начать заново"
+      ],
+      "readingTime": 3,
+      "printOrder": 80,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "if-you-were-january-february-teacher-of-frightened-adults-ru",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Русская адаптация статьи из английского proof.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "if-you-were-january-february-teacher-of-frightened-adults"
+    },
+    {
+      "id": "post-if-you-were-january-february-teacher-of-frightened-adults",
+      "slug": "if-you-were-january-february-teacher-of-frightened-adults",
+      "language": "en",
+      "desk": "Long Reads",
+      "section": "if_you_were",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Start Over",
+        "label": "Issue 01"
+      },
+      "date": "2027-02-01",
+      "title": "If You Were the Teacher of a Room of Frightened Adults",
+      "kicker": "SPEAKING CLUB · B1–C2 · OPENS THE TEACHER CONVERSATION",
+      "dek": "A hypothetical with teeth: ninety minutes, twelve adults, and a room that has already decided not to speak.",
+      "tags": [
+        "Speaking Club",
+        "If You Were",
+        "Pedagogy",
+        "January–February",
+        "Start Over"
+      ],
+      "readingTime": 2,
+      "printOrder": 80,
+      "artDirection": {
+        "palette": [
+          "#993C1D",
+          "#FAF7F2",
+          "#0F6E56",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "if-you-were-january-february-teacher-of-frightened-adults",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Ported from the August 2026 issue into the January–February 2027 issue to match the English print proof.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "todo",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      }
+    },
+    {
+      "id": "post-in-conversation-founder-first-lesson-fr",
+      "slug": "in-conversation-founder-first-lesson-fr",
+      "language": "fr",
+      "translationOf": "in-conversation-founder-first-lesson",
+      "desk": "COSYtalks",
+      "section": "founder_interview",
+      "format": "qa",
+      "level": "A2–C1",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Recommencer",
+        "label": "Numéro 01"
+      },
+      "date": "2027-02-01",
+      "title": "Entretien : la salle du professeur — les dix premières minutes",
+      "kicker": "LE CAHIER DE L’ENSEIGNANT",
+      "dek": "L’entretien avec le fondateur demandait pourquoi les adultes se figent devant la porte de la classe. Celui-ci demande ce que fait un professeur une fois la porte fermée : lire une salle, que faire quand un groupe se raidit, quand corriger et quand ne rien dire, et pourquoi la méthode doit changer de forme pour un adolescent de seize ans, un parent fatigué et une personne de soixante-dix ans. Entretien par Alfinur M.",
+      "tags": [
+        "Fondateur",
+        "Enseignement",
+        "Parler d’abord",
+        "COSYlanguages"
+      ],
+      "readingTime": 20,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Founder/publisher material; no third-party consent ledger required.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "artDirection": {
+        "palette": [
+          "#059669",
+          "#ecfdf5",
+          "#064e3b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "in-conversation-founder-first-lesson",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 90
+    },
+    {
+      "id": "post-in-conversation-founder-first-lesson-ru",
+      "slug": "in-conversation-founder-first-lesson-ru",
+      "language": "ru",
+      "translationOf": "in-conversation-founder-first-lesson",
+      "desk": "COSYtalks",
+      "section": "founder_interview",
+      "format": "qa",
+      "level": "A2–C1",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Начать заново",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Беседа: учительская комната — первые десять минут",
+      "kicker": "УЧИТЕЛЬСКИЙ СТОЛ",
+      "dek": "Беседа с основателем спрашивала, почему взрослые замирают у двери класса. Эта беседа спрашивает, что делает учитель, когда дверь уже закрыта: как читать класс, что делать, когда группа зажимается, когда исправлять и когда молчать, и почему метод должен менять форму для шестнадцатилетнего подростка, уставшего родителя и семидесятилетнего человека. Беседу вела Алфинур М.",
+      "tags": [
+        "Основатель",
+        "Преподавание",
+        "Сначала говорить",
+        "COSYlanguages"
+      ],
+      "readingTime": 15,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Founder/publisher material; no third-party consent ledger required.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "artDirection": {
+        "palette": [
+          "#059669",
+          "#ecfdf5",
+          "#064e3b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "in-conversation-founder-first-lesson",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 90
+    },
+    {
+      "id": "post-in-conversation-founder-first-lesson",
+      "slug": "in-conversation-founder-first-lesson",
+      "language": "en",
+      "desk": "COSYtalks",
+      "section": "founder_interview",
+      "format": "qa",
+      "level": "A2–C1",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Start Over",
+        "label": "Issue 01"
+      },
+      "date": "2027-02-01",
+      "title": "In Conversation: The Teacher’s Room — The First Ten Minutes",
+      "kicker": "THE TEACHING DESK",
+      "dek": "The founder interview asked why adults freeze at the classroom door. This one asks what a teacher does about it once the door is closed: reading a room, what to do when a group goes stiff, when to correct and when to say nothing, and why the method has to change shape for a sixteen-year-old, a tired parent and a seventy-year-old. Interview by Alfinur M.",
+      "tags": [
+        "Founder",
+        "Teaching",
+        "Speaking-First",
+        "COSYlanguages"
+      ],
+      "readingTime": 18,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Founder/publisher material; no third-party consent ledger required.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "artDirection": {
+        "palette": [
+          "#059669",
+          "#ecfdf5",
+          "#064e3b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "in-conversation-founder-first-lesson",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 90
+    },
+    {
+      "id": "post-in-conversation-founder-january-february-fr",
+      "slug": "in-conversation-founder-january-february-fr",
+      "language": "fr",
+      "translationOf": "in-conversation-founder-january-february",
+      "desk": "COSYtalks",
+      "section": "founder_interview",
+      "format": "qa",
+      "level": "A2–C1",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Recommencer",
+        "label": "Numéro 01"
+      },
+      "date": "2027-02-01",
+      "title": "Entretien avec James : bad trips, nouveaux départs et pourquoi nous avons créé ce magazine",
+      "kicker": "ENTRETIEN · A2–C1 · RÉPONSES PROVISOIRES À VALIDER PAR LE FONDATEUR",
+      "dek": "Nous avons posé au fondateur de COSYlanguages la question qui ouvre ce numéro, et lui avons demandé pourquoi une simple idée de blog est devenue un magazine.",
+      "tags": [
+        "Fondateur",
+        "Bad trip",
+        "Nouveau numéro",
+        "COSYlanguages"
+      ],
+      "readingTime": 5,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Founder/publisher material; no third-party consent ledger required.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "artDirection": {
+        "palette": [
+          "#059669",
+          "#ecfdf5",
+          "#064e3b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "editorial-stars",
+        "seed": "in-conversation-founder-january-february",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 30
+    },
+    {
+      "id": "post-in-conversation-founder-january-february-ru",
+      "slug": "in-conversation-founder-january-february-ru",
+      "language": "ru",
+      "desk": "COSYtalks",
+      "section": "founder_interview",
+      "format": "qa",
+      "level": "A2–C1",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Начать заново",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Беседа: Джеймс о bad trip, новых началах и о том, зачем мы создали этот журнал",
+      "kicker": "БЕСЕДА · A2–C1 · ЧЕРНОВЫЕ ОТВЕТЫ НА УТВЕРЖДЕНИЕ ОСНОВАТЕЛЕМ",
+      "dek": "Мы задали основателю COSYlanguages вопрос, с которого начинается этот номер, и спросили, почему простая идея блога стала журналом.",
+      "tags": [
+        "Основатель",
+        "Bad trip",
+        "Новый номер",
+        "COSYlanguages"
+      ],
+      "readingTime": 4,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Founder/publisher material; no third-party consent ledger required.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "artDirection": {
+        "palette": [
+          "#059669",
+          "#ecfdf5",
+          "#064e3b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "editorial-stars",
+        "seed": "in-conversation-founder-january-february",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 30,
+      "translationOf": "in-conversation-founder-january-february"
+    },
+    {
+      "id": "post-in-conversation-founder-january-february",
+      "slug": "in-conversation-founder-january-february",
+      "language": "en",
+      "desk": "COSYtalks",
+      "section": "founder_interview",
+      "format": "qa",
+      "level": "A2–C1",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Start Over",
+        "label": "Issue 01"
+      },
+      "date": "2027-02-01",
+      "title": "In Conversation: James on Bad Trips, New Beginnings, and Why We Made This Magazine",
+      "kicker": "IN CONVERSATION · A2–C1 · DRAFT ANSWERS FOR FOUNDER APPROVAL",
+      "dek": "We asked the founder of COSYlanguages the question that opens this issue, and why a simple blog became a magazine.",
+      "tags": [
+        "Founder",
+        "Bad trip",
+        "New issue",
+        "COSYlanguages"
+      ],
+      "readingTime": 5,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Founder/publisher material; no third-party consent ledger required.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "artDirection": {
+        "palette": [
+          "#059669",
+          "#ecfdf5",
+          "#064e3b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "editorial-stars",
+        "seed": "in-conversation-founder-january-february",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 30
+    },
+    {
+      "id": "post-in-conversation-founder-school-years-fr",
+      "slug": "in-conversation-founder-school-years-fr",
+      "language": "fr",
+      "translationOf": "in-conversation-founder-school-years",
+      "desk": "COSYtalks",
+      "section": "founder_interview",
+      "format": "qa",
+      "level": "A2–C1",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Recommencer",
+        "label": "Numéro 01"
+      },
+      "date": "2027-02-01",
+      "title": "Entretien : les années d’école — James sur la classe d’où il vient",
+      "kicker": "CAHIER DES SOUVENIRS D’ÉCOLE",
+      "dek": "Avant d’enseigner à quiconque, il était celui du fond de la classe qui espérait ne pas être interrogé. Le récit du fondateur sur la langue qu’on lui a imposée, la pression qui arrivait avec chaque bulletin, le professeur qui a changé la température de la pièce, et les années passées loin des langues avant son retour. Entretien par Alfinur M.",
+      "tags": [
+        "Fondateur",
+        "École",
+        "Apprentissage des langues",
+        "COSYlanguages"
+      ],
+      "readingTime": 12,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Founder/publisher material; no third-party consent ledger required.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "artDirection": {
+        "palette": [
+          "#059669",
+          "#ecfdf5",
+          "#064e3b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "in-conversation-founder-school-years",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 50
+    },
+    {
+      "id": "post-in-conversation-founder-school-years-ru",
+      "slug": "in-conversation-founder-school-years-ru",
+      "language": "ru",
+      "translationOf": "in-conversation-founder-school-years",
+      "desk": "COSYtalks",
+      "section": "founder_interview",
+      "format": "qa",
+      "level": "A2–C1",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Начать заново",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Беседа: школьные годы — Джеймс о классе, из которого он вышел",
+      "kicker": "ШКОЛЬНЫЕ ВОСПОМИНАНИЯ",
+      "dek": "До того как он кого-то учил, он был тем, кто сидел на задней парте и надеялся, что его не вызовут. Рассказ основателя о языке, который ему пришлось учить, о давлении, приходившем с каждым табелем, об учителе, который изменил температуру в комнате, и о годах вне языков до возвращения. Беседу вела Алфинур М.",
+      "tags": [
+        "Основатель",
+        "Школа",
+        "Изучение языков",
+        "COSYlanguages"
+      ],
+      "readingTime": 9,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Founder/publisher material; no third-party consent ledger required.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "artDirection": {
+        "palette": [
+          "#059669",
+          "#ecfdf5",
+          "#064e3b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "in-conversation-founder-school-years",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 50
+    },
+    {
+      "id": "post-in-conversation-founder-school-years",
+      "slug": "in-conversation-founder-school-years",
+      "language": "en",
+      "desk": "COSYtalks",
+      "section": "founder_interview",
+      "format": "qa",
+      "level": "A2–C1",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Start Over",
+        "label": "Issue 01"
+      },
+      "date": "2027-02-01",
+      "title": "In Conversation: The Student Years — James on the Classroom He Came From",
+      "kicker": "SCHOOL MEMORIES DESK",
+      "dek": "Before he taught anyone, he was the one at the back of the room hoping not to be called on. The founder’s own account of the language he was made to study, the pressure that arrived with every report card, the one teacher who changed the temperature of the room, and the years he spent away before he came back. Interview by Alfinur M.",
+      "tags": [
+        "Founder",
+        "School",
+        "Language Learning",
+        "COSYlanguages"
+      ],
+      "readingTime": 10,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Founder/publisher material; no third-party consent ledger required.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "artDirection": {
+        "palette": [
+          "#059669",
+          "#ecfdf5",
+          "#064e3b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "in-conversation-founder-school-years",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 50
+    },
+    {
+      "id": "post-keeping-up-with-science-january-february-first-hundred-words-fr",
+      "slug": "keeping-up-with-science-january-february-first-hundred-words-fr",
+      "language": "fr",
+      "desk": "Words",
+      "section": "science_expander",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Recommencer",
+        "label": "Numéro 01"
+      },
+      "date": "2027-02-01",
+      "title": "Keeping Up with Science : pourquoi les cent premiers mots valent plus que les mille suivants",
+      "kicker": "SPEAKING CLUB · B1–C2 · OUVRE LE CAHIER DU TOP 100",
+      "dek": "La fréquence n’est pas un raccourci. C’est la forme de la langue, et c’est pourquoi la section de ce numéro se termine avec cent mots plutôt qu’un millier.",
+      "tags": [
+        "Science",
+        "Fréquence",
+        "Vocabulaire",
+        "Janvier–février",
+        "Recommencer"
+      ],
+      "readingTime": 4,
+      "printOrder": 110,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "keeping-up-with-science-january-february-first-hundred-words-fr",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Adaptation française du proof anglais.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "keeping-up-with-science-january-february-first-hundred-words"
+    },
+    {
+      "id": "post-keeping-up-with-science-january-february-first-hundred-words-ru",
+      "slug": "keeping-up-with-science-january-february-first-hundred-words-ru",
+      "language": "ru",
+      "desk": "Words",
+      "section": "science_expander",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Начать заново",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Keeping Up with Science: почему первые сто слов стоят больше следующих тысячи",
+      "kicker": "РАЗГОВОРНЫЙ КЛУБ · B1–C2 · ОТКРЫВАЕТ СТОЛ TOP 100",
+      "dek": "Частотность — не короткий путь. Это форма языка, и поэтому раздел этого номера заканчивается сотней слов, а не тысячей.",
+      "tags": [
+        "Наука",
+        "Частотность",
+        "Лексика",
+        "Январь–февраль",
+        "Начать заново"
+      ],
+      "readingTime": 3,
+      "printOrder": 110,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "keeping-up-with-science-january-february-first-hundred-words-ru",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Русская адаптация статьи из английского proof.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "keeping-up-with-science-january-february-first-hundred-words"
+    },
+    {
+      "id": "post-keeping-up-with-science-january-february-first-hundred-words",
+      "slug": "keeping-up-with-science-january-february-first-hundred-words",
+      "language": "en",
+      "desk": "Words",
+      "section": "science_expander",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Start Over",
+        "label": "Issue 01"
+      },
+      "date": "2027-02-01",
+      "title": "Keeping Up with Science: Why the First Hundred Words Are Worth More Than the Next Thousand",
+      "kicker": "SPEAKING CLUB · B1–C2 · OPENS THE TOP 100 DESK",
+      "dek": "Frequency is not a shortcut. It is the shape of the language, and it is why the teaching section of this issue ends with a hundred words rather than a thousand.",
+      "tags": [
+        "Speaking Club",
+        "Science",
+        "Frequency",
+        "January–February",
+        "Start Over"
+      ],
+      "readingTime": 2,
+      "printOrder": 110,
+      "artDirection": {
+        "palette": [
+          "#993C1D",
+          "#FAF7F2",
+          "#0F6E56",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "keeping-up-with-science-january-february-first-hundred-words",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Ported from the August 2026 issue into the January–February 2027 issue to match the English print proof.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "todo",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      }
+    },
+    {
+      "id": "post-mind-matters-january-february-imposter-at-the-front-fr",
+      "slug": "mind-matters-january-february-imposter-at-the-front-fr",
+      "language": "fr",
+      "desk": "Long Reads",
+      "section": "mind_matters",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Recommencer",
+        "label": "Numéro 01"
+      },
+      "date": "2027-02-01",
+      "title": "Mind Matters : l’imposteur au tableau",
+      "kicker": "SPEAKING CLUB · B1–C2 · OUVRE LE CAHIER DES MOTS",
+      "dek": "Pourquoi le premier jour d’un cours de langue ressemble à une imposture — et ce que le cahier qui suit est construit pour y faire.",
+      "tags": [
+        "Psychologie",
+        "Imposteur",
+        "Apprentissage",
+        "Janvier–février",
+        "Recommencer"
+      ],
+      "readingTime": 4,
+      "printOrder": 60,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "mind-matters-january-february-imposter-at-the-front-fr",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Adaptation française du proof anglais.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "mind-matters-january-february-imposter-at-the-front"
+    },
+    {
+      "id": "post-mind-matters-january-february-imposter-at-the-front-ru",
+      "slug": "mind-matters-january-february-imposter-at-the-front-ru",
+      "language": "ru",
+      "desk": "Long Reads",
+      "section": "mind_matters",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Начать заново",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Mind Matters: самозванец у доски",
+      "kicker": "РАЗГОВОРНЫЙ КЛУБ · B1–C2 · ОТКРЫВАЕТ СТОЛ СЛОВ",
+      "dek": "Почему первый день языкового курса похож на разоблачение — и что следующий стол должен с этим сделать.",
+      "tags": [
+        "Психология",
+        "Самозванец",
+        "Обучение",
+        "Январь–февраль",
+        "Начать заново"
+      ],
+      "readingTime": 3,
+      "printOrder": 60,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "mind-matters-january-february-imposter-at-the-front-ru",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Русская адаптация статьи из английского proof.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "mind-matters-january-february-imposter-at-the-front"
+    },
+    {
+      "id": "post-mind-matters-january-february-imposter-at-the-front",
+      "slug": "mind-matters-january-february-imposter-at-the-front",
+      "language": "en",
+      "desk": "Long Reads",
+      "section": "mind_matters",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Start Over",
+        "label": "Issue 01"
+      },
+      "date": "2027-02-01",
+      "title": "Mind Matters: The Imposter at the Front of the Room",
+      "kicker": "SPEAKING CLUB · B1–C2 · OPENS THE WORDS DESK",
+      "dek": "Why the first day of a language course feels like being found out — and what the desk that follows is built to do about it.",
+      "tags": [
+        "Speaking Club",
+        "Mind Matters",
+        "Psychology",
+        "January–February",
+        "Start Over"
+      ],
+      "readingTime": 2,
+      "printOrder": 60,
+      "artDirection": {
+        "palette": [
+          "#993C1D",
+          "#FAF7F2",
+          "#0F6E56",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "mind-matters-january-february-imposter-at-the-front",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Ported from the August 2026 issue into the January–February 2027 issue to match the English print proof.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "todo",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      }
+    },
+    {
+      "id": "post-my-life-with-without-january-february-idioms-fr",
+      "slug": "my-life-with-without-january-february-idioms-fr",
+      "language": "fr",
+      "desk": "Words",
+      "section": "life_with_without",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Recommencer",
+        "label": "Numéro 01"
+      },
+      "date": "2027-02-01",
+      "title": "Ma vie avec et sans : les idiomes",
+      "kicker": "SPEAKING CLUB · B1–C2 · OUVRE IDIOM DETECTIVE ET COSYLANGUAGES SIGHTINGS",
+      "dek": "Avec eux, vous sonnez comme une personne. Sans eux, vous sonnez comme un guide de conversation très bien élevé.",
+      "tags": [
+        "Idiomes",
+        "Langue",
+        "Culture",
+        "Janvier–février",
+        "Recommencer"
+      ],
+      "readingTime": 3,
+      "printOrder": 150,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "my-life-with-without-january-february-idioms-fr",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Adaptation française du proof anglais.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "my-life-with-without-january-february-idioms"
+    },
+    {
+      "id": "post-my-life-with-without-january-february-idioms-ru",
+      "slug": "my-life-with-without-january-february-idioms-ru",
+      "language": "ru",
+      "desk": "Words",
+      "section": "life_with_without",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Начать заново",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Моя жизнь с идиомами и без них",
+      "kicker": "РАЗГОВОРНЫЙ КЛУБ · B1–C2 · ОТКРЫВАЕТ IDIOM DETECTIVE И COSYLANGUAGES SIGHTINGS",
+      "dek": "С ними вы звучите как человек. Без них — как очень воспитанный разговорник.",
+      "tags": [
+        "Идиомы",
+        "Язык",
+        "Культура",
+        "Январь–февраль",
+        "Начать заново"
+      ],
+      "readingTime": 3,
+      "printOrder": 150,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "my-life-with-without-january-february-idioms-ru",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Русская адаптация статьи из английского proof.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "my-life-with-without-january-february-idioms"
+    },
+    {
+      "id": "post-my-life-with-without-january-february-idioms",
+      "slug": "my-life-with-without-january-february-idioms",
+      "language": "en",
+      "desk": "Words",
+      "section": "life_with_without",
+      "format": "essay",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Start Over",
+        "label": "Issue 01"
+      },
+      "date": "2027-02-01",
+      "title": "My Life With & Without: Idioms",
+      "kicker": "SPEAKING CLUB · B1–C2 · OPENS IDIOM DETECTIVE AND COSYLANGUAGES SIGHTINGS",
+      "dek": "With them you sound like a person. Without them you sound like a phrasebook that has been very well behaved.",
+      "tags": [
+        "Speaking Club",
+        "With & Without",
+        "Idioms",
+        "January–February",
+        "Start Over"
+      ],
+      "readingTime": 2,
+      "printOrder": 150,
+      "artDirection": {
+        "palette": [
+          "#993C1D",
+          "#FAF7F2",
+          "#0F6E56",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "my-life-with-without-january-february-idioms",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Ported from the August 2026 issue into the January–February 2027 issue to match the English print proof.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "todo",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      }
+    },
+    {
+      "id": "post-test-yourself-january-february-take-away-fr",
+      "slug": "test-yourself-january-february-take-away-fr",
+      "language": "fr",
+      "desk": "Words",
+      "section": "words_desk",
+      "format": "quiz",
+      "level": "A2–C1",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Recommencer",
+        "label": "Numéro 01"
+      },
+      "date": "2027-02-01",
+      "title": "Testez-vous : qu’avez-vous retenu ?",
+      "kicker": "TESTEZ-VOUS · A2–C1",
+      "dek": "Six mots, quatre affirmations, deux choix, deux trous et deux choses à dire et à écrire. La clé est imprimée à l’envers au bas de la page.",
+      "tags": [
+        "Test",
+        "Révision",
+        "Vocabulaire",
+        "Janvier–février",
+        "Recommencer"
+      ],
+      "readingTime": 3,
+      "printOrder": 220,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "test-yourself-january-february-take-away-fr",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Adaptation française du proof anglais.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "test-yourself-january-february-take-away"
+    },
+    {
+      "id": "post-test-yourself-january-february-take-away-ru",
+      "slug": "test-yourself-january-february-take-away-ru",
+      "language": "ru",
+      "desk": "Words",
+      "section": "words_desk",
+      "format": "quiz",
+      "level": "A2–C1",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Начать заново",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Проверьте себя: что вы унесли?",
+      "kicker": "ПРОВЕРЬТЕ СЕБЯ · A2–C1",
+      "dek": "Шесть слов, четыре утверждения, два выбора, два пропуска и две вещи, которые нужно сказать и написать. Ключ напечатан вверх ногами внизу страницы.",
+      "tags": [
+        "Проверка",
+        "Повторение",
+        "Лексика",
+        "Январь–февраль",
+        "Начать заново"
+      ],
+      "readingTime": 2,
+      "printOrder": 220,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "test-yourself-january-february-take-away-ru",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Русская адаптация статьи из английского proof январско-февральского номера.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "test-yourself-january-february-take-away"
+    },
+    {
+      "id": "post-test-yourself-january-february-take-away",
+      "slug": "test-yourself-january-february-take-away",
+      "language": "en",
+      "desk": "Words",
+      "section": "words_desk",
+      "format": "quiz",
+      "level": "A2–C1",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Start Over",
+        "label": "Issue 01"
+      },
+      "date": "2027-02-01",
+      "title": "Test Yourself: How Much Did You Take Away?",
+      "kicker": "TEST YOURSELF · A2–C1",
+      "dek": "Six words, four statements, two choices, two gaps and two things to say and write. The key is printed upside down at the foot of the page.",
+      "tags": [
+        "Test yourself",
+        "Review",
+        "Vocabulary",
+        "Grammar",
+        "January–February",
+        "Start Over"
+      ],
+      "readingTime": 3,
+      "printOrder": 220,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "test-yourself-january-february-take-away",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Built for the January–February 2027 issue from the English print proof.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      }
+    },
+    {
+      "id": "post-the-greatest-quotes-january-february-on-beginning-fr",
+      "slug": "the-greatest-quotes-january-february-on-beginning-fr",
+      "language": "fr",
+      "desk": "Culture & Quotes",
+      "section": "greatest_quotes",
+      "format": "quote-wall",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Recommencer",
+        "label": "Numéro 01"
+      },
+      "date": "2027-02-01",
+      "title": "Les plus grandes citations : sur le commencement",
+      "kicker": "THE GREATEST QUOTES · LA SORTIE",
+      "dek": "Quatre lignes qui survivent à la lecture à voix haute — et la seule chose qu’elles oublient toutes.",
+      "tags": [
+        "Citations",
+        "Philosophie",
+        "Commencement",
+        "Janvier–février",
+        "Recommencer"
+      ],
+      "readingTime": 3,
+      "printOrder": 180,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "the-greatest-quotes-january-february-on-beginning-fr",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Adaptation française du proof anglais.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "the-greatest-quotes-january-february-on-beginning"
+    },
+    {
+      "id": "post-the-greatest-quotes-january-february-on-beginning-ru",
+      "slug": "the-greatest-quotes-january-february-on-beginning-ru",
+      "language": "ru",
+      "desk": "Culture & Quotes",
+      "section": "greatest_quotes",
+      "format": "quote-wall",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Начать заново",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Великие цитаты: о начале",
+      "kicker": "THE GREATEST QUOTES · ФИНАЛ",
+      "dek": "Четыре строки, которые выдерживают чтение вслух, — и одна вещь, которую все они опускают.",
+      "tags": [
+        "Цитаты",
+        "Философия",
+        "Начало",
+        "Январь–февраль",
+        "Начать заново"
+      ],
+      "readingTime": 2,
+      "printOrder": 180,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "the-greatest-quotes-january-february-on-beginning-ru",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Русская адаптация статьи из английского proof.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "the-greatest-quotes-january-february-on-beginning"
+    },
+    {
+      "id": "post-the-greatest-quotes-january-february-on-beginning",
+      "slug": "the-greatest-quotes-january-february-on-beginning",
+      "language": "en",
+      "desk": "Culture & Quotes",
+      "section": "greatest_quotes",
+      "format": "quote-wall",
+      "level": "B1–C2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Start Over",
+        "label": "Issue 01"
+      },
+      "date": "2027-02-01",
+      "title": "The Greatest Quotes: On Beginning",
+      "kicker": "THE GREATEST QUOTES · THE OUTRO",
+      "dek": "Four lines that survive being read aloud — and the one thing all of them leave out.",
+      "tags": [
+        "Greatest Quotes",
+        "Outro",
+        "January–February",
+        "Start Over"
+      ],
+      "readingTime": 2,
+      "printOrder": 180,
+      "artDirection": {
+        "palette": [
+          "#993C1D",
+          "#FAF7F2",
+          "#0F6E56",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "the-greatest-quotes-january-february-on-beginning",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Ported from the August 2026 issue into the January–February 2027 issue to match the English print proof.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "todo",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      }
+    },
+    {
+      "id": "post-the-months-list-january-february-en",
+      "slug": "the-months-list-january-february-en",
+      "language": "en",
+      "desk": "Culture & Quotes",
+      "section": "cultural_salon",
+      "format": "list",
+      "level": "A2–C1",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Start Over",
+        "label": "Issue 01"
+      },
+      "date": "2027-02-01",
+      "title": "The Month’s List: One Film, One Song, One Book",
+      "kicker": "CULTURAL SALON · A2–C1",
+      "dek": "Three things to take into a new year: a film about a day that starts again every morning, a song in Scots that is sung at midnight, and a memoir about learning to live in a new language.",
+      "tags": [
+        "Cultural Salon",
+        "Film",
+        "Song",
+        "Book",
+        "January–February",
+        "Start Over"
+      ],
+      "readingTime": 6,
+      "printOrder": 190,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "the-months-list-january-february-en",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Built for the January–February 2027 issue from the English print proof.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "the-months-list-january-february"
+    },
+    {
+      "id": "post-the-months-list-january-february-fr",
+      "slug": "the-months-list-january-february-fr",
+      "language": "fr",
+      "desk": "Culture & Quotes",
+      "section": "cultural_salon",
+      "format": "list",
+      "level": "A2–C1",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Recommencer",
+        "label": "Numéro 01"
+      },
+      "date": "2027-02-01",
+      "title": "La liste du mois : un film, une chanson, un livre",
+      "kicker": "SALON CULTUREL · A2–C1",
+      "dek": "Trois choses à emporter dans une nouvelle année : un film sur un jour qui recommence chaque matin, une chanson en écossais chantée à minuit, et un mémoire sur l’apprentissage d’une vie dans une nouvelle langue.",
+      "tags": [
+        "Salon culturel",
+        "Film",
+        "Chanson",
+        "Livre",
+        "Janvier–février",
+        "Recommencer"
+      ],
+      "readingTime": 7,
+      "printOrder": 190,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "the-months-list-january-february-fr",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Adaptation française du proof anglais.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "the-months-list-january-february"
+    },
+    {
+      "id": "post-the-months-list-january-february",
+      "slug": "the-months-list-january-february",
+      "language": "ru",
+      "desk": "Culture & Quotes",
+      "section": "cultural_salon",
+      "format": "list",
+      "level": "A2–C1",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Начать заново",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Список месяца: один фильм, одна песня, одна книга",
+      "kicker": "КУЛЬТУРНЫЙ САЛОН · A2–C1",
+      "dek": "Три вещи, которые стоит взять в новый год: фильм о дне, который начинается заново каждое утро, песня на шотландском, которую поют в полночь, и мемуары о том, как учиться жить на новом языке.",
+      "tags": [
+        "Культурный салон",
+        "Кино",
+        "Музыка",
+        "Книги",
+        "Новый год"
+      ],
+      "readingTime": 5,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Культурный салон по печатному proof «Начать заново», стр. 23–24. Проверить даты, метаданные фильма и песни, права на цитаты.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "artDirection": {
+        "palette": [
+          "#7c3aed",
+          "#f5f3ff",
+          "#2e1065"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "film-reel",
+        "seed": "the-months-list-january-february",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 190
+    },
+    {
+      "id": "post-top-10-verbs-fr-january-february",
+      "slug": "top-10-verbs-fr-january-february",
+      "language": "fr",
       "desk": "Words",
       "section": "words_desk",
       "format": "list",
@@ -468,302 +3362,54 @@
         "label": "Numéro 01"
       },
       "date": "2027-02-01",
-      "title": "Les 10 verbes essentiels en français, Partie 3 (A1 / A2)",
-      "kicker": "GUIDE DU FRANÇAIS — PARTIE 3 SUR 3",
-      "dek": "Découvrez les 10 verbes suivants (choisir/acheter/payer, se souvenir/oublier, se sentir, rencontrer, décider, écrire/lire/taper, dépenser/gaspiller, jouer, être d'accord/désapprouver, envoyer/recevoir). Conjugaisons consultables sur COSYtools.",
+      "title": "Les 10 verbes essentiels en français pour débutants (A1 / A2)",
+      "kicker": "CAHIER DES MOTS · A1",
+      "dek": "Les dix verbes dont tout débutant a besoin en premier : être, avoir, penser, savoir, aimer, vouloir, travailler et étudier, aller, pouvoir, manger et boire. Dites chaque exemple à voix haute avant de continuer.",
       "tags": [
-        "Verbs",
-        "French",
+        "Verbes",
+        "Français",
         "A1",
-        "Part3"
+        "Janvier–février",
+        "Recommencer"
       ],
-      "readingTime": 51,
+      "readingTime": 52,
       "artDirection": {
         "palette": [
-          "#059669",
-          "#ecfdf5",
-          "#064e3b"
+          "#0d9488",
+          "#faf7f2",
+          "#1e3a8a",
+          "#f59e0b"
         ],
         "fonts": {
           "display": "Fraunces",
           "text": "Commissioner",
-          "accent": "Fraunces"
+          "accent": "Caveat"
         },
         "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-10-verbs-part-3-fr",
+        "motif": "notebook-handwritten",
+        "seed": "top-10-verbs-fr-january-february",
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 45
+      "printOrder": 70,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Adaptation française du cahier de mots de janvier–février 2027.",
+        "ledger": {
+          "quotesVerified": "na",
+          "claimsAttributed": "na",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      }
     },
     {
-      "id": "post-top-10-verbs-part-3-hy",
-      "slug": "top-10-verbs-part-3-hy",
-      "language": "hy",
-      "translationOf": "top-10-verbs-part-3",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2027.02",
-        "title": "Սկսել նորից",
-        "label": "Համար 01"
-      },
-      "date": "2027-02-01",
-      "title": "Թոփ 10 հիմնական բայերը հայերենում, Մաս 3 (A1 / A2)",
-      "kicker": "ՀԱՅԵՐԵՆԻ ՈՒՂԵՑՈՒՅՑ — ՄԱՍ 3",
-      "dek": "Բացահայտեք հաջորդ 10 կարևոր բայերը (ընտրել/գնել/վճարել, հիշել/մոռանալ, զգալ, հանդիպել, որոշել, գրել/կարդալ/տպագրել, ծախսել/վատնել, խաղալ, համաձայնել, ուղարկել/ստանալ): Խոնարհման աղյուսակները COSYtools-ում:",
-      "tags": [
-        "Verbs",
-        "Armenian",
-        "A1",
-        "Part3"
-      ],
-      "readingTime": 5,
-      "artDirection": {
-        "palette": [
-          "#059669",
-          "#ecfdf5",
-          "#064e3b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-10-verbs-part-3-hy",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 45
-    },
-    {
-      "id": "post-top-10-verbs-part-3-it",
-      "slug": "top-10-verbs-part-3-it",
-      "language": "it",
-      "translationOf": "top-10-verbs-part-3",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2027.02",
-        "title": "Ricominciare",
-        "label": "Numero 01"
-      },
-      "date": "2027-02-01",
-      "title": "I 10 verbi essenziali in italiano, Parte 3 (A1 / A2)",
-      "kicker": "GUIDA ALL'ITALIANO — PARTE 3 DI 3",
-      "dek": "Scopri i 10 verbi fondamentali (scegliere/comprare/pagare, ricordare/dimenticare, sentirsi, incontrare, decidere, scrivere/leggere/digitare, spendere/sprecare, giocare/suonare, essere d'accordo/discordare, inviare/ricevere). Tabelle di coniugazione su COSYtools.",
-      "tags": [
-        "Verbs",
-        "Italian",
-        "A1",
-        "Part3"
-      ],
-      "readingTime": 34,
-      "artDirection": {
-        "palette": [
-          "#059669",
-          "#ecfdf5",
-          "#064e3b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-10-verbs-part-3-it",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 45
-    },
-    {
-      "id": "post-top-10-verbs-part-3-ka",
-      "slug": "top-10-verbs-part-3-ka",
-      "language": "ka",
-      "translationOf": "top-10-verbs-part-3",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2027.02",
-        "title": "დაწყება თავიდან",
-        "label": "ნომერი 01"
-      },
-      "date": "2027-02-01",
-      "title": "ტოპ-10 ძირითადი ზმნა ქართულ ენაში, ნაწილი 3 (A1 / A2)",
-      "kicker": "ქართული ენის გზამკვლევი — ნაწილი 3",
-      "dek": "აღმოაჩინეთ შემდეგი 10 აუცილებელი ზმნა (არჩევა/ყიდვა/გადახდა, დამახსოვრება/დავიწყება, გრძნობა, შეხვედრა, გადაწყვეტა, წერა/კითხვა/ბეჭდვა, ხარჯვა/ფლანგვა, თამაში/დაკვრა, დათანხმება, გაგზავნა/მიღება). უღლების ცხრილები COSYtools-ზე.",
-      "tags": [
-        "Verbs",
-        "Georgian",
-        "A1",
-        "Part3"
-      ],
-      "readingTime": 5,
-      "artDirection": {
-        "palette": [
-          "#059669",
-          "#ecfdf5",
-          "#064e3b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-10-verbs-part-3-ka",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 45
-    },
-    {
-      "id": "post-top-10-verbs-part-3-pt",
-      "slug": "top-10-verbs-part-3-pt",
-      "language": "pt",
-      "translationOf": "top-10-verbs-part-3",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2027.02",
-        "title": "Recomeçar",
-        "label": "Edição 01"
-      },
-      "date": "2027-02-01",
-      "title": "Os 10 verbos essenciais em português, Parte 3 (A1 / A2)",
-      "kicker": "GUIA DE PORTUGUÊS — PARTE 3 DE 3",
-      "dek": "Descubra os próximos 10 verbos essenciais (escolher/comprar/pagar, lembrar/esquecer, sentir-se, encontrar, decidir, escrever/ler/digitar, gastar/desperdiçar, jogar/tocar, concordar/discordar, enviar/receber). Tabelas de conjugação no COSYtools.",
-      "tags": [
-        "Verbs",
-        "Portuguese",
-        "A1",
-        "Part3"
-      ],
-      "readingTime": 39,
-      "artDirection": {
-        "palette": [
-          "#059669",
-          "#ecfdf5",
-          "#064e3b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-10-verbs-part-3-pt",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 45
-    },
-    {
-      "id": "post-top-10-verbs-part-3-ru",
-      "slug": "top-10-verbs-part-3-ru",
-      "language": "ru",
-      "translationOf": "top-10-verbs-part-3",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2027.02",
-        "title": "Начать заново",
-        "label": "Номер 01"
-      },
-      "date": "2027-02-01",
-      "title": "Топ-10 главных глаголов русского языка, Часть 3 (A1 / A2)",
-      "kicker": "ГИД ПО РУССКОМУ ЯЗЫКУ — ЧАСТЬ 3 ИЗ 3",
-      "dek": "Изучите следующие 10 глаголов (выбирать/покупать/платить, помнить/забывать, чувствовать, встречаться, решать, писать/читать/печатать, тратить/терять впустую, играть, соглашаться, отправлять/получать). Таблицы спряжения на COSYtools.",
-      "tags": [
-        "Verbs",
-        "Russian",
-        "A1",
-        "Part3"
-      ],
-      "readingTime": 36,
-      "artDirection": {
-        "palette": [
-          "#059669",
-          "#ecfdf5",
-          "#064e3b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-10-verbs-part-3-ru",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 45
-    },
-    {
-      "id": "post-top-10-verbs-part-3-tt",
-      "slug": "top-10-verbs-part-3-tt",
-      "language": "tt",
-      "translationOf": "top-10-verbs-part-3",
-      "desk": "Words",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1 / A2",
-      "issue": {
-        "number": "Vol. 2027.02",
-        "title": "Яңадан башлау",
-        "label": "Номер 01"
-      },
-      "date": "2027-02-01",
-      "title": "Татар теле буенча иң мөһим 10 фигыль, 3 нче өлеш (A1 / A2)",
-      "kicker": "ТАТАР ТЕЛЕ ГИДЫ — 3 НЧЕ ӨЛЕШ",
-      "dek": "Чираттагы 10 мөһим фигыль (сайлау/сатып алу/түләү, истә тоту/оныту, хис итү, очрашу, карар итү, язу/уку/басу, сарф итү/изү, уйнау, килешү/килешмәү, җибәрү/алу). Спряжение таблицалары COSYtools да.",
-      "tags": [
-        "Verbs",
-        "Tatar",
-        "A1",
-        "Part3"
-      ],
-      "readingTime": 5,
-      "artDirection": {
-        "palette": [
-          "#059669",
-          "#ecfdf5",
-          "#064e3b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-10-verbs-part-3-tt",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 45
-    },
-    {
-      "id": "guide-top-10-verbs-part-3",
-      "slug": "top-10-verbs-part-3",
+      "id": "post-top-10-verbs-january-february",
+      "slug": "top-10-verbs-january-february",
       "language": "en",
       "desk": "Words",
       "section": "words_desk",
@@ -775,22 +3421,134 @@
         "label": "Issue 01"
       },
       "date": "2027-02-01",
-      "title": "Top 10 Essential Verbs across All 14 Languages, Part 3 (CEFR A1 / A2)",
-      "kicker": "14-LANGUAGE CORE GUIDE — PART 3",
-      "dek": "Part 3 of the ultimate beginner guide to high-frequency verbs: choose/buy/pay, remember/forget, feel, meet, decide (don't say 'decide a problem'), write/read/type, spend/waste, play (all variations), agree/disagree, and send/get across all 14 official target languages.",
+      "title": "Top 10 Essential Verbs for Absolute Beginners (A1) across All 14 Languages",
+      "kicker": "WORDS DESK · A1",
+      "dek": "The 10 essential verbs every beginner needs first: be, have, think, know, like, want/would like, work/study (learn), go/be going to, can, eat/drink, linked directly across all 14 target languages with rich usages and sentence frames.",
       "tags": [
         "ResourceList",
         "Verbs",
         "A1",
         "14Languages",
-        "Part3"
+        "January–February",
+        "Start Over"
       ],
-      "readingTime": 2,
+      "readingTime": 4,
+      "podcast": {
+        "episode": 2,
+        "duration": 750,
+        "audioLength": 12005458,
+        "audioUrl": "https://anchor.fm/s/f931c12c/podcast/play/89733577/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-6-27%2F383908675-44100-2-eafbc55432c38.mp3",
+        "externalUrl": "https://podcasters.spotify.com/pod/show/james-york6/episodes/2-TOP-10-verbs-e2mgv09"
+      },
       "artDirection": {
         "palette": [
-          "#059669",
-          "#ecfdf5",
-          "#064e3b"
+          "#0d9488",
+          "#faf7f2",
+          "#1e3a8a",
+          "#f59e0b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "top-10-verbs-january-february",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 70,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Ported from the August 2026 issue into the January–February 2027 issue to match the English print proof.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "todo",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      }
+    },
+    {
+      "id": "post-top-10-verbs-ru-january-february",
+      "slug": "top-10-verbs-ru-january-february",
+      "language": "ru",
+      "desk": "Words",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Начать заново",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Топ-10 главных глаголов русского языка для начинающих (A1 / A2)",
+      "kicker": "ГИД ПО РУССКОМУ ЯЗЫКУ — ЧАСТЬ 1 ИЗ 2",
+      "dek": "Освойте первые 10 базовых глаголов русского языка (быть, иметь/у меня есть, думать, знать, нравиться, хотеть, работать/учиться/изучать, идти/ехать, мочь, есть/пить). Таблицы спряжения доступны на COSYtools.",
+      "tags": [
+        "Verbs",
+        "Russian",
+        "A1",
+        "14Languages"
+      ],
+      "readingTime": 24,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e3a8a",
+          "#f59e0b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "top-10-verbs-ru-january-february",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 70,
+      "status": "published"
+    },
+    {
+      "id": "post-top-100-a1-english-january-february",
+      "slug": "top-100-a1-english-january-february",
+      "language": "en",
+      "desk": "Long Reads",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Start Over",
+        "label": "Issue 01"
+      },
+      "date": "2027-02-01",
+      "title": "Top 100 English A1 Master Guide",
+      "kicker": "ENGLISH A1 MASTER LIST",
+      "dek": "The ultimate Top 100 A1 English vocabulary blueprint: essential nouns, action verbs, descriptive adjectives, and survival phrase patterns for beginners.",
+      "tags": [
+        "English",
+        "Vocabulary",
+        "A1",
+        "January–February",
+        "Start Over"
+      ],
+      "readingTime": 10,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e293b"
         ],
         "fonts": {
           "display": "Fraunces",
@@ -799,11 +3557,485 @@
         },
         "layout": "magazine-spread",
         "motif": "editorial-stars",
-        "seed": "top-10-verbs-part-3",
+        "seed": "top-100-a1-english-january-february",
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 45
+      "printOrder": 130,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Ported from the August 2026 issue into the January–February 2027 issue to match the English print proof.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "todo",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      }
+    },
+    {
+      "id": "post-top-100-a1-french-january-february",
+      "slug": "top-100-a1-french-january-february",
+      "language": "fr",
+      "desk": "Long Reads",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Recommencer",
+        "label": "Numéro 01"
+      },
+      "date": "2027-02-01",
+      "title": "Les 100 essentiels du français (A1)",
+      "kicker": "LISTE MAÎTRESSE A1 · FRANÇAIS",
+      "dek": "Le guide maître des 100 mots A1 du français : noms essentiels, verbes d’action, adjectifs descriptifs et phrases de survie pour les débutants.",
+      "tags": [
+        "Français",
+        "A1",
+        "Vocabulaire",
+        "Janvier–février",
+        "Recommencer"
+      ],
+      "readingTime": 18,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e293b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Fraunces"
+        },
+        "layout": "magazine-spread",
+        "motif": "editorial-stars",
+        "seed": "top-100-a1-french-january-february",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 130,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Adaptation française du cahier de mots de janvier–février 2027.",
+        "ledger": {
+          "quotesVerified": "na",
+          "claimsAttributed": "na",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      }
+    },
+    {
+      "id": "post-top-100-a1-january-february-fr",
+      "slug": "top-100-a1-january-february-fr",
+      "language": "fr",
+      "desk": "Long Reads",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Recommencer",
+        "label": "Numéro 01"
+      },
+      "date": "2027-02-01",
+      "title": "Liste maîtresse sémantique A1 (14 langues)",
+      "kicker": "ARBRE SÉMANTIQUE MAÎTRE",
+      "dek": "Cent chaînes sémantiques progressives dans dix domaines ordonnés, avec des objectifs jalons, des définitions monolingues et des liens directs vers les dépôts de vocabulaire COSYdata.",
+      "tags": [
+        "Liste maîtresse",
+        "14 langues",
+        "A1",
+        "Sémantique",
+        "Janvier–février",
+        "Recommencer"
+      ],
+      "readingTime": 7,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e293b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Fraunces"
+        },
+        "layout": "magazine-spread",
+        "motif": "editorial-stars",
+        "seed": "top-100-a1-january-february-fr",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 140,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Cadre français ; le tableau des 14 langues reste aligné sur la version anglaise pour ne pas casser les correspondances.",
+        "ledger": {
+          "quotesVerified": "na",
+          "claimsAttributed": "na",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "top-100-a1-january-february"
+    },
+    {
+      "id": "post-top-100-a1-january-february-ru",
+      "slug": "top-100-a1-january-february-ru",
+      "language": "ru",
+      "desk": "Long Reads",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Начать заново",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Семантический мастер-список A1 (14 языков)",
+      "kicker": "СЕМАНТИЧЕСКОЕ ДРЕВО",
+      "dek": "100 прогрессивных семантических цепочек в 10 упорядоченных доменах с целями, одноязычными определениями и прямыми ссылками на словарные репозитории COSYdata.",
+      "tags": [
+        "Мастер-список",
+        "14 языков",
+        "A1",
+        "Семантика",
+        "Январь–февраль",
+        "Начать заново"
+      ],
+      "readingTime": 7,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e293b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Fraunces"
+        },
+        "layout": "magazine-spread",
+        "motif": "editorial-stars",
+        "seed": "top-100-a1-january-february-ru",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 140,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Русская рамка; таблица 14 языков остаётся на английском, чтобы не сломать соответствия.",
+        "ledger": {
+          "quotesVerified": "na",
+          "claimsAttributed": "na",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "top-100-a1-january-february"
+    },
+    {
+      "id": "post-top-100-a1-january-february",
+      "slug": "top-100-a1-january-february",
+      "language": "en",
+      "desk": "Long Reads",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Start Over",
+        "label": "Issue 01"
+      },
+      "date": "2027-02-01",
+      "title": "Top 100 A1 Semantic Master List (14 Languages)",
+      "kicker": "SEMANTIC MASTER TREE",
+      "dek": "100 progressive semantic chains across 10 ordered domains with milestone goals, monolingual definitions, and direct live links to COSYdata vocabulary repositories.",
+      "tags": [
+        "Top100",
+        "Vocabulary",
+        "Beginners",
+        "Curriculum",
+        "January–February",
+        "Start Over"
+      ],
+      "readingTime": 7,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e293b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Fraunces"
+        },
+        "layout": "magazine-spread",
+        "motif": "editorial-stars",
+        "seed": "top-100-a1-january-february",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 140,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Ported from the August 2026 issue into the January–February 2027 issue to match the English print proof.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "todo",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      }
+    },
+    {
+      "id": "guide-top-100-a1-russian-january-february",
+      "slug": "top-100-a1-russian-january-february",
+      "language": "ru",
+      "desk": "Long Reads",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A1 / A2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Начать заново",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "100 главных основ русского языка (A1)",
+      "kicker": "РУССКИЙ СПИСОК A1",
+      "dek": "Существительные, глаголы, прилагательные и выражения уровня A1 с одноязычными определениями на русском.",
+      "tags": [
+        "Русский",
+        "Лексика",
+        "A1"
+      ],
+      "readingTime": 22,
+      "artDirection": {
+        "palette": [
+          "#0d9488",
+          "#faf7f2",
+          "#1e293b"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Fraunces"
+        },
+        "layout": "magazine-spread",
+        "motif": "editorial-stars",
+        "seed": "top-100-a1-russian-january-february",
+        "coverOverride": null
+      },
+      "draft": false,
+      "printOrder": 130,
+      "status": "published"
+    },
+    {
+      "id": "post-wonder-writing-contest-january-february-red-schoolbag-fr",
+      "slug": "wonder-writing-contest-january-february-red-schoolbag-fr",
+      "language": "fr",
+      "desk": "Words",
+      "section": "wonder_contest_showcase",
+      "format": "essay",
+      "level": "B1–B2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Recommencer",
+        "label": "Numéro 01"
+      },
+      "date": "2027-02-01",
+      "title": "Le cartable rouge",
+      "kicker": "CONCOURS D’ÉCRITURE WONDER",
+      "dek": "La gagnante de ce mois est une micro-essai poignant envoyé par Elena M. (apprenante d’italien et de français, B1).",
+      "tags": [
+        "Concours d’écriture",
+        "Témoignage",
+        "Langues",
+        "Janvier–février",
+        "Recommencer"
+      ],
+      "readingTime": 1,
+      "printOrder": 120,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "wonder-writing-contest-january-february-red-schoolbag-fr",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Reader submission supplied in the proof; consent handled editorially.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "wonder-writing-contest-january-february-red-schoolbag"
+    },
+    {
+      "id": "post-wonder-writing-contest-january-february-red-schoolbag-ru",
+      "slug": "wonder-writing-contest-january-february-red-schoolbag-ru",
+      "language": "ru",
+      "desk": "Words",
+      "section": "wonder_contest_showcase",
+      "format": "essay",
+      "level": "B1–B2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Начать заново",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Красный школьный рюкзак",
+      "kicker": "КОНКУРС WONDER",
+      "dek": "Победительница этого месяца — пронзительное микроэссе Елены М. (изучает итальянский и французский, B1).",
+      "tags": [
+        "Конкурс",
+        "История читателя",
+        "Языки",
+        "Январь–февраль",
+        "Начать заново"
+      ],
+      "readingTime": 1,
+      "printOrder": 120,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "wonder-writing-contest-january-february-red-schoolbag-ru",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Reader submission supplied in the proof; consent handled editorially.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      },
+      "translationOf": "wonder-writing-contest-january-february-red-schoolbag"
+    },
+    {
+      "id": "post-wonder-writing-contest-january-february-red-schoolbag",
+      "slug": "wonder-writing-contest-january-february-red-schoolbag",
+      "language": "en",
+      "desk": "Words",
+      "section": "wonder_contest_showcase",
+      "format": "essay",
+      "level": "B1–B2",
+      "issue": {
+        "number": "Vol. 2027.02",
+        "title": "Start Over",
+        "label": "Issue 01"
+      },
+      "date": "2027-02-01",
+      "title": "The Red Schoolbag",
+      "kicker": "WONDER WRITING CONTEST SHOWCASE",
+      "dek": "This month’s showcase winner is a poignant micro-essay submitted by Elena M. (learner of Italian & French, B1).",
+      "tags": [
+        "Wonder Writing Contest",
+        "Reader story",
+        "Languages",
+        "School",
+        "January–February",
+        "Start Over"
+      ],
+      "readingTime": 1,
+      "printOrder": 120,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "wonder-writing-contest-january-february-red-schoolbag",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Reader submission supplied in the proof; consent handled editorially.",
+        "ledger": {
+          "quotesVerified": "todo",
+          "claimsAttributed": "todo",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      }
     },
     {
       "id": "post-the-logic-of-phrasal-verbs-everybody-scream",

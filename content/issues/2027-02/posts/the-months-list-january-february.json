@@ -23,7 +23,7 @@
     "Новый год"
   ],
   "readingTime": 6,
-  "status": "in-review",
+  "status": "published",
   "workflow": {
     "owner": "JY DM",
     "featuresRealPerson": false,
@@ -53,8 +53,8 @@
     "seed": "the-months-list-january-february",
     "coverOverride": null
   },
-  "draft": true,
-  "printOrder": 70,
+  "draft": false,
+  "printOrder": 190,
   "blocks": [
     {
       "type": "paragraph",

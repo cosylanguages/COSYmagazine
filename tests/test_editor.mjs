@@ -294,7 +294,7 @@ test('CosyEditor - getArticlesForIssue correctly identifies and maps published i
 
   const febIssue = Blocks.CANONICAL_ISSUES.find(i => i.id === 'vol-2027-02');
   const febArticles = Editor.getArticlesForIssue(febIssue, postsCatalog);
-  assert.equal(febArticles.length, 15, `Expected 15 articles for February 2027 issue, got ${febArticles.length}`);
+  assert.equal(febArticles.length, 66, `Expected 66 articles for February 2027 issue, got ${febArticles.length}`);
 });
 
 test('CosyEditor - Studio presents one numbered publishing workflow', () => {

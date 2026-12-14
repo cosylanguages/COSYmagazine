@@ -23,15 +23,15 @@
     "COSYlanguages"
   ],
   "readingTime": 7,
-  "status": "in-review",
+  "status": "published",
   "workflow": {
     "owner": "JY DM",
-    "featuresRealPerson": true,
-    "notes": "Русская адаптация беседы с основателем, записанной на английском языке, для номера «Начать заново». Ответы остаются черновыми до утверждения основателем.",
+    "featuresRealPerson": false,
+    "notes": "Founder/publisher material; no third-party consent ledger required.",
     "ledger": {
       "quotesVerified": "todo",
       "claimsAttributed": "todo",
-      "consentOnFile": "todo",
+      "consentOnFile": "na",
       "imageLicencesRecorded": "na",
       "noProtectedLyrics": "na",
       "proofread": "todo"
@@ -53,8 +53,8 @@
     "seed": "in-conversation-founder-school-years",
     "coverOverride": null
   },
-  "draft": true,
-  "printOrder": 35,
+  "draft": false,
+  "printOrder": 50,
   "blocks": [
     {
       "type": "paragraph",

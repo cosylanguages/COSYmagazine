@@ -1,0 +1,204 @@
+{
+  "id": "post-the-months-list-january-february-fr",
+  "slug": "the-months-list-january-february-fr",
+  "language": "fr",
+  "desk": "Culture & Quotes",
+  "section": "cultural_salon",
+  "format": "list",
+  "level": "A2–C1",
+  "issue": {
+    "number": "Vol. 2027.02",
+    "title": "Recommencer",
+    "label": "Numéro 01"
+  },
+  "date": "2027-02-01",
+  "title": "La liste du mois : un film, une chanson, un livre",
+  "kicker": "SALON CULTUREL · A2–C1",
+  "dek": "Trois choses à emporter dans une nouvelle année : un film sur un jour qui recommence chaque matin, une chanson en écossais chantée à minuit, et un mémoire sur l’apprentissage d’une vie dans une nouvelle langue.",
+  "tags": [
+    "Salon culturel",
+    "Film",
+    "Chanson",
+    "Livre",
+    "Janvier–février",
+    "Recommencer"
+  ],
+  "readingTime": 6,
+  "printOrder": 190,
+  "artDirection": {
+    "palette": [
+      "#0F6E56",
+      "#FAF7F2",
+      "#993C1D",
+      "#D97706"
+    ],
+    "fonts": {
+      "display": "Fraunces",
+      "text": "Commissioner",
+      "accent": "Caveat"
+    },
+    "layout": "magazine-spread",
+    "motif": "notebook-handwritten",
+    "seed": "the-months-list-january-february-fr",
+    "coverOverride": null
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Une liste n’est pas un programme. Ces trois propositions sont là parce que chacune pose la question que ce numéro ne cesse de poser : que faut-il pour recommencer ?",
+      "say": "Une liste n’est pas un programme. Ces trois propositions sont là parce que chacune pose la question que ce numéro ne cesse de poser : que faut-il pour recommencer ?"
+    },
+    {
+      "type": "heading",
+      "text": "I. Le film : Un jour sans fin (1993)",
+      "level": 2,
+      "say": "I. Le film : Un jour sans fin (1993)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le film de Harold Ramis suit Phil Connors, un présentateur météo de télévision mauvaise humeur, envoyé dans une petite ville de Pennsylvanie pour couvrir le jour de la marmotte, le 2 février, et qui se réveille le lendemain matin pour découvrir que c’est de nouveau le 2 février. Et encore. Au début, il utilise le jour répété pour échapper aux conséquences. Peu à peu, il l’utilise pour apprendre : le piano, la sculpture sur glace, et comment faire attention aux autres.",
+      "say": "Le film de Harold Ramis suit Phil Connors, un présentateur météo de télévision mauvaise humeur, envoyé dans une petite ville de Pennsylvanie pour couvrir le jour de la marmotte, le 2 février, et qui se réveille le lendemain matin pour découvrir que c’est de nouveau le 2 février. Et encore. Au début, il utilise le jour répété pour échapper aux conséquences. Peu à peu, il l’utilise pour apprendre : le piano, la sculpture sur glace, et comment faire attention aux autres."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pour un apprenant en langue, c’est un fantasme d’entraînement sans honte : la même conversation, autant de fois qu’il le faut.",
+      "say": "Pour un apprenant en langue, c’est un fantasme d’entraînement sans honte : la même conversation, autant de fois qu’il le faut."
+    },
+    {
+      "type": "heading",
+      "text": "À regarder",
+      "level": 3,
+      "say": "À regarder"
+    },
+    {
+      "type": "list-item",
+      "ordered": false,
+      "items": [
+        "Comment les premières tentatives de Phil sont mauvaises, et comment personne ne le punit, parce que le jour se réinitialise.",
+        "Le moment où il cesse d’essayer de gagner et commence à essayer de progresser.",
+        "Comment les conversations répétées changent quand il écoute au lieu de performer."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "**Parlez-en :** Si vous pouviez répéter une conversation dans votre langue cible jusqu’à ce qu’elle se passe bien, laquelle choisiriez-vous ? Répondez au conditionnel : *Si je pouvais répéter…, je…*",
+      "say": "**Parlez-en :** Si vous pouviez répéter une conversation dans votre langue cible jusqu’à ce qu’elle se passe bien, laquelle choisiriez-vous ? Répondez au conditionnel : *Si je pouvais répéter…, je…*"
+    },
+    {
+      "type": "heading",
+      "text": "II. La chanson : « Auld Lang Syne »",
+      "level": 2,
+      "say": "II. La chanson : « Auld Lang Syne »"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les paroles d’« Auld Lang Syne » sont attribuées au poète Robert Burns, qui a recueilli et remodelé une chanson écossaise plus ancienne ; elle a été publiée en 1796, l’année de sa mort. Le titre signifie en écossais « old long since », c’est-à-dire les temps passés. On la chante à minuit le 31 décembre dans une grande partie du monde anglophone et bien au-delà, y compris par beaucoup de gens à qui l’on n’a jamais demandé ce que les mots écossais veulent dire.",
+      "say": "Les paroles d’« Auld Lang Syne » sont attribuées au poète Robert Burns, qui a recueilli et remodelé une chanson écossaise plus ancienne ; elle a été publiée en 1796, l’année de sa mort. Le titre signifie en écossais « old long since », c’est-à-dire les temps passés. On la chante à minuit le 31 décembre dans une grande partie du monde anglophone et bien au-delà, y compris par beaucoup de gens à qui l’on n’a jamais demandé ce que les mots écossais veulent dire."
+    },
+    {
+      "type": "heading",
+      "text": "À écouter",
+      "level": 3,
+      "say": "À écouter"
+    },
+    {
+      "type": "list-item",
+      "ordered": false,
+      "items": [
+        "Trois mots écossais dans le titre : *auld* (vieux), *lang* (long), *syne* (depuis).",
+        "Une chanson sur le souvenir que l’on chante au moment de recommencer.",
+        "Comment des mots qui ne sont pas de l’anglais standard peuvent porter un sentiment."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "**Parlez-en :** Quelle chanson votre pays, ou votre famille, chante-t-il à minuit ? Expliquez son titre au groupe en anglais : *It means…*",
+      "say": "**Parlez-en :** Quelle chanson votre pays, ou votre famille, chante-t-il à minuit ? Expliquez son titre au groupe en anglais : *It means…*"
+    },
+    {
+      "type": "heading",
+      "text": "III. Le livre : Lost in Translation — Eva Hoffman (1989)",
+      "level": 2,
+      "say": "III. Le livre : Lost in Translation — Eva Hoffman (1989)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Eva Hoffman a quitté Cracovie pour Vancouver à treize ans. Son mémoire parle de ce qui se passe à l’intérieur d’une personne quand les mots qui semblaient les siens cessent de fonctionner et que les nouveaux ne sont pas encore arrivés : un anglais appris d’abord dans un dictionnaire, puis auprès des autres, et seulement lentement de l’intérieur.",
+      "say": "Eva Hoffman a quitté Cracovie pour Vancouver à treize ans. Son mémoire parle de ce qui se passe à l’intérieur d’une personne quand les mots qui semblaient les siens cessent de fonctionner et que les nouveaux ne sont pas encore arrivés : un anglais appris d’abord dans un dictionnaire, puis auprès des autres, et seulement lentement de l’intérieur."
+    },
+    {
+      "type": "heading",
+      "text": "À lire pour",
+      "level": 3,
+      "say": "À lire pour"
+    },
+    {
+      "type": "list-item",
+      "ordered": false,
+      "items": [
+        "Les moments où un mot signifie quelque chose dans une langue et rien dans l’autre.",
+        "La façon dont elle décrit l’écart entre être fluide et être soi-même dans une nouvelle langue.",
+        "Ce qui change dans sa voix intérieure au fil du temps."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "**Parlez-en :** Quel mot de votre première langue n’a pas de maison dans la nouvelle ? Décrivez-le en trois phrases au passé composé : *Je n’ai jamais trouvé…*",
+      "say": "**Parlez-en :** Quel mot de votre première langue n’a pas de maison dans la nouvelle ? Décrivez-le en trois phrases au passé composé : *Je n’ai jamais trouvé…*"
+    },
+    {
+      "type": "heading",
+      "text": "IV. 21 février : Journée internationale de la langue maternelle",
+      "level": 2,
+      "say": "IV. 21 février : Journée internationale de la langue maternelle"
+    },
+    {
+      "type": "paragraph",
+      "text": "La Journée internationale de la langue maternelle de l’UNESCO, le 21 février, célèbre la diversité linguistique et culturelle et le multilinguisme. Sa date commémore les étudiants tués à Dhaka en 1952 alors qu’ils demandaient la reconnaissance de leur langue, le bengali. La version du Salon est petite : apportez un mot de votre première langue dans un club de conversation et enseignez-le.",
+      "say": "La Journée internationale de la langue maternelle de l’UNESCO, le 21 février, célèbre la diversité linguistique et culturelle et le multilinguisme. Sa date commémore les étudiants tués à Dhaka en 1952 alors qu’ils demandaient la reconnaissance de leur langue, le bengali. La version du Salon est petite : apportez un mot de votre première langue dans un club de conversation et enseignez-le."
+    },
+    {
+      "type": "culture-bite",
+      "title": "Ce pourrait être une bonne question de recherche",
+      "content": "Enseigner un mot de sa première langue à d’autres apprenants change-t-il la confiance des locuteurs multilingues lorsqu’ils utilisent leurs autres langues ? Demandez à douze locuteurs d’enseigner un mot chacun, puis mesurez leur envie de parler avant et après."
+    },
+    {
+      "type": "heading",
+      "text": "Dates à noter",
+      "level": 3,
+      "say": "Dates à noter"
+    },
+    {
+      "type": "list-item",
+      "ordered": false,
+      "items": [
+        "6 janvier : Épiphanie",
+        "24 janvier : Journée internationale de l’éducation (Nations unies)",
+        "25 janvier : Burns Night",
+        "2 février : jour de la marmotte, et Chandeleur en France",
+        "21 février : Journée internationale de la langue maternelle"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "La liste change à chaque numéro. Si l’une de ces trois propositions a changé votre façon de penser le recommencement, écrivez au Salon et dites-nous quelle scène, quelle ligne ou quelle page l’a fait.",
+      "say": "La liste change à chaque numéro. Si l’une de ces trois propositions a changé votre façon de penser le recommencement, écrivez au Salon et dites-nous quelle scène, quelle ligne ou quelle page l’a fait."
+    }
+  ],
+  "draft": false,
+  "status": "published",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "Adaptation française du proof anglais.",
+    "ledger": {
+      "quotesVerified": "todo",
+      "claimsAttributed": "todo",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "todo"
+    }
+  },
+  "translationOf": "the-months-list-january-february"
+}

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" class="cosy-cover-art" data-motif="notebook-handwritten" data-seed="my-life-with-without-january-february-idioms" data-lang="en">
+      <defs>
+        <filter id="cover-65-shadow" x="-20%" y="-20%" width="140%" height="140%">
+          <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#3C281E" flood-opacity="0.10" />
+        </filter>
+        <filter id="cover-65-grain" x="0%" y="0%" width="100%" height="100%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" result="noise" />
+          <feColorMatrix type="saturate" values="0" />
+          <feComponentTransfer>
+            <feFuncA type="linear" slope="0.05" />
+          </feComponentTransfer>
+          <feBlend mode="multiply" in="SourceGraphic" result="blend" />
+        </filter>
+      </defs>
+      <style>
+        @media (prefers-reduced-motion: reduce) {
+          .cosy-cover-art * { animation: none !important; transition: none !important; }
+        }
+      </style>
+      
+    <rect width="1200" height="630" fill="#f4faef" />
+    <line x1="0" y1="35" x2="1200" y2="35" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="63" x2="1200" y2="63" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="91" x2="1200" y2="91" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="119" x2="1200" y2="119" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="147" x2="1200" y2="147" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="175" x2="1200" y2="175" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="203" x2="1200" y2="203" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="231" x2="1200" y2="231" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="259" x2="1200" y2="259" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="287" x2="1200" y2="287" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="315" x2="1200" y2="315" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="343" x2="1200" y2="343" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="371" x2="1200" y2="371" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="399" x2="1200" y2="399" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="427" x2="1200" y2="427" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="455" x2="1200" y2="455" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="483" x2="1200" y2="483" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="511" x2="1200" y2="511" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="539" x2="1200" y2="539" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="567" x2="1200" y2="567" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="595" x2="1200" y2="595" stroke="#bee9aa" stroke-width="1" opacity="0.22" /><line x1="0" y1="623" x2="1200" y2="623" stroke="#bee9aa" stroke-width="1" opacity="0.22" />
+    <line x1="168" y1="0" x2="168" y2="630" stroke="#6bbd7f" stroke-width="2" opacity="0.35" />
+    <path d="M 1061 460 Q 1093 428 1125 460 T 1157 460" fill="none" stroke="#2c7a45" stroke-width="2" stroke-linecap="round" opacity="0.25" /><path d="M 934 526 Q 957 503 980 526 T 1003 526" fill="none" stroke="#2c7a45" stroke-width="2" stroke-linecap="round" opacity="0.25" /><path d="M 534 401 Q 559 376 584 401 T 609 401" fill="none" stroke="#2c7a45" stroke-width="2" stroke-linecap="round" opacity="0.25" /><path d="M 998 315 Q 1024 289 1050 315 T 1076 315" fill="none" stroke="#2c7a45" stroke-width="2" stroke-linecap="round" opacity="0.25" />
+  
+      
+      <g transform="rotate(0 578 202.5)">
+        <rect x="351" y="95" width="454" height="215" rx="6" fill="#FFFFFF" opacity="0.3" stroke="#6bbd7f" stroke-width="1" filter="url(#cover-65-shadow)" />
+      </g>
+    
+      <g transform="rotate(-3 396.5 323)">
+        <rect x="147" y="169" width="499" height="308" rx="6" fill="#f4faef" opacity="0.3" stroke="#6bbd7f" stroke-width="1" filter="url(#cover-65-shadow)" />
+      </g>
+    
+      <g transform="rotate(8 299.5 362)">
+        <rect x="120" y="246" width="359" height="232" rx="6" fill="#FFFFFF" opacity="0.3" stroke="#6bbd7f" stroke-width="1" filter="url(#cover-65-shadow)" />
+      </g>
+    
+      <g transform="rotate(1 789 364.5)">
+        <rect x="561" y="203" width="456" height="323" rx="6" fill="#bee9aa" opacity="0.3" stroke="#6bbd7f" stroke-width="1" filter="url(#cover-65-shadow)" />
+      </g>
+    
+      
+    <g class="cover-torn-paper" filter="url(#cover-65-shadow)">
+      <polygon points="950,0 1200,0 1200,283.5 1185,264.59999999999997 1165,289.8 1140,239.4 1110,258.3 1080,220.5 1050,245.70000000000002 1020,201.6 970,157.5 950,0" fill="#FCF9F2" opacity="0.9" stroke="#6bbd7f" stroke-width="0.8" stroke-dasharray="3 2" />
+    </g>
+  
+      
+    <g transform="rotate(6 156 33)" filter="url(#cover-65-shadow)">
+      <rect x="96" y="21" width="120" height="24" rx="2" fill="#bee9aa" opacity="0.45" />
+      <line x1="96" y1="21" x2="96" y2="45" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="2 2" opacity="0.7" />
+      <line x1="216" y1="21" x2="216" y2="45" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="2 2" opacity="0.7" />
+    </g>
+  
+      
+    <g class="cover-tiny-doodles" stroke="#6bbd7f" stroke-width="1.5" fill="none" opacity="0.7">
+      <!-- Four-pointed sparkle doodle -->
+      <path d="M 847 88 Q 847 100 859 100 Q 847 100 847 112 Q 847 100 835 100 Q 847 100 847 88 Z" fill="#bee9aa" opacity="0.3" />
+      <path d="M 892 130 Q 892 138 900 138 Q 892 138 892 146 Q 892 138 884 138 Q 892 138 892 130 Z" stroke="#bee9aa" stroke-width="1" />
+      <!-- Botanical sprig doodle -->
+      <path d="M 74 103 C 84 88, 69 68, 89 53" />
+      <circle cx="78" cy="88" r="3" fill="#6bbd7f" opacity="0.5" />
+      <circle cx="84" cy="71" r="3" fill="#bee9aa" opacity="0.5" />
+    </g>
+  
+      
+    <g class="cover-sketchy-underline">
+      <path d="M 47 570 Q 139 565 230 567" stroke="#bee9aa" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.75" />
+      <path d="M 57 573 Q 139 568 220 572" stroke="#6bbd7f" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.5" />
+    </g>
+  
+      
+      
+    <g class="cover-masthead-label" filter="url(#cover-65-shadow)">
+      <rect x="20" y="20" width="220" height="30" rx="4" fill="#FCF9F2" opacity="0.95" stroke="#bee9aa" stroke-width="1.2" />
+      <text x="34" y="40" fill="#2c7a45" font-family="Fraunces, 'Lora', Georgia, serif" font-size="11" font-weight="bold" letter-spacing="1.4">COSYMAGAZINE • WORDS</text>
+    </g>
+  
+      
+      <g class="cover-text-overlay" filter="url(#cover-65-shadow)">
+        <!-- Warm paper card overlay -->
+        <rect class="cover-overlay-box" x="24" y="448" width="1152" height="158" rx="8" fill="#FCF9F2" opacity="0.96" stroke="#6bbd7f" stroke-width="1.2" />
+        <text x="54" y="486" fill="#225B58" font-family="Fraunces, 'Lora', Georgia, serif" font-size="17" font-weight="bold" letter-spacing="1.5">SPEAKING CLUB · B1–C2 · OPENS IDIOM DETECTIVE AND COSYLANGUAGES SIGHTINGS • Vol. 2027.02</text>
+        <text x="54" y="529" fill="#2c7a45" font-family="Fraunces, 'Lora', Georgia, serif" font-size="33" font-weight="bold">My Life With &amp; Without:</text>
+<text x="54" y="571" fill="#2c7a45" font-family="Fraunces, 'Lora', Georgia, serif" font-size="33" font-weight="bold">Idioms</text>
+      </g>
+    
+      <rect width="1200" height="630" filter="url(#cover-65-grain)" opacity="0.18" pointer-events="none" />
+    </svg>

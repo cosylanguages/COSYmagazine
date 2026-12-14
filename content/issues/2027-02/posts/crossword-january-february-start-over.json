@@ -22,7 +22,7 @@
     "Разговорный клуб"
   ],
   "readingTime": 6,
-  "status": "in-review",
+  "status": "published",
   "workflow": {
     "owner": "JY DM",
     "featuresRealPerson": false,
@@ -53,8 +53,8 @@
     "seed": "crossword-january-february-start-over",
     "coverOverride": null
   },
-  "draft": true,
-  "printOrder": 90,
+  "draft": false,
+  "printOrder": 210,
   "blocks": [
     {
       "type": "paragraph",

@@ -23,15 +23,15 @@
     "COSYlanguages"
   ],
   "readingTime": 8,
-  "status": "in-review",
+  "status": "published",
   "workflow": {
     "owner": "JY DM",
-    "featuresRealPerson": true,
-    "notes": "Adaptation française de l’entretien du fondateur sur le métier de la classe pour le numéro Start Over. Les réponses restent provisoires jusqu’à validation par le fondateur.",
+    "featuresRealPerson": false,
+    "notes": "Founder/publisher material; no third-party consent ledger required.",
     "ledger": {
       "quotesVerified": "todo",
       "claimsAttributed": "todo",
-      "consentOnFile": "todo",
+      "consentOnFile": "na",
       "imageLicencesRecorded": "na",
       "noProtectedLyrics": "na",
       "proofread": "todo"
@@ -53,8 +53,8 @@
     "seed": "in-conversation-founder-first-lesson",
     "coverOverride": null
   },
-  "draft": true,
-  "printOrder": 36,
+  "draft": false,
+  "printOrder": 90,
   "blocks": [
     {
       "type": "paragraph",

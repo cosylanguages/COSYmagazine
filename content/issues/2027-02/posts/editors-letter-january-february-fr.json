@@ -1,0 +1,88 @@
+{
+  "id": "post-editors-letter-january-february-fr",
+  "slug": "editors-letter-january-february-fr",
+  "language": "fr",
+  "desk": "Front Page",
+  "section": "editor_letter",
+  "format": "essay",
+  "level": "B1–C2",
+  "issue": {
+    "number": "Vol. 2027.02",
+    "title": "Recommencer",
+    "label": "Numéro 01"
+  },
+  "date": "2027-02-01",
+  "title": "Bienvenue dans notre premier numéro",
+  "kicker": "L’ÉDITO · MOT DE LA RÉDACTION",
+  "dek": "Le premier numéro officiel de COSYmagazine commence avec une nouvelle année, un nouveau magazine et un mot : commencements.",
+  "tags": [
+    "Mot de la rédaction",
+    "Premier numéro",
+    "Nouvelle année",
+    "Janvier–février",
+    "Recommencer"
+  ],
+  "readingTime": 3,
+  "printOrder": 10,
+  "artDirection": {
+    "palette": [
+      "#0F6E56",
+      "#FAF7F2",
+      "#993C1D",
+      "#D97706"
+    ],
+    "fonts": {
+      "display": "Fraunces",
+      "text": "Commissioner",
+      "accent": "Caveat"
+    },
+    "layout": "magazine-spread",
+    "motif": "notebook-handwritten",
+    "seed": "editors-letter-january-february-fr",
+    "coverOverride": null
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Bienvenue dans le premier numéro officiel de COSYmagazine. Il est né d’une simple idée de blog et est devenu un vrai magazine. Nous, les professeurs et les hôtes du projet COSYlanguages, avons décidé que nous avions beaucoup de choses à partager et beaucoup de choses à garder dans la mémoire de notre projet.",
+      "say": "Bienvenue dans le premier numéro officiel de COSYmagazine. Il est né d’une simple idée de blog et est devenu un vrai magazine. Nous, les professeurs et les hôtes du projet COSYlanguages, avons décidé que nous avions beaucoup de choses à partager et beaucoup de choses à garder dans la mémoire de notre projet."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ce premier numéro était initialement prévu pour août 2026. Depuis, nous l’avons retravaillé et amélioré pour en faire quelque chose de vraiment unique, chaleureux, accueillant et utile.",
+      "say": "Ce premier numéro était initialement prévu pour août 2026. Depuis, nous l’avons retravaillé et amélioré pour en faire quelque chose de vraiment unique, chaleureux, accueillant et utile."
+    },
+    {
+      "type": "paragraph",
+      "text": "C’est pourquoi il commence avec une nouvelle année, 2027, et avec quelque chose de spécial : les commencements. Le début de l’école. Le début de l’apprentissage d’une langue. Le début d’une nouvelle année. Il parle aussi de surmonter les traumatismes et les peurs passés, de se remettre sur les rails et d’apprendre à rendre l’apprentissage des langues vraiment amusant, parce que apprendre une langue est, avant tout, un voyage fascinant.",
+      "say": "C’est pourquoi il commence avec une nouvelle année, 2027, et avec quelque chose de spécial : les commencements. Le début de l’école. Le début de l’apprentissage d’une langue. Le début d’une nouvelle année. Il parle aussi de surmonter les traumatismes et les peurs passés, de se remettre sur les rails et d’apprendre à rendre l’apprentissage des langues vraiment amusant, parce que apprendre une langue est, avant tout, un voyage fascinant."
+    },
+    {
+      "type": "pullquote",
+      "quote": "Apprendre une langue est, avant tout, un voyage fascinant.",
+      "attribution": "James (JY DM), rédacteur en chef et fondateur de COSYlanguages",
+      "say": "Apprendre une langue est, avant tout, un voyage fascinant."
+    },
+    {
+      "type": "paragraph",
+      "text": "**James (JY DM)** — Rédacteur en chef et fondateur, COSYlanguages",
+      "say": "**James (JY DM)** — Rédacteur en chef et fondateur, COSYlanguages"
+    }
+  ],
+  "draft": false,
+  "status": "published",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "Adaptation française du proof anglais.",
+    "ledger": {
+      "quotesVerified": "todo",
+      "claimsAttributed": "todo",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "todo"
+    }
+  },
+  "translationOf": "editors-letter-january-february"
+}
