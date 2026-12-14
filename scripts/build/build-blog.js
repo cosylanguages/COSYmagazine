@@ -165,7 +165,7 @@ async function buildBlog() {
       const meta = issueMetaFor(postData.issue.number);
       issuesSet.set(postData.issue.number, {
         number: postData.issue.number,
-        title: postData.issue.title,
+        title: meta.title || postData.issue.title,
         tag: meta.tag,
         month: meta.month,
         anchor: meta.anchor,

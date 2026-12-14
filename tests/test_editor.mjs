@@ -108,7 +108,7 @@ test('CosyCMSAuth - Founder role recognition', () => {
 
 test('CosyEditor - Canonical Issues and 19-part Section Templates generate valid SCHEMA.md payloads', () => {
   const issues = Blocks.CANONICAL_ISSUES;
-  assert.ok(Array.isArray(issues) && issues.length >= 7, 'Must define canonical magazine issues');
+  assert.ok(Array.isArray(issues) && issues.length >= 6, 'Must define canonical magazine issues');
 
   const sections = Blocks.CANONICAL_SECTIONS;
   assert.equal(sections.length, 19, 'Must define 19 standardized canonical magazine sections');
@@ -164,7 +164,7 @@ test('CosyEditor - Direct Issue Management (create and edit new issues)', () => 
   const Editor = require('../js/editor.js');
 
   const initialIssues = Editor.getManagedIssues();
-  assert.ok(initialIssues.length >= 7);
+  assert.ok(initialIssues.length >= 6);
 
   // Test setting active issue
   const customIssue = {

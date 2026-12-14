@@ -9,7 +9,8 @@
   "level": "A1 / A2",
   "issue": {
     "number": "Vol. 2027.02",
-    "title": "Gramática de febrero y verbos de alta frecuencia"
+    "title": "Empezar de nuevo",
+    "label": "Número 01"
   },
   "date": "2027-02-01",
   "title": "Los 10 verbos esenciales en español, Parte 3 (A1 / A2)",
@@ -1678,5 +1679,6 @@
       "refs": true
     }
   ],
-  "draft": false
+  "draft": false,
+  "printOrder": 45
 }

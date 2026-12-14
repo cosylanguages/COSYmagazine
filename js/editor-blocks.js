@@ -271,20 +271,12 @@
       palette: ['#1e3a8a', '#faf7f2', '#0f172a', '#38bdf8']
     },
     {
-      id: 'vol-2027-01',
-      number: 'Vol. 2027.01',
-      title: 'Fresh Slates & Rebirth',
-      theme: 'Identity, Habit Formation, Returning to Goals & The Tabula Rasa',
-      date: '2027-01-15',
-      palette: ['#047857', '#faf7f2', '#1c1917', '#10b981']
-    },
-    {
       id: 'vol-2027-02',
       number: 'Vol. 2027.02',
-      title: 'February Grammar & High Frequency Verbs',
-      theme: 'Human Connection, Romance, Financial Nuance & Emotional Vulnerability',
+      title: 'Start Over',
+      theme: 'New Beginnings, Bad Trips & Returning to Language',
       date: '2027-02-15',
-      palette: ['#be123c', '#faf7f2', '#18181b', '#f43f5e']
+      palette: ['#2c7a45', '#f4faef', '#1c1917', '#059669']
     }
   ];
 

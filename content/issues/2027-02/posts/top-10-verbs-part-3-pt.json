@@ -9,7 +9,8 @@
   "level": "A1 / A2",
   "issue": {
     "number": "Vol. 2027.02",
-    "title": "Gramática de fevereiro e verbos de alta frequência"
+    "title": "Recomeçar",
+    "label": "Edição 01"
   },
   "date": "2027-02-01",
   "title": "Os 10 verbos essenciais em português, Parte 3 (A1 / A2)",
@@ -1693,5 +1694,6 @@
       "refs": true
     }
   ],
-  "draft": false
+  "draft": false,
+  "printOrder": 45
 }

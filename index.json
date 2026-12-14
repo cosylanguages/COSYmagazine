@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-12-13T11:24:19.862Z",
+  "generatedAt": "2026-12-14T15:04:29.371Z",
   "stats": {
     "totalPosts": 126,
     "totalDesks": 13,
@@ -89,11 +89,11 @@
   "issues": [
     {
       "number": "Vol. 2027.02",
-      "title": "February Grammar & High Frequency Verbs",
-      "tag": "Romance & Nuance Issue",
-      "month": "February",
+      "title": "Start Over",
+      "tag": "New Year Issue",
+      "month": "January–February",
       "anchor": "february",
-      "vibe": "Human connection, romance, emotional vulnerability, financial negotiation and the subtle spectrum of affection."
+      "vibe": "New beginnings, bad trips, returning to language, and the first official issue."
     },
     {
       "number": "Vol. 2026.12",
@@ -156,7 +156,8 @@
       "level": "A1 / A2",
       "issue": {
         "number": "Vol. 2027.02",
-        "title": "Февраль грамматикаһы һәм йыш осраған ҡылымдар"
+        "title": "Яңынан башлау",
+        "label": "Номер 01"
       },
       "date": "2027-02-01",
       "title": "Башҡорт теле буйынса иң мөһим 10 ҡалыплы ҡылым, 3-се өлөш (A1 / A2)",
@@ -185,7 +186,8 @@
         "seed": "top-10-verbs-part-3-ba",
         "coverOverride": null
       },
-      "draft": false
+      "draft": false,
+      "printOrder": 45
     },
     {
       "id": "post-top-10-verbs-part-3-br",
@@ -198,7 +200,8 @@
       "level": "A1 / A2",
       "issue": {
         "number": "Vol. 2027.02",
-        "title": "Yezhadur miz C'hwevrer hag ar verboù alies"
+        "title": "Kregiñ en-dro",
+        "label": "Niverenn 01"
       },
       "date": "2027-02-01",
       "title": "Ar 10 verb pennañ e brezhoneg, Lodennoù 3 (A1 / A2)",
@@ -227,7 +230,8 @@
         "seed": "top-10-verbs-part-3-br",
         "coverOverride": null
       },
-      "draft": false
+      "draft": false,
+      "printOrder": 45
     },
     {
       "id": "post-top-10-verbs-part-3-cv",
@@ -240,7 +244,8 @@
       "level": "A1 / A2",
       "issue": {
         "number": "Vol. 2027.02",
-        "title": "Нарӑс уйӑхӗн грамматики тата час тӗл пулакан глаголсем"
+        "title": "Ҫӗнӗрен пуҫла",
+        "label": "Номер 01"
       },
       "date": "2027-02-01",
       "title": "Чӑваш чӗлхинчи чи кирлӗ 10 глагол, 3-мӗш пайӗ (A1 / A2)",
@@ -269,7 +274,8 @@
         "seed": "top-10-verbs-part-3-cv",
         "coverOverride": null
       },
-      "draft": false
+      "draft": false,
+      "printOrder": 45
     },
     {
       "id": "post-top-10-verbs-part-3-de",
@@ -282,7 +288,8 @@
       "level": "A1 / A2",
       "issue": {
         "number": "Vol. 2027.02",
-        "title": "Februargrammatik & häufige Verben"
+        "title": "Neu anfangen",
+        "label": "Ausgabe 01"
       },
       "date": "2027-02-01",
       "title": "Die 10 wichtigsten Verben im Deutschen, Teil 3 (A1 / A2)",
@@ -311,7 +318,8 @@
         "seed": "top-10-verbs-part-3-de",
         "coverOverride": null
       },
-      "draft": false
+      "draft": false,
+      "printOrder": 45
     },
     {
       "id": "post-top-10-verbs-part-3-el",
@@ -324,7 +332,8 @@
       "level": "A1 / A2",
       "issue": {
         "number": "Vol. 2027.02",
-        "title": "February Grammar & High Frequency Verbs"
+        "title": "Ξεκινώ από την αρχή",
+        "label": "Τεύχος 01"
       },
       "date": "2027-02-01",
       "title": "Τα 10 βασικά ρήματα στα Ελληνικά, Μέρος 3 (A1 / A2)",
@@ -353,7 +362,8 @@
         "seed": "top-10-verbs-part-3-el",
         "coverOverride": null
       },
-      "draft": false
+      "draft": false,
+      "printOrder": 45
     },
     {
       "id": "post-top-10-verbs-part-3-en",
@@ -366,7 +376,8 @@
       "level": "A1 / A2",
       "issue": {
         "number": "Vol. 2027.02",
-        "title": "February Grammar & High Frequency Verbs"
+        "title": "Start Over",
+        "label": "Issue 01"
       },
       "date": "2027-02-01",
       "title": "Top 10 Essential Verbs in English, Part 3 (CEFR A1 / A2)",
@@ -395,7 +406,8 @@
         "seed": "top-10-verbs-part-3-en",
         "coverOverride": null
       },
-      "draft": false
+      "draft": false,
+      "printOrder": 45
     },
     {
       "id": "post-top-10-verbs-part-3-es",
@@ -408,7 +420,8 @@
       "level": "A1 / A2",
       "issue": {
         "number": "Vol. 2027.02",
-        "title": "Gramática de febrero y verbos de alta frecuencia"
+        "title": "Empezar de nuevo",
+        "label": "Número 01"
       },
       "date": "2027-02-01",
       "title": "Los 10 verbos esenciales en español, Parte 3 (A1 / A2)",
@@ -437,7 +450,8 @@
         "seed": "top-10-verbs-part-3-es",
         "coverOverride": null
       },
-      "draft": false
+      "draft": false,
+      "printOrder": 45
     },
     {
       "id": "post-top-10-verbs-part-3-fr",
@@ -450,7 +464,8 @@
       "level": "A1 / A2",
       "issue": {
         "number": "Vol. 2027.02",
-        "title": "February Grammar & High Frequency Verbs"
+        "title": "Recommencer",
+        "label": "Numéro 01"
       },
       "date": "2027-02-01",
       "title": "Les 10 verbes essentiels en français, Partie 3 (A1 / A2)",
@@ -479,7 +494,8 @@
         "seed": "top-10-verbs-part-3-fr",
         "coverOverride": null
       },
-      "draft": false
+      "draft": false,
+      "printOrder": 45
     },
     {
       "id": "post-top-10-verbs-part-3-hy",
@@ -492,7 +508,8 @@
       "level": "A1 / A2",
       "issue": {
         "number": "Vol. 2027.02",
-        "title": "Փետրվարի քերականություն և հաճախակի բայեր"
+        "title": "Սկսել նորից",
+        "label": "Համար 01"
       },
       "date": "2027-02-01",
       "title": "Թոփ 10 հիմնական բայերը հայերենում, Մաս 3 (A1 / A2)",
@@ -521,7 +538,8 @@
         "seed": "top-10-verbs-part-3-hy",
         "coverOverride": null
       },
-      "draft": false
+      "draft": false,
+      "printOrder": 45
     },
     {
       "id": "post-top-10-verbs-part-3-it",
@@ -534,7 +552,8 @@
       "level": "A1 / A2",
       "issue": {
         "number": "Vol. 2027.02",
-        "title": "February Grammar & High Frequency Verbs"
+        "title": "Ricominciare",
+        "label": "Numero 01"
       },
       "date": "2027-02-01",
       "title": "I 10 verbi essenziali in italiano, Parte 3 (A1 / A2)",
@@ -563,7 +582,8 @@
         "seed": "top-10-verbs-part-3-it",
         "coverOverride": null
       },
-      "draft": false
+      "draft": false,
+      "printOrder": 45
     },
     {
       "id": "post-top-10-verbs-part-3-ka",
@@ -576,7 +596,8 @@
       "level": "A1 / A2",
       "issue": {
         "number": "Vol. 2027.02",
-        "title": "თებერვლის გრამატიკა და ხშირი ზმნები"
+        "title": "დაწყება თავიდან",
+        "label": "ნომერი 01"
       },
       "date": "2027-02-01",
       "title": "ტოპ-10 ძირითადი ზმნა ქართულ ენაში, ნაწილი 3 (A1 / A2)",
@@ -605,7 +626,8 @@
         "seed": "top-10-verbs-part-3-ka",
         "coverOverride": null
       },
-      "draft": false
+      "draft": false,
+      "printOrder": 45
     },
     {
       "id": "post-top-10-verbs-part-3-pt",
@@ -618,7 +640,8 @@
       "level": "A1 / A2",
       "issue": {
         "number": "Vol. 2027.02",
-        "title": "Gramática de fevereiro e verbos de alta frequência"
+        "title": "Recomeçar",
+        "label": "Edição 01"
       },
       "date": "2027-02-01",
       "title": "Os 10 verbos essenciais em português, Parte 3 (A1 / A2)",
@@ -647,7 +670,8 @@
         "seed": "top-10-verbs-part-3-pt",
         "coverOverride": null
       },
-      "draft": false
+      "draft": false,
+      "printOrder": 45
     },
     {
       "id": "post-top-10-verbs-part-3-ru",
@@ -660,7 +684,8 @@
       "level": "A1 / A2",
       "issue": {
         "number": "Vol. 2027.02",
-        "title": "February Grammar & High Frequency Verbs"
+        "title": "Начать заново",
+        "label": "Номер 01"
       },
       "date": "2027-02-01",
       "title": "Топ-10 главных глаголов русского языка, Часть 3 (A1 / A2)",
@@ -689,7 +714,8 @@
         "seed": "top-10-verbs-part-3-ru",
         "coverOverride": null
       },
-      "draft": false
+      "draft": false,
+      "printOrder": 45
     },
     {
       "id": "post-top-10-verbs-part-3-tt",
@@ -702,7 +728,8 @@
       "level": "A1 / A2",
       "issue": {
         "number": "Vol. 2027.02",
-        "title": "Февраль грамматикасы һәм еш очрый торган фигыльләр"
+        "title": "Яңадан башлау",
+        "label": "Номер 01"
       },
       "date": "2027-02-01",
       "title": "Татар теле буенча иң мөһим 10 фигыль, 3 нче өлеш (A1 / A2)",
@@ -731,7 +758,8 @@
         "seed": "top-10-verbs-part-3-tt",
         "coverOverride": null
       },
-      "draft": false
+      "draft": false,
+      "printOrder": 45
     },
     {
       "id": "guide-top-10-verbs-part-3",
@@ -743,7 +771,8 @@
       "level": "A1 / A2",
       "issue": {
         "number": "Vol. 2027.02",
-        "title": "February Grammar & High Frequency Verbs"
+        "title": "Start Over",
+        "label": "Issue 01"
       },
       "date": "2027-02-01",
       "title": "Top 10 Essential Verbs across All 14 Languages, Part 3 (CEFR A1 / A2)",
@@ -773,7 +802,8 @@
         "seed": "top-10-verbs-part-3",
         "coverOverride": null
       },
-      "draft": false
+      "draft": false,
+      "printOrder": 45
     },
     {
       "id": "post-the-logic-of-phrasal-verbs-everybody-scream",

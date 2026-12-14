@@ -77,13 +77,13 @@ const ISSUE_COVERS = {
     }
   },
   'Vol. 2027.02': {
-    accent: '#E08D9B',
-    backdrop: '#261A20',
-    subjectTone: '#7E5763',
+    accent: '#8FCB9B',
+    backdrop: '#1B2A1F',
+    subjectTone: '#5C7162',
     photo: 'images/covers/2027-02.jpg',
     coverLines: {
-      left: [['ROMANCE & NUANCE', 'The spectrum of affection'], ['GENTLE NOUNS', 'Tenderness, translated']],
-      right: [['SAY IT SOFTLY', 'Vulnerability aloud'], ['NEGOTIATE', 'Money and feeling']]
+      left: [['THE QUESTION', "Who decided languages aren't for you?"], ['IN CONVERSATION', 'The founder on bad trips and new beginnings']],
+      right: [['START OVER', 'A new year, a gentler first lesson'], ['SPEAKING CLUB', 'Questions worth researching']]
     }
   },
   'Podcast Special': {

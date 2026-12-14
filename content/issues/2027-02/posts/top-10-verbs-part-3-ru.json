@@ -9,7 +9,8 @@
   "level": "A1 / A2",
   "issue": {
     "number": "Vol. 2027.02",
-    "title": "February Grammar & High Frequency Verbs"
+    "title": "Начать заново",
+    "label": "Номер 01"
   },
   "date": "2027-02-01",
   "title": "Топ-10 главных глаголов русского языка, Часть 3 (A1 / A2)",
@@ -1790,5 +1791,6 @@
       "refs": true
     }
   ],
-  "draft": false
+  "draft": false,
+  "printOrder": 45
 }

@@ -47,10 +47,11 @@ const ISSUE_META = {
     vibe: 'Winter solstice warmth, seasonal rhythms, phrasal verb logic, tea rituals and peaceful introspective living.'
   },
   '2027.02': {
-    tag: 'Romance & Nuance Issue',
-    month: 'February',
+    title: 'Start Over',
+    tag: 'New Year Issue',
+    month: 'January–February',
     anchor: 'february',
-    vibe: 'Human connection, romance, emotional vulnerability, financial negotiation and the subtle spectrum of affection.'
+    vibe: 'New beginnings, bad trips, returning to language, and the first official issue.'
   }
 };
 
@@ -87,6 +88,7 @@ function issueMetaFor(canonicalNumber) {
 // Monthly volumes collapse to "Vol. 2026.12" (no language-specific words); special
 // editions use their translated name so no English leaks onto non-English pages.
 function issueVolumeLabel(post, langDict, lang) {
+  if (post.issue?.label) return String(post.issue.label);
   const raw = String(post.issue?.number || '');
   if (!raw) return '';
   const m = raw.match(/(\d{4})\.(\d{2})/);
