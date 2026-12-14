@@ -65,7 +65,10 @@ test.describe('COSYmagazine Newsstand & Flipbook Reader Interactive E2E Suite', 
     await expect(page.locator('.gazette-masthead-links [data-ecosystem-trigger]')).toBeVisible({ timeout: 10000 });
     await expect(page.locator('.cosy-eco-dock')).toBeHidden();
 
-    // 3. Flipbook loads on a spread and flips with the keyboard
+    // 3. Flipbook loads on a spread and flips with the keyboard.
+    // Use a long-form article so the assertion does not depend on the length of today's lead.
+    await page.goto(`http://localhost:${port}/replace-very-50-stronger-adjectives.html`);
+    await page.waitForSelector('.post-full-content');
     const indicator = page.locator('.flipbook-indicator');
     await expect(indicator).toContainText('PAGE 1');
     await page.keyboard.press('ArrowRight');
