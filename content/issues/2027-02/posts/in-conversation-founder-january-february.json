@@ -1,24 +1,24 @@
 {
   "id": "post-in-conversation-founder-january-february",
   "slug": "in-conversation-founder-january-february",
-  "language": "ru",
+  "language": "en",
   "desk": "COSYtalks",
   "section": "founder_interview",
   "format": "qa",
   "level": "A2–C1",
   "issue": {
     "number": "Vol. 2027.02",
-    "title": "Начать заново",
-    "label": "Номер 01"
+    "title": "Start Over",
+    "label": "Issue 01"
   },
   "date": "2027-02-01",
-  "title": "Беседа: Джеймс о bad trip, новых началах и о том, зачем мы создали этот журнал",
-  "kicker": "БЕСЕДА · A2–C1 · ЧЕРНОВЫЕ ОТВЕТЫ НА УТВЕРЖДЕНИЕ ОСНОВАТЕЛЕМ",
-  "dek": "Мы задали основателю COSYlanguages вопрос, с которого начинается этот номер, и спросили, почему простая идея блога стала журналом.",
+  "title": "In Conversation: James on Bad Trips, New Beginnings, and Why We Made This Magazine",
+  "kicker": "IN CONVERSATION · A2–C1 · DRAFT ANSWERS FOR FOUNDER APPROVAL",
+  "dek": "We asked the founder of COSYlanguages the question that opens this issue, and why a simple blog became a magazine.",
   "tags": [
-    "Основатель",
+    "Founder",
     "Bad trip",
-    "Новый номер",
+    "New issue",
     "COSYlanguages"
   ],
   "readingTime": 6,
@@ -26,7 +26,7 @@
   "workflow": {
     "owner": "JY DM",
     "featuresRealPerson": true,
-    "notes": "Русская беседа по печатному proof «Начать заново», стр. 6–8. Ответы помечены в proof как черновые и требуют утверждения основателем.",
+    "notes": "English adaptation of the founder interview recorded in Russian for the Start Over issue. Answers remain draft until the founder approves them.",
     "ledger": {
       "quotesVerified": "todo",
       "claimsAttributed": "todo",
@@ -57,101 +57,106 @@
   "blocks": [
     {
       "type": "paragraph",
-      "text": "Новый год — хороший момент для трудного вопроса. Мы поговорили с Джеймсом (JY DM), основателем COSYlanguages, чтобы задать тот самый вопрос, с которого начинается этот номер, и выяснить, почему блог стал журналом.",
-      "say": "Новый год — хороший момент для трудного вопроса. Мы поговорили с Джеймсом, основателем COSYlanguages, чтобы задать тот самый вопрос, с которого начинается этот номер, и выяснить, почему блог стал журналом."
+      "text": "The new year is a good moment for a difficult question. We sat down with James (JY DM), the founder of COSYlanguages, to ask the question this issue begins with — and to find out why a blog became a magazine.",
+      "say": "The new year is a good moment for a difficult question. We sat down with James (JY DM), the founder of COSYlanguages, to ask the question this issue begins with — and to find out why a blog became a magazine."
     },
     {
       "type": "paragraph",
-      "text": "*(Джеймс отпивает кофе и садится напротив.)*",
-      "say": "(Джеймс отпивает кофе и садится напротив.)"
+      "text": "*(James takes a sip of coffee and sits down opposite.)*",
+      "say": "(James takes a sip of coffee and sits down opposite.)"
+    },
+    {
+      "type": "paragraph",
+      "text": "*(This conversation was recorded in Russian. The English text is an adaptation.)*",
+      "say": "(This conversation was recorded in Russian. The English text is an adaptation.)"
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Часть I: Вопрос",
-      "say": "Часть I: Вопрос"
+      "text": "Part I: The Question",
+      "say": "Part I: The Question"
     },
     {
       "type": "paragraph",
-      "text": "**АЛФИНУР М.:** Вы открываете номер словами «Не могу не спросить: кто решил, что языки — не для вас?». Почему именно этот вопрос?",
-      "say": "Алфинур М.: Вы открываете номер словами «Не могу не спросить: кто решил, что языки — не для вас?». Почему именно этот вопрос?"
+      "text": "**ALFINUR M.:** You open the issue with the words “I couldn’t help but wonder: who decided that languages are not for you?” Why this question?",
+      "say": "Alfinur M.: You open the issue with the words “I couldn’t help but wonder: who decided that languages are not for you?” Why this question?"
     },
     {
       "type": "paragraph",
-      "text": "**ДЖЕЙМС** *(задумывается):* Потому что в изучении языка бывают взлёты и падения: новая грамматика, новые слова, первые попытки ими пользоваться. И очень часто вместе с ними приходит страх, что нас кто-то судит. Я хотел спросить, откуда берётся этот судья.",
-      "say": "Джеймс, задумываясь: Потому что в изучении языка бывают взлёты и падения: новая грамматика, новые слова, первые попытки ими пользоваться. И очень часто вместе с ними приходит страх, что нас кто-то судит. Я хотел спросить, откуда берётся этот судья."
+      "text": "**JAMES** *(thinking):* Because learning a language has its ups and downs: new grammar, new words, the first attempts to use them. And very often a fear comes with them — the fear that someone is judging us. I wanted to ask where that judge comes from.",
+      "say": "James, thinking: Because learning a language has its ups and downs: new grammar, new words, the first attempts to use them. And very often a fear comes with them — the fear that someone is judging us. I wanted to ask where that judge comes from."
     },
     {
       "type": "paragraph",
-      "text": "**АЛФИНУР М.:** Вы говорите ещё о bad trip. Что вы имеете в виду?",
-      "say": "Алфинур М.: Вы говорите ещё о bad trip. Что вы имеете в виду?"
+      "text": "**ALFINUR M.:** You also talk about a bad trip. What do you mean?",
+      "say": "Alfinur M.: You also talk about a bad trip. What do you mean?"
     },
     {
       "type": "paragraph",
-      "text": "**ДЖЕЙМС:** Bad trip — это опыт общения с языком: на уроке, на экзамене, в разговоре или за границей, после которого нам стало стыдно или страшно и мы отдалились от языка. Вопрос важен дважды: когда мы собираемся начать новый язык и когда решаем к нему вернуться.",
-      "say": "Джеймс: Bad trip — это опыт общения с языком: на уроке, на экзамене, в разговоре или за границей, после которого нам стало стыдно или страшно и мы отдалились от языка. Вопрос важен дважды: когда мы собираемся начать новый язык и когда решаем к нему вернуться."
+      "text": "**JAMES:** A bad trip is an experience with the language — in a lesson, an exam, a conversation or abroad — after which we felt ashamed or afraid and pulled away from the language. The question matters twice: when we are about to start a new language, and when we decide to return to one.",
+      "say": "James: A bad trip is an experience with the language — in a lesson, an exam, a conversation or abroad — after which we felt ashamed or afraid and pulled away from the language. The question matters twice: when we are about to start a new language, and when we decide to return to one."
     },
     {
       "type": "paragraph",
-      "text": "**АЛФИНУР М.:** Можно ли преодолеть bad trip?",
-      "say": "Алфинур М.: Можно ли преодолеть bad trip?"
+      "text": "**ALFINUR M.:** Can a bad trip be overcome?",
+      "say": "Alfinur M.: Can a bad trip be overcome?"
     },
     {
       "type": "paragraph",
-      "text": "**ДЖЕЙМС:** Я верю, что можно, и в этом сердце номера: преодолеть прошлые травмы и страхи и вернуться на свой путь. Я не утверждаю, что у нас есть доказательства, поэтому на полях вы найдёте исследовательские вопросы. Мы хотели бы увидеть, как их проверяют.",
-      "say": "Джеймс: Я верю, что можно, и в этом сердце номера: преодолеть прошлые травмы и страхи и вернуться на свой путь. Я не утверждаю, что у нас есть доказательства, поэтому на полях вы найдёте исследовательские вопросы. Мы хотели бы увидеть, как их проверяют."
+      "text": "**JAMES:** I believe it can, and that is the heart of this issue: to overcome past traumas and fears and return to your own path. I am not claiming we have proof, so in the margins you will find research questions. We would like to see how they are tested.",
+      "say": "James: I believe it can, and that is the heart of this issue: to overcome past traumas and fears and return to your own path. I am not claiming we have proof, so in the margins you will find research questions. We would like to see how they are tested."
     },
     {
       "type": "pullquote",
-      "quote": "Изучение языка — это прежде всего увлекательное путешествие.",
-      "attribution": "Джеймс (JY DM), основатель COSYlanguages",
-      "say": "Изучение языка — это прежде всего увлекательное путешествие."
+      "quote": "Learning a language is, above all, an adventure.",
+      "attribution": "James (JY DM), founder of COSYlanguages",
+      "say": "Learning a language is, above all, an adventure."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Часть II: Зачем журнал",
-      "say": "Часть II: Зачем журнал"
+      "text": "Part II: Why a Magazine",
+      "say": "Part II: Why a Magazine"
     },
     {
       "type": "paragraph",
-      "text": "**АЛФИНУР М.:** COSYlanguages начинался как блог. Почему журнал?",
-      "say": "Алфинур М.: COSYlanguages начинался как блог. Почему журнал?"
+      "text": "**ALFINUR M.:** COSYlanguages began as a blog. Why a magazine?",
+      "say": "Alfinur M.: COSYlanguages began as a blog. Why a magazine?"
     },
     {
       "type": "paragraph",
-      "text": "**ДЖЕЙМС** *(смеётся):* Всё началось с простой идеи блога. Потом мы, преподаватели и ведущие проекта, поняли, что нам есть чем поделиться и многое хочется сохранить в памяти COSYlanguages. Журнал позволяет собрать всё это в одном месте.",
-      "say": "Джеймс, смеясь: Всё началось с простой идеи блога. Потом мы, преподаватели и ведущие проекта, поняли, что нам есть чем поделиться и многое хочется сохранить в памяти COSYlanguages. Журнал позволяет собрать всё это в одном месте."
+      "text": "**JAMES** *(laughs):* It started with a simple blog idea. Then we — the teachers and leads of the project — realised that we have something to share and a lot we want to keep in the memory of COSYlanguages. A magazine lets us gather it all in one place.",
+      "say": "James, laughing: It started with a simple blog idea. Then we — the teachers and leads of the project — realised that we have something to share and a lot we want to keep in the memory of COSYlanguages. A magazine lets us gather it all in one place."
     },
     {
       "type": "paragraph",
-      "text": "**АЛФИНУР М.:** Чем особенен этот первый номер?",
-      "say": "Алфинур М.: Чем особенен этот первый номер?"
+      "text": "**ALFINUR M.:** What makes this first issue special?",
+      "say": "Alfinur M.: What makes this first issue special?"
     },
     {
       "type": "paragraph",
-      "text": "**ДЖЕЙМС:** Изначально он планировался на август 2026 года. Мы переработали и улучшили его, пока он не стал по-настоящему особенным: тёплым, приветливым и полезным. Он открывается новым годом, 2027-м, и началами: началом школы, изучения языка и нового года.",
-      "say": "Джеймс: Изначально он планировался на август 2026 года. Мы переработали и улучшили его, пока он не стал по-настоящему особенным: тёплым, приветливым и полезным. Он открывается новым годом, 2027-м, и началами: началом школы, изучения языка и нового года."
+      "text": "**JAMES:** It was originally planned for August 2026. We reworked and improved it until it became truly special: warm, welcoming and useful. It opens with a new year, 2027, and with beginnings: the beginning of school, of learning a language, and of a new year.",
+      "say": "James: It was originally planned for August 2026. We reworked and improved it until it became truly special: warm, welcoming and useful. It opens with a new year, 2027, and with beginnings: the beginning of school, of learning a language, and of a new year."
     },
     {
       "type": "paragraph",
-      "text": "**АЛФИНУР М.:** Что вы надеетесь, читатели с ним сделают?",
-      "say": "Алфинур М.: Что вы надеетесь, читатели с ним сделают?"
+      "text": "**ALFINUR M.:** What do you hope readers will do with it?",
+      "say": "Alfinur M.: What do you hope readers will do with it?"
     },
     {
       "type": "paragraph",
-      "text": "**ДЖЕЙМС** *(улыбается):* Вернутся к языку, который отложили, вернутся на свой путь и обнаружат, что изучение языка действительно может быть в радость.",
-      "say": "Джеймс, улыбаясь: Вернутся к языку, который отложили, вернутся на свой путь и обнаружат, что изучение языка действительно может быть в радость."
+      "text": "**JAMES** *(smiles):* Return to the language they put aside, return to their own path, and discover that learning a language really can be a joy.",
+      "say": "James, smiling: Return to the language they put aside, return to their own path, and discover that learning a language really can be a joy."
     },
     {
       "type": "paragraph",
-      "text": "*(Джеймс допивает кофе.)*",
-      "say": "(Джеймс допивает кофе.)"
+      "text": "*(James finishes his coffee.)*",
+      "say": "(James finishes his coffee.)"
     },
     {
       "type": "culture-bite",
-      "title": "Хороший вопрос для исследования",
-      "content": "Дольше ли продолжают заниматься в течение первых трёх месяцев те, кто описывает своё возвращение к языку как новое начало, а не как второй шанс?"
+      "title": "A good research question",
+      "content": "Do people who describe their return to a language as a new beginning, rather than a second chance, keep going longer during the first three months?"
     }
   ]
 }

@@ -1,0 +1,163 @@
+{
+  "id": "post-in-conversation-founder-january-february-fr",
+  "slug": "in-conversation-founder-january-february-fr",
+  "language": "fr",
+  "translationOf": "in-conversation-founder-january-february",
+  "desk": "COSYtalks",
+  "section": "founder_interview",
+  "format": "qa",
+  "level": "A2–C1",
+  "issue": {
+    "number": "Vol. 2027.02",
+    "title": "Recommencer",
+    "label": "Numéro 01"
+  },
+  "date": "2027-02-01",
+  "title": "Entretien avec James : bad trips, nouveaux départs et pourquoi nous avons créé ce magazine",
+  "kicker": "ENTRETIEN · A2–C1 · RÉPONSES PROVISOIRES À VALIDER PAR LE FONDATEUR",
+  "dek": "Nous avons posé au fondateur de COSYlanguages la question qui ouvre ce numéro, et lui avons demandé pourquoi une simple idée de blog est devenue un magazine.",
+  "tags": [
+    "Fondateur",
+    "Bad trip",
+    "Nouveau numéro",
+    "COSYlanguages"
+  ],
+  "readingTime": 6,
+  "status": "in-review",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": true,
+    "notes": "Adaptation française de l’entretien du fondateur enregistré en russe pour le numéro Start Over. Les réponses restent provisoires jusqu’à validation par le fondateur.",
+    "ledger": {
+      "quotesVerified": "todo",
+      "claimsAttributed": "todo",
+      "consentOnFile": "todo",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "todo"
+    }
+  },
+  "artDirection": {
+    "palette": [
+      "#059669",
+      "#ecfdf5",
+      "#064e3b"
+    ],
+    "fonts": {
+      "display": "Fraunces",
+      "text": "Commissioner",
+      "accent": "Caveat"
+    },
+    "layout": "magazine-spread",
+    "motif": "editorial-stars",
+    "seed": "in-conversation-founder-january-february",
+    "coverOverride": null
+  },
+  "draft": true,
+  "printOrder": 30,
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Le nouvel an est un bon moment pour une question difficile. Nous avons rencontré James (JY DM), fondateur de COSYlanguages, pour poser la question par laquelle ce numéro commence — et pour comprendre pourquoi un blog est devenu un magazine.",
+      "say": "Le nouvel an est un bon moment pour une question difficile. Nous avons rencontré James (JY DM), fondateur de COSYlanguages, pour poser la question par laquelle ce numéro commence — et pour comprendre pourquoi un blog est devenu un magazine."
+    },
+    {
+      "type": "paragraph",
+      "text": "*(James boit une gorgée de café et s’assoit en face.)*",
+      "say": "(James boit une gorgée de café et s’assoit en face.)"
+    },
+    {
+      "type": "paragraph",
+      "text": "*(Cet entretien a été enregistré en russe. Le texte français est une adaptation.)*",
+      "say": "(Cet entretien a été enregistré en russe. Le texte français est une adaptation.)"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Partie I : La question",
+      "say": "Partie I : La question"
+    },
+    {
+      "type": "paragraph",
+      "text": "**ALFINUR M. :** Vous ouvrez le numéro par ces mots : « Je ne peux pas m’empêcher de me demander : qui a décidé que les langues n’étaient pas pour vous ? » Pourquoi cette question ?",
+      "say": "Alfinur M. : Vous ouvrez le numéro par ces mots : « Je ne peux pas m’empêcher de me demander : qui a décidé que les langues n’étaient pas pour vous ? » Pourquoi cette question ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "**JAMES** *(réfléchit) :* Parce qu’apprendre une langue, c’est fait de hauts et de bas : une nouvelle grammaire, de nouveaux mots, les premières tentatives pour les utiliser. Et très souvent, une peur les accompagne : celle que quelqu’un nous juge. Je voulais demander d’où vient ce juge.",
+      "say": "James, pensif : Parce qu’apprendre une langue, c’est fait de hauts et de bas : une nouvelle grammaire, de nouveaux mots, les premières tentatives pour les utiliser. Et très souvent, une peur les accompagne : celle que quelqu’un nous juge. Je voulais demander d’où vient ce juge."
+    },
+    {
+      "type": "paragraph",
+      "text": "**ALFINUR M. :** Vous parlez aussi de bad trip. Qu’entendez-vous par là ?",
+      "say": "Alfinur M. : Vous parlez aussi de bad trip. Qu’entendez-vous par là ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "**JAMES :** Un bad trip, c’est une expérience avec la langue — en cours, à un examen, dans une conversation ou à l’étranger — après laquelle on a eu honte ou peur, et on s’est éloigné de la langue. La question compte deux fois : quand on s’apprête à commencer une nouvelle langue et quand on décide d’y revenir.",
+      "say": "James : Un bad trip, c’est une expérience avec la langue — en cours, à un examen, dans une conversation ou à l’étranger — après laquelle on a eu honte ou peur, et on s’est éloigné de la langue. La question compte deux fois : quand on s’apprête à commencer une nouvelle langue et quand on décide d’y revenir."
+    },
+    {
+      "type": "paragraph",
+      "text": "**ALFINUR M. :** Peut-on surmonter un bad trip ?",
+      "say": "Alfinur M. : Peut-on surmonter un bad trip ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "**JAMES :** Je crois que oui, et c’est le cœur de ce numéro : surmonter les traumatismes et les peurs du passé et revenir sur son propre chemin. Je ne prétends pas que nous ayons des preuves ; c’est pourquoi vous trouverez des questions de recherche en marge. Nous aimerions voir comment elles sont testées.",
+      "say": "James : Je crois que oui, et c’est le cœur de ce numéro : surmonter les traumatismes et les peurs du passé et revenir sur son propre chemin. Je ne prétends pas que nous ayons des preuves ; c’est pourquoi vous trouverez des questions de recherche en marge. Nous aimerions voir comment elles sont testées."
+    },
+    {
+      "type": "pullquote",
+      "quote": "Apprendre une langue est avant tout une aventure.",
+      "attribution": "James (JY DM), fondateur de COSYlanguages",
+      "say": "Apprendre une langue est avant tout une aventure."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Partie II : Pourquoi un magazine",
+      "say": "Partie II : Pourquoi un magazine"
+    },
+    {
+      "type": "paragraph",
+      "text": "**ALFINUR M. :** COSYlanguages a commencé comme un blog. Pourquoi un magazine ?",
+      "say": "Alfinur M. : COSYlanguages a commencé comme un blog. Pourquoi un magazine ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "**JAMES** *(rit) :* Tout a commencé par une simple idée de blog. Puis nous, les enseignants et les responsables du projet, avons compris que nous avions des choses à partager et que nous voulions en garder beaucoup dans la mémoire de COSYlanguages. Un magazine permet de tout rassembler au même endroit.",
+      "say": "James, en riant : Tout a commencé par une simple idée de blog. Puis nous, les enseignants et les responsables du projet, avons compris que nous avions des choses à partager et que nous voulions en garder beaucoup dans la mémoire de COSYlanguages. Un magazine permet de tout rassembler au même endroit."
+    },
+    {
+      "type": "paragraph",
+      "text": "**ALFINUR M. :** Qu’est-ce qui rend ce premier numéro particulier ?",
+      "say": "Alfinur M. : Qu’est-ce qui rend ce premier numéro particulier ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "**JAMES :** Il était initialement prévu pour août 2026. Nous l’avons retravaillé et amélioré jusqu’à ce qu’il devienne vraiment particulier : chaleureux, accueillant et utile. Il s’ouvre sur une nouvelle année, 2027, et sur des commencements : le début de l’école, de l’apprentissage d’une langue et d’une nouvelle année.",
+      "say": "James : Il était initialement prévu pour août 2026. Nous l’avons retravaillé et amélioré jusqu’à ce qu’il devienne vraiment particulier : chaleureux, accueillant et utile. Il s’ouvre sur une nouvelle année, 2027, et sur des commencements : le début de l’école, de l’apprentissage d’une langue et d’une nouvelle année."
+    },
+    {
+      "type": "paragraph",
+      "text": "**ALFINUR M. :** Qu’espérez-vous que les lecteurs en fassent ?",
+      "say": "Alfinur M. : Qu’espérez-vous que les lecteurs en fassent ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "**JAMES** *(sourit) :* Qu’ils reviennent à la langue qu’ils ont mise de côté, qu’ils reviennent sur leur propre chemin et qu’ils découvrent qu’apprendre une langue peut vraiment être un plaisir.",
+      "say": "James, souriant : Qu’ils reviennent à la langue qu’ils ont mise de côté, qu’ils reviennent sur leur propre chemin et qu’ils découvrent qu’apprendre une langue peut vraiment être un plaisir."
+    },
+    {
+      "type": "paragraph",
+      "text": "*(James termine son café.)*",
+      "say": "(James termine son café.)"
+    },
+    {
+      "type": "culture-bite",
+      "title": "Une bonne question de recherche",
+      "content": "Les personnes qui décrivent leur retour à une langue comme un nouveau départ, plutôt qu’une seconde chance, continuent-elles plus longtemps pendant les trois premiers mois ?"
+    }
+  ]
+}
