@@ -1704,7 +1704,7 @@ async function buildHtml(volume, lang) {
   ${issueVibe ? `<p class="contents-intro">${escapeHtml(issueVibe)}</p>` : ''}
   <div class="toc-grid">
     ${tocItems.map((item) => `<div class="toc-item">
-      <span data-toc-page="${escapeHtml(item.post.slug)}" data-toc-pad="2" class="toc-pages">${item.words.toLocaleString('en-US')} ${escapeHtml(wordsUnit)}</span>
+      <span data-toc-page="${escapeHtml(item.post.slug)}" data-toc-pad="2" class="toc-pages">—</span>
       <div>
         <span class="toc-sec">${escapeHtml(sectionName(item.post))}</span>
         <span class="toc-title">${escapeHtml(item.post.title)}</span>

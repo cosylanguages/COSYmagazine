@@ -152,12 +152,12 @@ test('an authored running order prints as one sequence, in the order the issue d
 
 test('the contents page never invents page numbers', async () => {
   // Chromium cannot predict where a column grid breaks across printed pages, so a page
-  // number written at assembly time would be a guess. Assembly therefore prints word
-  // counts, and `buildPdf` reads the real numbers back out of the printed pages and
-  // only keeps them when the second print has the same page count.
+  // number written at assembly time would be a guess. Assembly therefore prints
+  // placeholders, and `buildPdf` reads the real numbers back out of the printed pages
+  // and only keeps them when the second print has the same page count.
   const html = await buildHtml('2026.08', 'en');
   assert.ok(!/class="toc-pages">\d+</.test(html), 'contents entries must not carry fabricated page numbers');
-  assert.ok(/class="toc-pages">[\d,]+ words</.test(html), 'contents entries carry word counts instead');
+  assert.ok(/class="toc-pages">—</.test(html), 'contents entries carry placeholders until page numbers are measured');
   assert.ok(!/class="folio"/.test(html), 'page numbers come from the printed pages, not an in-flow folio');
   const source = fs.readFileSync(path.join(ROOT, 'scripts/ops/build-issue-pdf.js'), 'utf8');
   assert.ok(/locateArticles\(/.test(source), 'the build must read the real page numbers back from the PDF');
