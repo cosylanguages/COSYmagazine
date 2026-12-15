@@ -1,6 +1,6 @@
 # COSYmagazine January–February 2027 — a benchmark against Vogue and Learn Hot English
 
-**Scope:** COSYmagazine Vol. 2027.02, English / French / Russian PDFs; Vogue India, April 2015 (282 pp, Internet Archive); Learn Hot English free sample issue (13-page sample of a 48-page issue, `free.learnhotenglish.com/SAMPLES/HotEnglishMistakes/sampleHotEnglishMistakes/`).
+**Scope:** COSYmagazine Vol. 2027.01, English / French / Russian PDFs; Vogue India, April 2015 (282 pp, Internet Archive); Learn Hot English free sample issue (13-page sample of a 48-page issue, `free.learnhotenglish.com/SAMPLES/HotEnglishMistakes/sampleHotEnglishMistakes/`).
 
 **One-line verdict:** COSY has the strongest editorial soul and the weakest learning engine. It looks like Vogue, reads like a literary supplement, and teaches like a thoughtful teacher's notebook. Learn Hot English looks like a worksheet, reads like a lesson, and teaches like a machine. The next issue should keep COSY's voice and borrow Learn Hot English's engine — not its look.
 
@@ -8,7 +8,7 @@
 
 ## 1. The three magazines at a glance
 
-| | **COSYmagazine 2027.02 (EN)** | **Vogue India, Apr 2015** | **Learn Hot English sample** |
+| | **COSYmagazine 2027.01 (EN)** | **Vogue India, Apr 2015** | **Learn Hot English sample** |
 |---|---:|---:|---:|
 | Pages | 42 | 282 | 48 (13-page sample) |
 | Text words | 18,023 (14,843 prose words in colophon) | 53,426 | c. 300 target words per issue |
@@ -228,7 +228,7 @@ That is 50 pages; add 2–6 pages for section openers/art to reach 52–56. The 
 The following production issues were corrected in the source and the PDFs were rebuilt:
 
 - Removed the `DRAFT ANSWERS FOR FOUNDER APPROVAL` leak from the English, French, and Russian interview kickers.
-- Fixed the stale `Vol. 2026` in the Top 10 banner to `Vol. 2027.02`.
+- Fixed the stale `Vol. 2026` in the Top 10 banner to `Vol. 2027.01`.
 - Rewrote the debate's closing cross-reference so it matches the student-years interview (the founder was not “the student hoping not to be called on”; he was a student who loved English and skipped what bored him).
 - Removed the duplicated opening paragraph in the school-years interview (the dek and the first paragraph said the same thing).
 - Removed the duplicated first-lesson Q&A and the fake “this issue's dispatch” reference; tightened the low-stakes answer.

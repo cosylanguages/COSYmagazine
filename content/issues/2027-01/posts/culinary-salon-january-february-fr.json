@@ -1,0 +1,491 @@
+{
+  "id": "post-culinary-salon-january-february-fr",
+  "slug": "culinary-salon-january-february-fr",
+  "language": "fr",
+  "desk": "Culture & Quotes",
+  "section": "culinary_salon",
+  "format": "list",
+  "level": "A2–B2",
+  "issue": {
+    "number": "Vol. 2027.01",
+    "title": "Recommencer",
+    "label": "Numéro 01"
+  },
+  "date": "2027-02-01",
+  "title": "Salon culinaire : cinq tables d’hiver, cinq langues",
+  "kicker": "SALON CULINAIRE · A2–B2",
+  "dek": "Un plat pour chaque cuisine dont parle le magazine, chacun lié à une date de janvier : un gâteau grec du Nouvel An, des lentilles italiennes pour la chance, une galette française pour l’Épiphanie, un plat russe de veille de Noël et de l’avoine et des framboises écossaises pour la Burns Night.",
+  "tags": [
+    "Salon culinaire",
+    "Recettes",
+    "Hiver",
+    "Langues",
+    "Janvier–février",
+    "Recommencer"
+  ],
+  "readingTime": 12,
+  "printOrder": 200,
+  "artDirection": {
+    "palette": [
+      "#0F6E56",
+      "#FAF7F2",
+      "#993C1D",
+      "#D97706"
+    ],
+    "fonts": {
+      "display": "Fraunces",
+      "text": "Commissioner",
+      "accent": "Caveat"
+    },
+    "layout": "magazine-spread",
+    "motif": "notebook-handwritten",
+    "seed": "culinary-salon-january-february-en",
+    "coverOverride": null
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Janvier est un mois de cuisine. Les jours sont courts, la cuisine est la pièce la plus chaude de la maison, et presque chaque cuisine dont parle ce magazine a un plat qui appartient à cette partie du calendrier : une pièce cachée dans un gâteau, des lentilles mangées pour la chance, un roi choisi par une fève, du blé et du miel à la veille de Noël, de l’avoine et des framboises pour un poète écossais.",
+      "say": "Janvier est un mois de cuisine. Les jours sont courts, la cuisine est la pièce la plus chaude de la maison, et presque chaque cuisine dont parle ce magazine a un plat qui appartient à cette partie du calendrier : une pièce cachée dans un gâteau, des lentilles mangées pour la chance, un roi choisi par une fève, du blé et du miel à la veille de Noël, de l’avoine et des framboises pour un poète écossais."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cuisinez un plat, puis racontez ce que vous avez fait dans la langue d’où il vient. La recette est le plan de cours.",
+      "say": "Cuisinez un plat, puis racontez ce que vous avez fait dans la langue d’où il vient. La recette est le plan de cours."
+    },
+    {
+      "type": "heading",
+      "text": "Le menu",
+      "level": 2,
+      "say": "Le menu"
+    },
+    {
+      "type": "list-item",
+      "ordered": false,
+      "items": [
+        "1er janvier, Grèce : la vasilopita, le gâteau du Nouvel An avec une pièce à l’intérieur.",
+        "31 décembre et 1er janvier, Italie : des lentilles, mangées pour la chance.",
+        "6 janvier, France : la galette des rois, pour l’Épiphanie.",
+        "6 janvier, Russie : la kutya, blé au miel et aux graines de pavot, pour la veille de Noël du calendrier orthodoxe.",
+        "25 janvier, en anglais : le cranachan, pour la Burns Night."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Un mot sur la cuisine",
+      "level": 2,
+      "say": "Un mot sur la cuisine"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ces recettes sont écrites pour un four ou une cuisinière domestique et une seule casserole. Les quantités sont des points de départ : goûtez au fur et à mesure et vérifiez chaque ingrédient par rapport à vos allergies. Ce sont des brouillons, pas encore testés pour le magazine.",
+      "say": "Ces recettes sont écrites pour un four ou une cuisinière domestique et une seule casserole. Les quantités sont des points de départ : goûtez au fur et à mesure et vérifiez chaque ingrédient par rapport à vos allergies. Ce sont des brouillons, pas encore testés pour le magazine."
+    },
+    {
+      "type": "heading",
+      "text": "Grèce : la vasilopita",
+      "level": 2,
+      "say": "Grèce : la vasilopita"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le 1er janvier, les familles grecques coupent la vasilopita, un gâteau avec une pièce cachée à l’intérieur. Une part pour chaque personne à table, et celui qui trouve la pièce est censé avoir une année chanceuse. Le gâteau est simple : le rituel est le but.",
+      "say": "Le 1er janvier, les familles grecques coupent la vasilopita, un gâteau avec une pièce cachée à l’intérieur. Une part pour chaque personne à table, et celui qui trouve la pièce est censé avoir une année chanceuse. Le gâteau est simple : le rituel est le but."
+    },
+    {
+      "type": "heading",
+      "text": "Il vous faut (pour 8 à 10 parts)",
+      "level": 3,
+      "say": "Il vous faut (pour 8 à 10 parts)"
+    },
+    {
+      "type": "list-item",
+      "ordered": false,
+      "items": [
+        "200 g de beurre mou.",
+        "200 g de sucre.",
+        "4 œufs.",
+        "250 g de farine.",
+        "2 cuillères à café de levure chimique.",
+        "Le zeste d’une orange et 4 cuillères à soupe de son jus.",
+        "Une pincée de sel.",
+        "Une pièce propre, enveloppée dans du papier aluminium."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Méthode",
+      "level": 3,
+      "say": "Méthode"
+    },
+    {
+      "type": "list-item",
+      "ordered": true,
+      "items": [
+        "Préchauffez le four à 170 °C et beurrez un moule rond de 24 cm.",
+        "Battez le beurre et le sucre jusqu’à ce qu’ils blanchissent, puis ajoutez les œufs un par un.",
+        "Incorporez le zeste et le jus, puis ajoutez la farine, la levure et le sel.",
+        "Versez dans le moule, enfoncez la pièce enveloppée dans la pâte et faites cuire 40 à 45 minutes, jusqu’à ce qu’une brochette ressorte propre.",
+        "Laissez refroidir et coupez le gâteau à minuit, ou au premier repas de l’année."
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Dites-le en grec",
+        "Signification"
+      ],
+      "rows": [
+        [
+          "η βασιλόπιτα",
+          "le gâteau du Nouvel An"
+        ],
+        [
+          "το φλουρί",
+          "la pièce porte-bonheur cachée dans le gâteau"
+        ],
+        [
+          "ψήνω",
+          "je fais cuire au four"
+        ],
+        [
+          "Καλή χρονιά !",
+          "Bonne année ! (littéralement : bonne année)"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "**Parlez-en :** Quelle tradition gardez-vous chaque année ? Dites-le en grec avec *κάθε χρόνο* (chaque année) et un verbe à la première personne.",
+      "say": "**Parlez-en :** Quelle tradition gardez-vous chaque année ? Dites-le en grec avec *κάθε χρόνο* (chaque année) et un verbe à la première personne."
+    },
+    {
+      "type": "heading",
+      "text": "Italie : lenticchie",
+      "level": 2,
+      "say": "Italie : lenticchie"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les lentilles ressemblent à de petites pièces, c’est pourquoi on en mange en Italie au Nouvel An pour attirer l’argent et la chance. On les sert souvent avec du cotechino, une saucisse de porc épicée, mais seules, elles forment un parfait bol d’hiver.",
+      "say": "Les lentilles ressemblent à de petites pièces, c’est pourquoi on en mange en Italie au Nouvel An pour attirer l’argent et la chance. On les sert souvent avec du cotechino, une saucisse de porc épicée, mais seules, elles forment un parfait bol d’hiver."
+    },
+    {
+      "type": "heading",
+      "text": "Il vous faut (pour quatre personnes)",
+      "level": 3,
+      "say": "Il vous faut (pour quatre personnes)"
+    },
+    {
+      "type": "list-item",
+      "ordered": false,
+      "items": [
+        "250 g de lentilles brunes ou vertes.",
+        "1 oignon, 1 carotte et 1 branche de céleri, finement hachés.",
+        "3 cuillères à soupe d’huile d’olive.",
+        "1 feuille de laurier.",
+        "1 cuillère à soupe de concentré de tomate.",
+        "Du sel.",
+        "Une saucisse de cotechino, cuite selon l’emballage (facultatif)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Méthode",
+      "level": 3,
+      "say": "Méthode"
+    },
+    {
+      "type": "list-item",
+      "ordered": true,
+      "items": [
+        "Faites revenir les légumes hachés dans l’huile à feu doux pendant 8 minutes. C’est le soffritto.",
+        "Ajoutez le concentré de tomate et les lentilles, remuez une minute, puis couvrez d’eau à hauteur de deux doigts.",
+        "Ajoutez le laurier et laissez mijoter, à demi couvert, 30 à 40 minutes, jusqu’à ce que les lentilles soient tendres mais pas écrasées. Salez à la fin.",
+        "Servez avec des tranches de cotechino chaud, ou seules avec une bonne huile d’olive."
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Dites-le en italien",
+        "Signification"
+      ],
+      "rows": [
+        [
+          "le lenticchie",
+          "les lentilles"
+        ],
+        [
+          "il cotechino",
+          "une saucisse de porc épicée, bouillie et tranchée"
+        ],
+        [
+          "il soffritto",
+          "des légumes hachés revenus dans l’huile"
+        ],
+        [
+          "portare fortuna",
+          "porter chance"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "**Parlez-en :** Que mangez-vous, ou aimeriez-vous manger, pour la chance ? Dites-le en italien avec *porta fortuna* et un verbe au présent.",
+      "say": "**Parlez-en :** Que mangez-vous, ou aimeriez-vous manger, pour la chance ? Dites-le en italien avec *porta fortuna* et un verbe au présent."
+    },
+    {
+      "type": "heading",
+      "text": "France : la galette des rois",
+      "level": 2,
+      "say": "France : la galette des rois"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pour l’Épiphanie, le 6 janvier et pendant les semaines qui l’entourent, la France mange la galette des rois : pâte feuilletée, crème d’amande et une fève cachée. Celui qui la trouve est roi ou reine pour la journée et porte la couronne en papier.",
+      "say": "Pour l’Épiphanie, le 6 janvier et pendant les semaines qui l’entourent, la France mange la galette des rois : pâte feuilletée, crème d’amande et une fève cachée. Celui qui la trouve est roi ou reine pour la journée et porte la couronne en papier."
+    },
+    {
+      "type": "heading",
+      "text": "Il vous faut (pour six parts)",
+      "level": 3,
+      "say": "Il vous faut (pour six parts)"
+    },
+    {
+      "type": "list-item",
+      "ordered": false,
+      "items": [
+        "2 rouleaux de pâte feuilletée prête à dérouler.",
+        "100 g de beurre mou.",
+        "100 g de sucre.",
+        "100 g d’amandes en poudre.",
+        "2 œufs.",
+        "1 jaune d’œuf, pour la dorure.",
+        "Une fève ou un petit sujet en céramique."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Méthode",
+      "level": 3,
+      "say": "Méthode"
+    },
+    {
+      "type": "list-item",
+      "ordered": true,
+      "items": [
+        "Préchauffez le four à 180 °C. Battez le beurre et le sucre, puis ajoutez les amandes et les œufs. La crème d’amande est prête.",
+        "Posez un disque de pâte sur une plaque. Étalez la crème en laissant 2 cm de bord, et cachez la fève dedans.",
+        "Mouillez le bord, couvrez avec le second disque et pincez les bords pour souder.",
+        "Dorez au jaune d’œuf, dessinez un motif avec la pointe d’un couteau et faites cuire 30 à 35 minutes, jusqu’à ce que la galette soit dorée.",
+        "Coupez-la, et laissez la personne la plus jeune décider qui reçoit quelle part."
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Dites-le en français",
+        "Signification"
+      ],
+      "rows": [
+        [
+          "la fève",
+          "le petit sujet caché dans la galette"
+        ],
+        [
+          "tirer les rois",
+          "partager la galette à l’Épiphanie"
+        ],
+        [
+          "la crème d’amande",
+          "la crème aux amandes"
+        ],
+        [
+          "dorer",
+          "badigeonner de jaune d’œuf pour faire dorer"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "**Parlez-en :** Imaginez que vous trouvez la fève dans votre part. Que décidez-vous, comme roi ou reine, pour une journée ? Dites-le en français au futur : *Je déciderai que…*",
+      "say": "**Parlez-en :** Imaginez que vous trouvez la fève dans votre part. Que décidez-vous, comme roi ou reine, pour une journée ? Dites-le en français au futur : *Je déciderai que…*"
+    },
+    {
+      "type": "heading",
+      "text": "Russie : la kutya",
+      "level": 2,
+      "say": "Russie : la kutya"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dans le calendrier orthodoxe, la veille de Noël tombe le 6 janvier, et le premier plat sur la table est la kutya : du blé cuit avec du miel, des graines de pavot, des noix et des raisins secs. Le blé représente la récolte et le miel la douceur de l’année à venir.",
+      "say": "Dans le calendrier orthodoxe, la veille de Noël tombe le 6 janvier, et le premier plat sur la table est la kutya : du blé cuit avec du miel, des graines de pavot, des noix et des raisins secs. Le blé représente la récolte et le miel la douceur de l’année à venir."
+    },
+    {
+      "type": "heading",
+      "text": "Il vous faut (pour six petits bols)",
+      "level": 3,
+      "say": "Il vous faut (pour six petits bols)"
+    },
+    {
+      "type": "list-item",
+      "ordered": false,
+      "items": [
+        "200 g de grains de blé (ou d’orge perlé, ou de riz).",
+        "2 cuillères à soupe de graines de pavot.",
+        "3 cuillères à soupe de miel.",
+        "50 g de noix, hachées.",
+        "50 g de raisins secs.",
+        "Une pincée de sel."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Méthode",
+      "level": 3,
+      "say": "Méthode"
+    },
+    {
+      "type": "list-item",
+      "ordered": true,
+      "items": [
+        "Faites tremper les grains de blé toute une nuit, puis faites-les bouillir dans de l’eau salée 1 à 1,5 heure, jusqu’à ce qu’ils soient tendres. L’orge perlé demande environ 40 minutes et le riz environ 20.",
+        "Versez de l’eau bouillante sur les graines de pavot, laissez-les 20 minutes, égouttez-les et écrasez-les légèrement avec une cuillère.",
+        "Rincez les raisins secs à l’eau chaude.",
+        "Mélangez les grains avec les graines de pavot, les raisins, les noix et le miel. Mangez tiède ou froid."
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Dites-le en russe",
+        "Signification"
+      ],
+      "rows": [
+        [
+          "кутья",
+          "blé au miel et aux graines de pavot, servi la veille de Noël"
+        ],
+        [
+          "сочельник",
+          "la veille de Noël"
+        ],
+        [
+          "варить",
+          "faire bouillir, cuire dans l’eau"
+        ],
+        [
+          "мак",
+          "les graines de pavot"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "**Parlez-en :** Quel plat est lié à une fête dans votre famille ? Dites-le en russe avec *у нас обязательно* (chez nous, nous faisons toujours) et un verbe.",
+      "say": "**Parlez-en :** Quel plat est lié à une fête dans votre famille ? Dites-le en russe avec *у нас обязательно* (chez nous, nous faisons toujours) et un verbe."
+    },
+    {
+      "type": "heading",
+      "text": "En anglais : le cranachan",
+      "level": 2,
+      "say": "En anglais : le cranachan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le 25 janvier, les Écossais et leurs amis du monde entier organisent un dîner Burns en l’honneur du poète Robert Burns, né en 1759. Le plat principal est le haggis avec neeps and tatties, c’est-à-dire des navets et des pommes de terre en écossais. Le dessert est le cranachan : flocons d’avoine grillés, crème, miel et framboises.",
+      "say": "Le 25 janvier, les Écossais et leurs amis du monde entier organisent un dîner Burns en l’honneur du poète Robert Burns, né en 1759. Le plat principal est le haggis avec neeps and tatties, c’est-à-dire des navets et des pommes de terre en écossais. Le dessert est le cranachan : flocons d’avoine grillés, crème, miel et framboises."
+    },
+    {
+      "type": "heading",
+      "text": "Il vous faut (pour quatre verres)",
+      "level": 3,
+      "say": "Il vous faut (pour quatre verres)"
+    },
+    {
+      "type": "list-item",
+      "ordered": false,
+      "items": [
+        "50 g de flocons d’avoine.",
+        "300 ml de crème double.",
+        "2 cuillères à soupe de miel.",
+        "250 g de framboises, fraîches ou décongelées."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Méthode",
+      "level": 3,
+      "say": "Méthode"
+    },
+    {
+      "type": "list-item",
+      "ordered": true,
+      "items": [
+        "Faites griller les flocons dans une poêle sèche à feu moyen pendant 3 à 4 minutes, en remuant, jusqu’à ce qu’ils soient dorés. Laissez refroidir.",
+        "Fouettez la crème avec la moitié du miel jusqu’à ce qu’elle forme des pics souples.",
+        "Incorporez délicatement les flocons et la moitié des framboises. Écrasez légèrement le reste des framboises avec le miel restant.",
+        "Alternez la crème et les framboises écrasées dans quatre verres et mettez au frais 20 minutes."
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Dites-le en anglais",
+        "Signification"
+      ],
+      "rows": [
+        [
+          "to toast",
+          "faire griller à sec dans une poêle jusqu’à ce que ce soit doré"
+        ],
+        [
+          "to whip",
+          "fouetter la crème jusqu’à ce qu’elle tienne"
+        ],
+        [
+          "to fold in",
+          "mélanger délicatement pour garder l’air"
+        ],
+        [
+          "neeps and tatties",
+          "navets (rutabaga) et pommes de terre, en écossais"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "**Parlez-en :** Pour quelle fête cuisinez-vous chaque année ? Utilisez le présent simple avec un adverbe : *We always…*",
+      "say": "**Parlez-en :** Pour quelle fête cuisinez-vous chaque année ? Utilisez le présent simple avec un adverbe : *We always…*"
+    },
+    {
+      "type": "heading",
+      "text": "Et en février : deux poêles, un retournement",
+      "level": 2,
+      "say": "Et en février : deux poêles, un retournement"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le 2 février, c’est la Chandeleur en France, et le 9 février 2027, c’est le Shrove Tuesday au Royaume-Uni : les jours de la crêpe. Les deux viennent avec un verbe que l’on peut pratiquer avec une poêle, *faire sauter une crêpe* ou *to flip a pancake*. Dites ce que vous faites, dans l’une ou l’autre langue, pendant que vous le faites.",
+      "say": "Le 2 février, c’est la Chandeleur en France, et le 9 février 2027, c’est le Shrove Tuesday au Royaume-Uni : les jours de la crêpe. Les deux viennent avec un verbe que l’on peut pratiquer avec une poêle, *faire sauter une crêpe* ou *to flip a pancake*. Dites ce que vous faites, dans l’une ou l’autre langue, pendant que vous le faites."
+    }
+  ],
+  "draft": false,
+  "status": "published",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "Adaptation française du proof anglais. Recettes non testées en cuisine.",
+    "ledger": {
+      "quotesVerified": "na",
+      "claimsAttributed": "na",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "todo"
+    }
+  },
+  "translationOf": "culinary-salon-january-february"
+}

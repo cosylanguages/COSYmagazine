@@ -1,0 +1,103 @@
+{
+  "id": "post-my-life-with-without-january-february-idioms-fr",
+  "slug": "my-life-with-without-january-february-idioms-fr",
+  "language": "fr",
+  "desk": "Words",
+  "section": "life_with_without",
+  "format": "essay",
+  "level": "B1–C2",
+  "issue": {
+    "number": "Vol. 2027.01",
+    "title": "Recommencer",
+    "label": "Numéro 01"
+  },
+  "date": "2027-02-01",
+  "title": "Ma vie avec et sans : les idiomes",
+  "kicker": "SPEAKING CLUB · B1–C2 · OUVRE IDIOM DETECTIVE ET COSYLANGUAGES SIGHTINGS",
+  "dek": "Avec eux, vous sonnez comme une personne. Sans eux, vous sonnez comme un guide de conversation très bien élevé.",
+  "tags": [
+    "Idiomes",
+    "Langue",
+    "Culture",
+    "Janvier–février",
+    "Recommencer"
+  ],
+  "readingTime": 3,
+  "printOrder": 150,
+  "artDirection": {
+    "palette": [
+      "#0F6E56",
+      "#FAF7F2",
+      "#993C1D",
+      "#D97706"
+    ],
+    "fonts": {
+      "display": "Fraunces",
+      "text": "Commissioner",
+      "accent": "Caveat"
+    },
+    "layout": "magazine-spread",
+    "motif": "notebook-handwritten",
+    "seed": "my-life-with-without-january-february-idioms-fr",
+    "coverOverride": null
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Un idiome est un petit aveu qu’une langue est une histoire partagée plutôt qu’un code. « Être dans le même bateau » ne peut pas être assemblé à partir de ses parties ; il doit être hérité.",
+      "say": "Un idiome est un petit aveu qu’une langue est une histoire partagée plutôt qu’un code. « Être dans le même bateau » ne peut pas être assemblé à partir de ses parties ; il doit être hérité."
+    },
+    {
+      "type": "paragraph",
+      "text": "La vie sans idiomes est parfaitement fonctionnelle. Vous pouvez commander, vous excuser, expliquer et être compris pendant des années. Ce que vous ne pouvez pas faire, c’est être drôle, ou bref, ou signaler que vous appartenez. La vie avec eux est un autre type de risque : mal utilisé, vous sonnez comme un touriste dans le chapeau local. Bien utilisé, la salle se détend.",
+      "say": "La vie sans idiomes est parfaitement fonctionnelle. Vous pouvez commander, vous excuser, expliquer et être compris pendant des années. Ce que vous ne pouvez pas faire, c’est être drôle, ou bref, ou signaler que vous appartenez. La vie avec eux est un autre type de risque : mal utilisé, vous sonnez comme un touriste dans le chapeau local. Bien utilisé, la salle se détend."
+    },
+    {
+      "type": "paragraph",
+      "text": "Le test n’est pas de savoir si vous connaissez l’idiome. C’est de savoir quand ne pas l’utiliser. <em>Être dans le même bateau</em>, offert à quelqu’un qui vient de perdre son travail, est une gentillesse ; offert à quelqu’un qui vient d’être promu, c’est une insulte. La grammaire d’un idiome est fixe, mais sa grammaire sociale ne l’est pas, et c’est la partie qu’aucune liste ne peut enseigner. Elle s’apprend en regardant qui le dit, à qui, et ce qui se passe ensuite.",
+      "say": "Le test n’est pas de savoir si vous connaissez l’idiome. C’est de savoir quand ne pas l’utiliser. <em>Être dans le même bateau</em>, offert à quelqu’un qui vient de perdre son travail, est une gentillesse ; offert à quelqu’un qui vient d’être promu, c’est une insulte. La grammaire d’un idiome est fixe, mais sa grammaire sociale ne l’est pas, et c’est la partie qu’aucune liste ne peut enseigner. Elle s’apprend en regardant qui le dit, à qui, et ce qui se passe ensuite."
+    },
+    {
+      "type": "heading",
+      "text": "Essayez",
+      "level": 3,
+      "say": "Essayez"
+    },
+    {
+      "type": "list-item",
+      "ordered": false,
+      "items": [
+        "B1–B2 : Quel idiome de votre langue n’a pas d’équivalent en anglais ? Décrivez la situation qu’il nomme.",
+        "B1–B2 : Racontez une histoire de deux minutes qui se termine par un idiome. Votre partenaire devine le sens à partir du contexte.",
+        "C1–C2 : « Les idiomes sont la dernière chose que l’on apprend et la première qui vous fait sonner fluide. » Vrai, faux, ou seulement vrai pour certaines langues ?",
+        "C1–C2 : Décrivez un moment où un idiome est mal tombé — le vôtre ou celui de quelqu’un d’autre. Qu’a fait la salle ?"
+      ]
+    },
+    {
+      "type": "culture-bite",
+      "title": "Ce pourrait être une bonne question de recherche",
+      "content": "Quand les apprenants rencontrent des idiomes en contexte plutôt que dans des listes, les produisent-ils spontanément dans le même mois — et les produisent-ils avec précision ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les deux sections qui suivent chassent les idiomes dans la nature : d’abord le dossier d’un détective sur les idiomes du recommencement, puis les endroits où les mots de ce mois ont surgi dans la vie ordinaire.",
+      "say": "Les deux sections qui suivent chassent les idiomes dans la nature : d’abord le dossier d’un détective sur les idiomes du recommencement, puis les endroits où les mots de ce mois ont surgi dans la vie ordinaire."
+    }
+  ],
+  "draft": false,
+  "status": "published",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "Adaptation française du proof anglais.",
+    "ledger": {
+      "quotesVerified": "todo",
+      "claimsAttributed": "todo",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "todo"
+    }
+  },
+  "translationOf": "my-life-with-without-january-february-idioms"
+}

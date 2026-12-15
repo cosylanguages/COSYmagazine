@@ -292,7 +292,7 @@ test('CosyEditor - getArticlesForIssue correctly identifies and maps published i
   const decArticles = Editor.getArticlesForIssue(decIssue, postsCatalog);
   assert.equal(decArticles.length, 16, `Expected 16 articles for December 2026 issue, got ${decArticles.length}`);
 
-  const febIssue = Blocks.CANONICAL_ISSUES.find(i => i.id === 'vol-2027-02');
+  const febIssue = Blocks.CANONICAL_ISSUES.find(i => i.id === 'vol-2027-01');
   const febArticles = Editor.getArticlesForIssue(febIssue, postsCatalog);
   assert.equal(febArticles.length, 89, `Expected 89 articles for February 2027 issue, got ${febArticles.length}`);
 });

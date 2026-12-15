@@ -1,0 +1,113 @@
+{
+  "id": "post-grammar-made-cosy-january-february-comparative-aspect",
+  "slug": "grammar-made-cosy-january-february-comparative-aspect",
+  "language": "en",
+  "desk": "Grammar Made COSY",
+  "section": "grammar_made_cosy",
+  "format": "essay",
+  "level": "B1–C2",
+  "issue": {
+    "number": "Vol. 2027.01",
+    "title": "Start Over",
+    "label": "Issue 01"
+  },
+  "date": "2027-02-01",
+  "title": "Comparative Aspect: how five languages begin",
+  "kicker": "GRAMMAR MADE COSY · EN · FR · IT · RU · EL",
+  "dek": "Every language family treats “beginnings” with a distinct psychological lens. Five verbs, five ways of imagining the moment something starts.",
+  "tags": [
+    "Grammar",
+    "Aspect",
+    "Beginnings",
+    "Five languages",
+    "January–February",
+    "Start Over"
+  ],
+  "readingTime": 4,
+  "printOrder": 100,
+  "artDirection": {
+    "palette": [
+      "#0F6E56",
+      "#FAF7F2",
+      "#993C1D",
+      "#D97706"
+    ],
+    "fonts": {
+      "display": "Fraunces",
+      "text": "Commissioner",
+      "accent": "Caveat"
+    },
+    "layout": "magazine-spread",
+    "motif": "notebook-handwritten",
+    "seed": "grammar-made-cosy-january-february-comparative-aspect",
+    "coverOverride": null
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "The table below is not a conjugation drill. It is a small map of what each language puts inside the verb: a start, a completed event, a switch, a turning point.",
+      "say": "The table below is not a conjugation drill. It is a small map of what each language puts inside the verb: a start, a completed event, a switch, a turning point."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Language",
+        "How it says “I began”",
+        "The lens"
+      ],
+      "rows": [
+        [
+          "English",
+          "I began studying",
+          "Focuses on the dynamic initiation."
+        ],
+        [
+          "French",
+          "j’ai commencé",
+          "Seals the inception as a distinct event (passé composé)."
+        ],
+        [
+          "Italian",
+          "ho cominciato",
+          "Carries the same warm narrative pulse."
+        ],
+        [
+          "Russian",
+          "заговорить",
+          "The prefix за- turns говорить (to speak) into a light switch flipping on."
+        ],
+        [
+          "Greek",
+          "άρχισα",
+          "The aorist crystallizes the exact turning point."
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Notice what changes: English and French look at the start from outside, as an event; Italian keeps the story warm and moving; Russian puts the beginning into the prefix; Greek cuts time at the exact point of departure. None of these is more logical than the others. Each one is a habit of attention.",
+      "say": "Notice what changes: English and French look at the start from outside, as an event; Italian keeps the story warm and moving; Russian puts the beginning into the prefix; Greek cuts time at the exact point of departure. None of these is more logical than the others. Each one is a habit of attention."
+    },
+    {
+      "type": "pullquote",
+      "quote": "Grammars are not rulebooks; they are cultural philosophies of time.",
+      "attribution": "COSYmagazine Grammar Desk",
+      "say": "Grammars are not rulebooks; they are cultural philosophies of time."
+    }
+  ],
+  "draft": false,
+  "status": "published",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "Built for the January–February 2027 issue from the English print proof.",
+    "ledger": {
+      "quotesVerified": "todo",
+      "claimsAttributed": "todo",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "todo"
+    }
+  }
+}

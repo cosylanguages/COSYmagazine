@@ -234,7 +234,7 @@ test('renderIssueCover - the hero is the issue name, in a reflowing HTML block',
   // ~15px — smaller than the 19px cover lines, inverting the hierarchy. It is now HTML in
   // a foreignObject so it wraps, and so shell.js's textContent swap re-wraps per language.
   const svg = renderIssueCover({
-    number: 'Vol. 2027.02',
+    number: 'Vol. 2027.01',
     title: 'Start Over',
     hero: 'Start Over',
     heroI18nKey: 'blog.issue_february_title',

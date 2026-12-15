@@ -1,0 +1,491 @@
+{
+  "id": "post-culinary-salon-january-february-en",
+  "slug": "culinary-salon-january-february-en",
+  "language": "en",
+  "desk": "Culture & Quotes",
+  "section": "culinary_salon",
+  "format": "list",
+  "level": "A2–B2",
+  "issue": {
+    "number": "Vol. 2027.01",
+    "title": "Start Over",
+    "label": "Issue 01"
+  },
+  "date": "2027-02-01",
+  "title": "Culinary Salon: Five Winter Tables, Five Languages",
+  "kicker": "CULINARY SALON · A2–B2",
+  "dek": "One dish for each kitchen the magazine speaks, each tied to a date in January: a Greek New Year cake, Italian lentils for luck, a French galette for Epiphany, a Russian Christmas Eve wheat dish and Scottish oats and raspberries for Burns Night.",
+  "tags": [
+    "Culinary Salon",
+    "Recipes",
+    "Winter",
+    "Languages",
+    "January–February",
+    "Start Over"
+  ],
+  "readingTime": 12,
+  "printOrder": 200,
+  "artDirection": {
+    "palette": [
+      "#0F6E56",
+      "#FAF7F2",
+      "#993C1D",
+      "#D97706"
+    ],
+    "fonts": {
+      "display": "Fraunces",
+      "text": "Commissioner",
+      "accent": "Caveat"
+    },
+    "layout": "magazine-spread",
+    "motif": "notebook-handwritten",
+    "seed": "culinary-salon-january-february-en",
+    "coverOverride": null
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "January is a cooking month. The days are short, the kitchen is the warmest room in the house, and almost every kitchen this magazine speaks has a dish that belongs to this part of the calendar: a coin hidden in a cake, lentils eaten for luck, a king chosen by a charm, wheat and honey on Christmas Eve, oats and raspberries for a Scottish poet.",
+      "say": "January is a cooking month. The days are short, the kitchen is the warmest room in the house, and almost every kitchen this magazine speaks has a dish that belongs to this part of the calendar: a coin hidden in a cake, lentils eaten for luck, a king chosen by a charm, wheat and honey on Christmas Eve, oats and raspberries for a Scottish poet."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cook one, then say what you did in the language it came from. The recipe is the lesson plan.",
+      "say": "Cook one, then say what you did in the language it came from. The recipe is the lesson plan."
+    },
+    {
+      "type": "heading",
+      "text": "The menu",
+      "level": 2,
+      "say": "The menu"
+    },
+    {
+      "type": "list-item",
+      "ordered": false,
+      "items": [
+        "1 January, Greece: vasilopita, the New Year cake with a coin inside.",
+        "31 December and 1 January, Italy: lentils, eaten for luck.",
+        "6 January, France: la galette des rois, for Epiphany.",
+        "6 January, Russia: kutya, wheat with honey and poppy seeds, for Christmas Eve in the Orthodox calendar.",
+        "25 January, in English: cranachan, for Burns Night."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "A note on the kitchen",
+      "level": 2,
+      "say": "A note on the kitchen"
+    },
+    {
+      "type": "paragraph",
+      "text": "These recipes are written for a domestic oven or stove and a single pan. Quantities are starting points: taste as you go, and check every ingredient against your own allergies. They are drafts and have not yet been tested for the magazine.",
+      "say": "These recipes are written for a domestic oven or stove and a single pan. Quantities are starting points: taste as you go, and check every ingredient against your own allergies. They are drafts and have not yet been tested for the magazine."
+    },
+    {
+      "type": "heading",
+      "text": "Greece: vasilopita",
+      "level": 2,
+      "say": "Greece: vasilopita"
+    },
+    {
+      "type": "paragraph",
+      "text": "On 1 January, Greek families cut the vasilopita, a cake with a coin hidden inside. One slice is for each person at the table, and whoever finds the coin is said to have a lucky year. The cake is simple: the ritual is the point.",
+      "say": "On 1 January, Greek families cut the vasilopita, a cake with a coin hidden inside. One slice is for each person at the table, and whoever finds the coin is said to have a lucky year. The cake is simple: the ritual is the point."
+    },
+    {
+      "type": "heading",
+      "text": "You need (for 8 to 10 slices)",
+      "level": 3,
+      "say": "You need (for 8 to 10 slices)"
+    },
+    {
+      "type": "list-item",
+      "ordered": false,
+      "items": [
+        "200 g soft butter.",
+        "200 g sugar.",
+        "4 eggs.",
+        "250 g flour.",
+        "2 teaspoons baking powder.",
+        "The zest of 1 orange and 4 tablespoons of its juice.",
+        "A pinch of salt.",
+        "A clean coin, wrapped in foil."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Method",
+      "level": 3,
+      "say": "Method"
+    },
+    {
+      "type": "list-item",
+      "ordered": true,
+      "items": [
+        "Heat the oven to 170°C and butter a round 24 cm tin.",
+        "Beat the butter and sugar until pale, then add the eggs one by one.",
+        "Stir in the zest and juice, then fold in the flour, baking powder and salt.",
+        "Pour into the tin, push the wrapped coin into the batter and bake for 40 to 45 minutes, until a skewer comes out clean.",
+        "Cool the cake and cut it at midnight, or at the first meal of the year."
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Say it in Greek",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "η βασιλόπιτα",
+          "the New Year cake"
+        ],
+        [
+          "το φλουρί",
+          "the lucky coin hidden in the cake"
+        ],
+        [
+          "ψήνω",
+          "I bake"
+        ],
+        [
+          "Καλή χρονιά!",
+          "Happy New Year! (literally: good year)"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "**Talk about it:** Which tradition do you keep every year? Say it in Greek with *κάθε χρόνο* (every year) and one verb in the first person.",
+      "say": "**Talk about it:** Which tradition do you keep every year? Say it in Greek with *κάθε χρόνο* (every year) and one verb in the first person."
+    },
+    {
+      "type": "heading",
+      "text": "Italy: lenticchie",
+      "level": 2,
+      "say": "Italy: lenticchie"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lentils look like small coins, so in Italy they are eaten at New Year to bring money and luck. They are often served with cotechino, a spiced pork sausage, but on their own they are a perfect winter bowl.",
+      "say": "Lentils look like small coins, so in Italy they are eaten at New Year to bring money and luck. They are often served with cotechino, a spiced pork sausage, but on their own they are a perfect winter bowl."
+    },
+    {
+      "type": "heading",
+      "text": "You need (for four)",
+      "level": 3,
+      "say": "You need (for four)"
+    },
+    {
+      "type": "list-item",
+      "ordered": false,
+      "items": [
+        "250 g brown or green lentils.",
+        "1 onion, 1 carrot and 1 stick of celery, finely chopped.",
+        "3 tablespoons olive oil.",
+        "1 bay leaf.",
+        "1 tablespoon tomato paste.",
+        "Salt.",
+        "A cotechino sausage, cooked according to the pack (optional)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Method",
+      "level": 3,
+      "say": "Method"
+    },
+    {
+      "type": "list-item",
+      "ordered": true,
+      "items": [
+        "Soften the chopped vegetables in the oil over a low heat for 8 minutes. This is the soffritto.",
+        "Add the tomato paste and the lentils, stir for a minute, then cover with water by two fingers.",
+        "Add the bay leaf and simmer, half covered, for 30 to 40 minutes until soft but not mushy. Salt at the end.",
+        "Serve with slices of hot cotechino, or on their own with good olive oil."
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Say it in Italian",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "le lenticchie",
+          "lentils"
+        ],
+        [
+          "il cotechino",
+          "a spiced pork sausage, boiled and sliced"
+        ],
+        [
+          "il soffritto",
+          "chopped vegetables softened in oil"
+        ],
+        [
+          "portare fortuna",
+          "to bring luck"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "**Talk about it:** What do you eat, or wish you could eat, for luck? Say it in Italian with *porta fortuna* and one verb in the present.",
+      "say": "**Talk about it:** What do you eat, or wish you could eat, for luck? Say it in Italian with *porta fortuna* and one verb in the present."
+    },
+    {
+      "type": "heading",
+      "text": "France: la galette des rois",
+      "level": 2,
+      "say": "France: la galette des rois"
+    },
+    {
+      "type": "paragraph",
+      "text": "For Epiphany, on 6 January and through the weeks around it, France eats the galette des rois: puff pastry, almond cream and one hidden charm, the fève. Whoever finds it is king or queen for the day and wears the paper crown.",
+      "say": "For Epiphany, on 6 January and through the weeks around it, France eats the galette des rois: puff pastry, almond cream and one hidden charm, the fève. Whoever finds it is king or queen for the day and wears the paper crown."
+    },
+    {
+      "type": "heading",
+      "text": "You need (for six slices)",
+      "level": 3,
+      "say": "You need (for six slices)"
+    },
+    {
+      "type": "list-item",
+      "ordered": false,
+      "items": [
+        "2 rolls of ready-rolled puff pastry.",
+        "100 g soft butter.",
+        "100 g sugar.",
+        "100 g ground almonds.",
+        "2 eggs.",
+        "1 egg yolk, for the glaze.",
+        "A dried bean or a small ceramic charm (la fève)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Method",
+      "level": 3,
+      "say": "Method"
+    },
+    {
+      "type": "list-item",
+      "ordered": true,
+      "items": [
+        "Heat the oven to 180°C. Beat the butter and sugar, then add the almonds and the eggs. The crème d’amande is ready.",
+        "Lay one pastry disc on a baking tray. Spread the cream on it, leaving a 2 cm border, and hide the fève in it.",
+        "Brush the border with water, cover with the second disc and press the edges to seal.",
+        "Brush with the egg yolk, draw a pattern with the tip of a knife and bake for 30 to 35 minutes, until golden.",
+        "Cut it, and let the youngest person decide who gets which slice."
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Say it in French",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "la fève",
+          "the small charm hidden in the galette"
+        ],
+        [
+          "tirer les rois",
+          "to share the galette at Epiphany"
+        ],
+        [
+          "la crème d’amande",
+          "almond cream"
+        ],
+        [
+          "dorer",
+          "to brush with egg yolk so that it turns golden"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "**Talk about it:** Imagine you find the fève in your slice. What do you decide, as king or queen, for one day? Say it in French in the future: *Je déciderai que…*",
+      "say": "**Talk about it:** Imagine you find the fève in your slice. What do you decide, as king or queen, for one day? Say it in French in the future: *Je déciderai que…*"
+    },
+    {
+      "type": "heading",
+      "text": "Russia: kutya",
+      "level": 2,
+      "say": "Russia: kutya"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the Orthodox calendar, Christmas Eve falls on 6 January, and the first dish on the table is kutya: boiled wheat with honey, poppy seeds, nuts and raisins. Wheat stands for the harvest and honey for sweetness in the year to come.",
+      "say": "In the Orthodox calendar, Christmas Eve falls on 6 January, and the first dish on the table is kutya: boiled wheat with honey, poppy seeds, nuts and raisins. Wheat stands for the harvest and honey for sweetness in the year to come."
+    },
+    {
+      "type": "heading",
+      "text": "You need (for six small bowls)",
+      "level": 3,
+      "say": "You need (for six small bowls)"
+    },
+    {
+      "type": "list-item",
+      "ordered": false,
+      "items": [
+        "200 g wheat berries (or pearl barley, or rice).",
+        "2 tablespoons poppy seeds.",
+        "3 tablespoons honey.",
+        "50 g walnuts, chopped.",
+        "50 g raisins.",
+        "A pinch of salt."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Method",
+      "level": 3,
+      "say": "Method"
+    },
+    {
+      "type": "list-item",
+      "ordered": true,
+      "items": [
+        "Soak the wheat berries overnight, then boil them in salted water for 1 to 1.5 hours until soft. Pearl barley needs about 40 minutes and rice about 20.",
+        "Pour boiling water over the poppy seeds, leave them for 20 minutes, drain them and crush them lightly with a spoon.",
+        "Rinse the raisins in hot water.",
+        "Mix the grains with the poppy seeds, raisins, walnuts and honey. Eat warm or cold."
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Say it in Russian",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "кутья",
+          "wheat with honey and poppy seeds, served on Christmas Eve"
+        ],
+        [
+          "сочельник",
+          "Christmas Eve"
+        ],
+        [
+          "варить",
+          "to boil, to cook in water"
+        ],
+        [
+          "мак",
+          "poppy seeds"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "**Talk about it:** Which dish belongs to a festival in your family? Say it in Russian with *у нас обязательно* (in our family we always) and one verb.",
+      "say": "**Talk about it:** Which dish belongs to a festival in your family? Say it in Russian with *у нас обязательно* (in our family we always) and one verb."
+    },
+    {
+      "type": "heading",
+      "text": "In English: cranachan",
+      "level": 2,
+      "say": "In English: cranachan"
+    },
+    {
+      "type": "paragraph",
+      "text": "On 25 January, Scots and their friends around the world hold a Burns supper for the poet Robert Burns, born in 1759. The main course is haggis with neeps and tatties, turnips and potatoes in Scots. The dessert is cranachan: toasted oats, cream, honey and raspberries.",
+      "say": "On 25 January, Scots and their friends around the world hold a Burns supper for the poet Robert Burns, born in 1759. The main course is haggis with neeps and tatties, turnips and potatoes in Scots. The dessert is cranachan: toasted oats, cream, honey and raspberries."
+    },
+    {
+      "type": "heading",
+      "text": "You need (for four glasses)",
+      "level": 3,
+      "say": "You need (for four glasses)"
+    },
+    {
+      "type": "list-item",
+      "ordered": false,
+      "items": [
+        "50 g rolled oats.",
+        "300 ml double cream.",
+        "2 tablespoons honey.",
+        "250 g raspberries, fresh or defrosted."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Method",
+      "level": 3,
+      "say": "Method"
+    },
+    {
+      "type": "list-item",
+      "ordered": true,
+      "items": [
+        "Toast the oats in a dry pan over a medium heat for 3 to 4 minutes, stirring, until golden. Let them cool.",
+        "Whip the cream with half of the honey until it holds soft peaks.",
+        "Fold in the oats and half of the raspberries. Crush the rest of the raspberries lightly with the remaining honey.",
+        "Layer the cream and the crushed raspberries in four glasses and chill for 20 minutes."
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Say it in English",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "to toast",
+          "to heat in a dry pan until golden"
+        ],
+        [
+          "to whip",
+          "to beat cream until it holds its shape"
+        ],
+        [
+          "to fold in",
+          "to mix gently, so that the air stays in"
+        ],
+        [
+          "neeps and tatties",
+          "turnips (swede) and potatoes, in Scots"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "**Talk about it:** Which festival do you cook for every year? Use the present simple with an adverb: *We always…*",
+      "say": "**Talk about it:** Which festival do you cook for every year? Use the present simple with an adverb: *We always…*"
+    },
+    {
+      "type": "heading",
+      "text": "And in February: two pans, one flip",
+      "level": 2,
+      "say": "And in February: two pans, one flip"
+    },
+    {
+      "type": "paragraph",
+      "text": "2 February is Chandeleur in France and 9 February 2027 is Shrove Tuesday in the United Kingdom: the days of the pancake. Both come with a verb you can practise with a frying pan, *faire sauter une crêpe* or *to flip a pancake*. Say what you are doing, in either language, while you do it.",
+      "say": "2 February is Chandeleur in France and 9 February 2027 is Shrove Tuesday in the United Kingdom: the days of the pancake. Both come with a verb you can practise with a frying pan, *faire sauter une crêpe* or *to flip a pancake*. Say what you are doing, in either language, while you do it."
+    }
+  ],
+  "draft": false,
+  "status": "published",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "Recipes from the English print proof. Not yet kitchen-tested.",
+    "ledger": {
+      "quotesVerified": "na",
+      "claimsAttributed": "na",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "todo"
+    }
+  },
+  "translationOf": "culinary-salon-january-february"
+}

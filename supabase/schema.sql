@@ -377,7 +377,7 @@ values
   ('vol-2026-10', 'Vol. 2026.10', 'en', 'JY DM''s Birthday & His Favs', 'Playfulness, Agility, Overcoming Freezing & Tangents', 'October 2026', true, 3, 'issues/cosymagazine-2026.10-en.pdf'),
   ('vol-2026-11', 'Vol. 2026.11', 'en', 'November Academia', 'Cognitive Linguistics, Neuroplasticity & Creative Storytelling', 'November 2026', true, 3, 'issues/cosymagazine-2026.11-en.pdf'),
   ('vol-2026-12', 'Vol. 2026.12', 'en', 'Winter Grammar & High Frequency Verbs', 'Warmth, Seasonal Rhythms, Phrasal Logic & Introspective Living', 'December 2026', true, 3, 'issues/cosymagazine-2026.12-en.pdf'),
-  ('vol-2027-02', 'Vol. 2027.02', 'en', 'Start Over', 'New Beginnings, Bad Trips & Returning to Language', 'January–February 2027', false, 3, 'issues/cosymagazine-2027.02-en.pdf')
+  ('vol-2027-01', 'Vol. 2027.01', 'en', 'Start Over', 'New Beginnings, Bad Trips & Returning to Language', 'January–February 2027', false, 3, 'issues/cosymagazine-2027.01-en.pdf')
 on conflict (volume_number, language) do update set
   title = excluded.title,
   theme = excluded.theme,

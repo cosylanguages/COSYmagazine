@@ -425,7 +425,7 @@
     'vol-2026-10': 'why-do-we-freeze-when-conversations-go-off-script',
     'vol-2026-11': 'creative-writing-in-language-learning',
     'vol-2026-12': 'the-logic-of-phrasal-verbs-everybody-scream',
-    'vol-2027-02': 'top-10-verbs-part-3'
+    'vol-2027-01': 'top-10-verbs-part-3'
   };
 
   /**
@@ -449,7 +449,7 @@
       if (ymMatch && pVol.includes(ymMatch[0])) return true;
 
       if (id.includes('2026-12') && (pVol.includes('december') || pTitle.includes('winter grammar'))) return true;
-      if (id.includes('2027-02') && (pVol.includes('february') || pTitle.includes('february grammar'))) return true;
+      if (id.includes('2027-01') && (pVol.includes('january') || pTitle.includes('february grammar'))) return true;
 
       return false;
     });

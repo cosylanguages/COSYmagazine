@@ -71,7 +71,7 @@ export function issueKeyOf(post) {
   if (/2026\.10|October/.test(n)) return 'oct';
   if (/2026\.11|November/.test(n)) return 'nov';
   if (/2026\.12|December/.test(n)) return 'dec';
-  if (/February|2027\.02/.test(n)) return 'feb';
+  if (/January|February|2027\.01/.test(n)) return 'feb';
   return null;
 }
 

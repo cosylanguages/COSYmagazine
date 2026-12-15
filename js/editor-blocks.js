@@ -271,8 +271,8 @@
       palette: ['#1e3a8a', '#faf7f2', '#0f172a', '#38bdf8']
     },
     {
-      id: 'vol-2027-02',
-      number: 'Vol. 2027.02',
+      id: 'vol-2027-01',
+      number: 'Vol. 2027.01',
       title: 'Start Over',
       theme: 'New Beginnings, Bad Trips & Returning to Language',
       date: '2027-02-15',
@@ -914,7 +914,7 @@
             ['Down', '3', 'STATIVE — Grammar Made COSY: verbs describing inner sensory states', '7 letters'],
             ['Down', '5', 'SILENCE — Narrative Ledger: acoustics and presence in winter stillness', '7 letters']
           ],
-          'Vol. 2027.02': [
+          'Vol. 2027.01': [
             ['Across', '1', 'AFFECTION — Editorial Dispatch: the nuanced spectrum of human tenderness', '9 letters'],
             ['Across', '4', 'SUBJUNCTIVE — Grammar Made COSY: expressing wishes, desires, and emotional stance', '11 letters'],
             ['Across', '6', 'PASTITSIO — Greek romantic supper: baked spiced beef & velvet béchamel', '9 letters'],

@@ -23,7 +23,7 @@ test('a hub and its same-language translation are one printed article', () => {
 test('January–February English edition prints the longer member of each family once', () => {
   const posts = listPostFiles()
     .map((file) => JSON.parse(fs.readFileSync(file, 'utf8')))
-    .filter((post) => /2027\.02/.test(String((post.issue && post.issue.number) || '')));
+    .filter((post) => /2027\.01/.test(String((post.issue && post.issue.number) || '')));
 
   const english = selectEditionPosts(posts, 'en');
   const slugs = english.map((post) => post.slug);

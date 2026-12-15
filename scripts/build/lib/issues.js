@@ -46,11 +46,11 @@ const ISSUE_META = {
     anchor: 'december',
     vibe: 'Winter solstice warmth, seasonal rhythms, phrasal verb logic, tea rituals and peaceful introspective living.'
   },
-  '2027.02': {
+  '2027.01': {
     title: 'Start Over',
     tag: 'New Year Issue',
     month: 'January–February',
-    anchor: 'february',
+    anchor: 'january',
     vibe: 'New beginnings, bad trips, returning to language, and the first official issue.'
   }
 };
@@ -106,7 +106,7 @@ function issueKey(post) {
   if (/2026\.10|October/.test(n)) return 'oct';
   if (/2026\.11|November/.test(n)) return 'nov';
   if (/2026\.12|December/.test(n)) return 'dec';
-  if (/February|2027\.02/.test(n)) return 'feb';
+  if (/January|February|2027\.01/.test(n)) return 'feb';
   return 'other';
 }
 

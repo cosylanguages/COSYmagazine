@@ -49,7 +49,7 @@ These are editorial directions, not a claim that every planned issue is already 
 | Vol. 2026.10, currently *JY DM's Birthday & His Favs* | Play, conversational agility, and speaking without a script; birthday can remain a personal frame | How do we recover when a conversation stops following the plan? |
 | Vol. 2026.11, *November Academia* | Curiosity, study habits, creative expression, and evidence about learning | What makes practice engaging without confusing engagement with learning? |
 | Vol. 2026.12, *Winter Grammar & High Frequency Verbs* | Seasonal routines, time, habits, and everyday language | How does language help us describe what we do and what is changing? |
-| Vol. 2027.02, *Start Over* / *Начать заново* | New beginnings, bad trips, returning to language, and the first official issue | What helps an adult return to a language after a bad experience? |
+| Vol. 2027.01, *Start Over* / *Начать заново* | New beginnings, bad trips, returning to language, and the first official issue | What helps an adult return to a language after a bad experience? |
 
 ## Legacy Brainstorm (Reference Only)
 
@@ -248,7 +248,7 @@ Every issue comprises 14 standardized editorial sections designed to flow natura
 | **Vol. 2026.10** | October: *JY DM's Birthday & His Favs* | **Playfulness, Overcoming Fear & Conversational Agility** | *Wonder:* Why Are We Obsessed with Individuality? • *Life With/Without:* Life With & Without Celebrities • *Quote:* "Stay hungry, stay foolish" • *Songs:* ABBA, Crazy Ex-Girlfriend |
 | **Vol. 2026.11** | November: *November Academia* | **Cognition, Neuroplasticity & Creative Expression** | *Science:* AI & the Brain • *Mind Matters:* The Maze of Biases • *Quote:* Richard Feynman "The Art of Knowing" • *Films:* Arrival, The Queen's Gambit • *Books:* Catherine Price |
 | **Vol. 2026.12** | December: *Winter Grammar & High Frequency Verbs* | **Warmth, Reflection, Seasonal Rhythms & Human Habits** | *Celebrate:* Winter Solstice, Peace & Love Day • *Life With/Without:* Life With & Without Hearing Abilities • *Wonder:* Are Traditions a Hidden Monogamy? • *Films:* About Time, Serebryanye Konki |
-| **Vol. 2027.02** | January–February: *Start Over* / *Начать заново* | **New Beginnings, Bad Trips & Returning to Language** | *Wonder:* Who decided languages are not for you? • *Conversation:* James on bad trips, new beginnings and why the magazine exists • *Words:* Top 10 Russian verbs (Part 1) and the Russian A1 list • *Culture:* Groundhog Day, Auld Lang Syne, Lost in Translation • *Kitchen:* five winter tables • *Crossword:* start over |
+| **Vol. 2027.01** | January–February: *Start Over* / *Начать заново* | **New Beginnings, Bad Trips & Returning to Language** | *Wonder:* Who decided languages are not for you? • *Conversation:* James on bad trips, new beginnings and why the magazine exists • *Words:* Top 10 Russian verbs (Part 1) and the Russian A1 list • *Culture:* Groundhog Day, Auld Lang Syne, Lost in Translation • *Kitchen:* five winter tables • *Crossword:* start over |
 
 ---
 

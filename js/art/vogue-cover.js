@@ -76,11 +76,11 @@ const ISSUE_COVERS = {
       right: [['RITUAL & RETENTION', 'Tea, rhythm, repeat'], ['END THE YEAR', 'Without a grade']]
     }
   },
-  'Vol. 2027.02': {
+  'Vol. 2027.01': {
     accent: '#8FCB9B',
     backdrop: '#1B2A1F',
     subjectTone: '#5C7162',
-    photo: 'images/covers/2027-02.jpg',
+    photo: 'images/covers/2027-01.jpg',
     coverLines: {
       left: [['THE QUESTION', "Who decided languages aren't for you?"], ['IN CONVERSATION', 'The founder on bad trips and new beginnings']],
       right: [['START OVER', 'A new year, a gentler first lesson'], ['SPEAKING CLUB', 'Questions worth researching']]

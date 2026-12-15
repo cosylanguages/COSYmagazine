@@ -1,0 +1,201 @@
+{
+  "id": "post-crossword-january-february-start-over-fr",
+  "slug": "crossword-january-february-start-over-fr",
+  "language": "fr",
+  "desk": "Culture & Quotes",
+  "section": "thematic_crossword",
+  "format": "quiz",
+  "level": "A2–C1",
+  "issue": {
+    "number": "Vol. 2027.01",
+    "title": "Recommencer",
+    "label": "Numéro 01"
+  },
+  "date": "2027-02-01",
+  "title": "Les mots croisés du Nouvel An : recommencer",
+  "kicker": "LE CROSSWORD THÉMATIQUE · A2–C1 · DOUBLE PAGE",
+  "dek": "Dix-huit mots pour un nouveau départ. Résolvez-le avec un partenaire, et gardez la clé à portée de main.",
+  "tags": [
+    "Crossword",
+    "Jeu",
+    "Nouvel An",
+    "Vocabulaire",
+    "Janvier–février",
+    "Recommencer"
+  ],
+  "readingTime": 10,
+  "printOrder": 210,
+  "artDirection": {
+    "palette": [
+      "#0F6E56",
+      "#FAF7F2",
+      "#993C1D",
+      "#D97706"
+    ],
+    "fonts": {
+      "display": "Fraunces",
+      "text": "Commissioner",
+      "accent": "Caveat"
+    },
+    "layout": "magazine-spread",
+    "motif": "notebook-handwritten",
+    "seed": "crossword-january-february-start-over-fr",
+    "coverOverride": null
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Remplissez la grille ensemble. Lisez chaque définition à voix haute, dites la réponse avant de l’écrire, et remarquez les mots que vous trustez déjà et ceux dont vous ne vous souvenez qu’à moitié.",
+      "say": "Remplissez la grille ensemble. Lisez chaque définition à voix haute, dites la réponse avant de l’écrire, et remarquez les mots que vous trustez déjà et ceux dont vous ne vous souvenez qu’à moitié."
+    },
+    {
+      "type": "paragraph",
+      "text": "Une réponse compte deux mots, donc ses cases se suivent : c’est l’expérience que ce numéro vous invite à nommer, et celle dont nous espérons que vous parlerez à votre club de conversation.",
+      "say": "Une réponse compte deux mots, donc ses cases se suivent : c’est l’expérience que ce numéro vous invite à nommer, et celle dont nous espérons que vous parlerez à votre club de conversation."
+    },
+    {
+      "type": "culture-bite",
+      "title": "Ce pourrait être une bonne question de recherche",
+      "content": "Résoudre une définition à voix haute avec un partenaire rend-il un mot plus facile à retrouver une semaine plus tard que lire le même mot en silence ?"
+    },
+    {
+      "type": "crossword",
+      "title": "Le crossword du Nouvel An : recommencer",
+      "grid": [
+        "###R###BADTRIP##",
+        "###E#######E####",
+        "###TRAUMATISME##",
+        "#L#O#######O####",
+        "#E#U###P###L####",
+        "#C#R###A###U#V##",
+        "#O###V#R###T#O#M",
+        "#NEUROPLASTICITE",
+        "#####Y#E###O#X#M",
+        "#####A#R###N###O",
+        "#####G#######E#I",
+        "FLUIDE#COMMENCER",
+        "#######L#####O#E",
+        "###COURAGE#PEUR#",
+        "#######S#####T##",
+        "#######S##ACCENT",
+        "####LIRE#####R##"
+      ],
+      "across": [
+        {
+          "number": 2,
+          "clue": "Une expérience linguistique qui vous a laissé humilié ou anxieux, au point d’éviter la langue ensuite (3,4)",
+          "answer": "BADTRIP"
+        },
+        {
+          "number": 4,
+          "clue": "Ce qu’une mauvaise leçon peut laisser derrière elle",
+          "answer": "TRAUMATISME"
+        },
+        {
+          "number": 10,
+          "clue": "Ce qu’une nouvelle langue demande au cerveau — et pourquoi un départ tardif fonctionne encore",
+          "answer": "NEUROPLASTICITÉ"
+        },
+        {
+          "number": 12,
+          "clue": "Pas parfait — juste prêt à continuer",
+          "answer": "FLUIDE"
+        },
+        {
+          "number": 13,
+          "clue": "Recommencer, mal, aujourd’hui",
+          "answer": "COMMENCER"
+        },
+        {
+          "number": 14,
+          "clue": "Ce qu’il faut pour dire la mauvaise chose à voix haute",
+          "answer": "COURAGE"
+        },
+        {
+          "number": 15,
+          "clue": "Ce avec quoi la première phrase dans une nouvelle langue arrive si souvent",
+          "answer": "PEUR"
+        },
+        {
+          "number": 16,
+          "clue": "Pas un défaut ; un lieu d’où l’on vient",
+          "answer": "ACCENT"
+        },
+        {
+          "number": 17,
+          "clue": "Faites-le à voix haute en classe et personne n’entend l’accent",
+          "answer": "LIRE"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "clue": "Ce qu’un apprenant adulte fait à une langue qu’il a abandonnée",
+          "answer": "RETOUR"
+        },
+        {
+          "number": 3,
+          "clue": "Une promesse faite le 1er janvier : mieux vaut la garder petite et gentille",
+          "answer": "RÉSOLUTION"
+        },
+        {
+          "number": 5,
+          "clue": "Une heure, une page, une idée",
+          "answer": "LEÇON"
+        },
+        {
+          "number": 6,
+          "clue": "La compétence que COSY enseigne d’abord, et que l’école récompense en dernier",
+          "answer": "PARLER"
+        },
+        {
+          "number": 7,
+          "clue": "L’instrument autour duquel ce magazine est construit",
+          "answer": "VOIX"
+        },
+        {
+          "number": 8,
+          "clue": "Ce qu’est l’apprentissage d’une langue, avant tout : un … fascinant",
+          "answer": "VOYAGE"
+        },
+        {
+          "number": 9,
+          "clue": "Où vit un mot jusqu’à ce que vous le disiez à voix haute",
+          "answer": "MÉMOIRE"
+        },
+        {
+          "number": 11,
+          "clue": "La moitié de toute conversation, et celle que l’école saute",
+          "answer": "ÉCOUTER"
+        },
+        {
+          "number": 13,
+          "clue": "La salle à laquelle ce numéro revient sans cesse",
+          "answer": "CLASSE"
+        }
+      ],
+      "showAnswers": true
+    },
+    {
+      "type": "paragraph",
+      "text": "La clé est imprimée au bas de la grille. Essayez de ne pas regarder.",
+      "say": "La clé est imprimée au bas de la grille. Essayez de ne pas regarder."
+    }
+  ],
+  "draft": false,
+  "status": "published",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "Grille française construite à partir des réponses du proof anglais.",
+    "ledger": {
+      "quotesVerified": "na",
+      "claimsAttributed": "na",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "todo"
+    }
+  },
+  "translationOf": "crossword-january-february-start-over"
+}
