@@ -60,18 +60,12 @@
     {
       "type": "pullquote",
       "quote": "Apprendre une langue est, avant tout, un voyage fascinant.",
-      "attribution": "James (JY DM), rédacteur en chef et fondateur de COSYlanguages",
       "say": "Apprendre une langue est, avant tout, un voyage fascinant."
     },
     {
       "type": "paragraph",
-      "text": "**James (JY DM)** — Rédacteur en chef et fondateur, COSYlanguages",
+      "text": "**James (JY DM)** *Rédacteur en chef et fondateur, COSYlanguages · Traduction : Damir Moskov · Révision : Edelia Faizova, Diana Khamzina*",
       "say": "**James (JY DM)** — Rédacteur en chef et fondateur, COSYlanguages"
-    },
-    {
-      "type": "paragraph",
-      "text": "**Traduction :** Damir Moskov · **Révision :** Edelia Faizova, Diana Khamzina",
-      "say": "Traduction : Damir Moskov · Révision : Edelia Faizova, Diana Khamzina"
     }
   ],
   "draft": false,
@@ -89,5 +83,6 @@
       "proofread": "todo"
     }
   },
-  "translationOf": "editors-letter-january-february"
+  "translationOf": "editors-letter-january-february",
+  "presentation": "handwritten-letter"
 }

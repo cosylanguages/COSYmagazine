@@ -61,18 +61,12 @@
     {
       "type": "pullquote",
       "quote": "Language learning is, above all, a fascinating journey.",
-      "attribution": "James (JY DM), editor-in-chief and founder of COSYlanguages",
       "say": "Language learning is, above all, a fascinating journey."
     },
     {
       "type": "paragraph",
-      "text": "**James (JY DM)** — Editor-in-Chief & Founder, COSYlanguages",
+      "text": "**James (JY DM)** *Editor-in-Chief & Founder, COSYlanguages · Translation: Damir Moskov · Review: Edelia Faizova, Diana Khamzina*",
       "say": "**James (JY DM)** — Editor-in-Chief & Founder, COSYlanguages"
-    },
-    {
-      "type": "paragraph",
-      "text": "**Translation:** Damir Moskov · **Review:** Edelia Faizova, Diana Khamzina",
-      "say": "Translation: Damir Moskov · Review: Edelia Faizova, Diana Khamzina"
     }
   ],
   "draft": false,
@@ -90,5 +84,6 @@
       "proofread": "todo"
     }
   },
-  "translationOf": "editors-letter-january-february"
+  "translationOf": "editors-letter-january-february",
+  "presentation": "handwritten-letter"
 }

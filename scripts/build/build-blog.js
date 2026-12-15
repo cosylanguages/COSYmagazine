@@ -203,7 +203,20 @@ async function buildBlog() {
     // Render blocks statefully to apply drop cap on the first paragraph
     const blockState = { isFirstParagraph: true, slug: post.slug, lang };
     // Print-only blocks (medium: "print") never appear on the website
-    const renderedBlocksHtml = (post.blocks || []).filter(b => b.medium !== 'print').map(b => renderBlockToHtml(b, blockState)).join('\n');
+    const webBlocks = (post.blocks || []).filter(b => b.medium !== 'print');
+    let renderedBlocksHtml;
+    let facsimileTranscriptHtml = '';
+    if (post.presentation === 'handwritten-facsimile' && post.facsimile?.url) {
+      // The facsimile is the page. The authored blocks stay in a collapsed transcript
+      // below the spread so the letter remains searchable, selectable and screen-readable.
+      const transcriptState = { isFirstParagraph: false, slug: post.slug, lang };
+      const transcript = webBlocks.map(b => renderBlockToHtml(b, transcriptState)).join('\n');
+      const summary = lang === 'ru' ? 'Текст письма' : 'Letter transcript';
+      renderedBlocksHtml = renderBlockToHtml({ type: 'image', url: post.facsimile.url, alt: post.facsimile.alt, caption: post.facsimile.caption }, blockState);
+      facsimileTranscriptHtml = `<details class="facsimile-transcript">\n  <summary>${escapeHtml(summary)}</summary>\n  <div class="facsimile-transcript-body">\n${transcript}\n  </div>\n</details>`;
+    } else {
+      renderedBlocksHtml = webBlocks.map(b => renderBlockToHtml(b, blockState)).join('\n');
+    }
     const langSwitcherHtml = renderLanguageSwitcherHtml(post, publishedPosts, langDict);
     const baseSlug = baseSlugFor(post);
     const alternates = uniqueLanguageVariants(
@@ -292,7 +305,7 @@ async function buildBlog() {
       alternates, authorName, backToHubText, coverSvgHtml, deskKey, epBadgeText, fontAccent,
       fontDisplay, fontText, format, issueNum, issueTitle, kickerKey,
       langSwitcherHtml, minReadText, pageXofYText, palette, playerReady, post,
-      postForScript, related, relatedTitleText, renderedBlocksHtml, returnToIndexText, scriptModeText,
+      postForScript, related, relatedTitleText, renderedBlocksHtml, facsimileTranscriptHtml, returnToIndexText, scriptModeText,
       socialImage, socialImageType, socialImageWidth, socialImageHeight,
       socialImageAlt: post.title, twitterCard,
       stageModeText, staticPodcastBoxHtml, translatedDesk, translatedKicker,

@@ -13,7 +13,7 @@ const { resolveFont } = require('./fonts.js');
 function renderPostPage(ctx) {
   const {
     alternates = [], authorName, backToHubText, coverSvgHtml, deskKey, epBadgeText, fontAccent,
-    fontDisplay, fontText, format, issueNum, issueTitle, kickerKey,
+    facsimileTranscriptHtml = '', fontDisplay, fontText, format, issueNum, issueTitle, kickerKey,
     langSwitcherHtml, minReadText, pageXofYText, palette, playerReady, post,
     postForScript, related = [], relatedTitleText = 'Read next',
     renderedBlocksHtml, returnToIndexText, scriptModeText,
@@ -168,9 +168,11 @@ function renderPostPage(ctx) {
 
         <!-- Main Gazette Content Spread -->
         <main class="gazette-reading-view">
-            <article class="post-full-content gazette-article">
+            <article class="post-full-content gazette-article${post.presentation === 'handwritten-letter' ? ' handwritten-letter' : ''}${post.presentation === 'handwritten-facsimile' ? ' handwritten-facsimile' : ''}">
                 ${renderedBlocksHtml}
             </article>
+
+            ${facsimileTranscriptHtml}
 
             ${playerReady ? `
             <div id="podcast-box-container" class="podcast-box-wrapper" style="margin-top: 2.5rem;">

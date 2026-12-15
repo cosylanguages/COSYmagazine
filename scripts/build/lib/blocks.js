@@ -246,10 +246,10 @@ ${tr}
 </div>`;
     }
     case 'pullquote': {
+      const cite = block.attribution ? `\n  <cite>— ${escapeHtml(block.attribution)}</cite>` : '';
       return `
 <blockquote class="gazette-pullquote">
-  <p>“${parseFormattedText(block.quote)}”</p>
-  ${block.attribution ? `<cite>— ${escapeHtml(block.attribution)}</cite>` : ''}
+  <p>“${parseFormattedText(block.quote)}”</p>${cite}
 </blockquote>`;
     }
     case 'image': {

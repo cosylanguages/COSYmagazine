@@ -179,6 +179,12 @@ const FONT_FACES = [
     'commissioner-cyrillic-wght-normal.woff2',
     'commissioner-cyrillic-ext-wght-normal.woff2',
     'commissioner-greek-wght-normal.woff2'
+  ] },
+  { family: 'Caveat', files: [
+    'caveat-latin-wght-normal.woff2',
+    'caveat-latin-ext-wght-normal.woff2',
+    'caveat-cyrillic-wght-normal.woff2',
+    'caveat-cyrillic-ext-wght-normal.woff2'
   ] }
 ];
 
@@ -240,6 +246,27 @@ const PROOF_SERIF_STACK = "'EB Garamond', 'Literata', 'DejaVu Serif', Georgia, s
 const PROOF_DISPLAY_STACK = "'Fraunces', 'EB Garamond', 'Literata', 'DejaVu Serif', Georgia, serif";
 const PROOF_SANS_STACK = "'Jost', 'Commissioner', 'DejaVu Sans', Helvetica, Arial, sans-serif";
 const PROOF_NUMERAL_STACK = "'Bodoni Moda', 'EB Garamond', 'DejaVu Serif', Georgia, serif";
+const PROOF_HAND_STACK = "'Caveat', 'Segoe Print', 'Bradley Hand', cursive";
+
+function caveatFontFaceCss() {
+  const files = [
+    'caveat-latin-wght-normal.woff2',
+    'caveat-latin-ext-wght-normal.woff2',
+    'caveat-cyrillic-wght-normal.woff2',
+    'caveat-cyrillic-ext-wght-normal.woff2'
+  ];
+  const rules = [];
+  for (const file of files) {
+    const filePath = path.join(ROOT, 'fonts', file);
+    if (!fs.existsSync(filePath)) continue;
+    const base64 = fs.readFileSync(filePath).toString('base64');
+    for (const weight of [400, 600, 700]) {
+      rules.push(`@font-face { font-family: 'Caveat'; font-style: normal; font-weight: ${weight};`
+        + ` font-display: block; src: url(data:font/woff2;base64,${base64}) format('woff2'); }`);
+    }
+  }
+  return rules.join('\n');
+}
 
 const ASSET_CACHE = new Map();
 
@@ -281,19 +308,20 @@ function articleDoodleHtml(post) {
 
 function articleBodyHtml(post, volume) {
   const html = renderBlocks(post, volume);
+  if (post.presentation === 'handwritten-facsimile') return inlineArticleImages(html);
   const doodle = articleDoodleHtml(post);
-  if (!doodle) return html;
+  if (!doodle) return inlineArticleImages(html);
   // The 100-word master list runs for many pages, so its landscape doodle belongs beside
   // the opening spread; placing it at the end would leave a sheet holding only the image.
   if (post.section === 'words_desk' && /top-100/i.test(post.slug)) {
     const firstEnd = html.indexOf('</p>');
-    if (firstEnd > 0) return `${html.slice(0, firstEnd + 4)}${doodle}${html.slice(firstEnd + 4)}`;
-    return `${doodle}${html}`;
+    if (firstEnd > 0) return inlineArticleImages(`${html.slice(0, firstEnd + 4)}${doodle}${html.slice(firstEnd + 4)}`);
+    return inlineArticleImages(`${doodle}${html}`);
   }
   // Otherwise place the doodle before the closing paragraph so a full page hands the
   // overflow to text, not to a sheet containing nothing but the illustration.
   const anchor = html.lastIndexOf('<p');
-  return anchor > 0 ? `${html.slice(0, anchor)}${doodle}${html.slice(anchor)}` : `${html}${doodle}`;
+  return inlineArticleImages(anchor > 0 ? `${html.slice(0, anchor)}${doodle}${html.slice(anchor)}` : `${html}${doodle}`);
 }
 
 const HEADING_ICONS = [
@@ -466,7 +494,8 @@ function printCss(lang) {
       .replaceAll('__PROOF_SERIF__', PROOF_SERIF_STACK)
       .replaceAll('__PROOF_DISPLAY__', display)
       .replaceAll('__PROOF_SANS__', PROOF_SANS_STACK)
-      .replaceAll('__PROOF_NUMERAL__', PROOF_NUMERAL_STACK);
+      .replaceAll('__PROOF_NUMERAL__', PROOF_NUMERAL_STACK)
+      .replaceAll('__PROOF_HAND__', PROOF_HAND_STACK);
 }
 
 const PRINT_CSS = `
@@ -1042,6 +1071,52 @@ h4 { font-family: __PROOF_SANS__; font-size: 8.4pt; font-weight: 500; letter-spa
   letter-spacing: .13em; color: var(--proof-muted); margin-top: 3mm;
 }
 
+/* ---- The editor's letter: a clean handwritten page ---- */
+.page.article.handwritten-letter { padding: 16mm 20mm 18mm 24mm; background: #fbf7ee; }
+.page.article.handwritten-letter .article-head { border: 0; margin-bottom: 6mm; }
+.page.article.handwritten-letter .article-body {
+  column-count: 1; text-align: left; hyphens: none;
+  font-family: __PROOF_HAND__; font-size: 17pt; line-height: 1.38; font-weight: 500; color: #1e3a8a;
+}
+.page.article.handwritten-letter .article-body p { margin: 0 0 3mm; }
+.page.article.handwritten-letter .article-body p:first-of-type::first-letter {
+  font: inherit; float: none; margin: 0; color: inherit;
+}
+.page.article.handwritten-letter .article-body .gazette-pullquote {
+  margin: 4mm 0; padding: 0; border: 0; background: none;
+  font-family: inherit; font-size: 1.08em; font-style: normal; line-height: 1.35;
+  text-align: center; color: inherit;
+}
+.page.article.handwritten-letter .article-body .gazette-pullquote p { margin: 0; }
+.page.article.handwritten-letter .article-body .gazette-pullquote::before,
+.page.article.handwritten-letter .article-body .gazette-pullquote p::before { content: none; }
+.page.article.handwritten-letter .article-body > p:last-of-type {
+  margin: 6mm 0 0; padding-top: 3mm; border-top: .5pt solid #c9bda8;
+  font-family: __PROOF_SANS__; font-size: 6.4pt; line-height: 1.5;
+  letter-spacing: .08em; text-transform: uppercase; color: var(--proof-muted);
+}
+.page.article.handwritten-letter .article-body > p:last-of-type strong {
+  display: block; margin-bottom: 2mm; color: #1e3a8a;
+  font-family: __PROOF_HAND__; font-size: 17pt; font-weight: 600;
+  letter-spacing: 0; text-transform: none;
+}
+
+/* ---- The editor's letter: the author's scanned manuscript ---- */
+.page.article.handwritten-facsimile { padding: 14mm 18mm 16mm; background: #fff; }
+.page.article.handwritten-facsimile .article-head { border: 0; margin-bottom: 4mm; }
+.page.article.handwritten-facsimile .article-body { column-count: 1; text-align: center; hyphens: none; }
+.page.article.handwritten-facsimile .article-body .gazette-figure {
+  margin: 0; break-inside: avoid; page-break-inside: avoid;
+}
+.page.article.handwritten-facsimile .article-body .gazette-figure-img {
+  display: block; width: auto; max-width: 100%; max-height: 210mm;
+  margin: 0 auto; background: #fff;
+}
+.page.article.handwritten-facsimile .article-body .gazette-figure-caption {
+  margin-top: 3mm; font-family: __PROOF_SANS__; font-size: 6.4pt;
+  letter-spacing: .1em; text-transform: uppercase; color: var(--proof-muted);
+}
+
 /* ---- Two-column body ---- */
 .article-body { column-gap: 7mm; text-align: justify; hyphens: auto; }
 .article-body p { margin: 0 0 3.4mm; }
@@ -1409,6 +1484,12 @@ function wordIndexHtml(entries, lang, label) {
 }
 
 function renderBlocks(post, volume) {
+  if (post.presentation === 'handwritten-facsimile' && post.facsimile?.url) {
+    return `<figure class="gazette-figure facsimile-figure">
+  <img src="${escapeHtml(post.facsimile.url)}" alt="${escapeHtml(post.facsimile.alt || '')}" class="gazette-figure-img">
+  ${post.facsimile.caption ? `<figcaption class="gazette-figure-caption">${escapeHtml(post.facsimile.caption)}</figcaption>` : ''}
+</figure>`;
+  }
   const state = { isFirstParagraph: true, slug: post.slug, lang: post.language };
   const entries = studyFor(volume, post.slug, post.language);
   const marked = new Set();
@@ -1473,6 +1554,19 @@ function inlineCoverPhoto(svg) {
     if (!fs.existsSync(abs)) return match;
     const mime = rel.endsWith('.png') ? 'image/png' : 'image/jpeg';
     return `href="data:${mime};base64,${fs.readFileSync(abs).toString('base64')}"`;
+  });
+}
+
+/**
+ * Article images use root-relative "images/..." paths. The print HTML is assembled in
+ * private-issues/ and loaded over file://, so inline them for the same reason as covers.
+ */
+function inlineArticleImages(html) {
+  return html.replace(/src="(images\/[^"]+)"/g, (match, rel) => {
+    const abs = path.join(ROOT, rel);
+    if (!fs.existsSync(abs)) return match;
+    const mime = /\.png$/i.test(rel) ? 'image/png' : /\.webp$/i.test(rel) ? 'image/webp' : 'image/jpeg';
+    return `src="data:${mime};base64,${fs.readFileSync(abs).toString('base64')}"`;
   });
 }
 
@@ -1779,7 +1873,7 @@ async function buildHtml(volume, lang) {
         seenDark.add(post.section);
         pages.push(darkOpener(post));
       }
-      pages.push(`<section class="page article${item.longRead ? ' long-read' : ''}${post.printPageBreak ? ' print-new-page' : ''}">
+      pages.push(`<section class="page article${item.longRead ? ' long-read' : ''}${post.printPageBreak ? ' print-new-page' : ''}${post.presentation === 'handwritten-letter' ? ' handwritten-letter' : ''}${post.presentation === 'handwritten-facsimile' ? ' handwritten-facsimile' : ''}">
   <header class="article-head">
     <div class="mast"><span>${escapeHtml(sectionName(post))}</span><span>${escapeHtml(label)}</span></div>
     <p class="kicker">${escapeHtml(post.kicker || sectionName(post))}</p>
@@ -1868,6 +1962,7 @@ async function buildHtml(volume, lang) {
 <meta name="keywords" content="${escapeHtml(`COSYmagazine, language learning, ${title}, ${label}`)}">
 <meta name="generator" content="COSYmagazine print edition">
 <style>${proofFontFaceCss()}</style>
+<style>${caveatFontFaceCss()}</style>
 <style>${printCss(lang)}</style>
 </head><body>
 ${bodyHtml}

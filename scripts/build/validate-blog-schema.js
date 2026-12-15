@@ -103,6 +103,23 @@ function validatePostSchema(postObj, sourceName = 'object') {
     errors.push(`[${sourceName}] Optional field "draft" must be a boolean.`);
   }
 
+  const ALLOWED_PRESENTATIONS = new Set(['handwritten-letter', 'handwritten-facsimile']);
+  if (postObj.presentation !== undefined && !ALLOWED_PRESENTATIONS.has(postObj.presentation)) {
+    errors.push(`[${sourceName}] Invalid presentation "${postObj.presentation}". Must be one of: ${Array.from(ALLOWED_PRESENTATIONS).join(', ')}.`);
+  }
+  if (postObj.presentation === 'handwritten-facsimile') {
+    const facsimile = postObj.facsimile;
+    if (!facsimile || typeof facsimile !== 'object') {
+      errors.push(`[${sourceName}] "handwritten-facsimile" requires a "facsimile" object with url, alt and caption.`);
+    } else {
+      for (const field of ['url', 'alt', 'caption']) {
+        if (typeof facsimile[field] !== 'string' || facsimile[field].trim() === '') {
+          errors.push(`[${sourceName}] Facsimile is missing required string field "${field}".`);
+        }
+      }
+    }
+  }
+
   // Language check
   if (postObj.language && !ALLOWED_LANGUAGES.has(postObj.language)) {
     errors.push(`[${sourceName}] Invalid language "${postObj.language}". Must be one of: ${Array.from(ALLOWED_LANGUAGES).join(', ')}.`);
