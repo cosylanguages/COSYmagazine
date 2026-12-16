@@ -280,10 +280,15 @@ function assetDataUri(relativePath, mime) {
 }
 
 const iconUri = (name) => assetDataUri(`images/icons/${name}.png`, 'image/png');
-const illustrationUri = (name) => assetDataUri(`images/illustrations/${name}.svg`, 'image/svg+xml');
+function illustrationUri(name) {
+  const svg = `images/illustrations/${name}.svg`;
+  if (fs.existsSync(path.join(ROOT, svg))) return assetDataUri(svg, 'image/svg+xml');
+  return assetDataUri(`images/illustrations/${name}.png`, 'image/png');
+}
 
 const ARTICLE_ILLUSTRATIONS = {
   editor_letter: 'editor-letter-fall',
+  wonder_column: 'wonder-reflecting',
   debatable_relatable: 'debatable-run',
   mind_matters: 'mind-matters-read',
   if_you_were: 'if-you-were-sit',
@@ -303,7 +308,8 @@ function illustrationFor(post) {
 function articleDoodleHtml(post) {
   const name = illustrationFor(post);
   if (!name) return '';
-  return `<figure class="article-doodle" aria-hidden="true"><img src="${illustrationUri(name)}" alt=""></figure>`;
+  const wide = name === 'wonder-reflecting' ? ' article-doodle--wonder' : '';
+  return `<figure class="article-doodle${wide}" aria-hidden="true"><img src="${illustrationUri(name)}" alt=""></figure>`;
 }
 
 function articleBodyHtml(post, volume) {
@@ -318,6 +324,9 @@ function articleBodyHtml(post, volume) {
     if (firstEnd > 0) return inlineArticleImages(`${html.slice(0, firstEnd + 4)}${doodle}${html.slice(firstEnd + 4)}`);
     return inlineArticleImages(`${doodle}${html}`);
   }
+  // The wonder column closes on its research box; the doodle belongs beneath it,
+  // filling the lower half of the questions page rather than interrupting the box.
+  if (post.section === 'wonder_column') return inlineArticleImages(`${html}${doodle}`);
   // Otherwise place the doodle before the closing paragraph so a full page hands the
   // overflow to text, not to a sheet containing nothing but the illustration.
   const anchor = html.lastIndexOf('<p');
@@ -403,6 +412,7 @@ function proofArtCss() {
   width: 58mm; max-width: 72%; margin: 5mm 0 0 auto;
 }
 .article-doodle img { display: block; width: 100%; height: auto; }
+.article-doodle--wonder { width: 76mm; max-width: 100%; }
 .dark-opener { position: relative; }
 .dark-doodle { position: absolute; right: 22mm; bottom: 22mm; width: 62mm; margin: 0; }
 .dark-doodle img { display: block; width: 100%; height: auto; }
@@ -445,6 +455,7 @@ html[lang="fr"] .toc-title { font-size: 9.1pt; line-height: 1.08; }
 html[lang="fr"] .toc-legend { margin-top: 4mm; padding-top: 3mm; }
 html[lang="fr"] .toc-legend-note { font-size: 7.4pt; line-height: 1.3; }
 html[lang="fr"] .article-doodle { width: 50mm; }
+html[lang="fr"] .article-doodle--wonder { width: 66mm; }
 .notes-page { padding-top: 16mm; }
 .notes-page .wi-title, .word-index .wi-title { color: var(--proof-ink); }
 .note-lines { margin-top: 7mm; }
@@ -1102,15 +1113,15 @@ h4 { font-family: __PROOF_SANS__; font-size: 8.4pt; font-weight: 500; letter-spa
 }
 
 /* ---- The editor's letter: the author's scanned manuscript ---- */
-.page.article.handwritten-facsimile { padding: 14mm 18mm 16mm; background: #fff; }
-.page.article.handwritten-facsimile .article-head { border: 0; margin-bottom: 4mm; }
+.page.article.handwritten-facsimile { padding: 10mm 10mm 10mm; background: #fff; }
+.page.article.handwritten-facsimile .article-head { border: 0; margin-bottom: 3mm; }
 .page.article.handwritten-facsimile .article-body { column-count: 1; text-align: center; hyphens: none; }
 .page.article.handwritten-facsimile .article-body .gazette-figure {
   margin: 0; break-inside: avoid; page-break-inside: avoid;
 }
 .page.article.handwritten-facsimile .article-body .gazette-figure-img {
-  display: block; width: auto; max-width: 100%; max-height: 210mm;
-  margin: 0 auto; background: #fff;
+  display: block; width: 100%; max-width: 176mm; max-height: none;
+  height: auto; margin: 0 auto; background: #fff;
 }
 .page.article.handwritten-facsimile .article-body .gazette-figure-caption {
   margin-top: 3mm; font-family: __PROOF_SANS__; font-size: 6.4pt;
