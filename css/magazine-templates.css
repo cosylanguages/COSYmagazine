@@ -461,6 +461,20 @@ h4.editorial-heading { font-size: var(--blog-text-lg, 1.25rem); color: var(--pos
   gap: 0.35rem;
 }
 
+/* The label says what kind of note it is, so the colour says it first. */
+.gazette-marginalia.research-question {
+  background: #f5f2fa; border-color: #ddd3ec; border-left-color: #6b5b95; color: #3f3560;
+}
+.gazette-marginalia.research-question .gazette-marginalia-title { color: #5b4b8a; }
+.gazette-marginalia.did-you-know {
+  background: #eef4f9; border-color: #c9dbe8; border-left-color: #2f6f8f; color: #1f3f52;
+}
+.gazette-marginalia.did-you-know .gazette-marginalia-title { color: #1e5f7a; }
+.gazette-marginalia.working-definition {
+  background: #f0f6ef; border-color: #cdddca; border-left-color: #4c7a52; color: #31452f;
+}
+.gazette-marginalia.working-definition .gazette-marginalia-title { color: #3f6b4a; }
+
 /* Designed Phrase Comparisons & Upgrade Cards */
 
 .phrase-upgrade-grid {

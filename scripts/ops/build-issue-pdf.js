@@ -359,8 +359,7 @@ function decorateArticleHtml(html) {
           : 'microphone';
       return `<strong class="icon-head icon-${icon}">${label}:</strong>`;
     });
-  return out.replace(/<aside class="gazette-marginalia">(\s*<div class="gazette-marginalia-title">[^<]*(?:research question|question de recherche|исследовательск)[^<]*<\/div>)/gi,
-    '<aside class="gazette-marginalia research-question">$1');
+  return out;
 }
 
 const LEGEND_LABELS = {
@@ -416,9 +415,12 @@ function proofArtCss() {
 .dark-doodle { position: absolute; right: 22mm; bottom: 22mm; width: 62mm; margin: 0; }
 .dark-doodle img { display: block; width: 100%; height: auto; }
 .study-takeaway .study-label, .research-question .gazette-marginalia-title,
+.did-you-know .gazette-marginalia-title, .working-definition .gazette-marginalia-title,
 .icon-head { display: inline-flex; align-items: center; gap: 2mm; }
 .study-takeaway .study-label::before { ${icon('lightbulb', '3.9mm')} }
 .research-question .gazette-marginalia-title::before { ${icon('flask', '3.5mm')} }
+.did-you-know .gazette-marginalia-title::before { ${icon('lightbulb', '3.5mm')} }
+.working-definition .gazette-marginalia-title::before { ${icon('book-open', '3.5mm')} }
 .icon-eye::before { ${icon('eye', '3.3mm')} }
 .icon-headphones::before { ${icon('headphones', '3.3mm')} }
 .icon-book-open::before { ${icon('book-open', '3.3mm')} }
@@ -765,6 +767,15 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
   font-family: __SANS__; font-size: 7pt; font-weight: 700; letter-spacing: .14em;
   text-transform: uppercase; color: #A2532F; margin-bottom: 1.4mm;
 }
+/* A marginal note is labelled, and the label says what kind of note it is. Each kind
+   gets its own ink so the reader knows before reading: violet asks, sky tells, sage
+   defines, and the plain terracotta note stays for everything else. */
+.gazette-marginalia.research-question { background: #F4F1F8; border-color: #CFC3E0; border-left: 1.4pt solid #6B5B95; }
+.gazette-marginalia.research-question .gazette-marginalia-title { color: #5B4B8A; }
+.gazette-marginalia.did-you-know { background: #EDF3F8; border-color: #C2D6E4; border-left: 1.4pt solid #2F6F8F; }
+.gazette-marginalia.did-you-know .gazette-marginalia-title { color: #1E5F7A; }
+.gazette-marginalia.working-definition { background: #EFF5EE; border-color: #C7DAC4; border-left: 1.4pt solid #4C7A52; }
+.gazette-marginalia.working-definition .gazette-marginalia-title { color: #3F6B4A; }
 .marginalia-body { margin: 0; }
 
 /* ---- Lexicon cards (the A1 vocabulary chains) ---- */

@@ -159,6 +159,23 @@ function renderQuizCardHtml(q) {
 </div>`;
 }
 
+// A marginal note is labelled, and the label says what kind of note it is. Each kind
+// carries its own colour so a reader can tell a research prompt from a did-you-know
+// without reading the label. Titles are authored in the post's language, so the match
+// is a stem per language; `kind` on the block wins when an author wants it explicit.
+const MARGINALIA_KINDS = [
+  ['research-question', /research question|research spark|question de recherche|étincelle de recherche|вопрос для исследования|исследовательск|pregunta de investigaci|pergunta de investiga|domanda di ricerca|forschungsfrage|araşdırma/i],
+  ['did-you-know', /did you know|le saviez-vous|а вы знали|знали ли вы|sapevi che|lo sapevi|¿sabías|você sabia|wussten sie|wist je|ξέρατε/i],
+  ['working-definition', /working definition|définition de travail|рабочее определение|definición de trabajo|definição de trabalho|definizione di lavoro|arbeitsdefinition|iş tərifi/i]
+];
+
+function marginaliaKind(block) {
+  if (block.kind) return String(block.kind);
+  const title = String(block.title || '');
+  const hit = MARGINALIA_KINDS.find(([, pattern]) => pattern.test(title));
+  return hit ? hit[0] : '';
+}
+
 function renderBlockToHtml(block, state = { isFirstParagraph: true, slug: '', lang: 'en' }) {
   if (!block || typeof block !== 'object') return '';
 
@@ -311,8 +328,9 @@ ${tr}
 </article>`;
     }
     case 'culture-bite': {
+      const kind = marginaliaKind(block);
       return `
-<aside class="gazette-marginalia">
+<aside class="gazette-marginalia${kind ? ` ${kind}` : ''}">
         <div class="gazette-marginalia-title">${parseFormattedText(block.title)}</div>
   <p class="marginalia-body">${parseFormattedText(block.content)}</p>
 </aside>`;
