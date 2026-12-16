@@ -39,6 +39,35 @@ const SOLD_EDITIONS = ['en', 'fr', 'ru'];
 // Section order for the printed edition: the founder opens, the desks follow,
 // the reflective columns close. Unknown sections sort last rather than being
 // dropped, so a new desk still reaches the PDF.
+// Where the second movement starts in the running order. The teacher conversation closes
+// the fear half, so the turn lands on the first piece after it.
+const PART_TWO_FROM = 100;
+const PART_SEAMS = {
+  en: {
+    kicker: 'Part two',
+    title: 'The turn to love',
+    note: 'The first half of this issue was about fear: bad trips, other people\u2019s judgment, the ten minutes before a first lesson. This half is about what people love in a language \u2014 a grammar that clicks, words that finally get said out loud, tables people talk across. February starts here.'
+  },
+  fr: {
+    kicker: 'Partie deux',
+    title: 'Le tournant vers l\u2019amour',
+    note: 'La premi\u00e8re moiti\u00e9 de ce num\u00e9ro parlait de peur\u00a0: les bad trips, le jugement des autres, les dix minutes avant un premier cours. Celle-ci parle de ce qu\u2019on aime dans une langue\u00a0: une grammaire qui s\u2019embo\u00eete, des mots qu\u2019on ose enfin dire, des tables o\u00f9 l\u2019on parle. F\u00e9vrier commence ici.'
+  },
+  ru: {
+    kicker: 'Часть вторая',
+    title: 'Поворот к любви',
+    note: 'Первая половина номера была о страхе: bad trip, чужая оценка, десять минут перед первым уроком. Вторая — о том, что в языке любят: грамматика, которая складывается, слова, которые наконец произносятся вслух, столы, за которыми говорят. Февраль начинается здесь.'
+  }
+};
+function partSeamHtml(lang) {
+  const seam = PART_SEAMS[lang] || PART_SEAMS.en;
+  return `<section class="part-seam">
+  <p class="part-seam-kicker">${escapeHtml(seam.kicker)}</p>
+  <h2 class="part-seam-title">${escapeHtml(seam.title)}</h2>
+  <p class="part-seam-note">${escapeHtml(seam.note)}</p>
+</section>`;
+}
+
 const SECTION_ORDER = [
   'founder_dispatch', 'founder_interview', 'in_conversation', 'debatable_relatable',
   'student_teacher_spotlight', 'mind_matters', 'words_desk', 'if_you_were',
@@ -436,6 +465,23 @@ function proofArtCss() {
 .icon-pencil::before { ${icon('pencil', '3.3mm')} }
 .icon-lightbulb::before { ${icon('lightbulb', '3.3mm')} }
 .icon-flask::before { ${icon('flask', '3.3mm')} }
+.part-seam {
+  margin: 0 0 9mm; padding: 0 0 6mm;
+  border-bottom: .6pt solid var(--proof-rule);
+  break-inside: avoid; break-before: page;
+}
+.part-seam-kicker {
+  font-family: __PROOF_SANS__; font-size: 6.6pt; font-weight: 500; letter-spacing: .18em;
+  text-transform: uppercase; color: var(--proof-teal); margin: 0 0 2mm;
+}
+.part-seam-title {
+  font-family: __PROOF_SERIF__; font-size: 27pt; line-height: 1.02;
+  color: var(--proof-ink); margin: 0 0 3.5mm;
+}
+.part-seam-note {
+  font-family: __PROOF_SERIF__; font-style: italic; font-size: 10pt; line-height: 1.45;
+  color: var(--proof-muted); margin: 0; max-width: 150mm;
+}
 .toc-legend {
   margin-top: 3mm; padding-top: 2.5mm; border-top: .8pt solid var(--proof-rule);
   break-inside: avoid;
@@ -1798,6 +1844,10 @@ async function buildHtml(volume, lang) {
 
   // An authored running order prints as one sequence: the departments are the structure,
   // so there are no act openers to print and no act bands to group the contents under.
+  // An issue can run in two movements: the fear half, then the turn. The seam prints once,
+  // where the running order crosses PART_TWO_FROM, so the reader feels the turn in the
+  // flow instead of reading it off a contents page.
+  let seamPrinted = false;
   const sequenced = posts.some((post) => Number.isFinite(post.printOrder));
   const sequenceArticles = posts.map((post) => Object.assign({ post }, pacing.classify(post)));
   const plan = sequenced
@@ -1925,11 +1975,18 @@ async function buildHtml(volume, lang) {
 
     group.articles.forEach((item) => {
       const post = item.post;
+      // The seam rides on the article head so the page it opens is not a sheet of its own:
+      // the band, then the first piece of the second movement, on the same page.
+      let seamHtml = '';
+      if (!seamPrinted && Number.isFinite(post.printOrder) && post.printOrder >= PART_TWO_FROM) {
+        seamPrinted = true;
+        seamHtml = partSeamHtml(lang);
+      }
       if (darkSections.has(post.section) && !seenDark.has(post.section)) {
         seenDark.add(post.section);
         pages.push(darkOpener(post));
       }
-      const articleHead = `<header class="article-head">
+      const articleHead = `${seamHtml}<header class="article-head">
     <div class="mast"><span>${escapeHtml(sectionName(post))}</span><span>${escapeHtml(label)}</span></div>
     <p class="kicker">${escapeHtml(post.kicker || sectionName(post))}</p>
     <h1>${escapeHtml(post.title)}</h1>

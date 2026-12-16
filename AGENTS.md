@@ -290,6 +290,12 @@ changes; the JPEGs are committed and used by `og:image`.
   footer with pdf-lib (`runningDesks()` + `drawFolios()`), in the edition language. That
   needs a Unicode face — `@pdf-lib/fontkit` plus a system DejaVu — because the Russian desks
   are Cyrillic. Without the font the foot falls back to the folio alone; nothing breaks.
+- An issue can run in **two movements**. `PART_TWO_FROM` in `build-issue-pdf.js` marks the
+  `printOrder` where the second one starts, and `partSeamHtml()` prints the seam band in the
+  edition's language. The band rides on the article head that crosses the line, so the turn
+  opens a page with the band and the first piece of the second half underneath — a seam that
+  gets a sheet of its own leaves a 90%-empty page. Issue 01 uses it: the fear half ends with
+  the teacher conversation, then «Часть вторая · Поворот к любви».
 - When checking a build, look for pages under ~45% fill. Zone openers are deliberately
   sparse; anything else is a pagination bug. Measure content only: blocks ending above
   y≈795 pt, or the footer reads as full text.
