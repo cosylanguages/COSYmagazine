@@ -1,8 +1,8 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-12-16T15:31:28.510Z",
+  "generatedAt": "2026-12-16T15:43:00.140Z",
   "stats": {
-    "totalPosts": 161,
+    "totalPosts": 167,
     "totalDesks": 13,
     "totalIssues": 7
   },
@@ -1230,6 +1230,185 @@
           "proofread": "done"
         }
       }
+    },
+    {
+      "id": "post-grammar-made-cosy-january-february-the-word-you-walk-around-en",
+      "slug": "grammar-made-cosy-january-february-the-word-you-walk-around-en",
+      "language": "en",
+      "desk": "Grammar Made COSY",
+      "section": "grammar_made_cosy",
+      "format": "essay",
+      "level": "B1–B2",
+      "issue": {
+        "number": "Vol. 2027.01",
+        "title": "Start Over",
+        "label": "Issue 01"
+      },
+      "date": "2027-02-01",
+      "title": "The Word You Walk Around",
+      "kicker": "SAY IT OUT LOUD · B1–B2 · 6 MIN READ · 10 MIN PRACTICE",
+      "dek": "You hear it, you understand it, and you still walk around it. How avoidance becomes a habit, and how to get the word back into your mouth.",
+      "tags": [
+        "Speaking practice",
+        "Avoidance",
+        "Present perfect",
+        "B1–B2",
+        "Start over"
+      ],
+      "readingTime": 9,
+      "printOrder": 125,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "grammar-made-cosy-january-february-the-word-you-walk-around-en",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "translationOf": "grammar-made-cosy-january-february-the-word-you-walk-around",
+      "workflow": {
+        "owner": "COSYlanguages editorial",
+        "featuresRealPerson": false,
+        "notes": "English edition of the avoidance piece. The did-you-know note states no external figure, so no citation is owed; the research question is editorial framing, not a finding.",
+        "ledger": {
+          "quotesVerified": "na",
+          "claimsAttributed": "na",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "done"
+        }
+      }
+    },
+    {
+      "id": "post-grammar-made-cosy-january-february-the-word-you-walk-around-fr",
+      "slug": "grammar-made-cosy-january-february-the-word-you-walk-around-fr",
+      "language": "fr",
+      "desk": "Grammar Made COSY",
+      "section": "grammar_made_cosy",
+      "format": "essay",
+      "level": "B1–B2",
+      "issue": {
+        "number": "Vol. 2027.01",
+        "title": "Recommencer",
+        "label": "Numéro 01"
+      },
+      "date": "2027-02-01",
+      "title": "Le mot que vous contournez",
+      "kicker": "DITES-LE À VOIX HAUTE · B1–B2 · 6 MIN DE LECTURE · 10 MIN DE PRATIQUE",
+      "dek": "Vous l’entendez, vous le comprenez, et vous le contournez quand même. Comment l’évitement devient une habitude, et comment remettre le mot dans la bouche.",
+      "tags": [
+        "Pratique orale",
+        "Évitement",
+        "Subjonctif",
+        "B1–B2",
+        "Recommencer"
+      ],
+      "readingTime": 9,
+      "printOrder": 125,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "grammar-made-cosy-january-february-the-word-you-walk-around-fr",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "translationOf": "grammar-made-cosy-january-february-the-word-you-walk-around",
+      "workflow": {
+        "owner": "COSYlanguages editorial",
+        "featuresRealPerson": false,
+        "notes": "Édition française de l’article sur l’évitement. La note « Le saviez-vous » n’avance aucun chiffre, donc aucune source n’est due ; la question de recherche relève du cadrage éditorial.",
+        "ledger": {
+          "quotesVerified": "na",
+          "claimsAttributed": "na",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "done"
+        }
+      }
+    },
+    {
+      "id": "post-grammar-made-cosy-january-february-the-word-you-walk-around",
+      "slug": "grammar-made-cosy-january-february-the-word-you-walk-around",
+      "language": "ru",
+      "desk": "Grammar Made COSY",
+      "section": "grammar_made_cosy",
+      "format": "essay",
+      "level": "B1–B2",
+      "issue": {
+        "number": "Vol. 2027.01",
+        "title": "Начать заново",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Слово, которое вы обходите",
+      "kicker": "СКАЖИТЕ ВСЛУХ · B1–B2 · 6 МИН ЧТЕНИЯ · 10 МИН ПРАКТИКИ",
+      "dek": "Вы его слышите, понимаете — и всё равно обходите. Разбираем, как обход становится привычкой и как вернуть слово в речь.",
+      "tags": [
+        "Практика речи",
+        "Обход",
+        "Вид глагола",
+        "B1–B2",
+        "Начать заново"
+      ],
+      "readingTime": 7,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "grammar-made-cosy-january-february-the-word-you-walk-around",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "COSYlanguages editorial",
+        "featuresRealPerson": false,
+        "notes": "Русская версия — основа семьи. Заметка «а вы знали» не приводит цифр, поэтому источник не требуется; исследовательский вопрос — редакционная рамка, а не вывод.",
+        "ledger": {
+          "quotesVerified": "na",
+          "claimsAttributed": "na",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "done"
+        }
+      },
+      "printOrder": 125
     },
     {
       "id": "post-i-couldnt-help-but-wonder-january-february-who-decided-en",
@@ -5201,6 +5380,185 @@
         "ledger": {
           "quotesVerified": "done",
           "claimsAttributed": "done",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "done"
+        }
+      }
+    },
+    {
+      "id": "post-words-desk-january-february-words-you-want-to-say-en",
+      "slug": "words-desk-january-february-words-you-want-to-say-en",
+      "language": "en",
+      "desk": "Words",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A2–B2",
+      "issue": {
+        "number": "Vol. 2027.01",
+        "title": "Start Over",
+        "label": "Issue 01"
+      },
+      "date": "2027-02-01",
+      "title": "The Words You Want to Say",
+      "kicker": "WORDS FOR LOVE · A2–B2 · 5 MIN READ · 8 MIN PRACTICE",
+      "dek": "February is the month the language turns personal. The words for love, three ways to say them out loud, and the mistake almost everybody makes.",
+      "tags": [
+        "Words desk",
+        "Love",
+        "February",
+        "A2–B2",
+        "Start over"
+      ],
+      "readingTime": 7,
+      "printOrder": 105,
+      "translationOf": "words-desk-january-february-words-you-want-to-say",
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "words-desk-january-february-words-you-want-to-say-en",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "COSYlanguages editorial",
+        "featuresRealPerson": false,
+        "notes": "English edition. Love words as a register decision; the research question is editorial framing, no external figures.",
+        "ledger": {
+          "quotesVerified": "na",
+          "claimsAttributed": "na",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "done"
+        }
+      }
+    },
+    {
+      "id": "post-words-desk-january-february-words-you-want-to-say-fr",
+      "slug": "words-desk-january-february-words-you-want-to-say-fr",
+      "language": "fr",
+      "desk": "Words",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A2–B2",
+      "issue": {
+        "number": "Vol. 2027.01",
+        "title": "Recommencer",
+        "label": "Numéro 01"
+      },
+      "date": "2027-02-01",
+      "title": "Les mots qu’on a envie de dire",
+      "kicker": "MOTS D’AMOUR · A2–B2 · 5 MIN DE LECTURE · 8 MIN DE PRATIQUE",
+      "dek": "Février est le mois où la langue devient personnelle. Les mots de l’amour, trois façons de les dire à voix haute, et l’erreur que presque tout le monde commet.",
+      "tags": [
+        "Table des mots",
+        "Amour",
+        "Février",
+        "A2–B2",
+        "Recommencer"
+      ],
+      "readingTime": 7,
+      "printOrder": 105,
+      "translationOf": "words-desk-january-february-words-you-want-to-say",
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "words-desk-january-february-words-you-want-to-say-fr",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "COSYlanguages editorial",
+        "featuresRealPerson": false,
+        "notes": "Édition française. Les mots de l’amour comme décision de registre ; la question de recherche relève du cadrage éditorial, sans chiffres externes.",
+        "ledger": {
+          "quotesVerified": "na",
+          "claimsAttributed": "na",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "done"
+        }
+      }
+    },
+    {
+      "id": "post-words-desk-january-february-words-you-want-to-say",
+      "slug": "words-desk-january-february-words-you-want-to-say",
+      "language": "ru",
+      "desk": "Words",
+      "section": "words_desk",
+      "format": "list",
+      "level": "A2–B2",
+      "issue": {
+        "number": "Vol. 2027.01",
+        "title": "Начать заново",
+        "label": "Номер 01"
+      },
+      "date": "2027-02-01",
+      "title": "Слова, которые хочется сказать",
+      "kicker": "СЛОВА О ЛЮБВИ · A2–B2 · 5 МИН ЧТЕНИЯ · 8 МИН ПРАКТИКИ",
+      "dek": "Февраль — месяц, когда язык становится личным. Слова о любви, три способа сказать их вслух и ошибка, которую делает почти каждый.",
+      "tags": [
+        "Стол слов",
+        "Любовь",
+        "Февраль",
+        "A2–B2",
+        "Начать заново"
+      ],
+      "readingTime": 5,
+      "printOrder": 105,
+      "artDirection": {
+        "palette": [
+          "#0F6E56",
+          "#FAF7F2",
+          "#993C1D",
+          "#D97706"
+        ],
+        "fonts": {
+          "display": "Fraunces",
+          "text": "Commissioner",
+          "accent": "Caveat"
+        },
+        "layout": "magazine-spread",
+        "motif": "notebook-handwritten",
+        "seed": "words-desk-january-february-words-you-want-to-say",
+        "coverOverride": null
+      },
+      "draft": false,
+      "status": "published",
+      "workflow": {
+        "owner": "COSYlanguages editorial",
+        "featuresRealPerson": false,
+        "notes": "Русская версия — основа семьи. Слова о любви как регистр; исследовательский вопрос — редакционная рамка, внешних цифр нет.",
+        "ledger": {
+          "quotesVerified": "na",
+          "claimsAttributed": "na",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",

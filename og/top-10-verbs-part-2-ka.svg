@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" class="cosy-cover-art" data-motif="editorial-stars" data-seed="top-10-verbs-part-2-ka" data-lang="ka">
       <defs>
-        <filter id="cover-130-shadow" x="-20%" y="-20%" width="140%" height="140%">
+        <filter id="cover-133-shadow" x="-20%" y="-20%" width="140%" height="140%">
           <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#3C281E" flood-opacity="0.10" />
         </filter>
-        <filter id="cover-130-grain" x="0%" y="0%" width="100%" height="100%">
+        <filter id="cover-133-grain" x="0%" y="0%" width="100%" height="100%">
           <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" result="noise" />
           <feColorMatrix type="saturate" values="0" />
           <feComponentTransfer>
@@ -33,28 +33,28 @@
   
       
       <g transform="rotate(-9 340.5 306)">
-        <rect x="107" y="152" width="467" height="308" rx="6" fill="#f3f8ff" opacity="0.3" stroke="#6fa6e0" stroke-width="1" filter="url(#cover-130-shadow)" />
+        <rect x="107" y="152" width="467" height="308" rx="6" fill="#f3f8ff" opacity="0.3" stroke="#6fa6e0" stroke-width="1" filter="url(#cover-133-shadow)" />
       </g>
     
       <g transform="rotate(6 627 346.5)">
-        <rect x="446" y="174" width="362" height="345" rx="6" fill="#bedcff" opacity="0.3" stroke="#6fa6e0" stroke-width="1" filter="url(#cover-130-shadow)" />
+        <rect x="446" y="174" width="362" height="345" rx="6" fill="#bedcff" opacity="0.3" stroke="#6fa6e0" stroke-width="1" filter="url(#cover-133-shadow)" />
       </g>
     
       <g transform="rotate(-7 570 266.5)">
-        <rect x="420" y="147" width="300" height="239" rx="6" fill="#6fa6e0" opacity="0.3" stroke="#6fa6e0" stroke-width="1" filter="url(#cover-130-shadow)" />
+        <rect x="420" y="147" width="300" height="239" rx="6" fill="#6fa6e0" opacity="0.3" stroke="#6fa6e0" stroke-width="1" filter="url(#cover-133-shadow)" />
       </g>
     
       <g transform="rotate(10 519.5 354.5)">
-        <rect x="328" y="209" width="383" height="291" rx="6" fill="#FFFFFF" opacity="0.3" stroke="#6fa6e0" stroke-width="1" filter="url(#cover-130-shadow)" />
+        <rect x="328" y="209" width="383" height="291" rx="6" fill="#FFFFFF" opacity="0.3" stroke="#6fa6e0" stroke-width="1" filter="url(#cover-133-shadow)" />
       </g>
     
       
-    <g class="cover-torn-paper" filter="url(#cover-130-shadow)">
+    <g class="cover-torn-paper" filter="url(#cover-133-shadow)">
       <polygon points="983,0 1200,0 1200,283.5 1185,264.59999999999997 1165,289.8 1140,239.4 1110,258.3 1080,220.5 1050,245.70000000000002 1020,201.6 1003,157.5 983,0" fill="#FCF9F2" opacity="0.9" stroke="#6fa6e0" stroke-width="0.8" stroke-dasharray="3 2" />
     </g>
   
       
-    <g transform="rotate(-5 225 27)" filter="url(#cover-130-shadow)">
+    <g transform="rotate(-5 225 27)" filter="url(#cover-133-shadow)">
       <rect x="165" y="15" width="120" height="24" rx="2" fill="#bedcff" opacity="0.45" />
       <line x1="165" y1="15" x2="165" y2="39" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="2 2" opacity="0.7" />
       <line x1="285" y1="15" x2="285" y2="39" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="2 2" opacity="0.7" />
@@ -79,13 +79,13 @@
   
       
       
-    <g class="cover-masthead-label" filter="url(#cover-130-shadow)">
+    <g class="cover-masthead-label" filter="url(#cover-133-shadow)">
       <rect x="20" y="20" width="220" height="30" rx="4" fill="#FCF9F2" opacity="0.95" stroke="#bedcff" stroke-width="1.2" />
       <text x="34" y="40" fill="#2a5d9f" font-family="Fraunces, 'Lora', Georgia, serif" font-size="11" font-weight="bold" letter-spacing="1.4">COSYMAGAZINE • WORDS</text>
     </g>
   
       
-      <g class="cover-text-overlay" filter="url(#cover-130-shadow)">
+      <g class="cover-text-overlay" filter="url(#cover-133-shadow)">
         <!-- Warm paper card overlay -->
         <rect class="cover-overlay-box" x="24" y="460" width="1152" height="146" rx="8" fill="#FCF9F2" opacity="0.96" stroke="#6fa6e0" stroke-width="1.2" />
         <text x="54" y="498" fill="#832222" font-family="Fraunces, 'Lora', Georgia, serif" font-size="17" font-weight="bold" letter-spacing="1.5">ᲥᲐᲠᲗᲣᲚᲘ ᲔᲜᲘᲡ ᲡᲐᲮᲔᲚᲛᲫᲦᲕᲐᲜᲔᲚᲝ — ᲜᲐᲬᲘᲚᲘ 2 (ᲡᲣᲚ 2 ᲜᲐᲬᲘᲚᲘ) • Vol. 2026.12</text>
@@ -93,5 +93,5 @@
 <text x="54" y="572" fill="#2a5d9f" font-family="Fraunces, 'Lora', Georgia, serif" font-size="27" font-weight="bold">ენაში, ნაწილი 2 (A1 / A2)</text>
       </g>
     
-      <rect width="1200" height="630" filter="url(#cover-130-grain)" opacity="0.18" pointer-events="none" />
+      <rect width="1200" height="630" filter="url(#cover-133-grain)" opacity="0.18" pointer-events="none" />
     </svg>

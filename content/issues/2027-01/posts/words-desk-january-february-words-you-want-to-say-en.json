@@ -1,0 +1,243 @@
+{
+  "id": "post-words-desk-january-february-words-you-want-to-say-en",
+  "slug": "words-desk-january-february-words-you-want-to-say-en",
+  "language": "en",
+  "desk": "Words",
+  "section": "words_desk",
+  "format": "list",
+  "level": "A2–B2",
+  "issue": {
+    "number": "Vol. 2027.01",
+    "title": "Start Over",
+    "label": "Issue 01"
+  },
+  "date": "2027-02-01",
+  "title": "The Words You Want to Say",
+  "kicker": "WORDS FOR LOVE · A2–B2 · 5 MIN READ · 8 MIN PRACTICE",
+  "dek": "February is the month the language turns personal. The words for love, three ways to say them out loud, and the mistake almost everybody makes.",
+  "tags": [
+    "Words desk",
+    "Love",
+    "February",
+    "A2–B2",
+    "Start over"
+  ],
+  "readingTime": 5,
+  "printOrder": 105,
+  "translationOf": "words-desk-january-february-words-you-want-to-say",
+  "artDirection": {
+    "palette": [
+      "#0F6E56",
+      "#FAF7F2",
+      "#993C1D",
+      "#D97706"
+    ],
+    "fonts": {
+      "display": "Fraunces",
+      "text": "Commissioner",
+      "accent": "Caveat"
+    },
+    "layout": "magazine-spread",
+    "motif": "notebook-handwritten",
+    "seed": "words-desk-january-february-words-you-want-to-say-en",
+    "coverOverride": null
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "There are words you learn and words you want to say. The first come from a list; the second come from a person. In February the second kind starts to matter more, because they are where a language stops being an exercise and becomes yours.",
+      "say": "There are words you learn and words you want to say. The first come from a list; the second come from a person. In February the second kind starts to matter more, because they are where a language stops being an exercise and becomes yours."
+    },
+    {
+      "type": "paragraph",
+      "text": "They are also the ones people walk around most. Saying hello is safe: a mistake costs nothing. Saying “I like you” is a bet. Which is why adults can know the word love for years without ever saying it out loud — the same avoidance as with grammar, only the stakes are higher.",
+      "say": "They are also the ones people walk around most. Saying hello is safe: a mistake costs nothing. Saying I like you is a bet. Which is why adults can know the word love for years without ever saying it out loud — the same avoidance as with grammar, only the stakes are higher."
+    },
+    {
+      "type": "culture-bite",
+      "title": "Working definition: register",
+      "content": "The vocabulary of love is not a separate word list. It is a decision about register. “I like you”, “I miss you”, “I love you” are three temperatures of the same thought. The mistake here is rarely grammatical. It is usually the wrong temperature: too warm for a Tuesday, or too cold for what you actually meant."
+    },
+    {
+      "type": "heading",
+      "text": "Say it out loud: three confessions",
+      "level": 2,
+      "say": "Say it out loud: three confessions."
+    },
+    {
+      "type": "list-item",
+      "ordered": true,
+      "items": [
+        "To a friend. Not “you’re great” — something specific: “thank you for just sitting with me last Tuesday”. Specificity makes a sentence sayable: you don’t have to invent it, you only have to remember it.",
+        "To someone close. Say it out loud, not in a message — one of the phrases you usually walk around. If that is too much, start at a lower temperature: “I missed you” instead of “I love you”. A lower temperature is still true.",
+        "To the language itself. It sounds strange exactly once. Say out loud what you like in it: a word, a sound, a phrase you have made yours. A language spoken about with affection is remembered differently."
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Scene",
+        "Say this",
+        "Why it works"
+      ],
+      "rows": [
+        [
+          "A friend",
+          "“Thank you for just sitting with me last Tuesday”",
+          "One specific day instead of a verdict on the person: the sentence is easy to say."
+        ],
+        [
+          "Someone close",
+          "“I missed you” — out loud, not in a message",
+          "The lower temperature gets through where the higher one jams."
+        ],
+        [
+          "Yourself",
+          "“I like the way that sounds”",
+          "Saying something warm about the language is practice too, and the safest kind."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Not quite: three words about love",
+      "level": 2,
+      "say": "Not quite: three words about love."
+    },
+    {
+      "type": "paragraph",
+      "text": "Almost everybody makes these three — and almost never from ignorance. Each one is a calque from the first language.",
+      "say": "Almost everybody makes these three — and almost never from ignorance. Each one is a calque from the first language."
+    },
+    {
+      "type": "mistake-card",
+      "number": 1,
+      "title": "“I love you” when you mean “I like you”",
+      "wrong": "“I love you.” — said when you mean “you’re good company”.",
+      "right": "“I like you.”",
+      "why": "Many languages use one verb where English splits into two, and the learner reaches for the stronger, more familiar word. In English “I love you” is a declaration, not a rating: said too early, it changes the relationship instead of describing it.",
+      "rule": "**like** — you enjoy someone or something. **love** — a strong feeling, and it needs time and context.",
+      "examples": [
+        "I like you.",
+        "I like this song.",
+        "I love you."
+      ],
+      "labels": {
+        "wrong": "Not quite",
+        "right": "Say this",
+        "why": "Why it happens",
+        "rule": "The COSYlanguages rule",
+        "examples": "More examples",
+        "turn": "Your turn"
+      },
+      "say": "Love instead of like. Not quite: I love you, when you mean I like you. Say this: I like you. In English I love you is a declaration, not a rating."
+    },
+    {
+      "type": "mistake-card",
+      "number": 2,
+      "title": "“I fell in love to her”",
+      "wrong": "“I fell in love to her.”",
+      "right": "“I fell in love with her.”",
+      "why": "The preposition is the part nobody teaches and everybody transfers. Many languages mark the object of love with a direct object or with “to”, and the hand writes the preposition it knows. The verb is right; only the small word is wrong, which is why it survives for years.",
+      "rule": "**fall in love with** someone. **be in love with** someone. Never “to”.",
+      "examples": [
+        "I fell in love with her.",
+        "He’s in love with his job.",
+        "They fell in love with the city."
+      ],
+      "labels": {
+        "wrong": "Not quite",
+        "right": "Say this",
+        "why": "Why it happens",
+        "rule": "The COSYlanguages rule",
+        "examples": "More examples",
+        "turn": "Your turn"
+      },
+      "say": "The preposition of love. Not quite: I fell in love to her. Say this: I fell in love with her. The verb is right; only the small word is wrong, which is why it survives for years."
+    },
+    {
+      "type": "mistake-card",
+      "number": 3,
+      "title": "“She is in love with me for two years”",
+      "wrong": "“She is in love with me for two years.”",
+      "right": "“She has been in love with me for two years.”",
+      "why": "A state that started in the past and is still true takes the perfect in English, and the perfect needs two decisions — have plus been. Under pressure the learner takes the present, which needs one. It is the same detour as with any other perfect, and it shows up most in the sentences people care about most.",
+      "rule": "Still true now, started in the past: **have/has been** + adjective. For a length of time, for; for a point in time, since.",
+      "examples": [
+        "She has been in love with me for two years.",
+        "We’ve been together since 2024.",
+        "I’ve known him for a long time."
+      ],
+      "labels": {
+        "wrong": "Not quite",
+        "right": "Say this",
+        "why": "Why it happens",
+        "rule": "The COSYlanguages rule",
+        "examples": "More examples",
+        "turn": "Your turn"
+      },
+      "say": "The perfect of a state. Not quite: she is in love with me for two years. Say this: she has been in love with me for two years. A state that started in the past and is still true takes the perfect."
+    },
+    {
+      "type": "culture-bite",
+      "title": "A good research question",
+      "content": "Do learners produce the words of feeling earlier or later than abstract words at the same level? And does the answer change when the word is addressed to one person rather than to a class?"
+    },
+    {
+      "type": "heading",
+      "text": "Who you will say it to",
+      "level": 2,
+      "say": "Who you will say it to."
+    },
+    {
+      "type": "paragraph",
+      "text": "Three lines: the phrase, who it is for, and the day you will say it. Not “sometime” — a day. Write it by hand: what is said out loud has a date, and what is saved in an app does not.",
+      "say": "Three lines: the phrase, who it is for, and the day you will say it. Not sometime — a day. Write it by hand."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Word or phrase",
+        "Who for",
+        "When I’ll say it"
+      ],
+      "rows": [
+        [
+          "I like you.",
+          "a friend",
+          "Friday, in person"
+        ],
+        [
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "A language becomes yours not when you finish the list but when you say out loud the thing that was frightening to say. February suits this better than January: in January everybody starts, in February people confess. Start over with one word, addressed to one person.",
+      "say": "A language becomes yours not when you finish the list but when you say out loud the thing that was frightening to say. February suits this better than January: in January everybody starts, in February people confess. Start over with one word, addressed to one person."
+    }
+  ],
+  "draft": false,
+  "status": "published",
+  "workflow": {
+    "owner": "COSYlanguages editorial",
+    "featuresRealPerson": false,
+    "notes": "English edition. Love words as a register decision; the research question is editorial framing, no external figures.",
+    "ledger": {
+      "quotesVerified": "na",
+      "claimsAttributed": "na",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "done"
+    }
+  }
+}
