@@ -103,6 +103,15 @@ In addition, **every block MAY include optional stage direction fields**:
     - `destination` (`string`): Ecosystem destination (`"cosydata"`, `"cosytools"`, `"events"`, `"practice"`).
     - `url` (`string`): Target link URL.
     - `label` (`string`): Link anchor display label.
+14. **`recipe`** (Culinary Salon)
+    - One recipe on one page, printed with the language it came from on the left and the edition's language on the right.
+    - `title` (`string`): The recipe's name, e.g. `"Greece: vasilopita"`.
+    - `originLang` (`string`): Language code the recipe is written in (`el`, `it`, `fr`, `ru`, `en`, …). When it equals the edition language the page prints one full-width column instead of two identical ones.
+    - `originLabel` / `issueLabel` (`string`, optional): What the two sides are called on the page, in their own language (`"Ελληνικά"`, `"English"`).
+    - `intro` (`object[]`, optional): Blocks printed full width under the title, above the two sides.
+    - `original` (`object[]`): Left side — ingredients and method in `originLang`.
+    - `issue` (`object[]`): Right side — the same recipe in the edition's language.
+    - `footer` (`object[]`, optional): Blocks printed full width under both sides (the "Say it in …" table, the speaking prompt).
 
 ---
 
@@ -122,6 +131,14 @@ Set `"contentType": "evergreen"` (or `"podcast-companion"`) and leave `issue` ou
 - `notes` (`string`): free-form editorial notes.
 - `featuresRealPerson` (`boolean`): set to `true` for interviews, spotlights and any story about a real learner or teacher. When `status` is `published`, the validator requires `ledger.consentOnFile` to be `"done"`.
 - `ledger` (`object`): each key is `"todo"`, `"done"` or `"na"`: `quotesVerified`, `claimsAttributed`, `consentOnFile`, `imageLicencesRecorded`, `noProtectedLyrics`, `proofread`. These mirror the verification rules in `docs/issues/MAGAZINE_ISSUE_STRUCTURE.md`. Only `consentOnFile` blocks publication in the validator; the Studio warns about the rest.
+
+### Recipe books
+
+`presentation: "recipe-book"` prints one recipe per page. The PDF builder emits the masthead
+and the menu on the opening page, then a page per `recipe` block, so a recipe never shares a
+sheet with its neighbour; on the website each recipe renders as its own two-sided block. Such
+an article is not re-paginated by the flipbook (`data-recipe-book`), because a 580px flipbook
+page cannot hold a recipe in two languages at reading size.
 
 ### Paper edition
 

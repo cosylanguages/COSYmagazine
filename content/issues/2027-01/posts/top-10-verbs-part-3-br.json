@@ -6,14 +6,14 @@
   "desk": "Words",
   "section": "words_desk",
   "format": "list",
-  "level": "A1 / A2",
+  "level": "A1–A2",
   "issue": {
     "number": "Vol. 2027.01",
     "title": "Kregiñ en-dro",
     "label": "Niverenn 01"
   },
   "date": "2027-02-01",
-  "title": "Ar 10 verb pennañ e brezhoneg, Lodennoù 3 (A1 / A2)",
+  "title": "Ar 10 verb pennañ e brezhoneg, Lodennoù 3 (A1–A2)",
   "kicker": "KAVADENN AR BREZHONEG — LODENN 3 EUS 3",
   "dek": "Dizoloit ar 10 verb pennañ war-lerc'h (dibab/prenañ/paeañ, kounaat/ankouaat, santout, kejañ, divizout, skrivañ/lenn/bizskrivañ, dispign/foranañ, c'hoari, bezañ a-du/enep, kas/kaout). Taolennoù treuzfeurmiñ war COSYtools.",
   "tags": [
@@ -229,7 +229,7 @@
           "Rencontrer / Croiser",
           "Meet / Encounter",
           "Встречать / Знакомиться",
-          "Очрашу / Осрашыу / Тĕл пулма",
+          "Очрашу / Осрашыу / Тӗл пулма",
           "შეხვედრა / გაცნობა"
         ],
         [
@@ -253,7 +253,7 @@
           "Être d'accord / Disconvenir",
           "Agree / Disagree",
           "Соглашаться / Не соглашаться",
-          "Килешү / Килешеү / Килĕшме",
+          "Килешү / Килешеү / Килӗшме",
           "დათანხმება / უარყოფა"
         ]
       ]
@@ -261,7 +261,7 @@
     {
       "type": "heading",
       "level": 3,
-      "text": " Yezhadur ha frammoù (A1 / A2)"
+      "text": " Yezhadur ha frammoù (A1–A2)"
     },
     {
       "type": "paragraph",
@@ -274,7 +274,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Implijit [COSYpractice](https://cosylanguages.github.io/COSYpractice/), lennit [Lodenn 1](top-10-verbs-br.html), [Lodenn 2](top-10-verbs-part-2-br.html) ha [Lodenn 3](top-10-verbs-part-3-br.html), ha klaskit ar conjugaison war [COSYtools](https://cosylanguages.github.io/COSYtools/)."
+      "text": "Implijit [COSYpractice](https://cosylanguages.github.io/COSYpractice/), lennit [Lodenn 1](top-10-verbs-br.html) ha [Lodenn 2](top-10-verbs-part-2-br.html), ha klaskit ar conjugaison war [COSYtools](https://cosylanguages.github.io/COSYtools/)."
     },
     {
       "type": "heading",
@@ -302,5 +302,18 @@
     }
   ],
   "draft": true,
-  "status": "in-review"
+  "status": "in-review",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "Structural audit only: no mistake card, no quiz and no example blocks, so the error-card engine the other editions carry is absent; prose needs a native speaker (see content/DRAFTS.md).",
+    "ledger": {
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "todo"
+    }
+  }
 }

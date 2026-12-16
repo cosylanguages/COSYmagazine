@@ -1264,6 +1264,26 @@ h1, h2, h3, h4, h5, h6 {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
 }
 
+.chain-legend {
+    font-size: 0.95rem;
+    color: var(--ink-muted, #4a4a4a);
+    margin: 0 0 1.5rem;
+}
+
+.chain-rel {
+    font-weight: 700;
+    padding: 0 0.15em;
+}
+
+.chain-rel.rel-seq,
+.chain-rel.rel-pair {
+    color: var(--teal, #416b49);
+}
+
+.chain-rel.rel-opp {
+    color: #A2532F;
+}
+
 .milestone-box {
     background: var(--sage-light, #e8f0e9);
     border-left: 4px solid var(--teal, #416b49);
@@ -2182,3 +2202,113 @@ html[data-theme="cosy-dark-disabled"] .september-banner-content p {
 .gazette-compare-matrix td span::after { content: "  \00B7  "; opacity: 0.4; }
 .gazette-compare-matrix td span:last-of-type::after { content: ""; }
 .gazette-compare-matrix td small { min-width: 0; margin-right: 0.15em; }
+
+/* ---------------------------------------------------------------------------------------------
+   Culinary Salon — one recipe per page, the language it came from on the left and the
+   edition's language on the right. The <hr class="page-break-hint"> above each recipe is a
+   flipbook page break; it must not paint on screen or on paper.
+   --------------------------------------------------------------------------------------------- */
+.page-break-hint { display: none; }
+
+.recipe {
+    margin: 3.25rem 0 0;
+    padding-top: 1.6rem;
+    border-top: 1px solid rgba(28, 25, 23, 0.18);
+}
+.recipe-head { margin-bottom: 1.4rem; }
+.recipe-langs {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0 0 0.35rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent, #993C1D);
+}
+.recipe-arrow { opacity: 0.55; }
+.recipe-title {
+    margin: 0;
+    font-family: var(--font-display, 'Fraunces', serif);
+    font-size: clamp(1.4rem, 2.2vw, 1.9rem);
+    line-height: 1.15;
+}
+.recipe-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 2.6rem;
+    align-items: start;
+}
+.recipe-col--origin {
+    padding-right: 2.6rem;
+    border-right: 1px solid rgba(28, 25, 23, 0.14);
+}
+.recipe-cols--single { grid-template-columns: 1fr; }
+.recipe-cols--single .recipe-col--origin { border-right: 0; padding-right: 0; }
+.recipe-col > :first-child,
+.recipe-footer > :first-child { margin-top: 0; }
+.recipe-col h2,
+.recipe-col h3,
+.recipe-col h4,
+.recipe-footer h2,
+.recipe-footer h3,
+.recipe-footer h4 {
+    margin: 1.1rem 0 0.45rem;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba(28, 25, 23, 0.72);
+}
+.recipe-col ul,
+.recipe-col ol,
+.recipe-footer ul,
+.recipe-footer ol {
+    margin: 0 0 0.9rem;
+    padding-left: 1.1rem;
+    font-size: 0.95rem;
+    line-height: 1.55;
+}
+.recipe-col li,
+.recipe-footer li { margin-bottom: 0.35rem; }
+.recipe-footer {
+    margin-top: 1.6rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid rgba(28, 25, 23, 0.14);
+}
+
+@media (max-width: 780px) {
+    .recipe-cols { grid-template-columns: 1fr; }
+    .recipe-col--origin {
+        border-right: 0;
+        border-bottom: 1px solid rgba(28, 25, 23, 0.14);
+        padding-right: 0;
+        padding-bottom: 1.2rem;
+        margin-bottom: 1.2rem;
+    }
+}
+
+@media print {
+    .recipe {
+        column-span: all;
+        break-before: page;
+        page-break-before: always;
+        border-top: 0;
+        padding-top: 0;
+        margin-top: 0;
+    }
+    .recipe-cols { gap: 0 7mm; }
+    .recipe-col--origin { border-right-color: rgba(0, 0, 0, 0.25); }
+    .recipe-col,
+    .recipe-footer { font-size: 10pt; }
+}
+
+.recipe-intro {
+    margin: 0 0 1.6rem;
+    max-width: 62ch;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+.recipe-intro p { margin: 0; }
+

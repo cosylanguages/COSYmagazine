@@ -82,7 +82,7 @@
     {
       "type": "paragraph",
       "text": "**Talk about it:** If you could repeat one conversation in your target language until it went well, which one would you choose? Answer with the second conditional: *If I could repeat…, I would…*",
-      "say": "**Talk about it:** If you could repeat one conversation in your target language until it went well, which one would you choose? Answer with the second conditional: *If I could repeat…, I would…*"
+      "say": "Talk about it: If you could repeat one conversation in your target language until it went well, which one would you choose? Answer with the second conditional: If I could repeat…, I would…"
     },
     {
       "type": "heading",
@@ -113,7 +113,7 @@
     {
       "type": "paragraph",
       "text": "**Talk about it:** Which song does your country, or your family, sing at midnight? Explain its title to the group in English: *It means…*",
-      "say": "**Talk about it:** Which song does your country, or your family, sing at midnight? Explain its title to the group in English: *It means…*"
+      "say": "Talk about it: Which song does your country, or your family, sing at midnight? Explain its title to the group in English: It means…"
     },
     {
       "type": "heading",
@@ -144,7 +144,7 @@
     {
       "type": "paragraph",
       "text": "**Talk about it:** Which word from your first language has no home in your new one? Describe it in three sentences in the present perfect: *I have never found…*",
-      "say": "**Talk about it:** Which word from your first language has no home in your new one? Describe it in three sentences in the present perfect: *I have never found…*"
+      "say": "Talk about it: Which word from your first language has no home in your new one? Describe it in three sentences in the present perfect: I have never found…"
     },
     {
       "type": "heading",
@@ -192,12 +192,12 @@
     "featuresRealPerson": false,
     "notes": "Built for the January–February 2027 issue from the English print proof.",
     "ledger": {
-      "quotesVerified": "todo",
-      "claimsAttributed": "todo",
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
       "consentOnFile": "na",
       "imageLicencesRecorded": "na",
       "noProtectedLyrics": "na",
-      "proofread": "todo"
+      "proofread": "done"
     }
   },
   "translationOf": "the-months-list-january-february"

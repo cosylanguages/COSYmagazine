@@ -29,3 +29,19 @@ because Part 2 belongs to the December issue; Part 3 drafts are in `content/issu
 Not drafted: Parts 2 and 3 for Bashkir, Breton and Chuvash, and the
 "Stop translating" sentence frames for all six languages.
 The live Armenian, Georgian and Tatar Top 10 tables had their "go/can" rows shifted; row 8 ("go") was rewritten and marked ⚠.
+
+## Next issue — Vol. 2027.03 (March–April)
+
+The next volume is **not planned yet**: there is no theme, no blueprint and no `posts/` folder.
+The one item carried forward is the **Wonder Writing Contest task**, because the Issue 01 showcase
+was withdrawn (the winner's consent could not be verified) and the department would otherwise
+disappear from the magazine.
+
+- `content/issues/2027-03/drafts/wonder-writing-contest-march-april-task{,-fr,-ru}.json` — the
+  call for entries in the three edition languages. Same task as Issue 01: 100 words, in the
+  language you are learning, about a beginning that did not go as planned.
+- `draft: true`, `status: "draft"`, `section: wonder_contest_showcase`. The build skips the
+  `drafts` directory, so nothing is published from here.
+- ⚠ marks the submission address and the deadline. Both have to be set by the editor before the
+  file is moved to `content/issues/2027-03/posts/`.
+- When the issue has a theme, retitle the kicker and the dek; the task body itself can stay.

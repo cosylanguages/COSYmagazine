@@ -250,6 +250,9 @@ Every issue comprises 14 standardized editorial sections designed to flow natura
 | **Vol. 2026.12** | December: *Winter Grammar & High Frequency Verbs* | **Warmth, Reflection, Seasonal Rhythms & Human Habits** | *Celebrate:* Winter Solstice, Peace & Love Day • *Life With/Without:* Life With & Without Hearing Abilities • *Wonder:* Are Traditions a Hidden Monogamy? • *Films:* About Time, Serebryanye Konki |
 | **Vol. 2027.01** | January–February: *Start Over* / *Начать заново* | **New Beginnings, Bad Trips & Returning to Language** | *Wonder:* Who decided languages are not for you? • *Conversation:* James on bad trips, new beginnings and why the magazine exists • *Words:* Top 10 Russian verbs (Part 1) and the Russian A1 list • *Culture:* Groundhog Day, Auld Lang Syne, Lost in Translation • *Kitchen:* five winter tables • *Crossword:* start over |
 
+
+> **Vol. 2027.03 (March–April) is not planned yet.** There is no folder, no theme and no blueprint for it. The only carried-over item is the Wonder Writing Contest task, staged in `content/issues/2027-03/drafts/` (EN/FR/RU) so the department does not disappear with the withdrawn Issue 01 showcase. Set the submission address and the deadline, choose the theme, then move the files into `content/issues/2027-03/posts/`.
+
 ---
 
 © 2020–2026 COSYlanguages. All rights reserved.

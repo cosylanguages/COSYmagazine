@@ -6,14 +6,14 @@
   "desk": "Words",
   "section": "words_desk",
   "format": "list",
-  "level": "A1 / A2",
+  "level": "A1–A2",
   "issue": {
     "number": "Vol. 2027.01",
     "title": "Neu anfangen",
     "label": "Ausgabe 01"
   },
   "date": "2027-02-01",
-  "title": "Die 10 wichtigsten Verben im Deutschen für Anfänger (A1 / A2)",
+  "title": "Die 10 wichtigsten Verben im Deutschen für Anfänger (A1–A2)",
   "kicker": "DEUTSCHER VERBEN-LEITFADEN — TEIL 1 VON 2",
   "dek": "Lernen Sie die ersten 10 Grundverben im Deutschen (sein, haben, denken, wissen/kennen, mögen/gefallen, wollen/möchte, arbeiten/studieren/lernen, gehen, können, essen/trinken). Konjugationstabellen sind auf COSYtools abrufbar.",
   "tags": [
@@ -1873,7 +1873,7 @@
           "faire / fare / hacer / fazer",
           "do, make / machen, tun",
           "делать / κάνω / ober / անել",
-          "эшләү / эшләү / тăвасси",
+          "эшләү / эшләү / тӑвасси",
           "կետება (keteba)"
         ],
         [
@@ -1897,8 +1897,8 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "Grammatikstrukturen für Anfänger (A1 / A2)",
-      "say": "Grammatikstrukturen für Anfänger (A1 / A2)"
+      "text": "Grammatikstrukturen für Anfänger (A1–A2)",
+      "say": "Grammatikstrukturen für Anfänger (A1–A2)"
     },
     {
       "type": "list-item",
@@ -1969,7 +1969,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Üben Sie auf [COSYpractice](https://cosylanguages.github.io/COSYpractice/), lesen Sie [Teil 1](top-10-verbs-de.html) sowie [Teil 2](top-10-verbs-part-2-de.html), und schlagen Sie die Konjugationen auf [COSYtools](https://cosylanguages.github.io/COSYtools/) nach.",
+      "text": "Üben Sie auf [COSYpractice](https://cosylanguages.github.io/COSYpractice/), lesen Sie [Teil 2](top-10-verbs-part-2-de.html), und schlagen Sie die Konjugationen auf [COSYtools](https://cosylanguages.github.io/COSYtools/) nach.",
       "say": "Üben Sie auf COSYpractice, lesen Sie Teil 1 sowie Teil 2, und schlagen Sie die Konjugationen auf COSYtools nach."
     },
     {
@@ -2004,5 +2004,18 @@
     }
   ],
   "draft": false,
-  "printOrder": 70
+  "printOrder": 70,
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "",
+    "ledger": {
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "done"
+    }
+  }
 }

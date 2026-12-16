@@ -6,14 +6,14 @@
   "desk": "Words",
   "section": "words_desk",
   "format": "list",
-  "level": "A1 / A2",
+  "level": "A1–A2",
   "issue": {
     "number": "Vol. 2027.01",
     "title": "Ricominciare",
     "label": "Numero 01"
   },
   "date": "2027-02-01",
-  "title": "I 10 verbi essenziali in italiano per principianti (A1 / A2)",
+  "title": "I 10 verbi essenziali in italiano per principianti (A1–A2)",
   "kicker": "GUIDA ALL'ITALIANO — PARTE 1 DI 2",
   "dek": "Impara i primi 10 verbi fondamentali della lingua italiana (essere, avere, pensare, sapere/conoscere, piacere, volere/vorrei, lavorare/studiare/imparare, andare, potere, mangiare/bere). Coniugazioni consultabili su COSYtools.",
   "tags": [
@@ -1689,8 +1689,8 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "Strutture grammaticali per principianti (A1 / A2)",
-      "say": "Strutture grammaticali per principianti (A1 / A2)"
+      "text": "Strutture grammaticali per principianti (A1–A2)",
+      "say": "Strutture grammaticali per principianti (A1–A2)"
     },
     {
       "type": "list-item",
@@ -1733,7 +1733,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Esercitati su [COSYpractice](https://cosylanguages.github.io/COSYpractice/), leggi la [Parte 1](top-10-verbs-it.html) e la [Parte 2](top-10-verbs-part-2-it.html), e consulta le coniugazioni dei verbi su [COSYtools](https://cosylanguages.github.io/COSYtools/).",
+      "text": "Esercitati su [COSYpractice](https://cosylanguages.github.io/COSYpractice/), leggi la [Parte 2](top-10-verbs-part-2-it.html), e consulta le coniugazioni dei verbi su [COSYtools](https://cosylanguages.github.io/COSYtools/).",
       "say": "Esercitati su COSYpractice, leggi la Parte 1 e la Parte 2, e consulta le coniugazioni dei verbi su COSYtools."
     },
     {
@@ -1768,5 +1768,18 @@
     }
   ],
   "draft": false,
-  "printOrder": 70
+  "printOrder": 70,
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "",
+    "ledger": {
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "done"
+    }
+  }
 }

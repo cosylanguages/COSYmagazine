@@ -12,8 +12,8 @@
     "label": "Numéro 01"
   },
   "date": "2027-02-01",
-  "title": "Je ne peux pas m’empêcher de me demander : qui a décidé que vous étiez mauvais en langues ?",
-  "kicker": "JE NE PEUX PAS M’EMPÊCHER DE ME DEMANDER · B1–C2 · OUVRE LA CONVERSATION DU FONDATEUR",
+  "title": "Et là je m’intéresse : qui a décidé que vous étiez mauvais en langues ?",
+  "kicker": "ET LÀ JE M’INTÉRESSE · B1–C2 · OUVRE LA CONVERSATION DU FONDATEUR",
   "dek": "Apprendre une langue, c’est des hauts et des bas, et derrière beaucoup d’entre eux se tient une même peur : que quelqu’un nous juge. Ce numéro demande d’où vient ce juge.",
   "tags": [
     "Chronique Wonder",
@@ -49,8 +49,8 @@
     },
     {
       "type": "paragraph",
-      "text": "C’est cette peur qui nous a empêchés de nous empêcher de nous demander, et c’est pour elle que cette rubrique existe : qui a réellement décidé que vous étiez mauvais en langues ?",
-      "say": "C’est cette peur qui nous a empêchés de nous empêcher de nous demander, et c’est pour elle que cette rubrique existe : qui a réellement décidé que vous étiez mauvais en langues ?"
+      "text": "C’est à cause d’elle que nous n’avons pas pu nous empêcher de nous demander, et c’est pour elle que cette rubrique existe : qui a réellement décidé que vous étiez mauvais en langues ?",
+      "say": "C’est à cause d’elle que nous n’avons pas pu nous empêcher de nous demander, et c’est pour elle que cette rubrique existe : qui a réellement décidé que vous étiez mauvais en langues ?"
     },
     {
       "type": "paragraph",
@@ -134,12 +134,12 @@
     "featuresRealPerson": false,
     "notes": "Adaptation française de la chronique Wonder du proof anglais.",
     "ledger": {
-      "quotesVerified": "na",
-      "claimsAttributed": "na",
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
       "consentOnFile": "na",
       "imageLicencesRecorded": "na",
       "noProtectedLyrics": "na",
-      "proofread": "todo"
+      "proofread": "done"
     }
   },
   "translationOf": "i-couldnt-help-but-wonder-january-february-who-decided"

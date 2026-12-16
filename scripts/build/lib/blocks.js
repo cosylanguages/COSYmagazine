@@ -90,13 +90,16 @@ function renderCrosswordHtml(block, lang) {
     return `<span class="cw-cell">${num}<span class="cw-letter">${escapeHtml(ch.toUpperCase())}</span></span>`;
   }).join('')).join('');
 
-  const clueList = (entries) => (entries || []).map((entry) => `
-      <li value="${entry.number}"><span class="cw-clue-num">${entry.number}</span> ${parseFormattedText(entry.clue)}</li>`).join('');
+  // Authored entries may arrive in any order; readers expect clue numbers to climb.
+  const byNumber = (entries) => [...(entries || [])].sort((a, b) => a.number - b.number);
+
+  const clueList = (entries) => byNumber(entries).map((entry) => `
+      <li><span class="cw-clue-num">${entry.number}</span> ${parseFormattedText(entry.clue)}</li>`).join('');
 
   const answers = block.showAnswers
     ? `<div class="crossword-answers">
     <h5 class="crossword-answers-title">${t.answers}</h5>
-    <p class="crossword-answers-body">${(block.across || []).map((e) => `${e.number}. ${escapeHtml(e.answer || '')}`).join(' · ')}<br>${(block.down || []).map((e) => `${e.number}. ${escapeHtml(e.answer || '')}`).join(' · ')}</p>
+    <p class="crossword-answers-body">${byNumber(block.across).map((e) => `${e.number}. ${escapeHtml(e.answer || '')}`).join(' · ')}<br>${byNumber(block.down).map((e) => `${e.number}. ${escapeHtml(e.answer || '')}`).join(' · ')}</p>
   </div>`
     : '';
 
@@ -303,6 +306,47 @@ ${tr}
     }
     case 'crossword': {
       return renderCrosswordHtml(block, state.lang || 'en');
+    }
+    case 'recipe': {
+      // A recipe is one page with two sides: the language it came from on the left, the
+      // edition's language on the right. `footer` carries the study extras (the phrase
+      // table and the speaking prompt) across the full width under both sides.
+      const originLang = block.originLang || '';
+      const issueLang = state.lang || '';
+      const sameLang = !!originLang && originLang === issueLang;
+      const renderSide = (list, lang) => (Array.isArray(list) ? list : [])
+        .map(inner => renderBlockToHtml(inner, { isFirstParagraph: false, slug: state.slug, lang }))
+        .join('\n');
+      const originLabel = escapeHtml(block.originLabel || originLang.toUpperCase());
+      const issueLabel = escapeHtml(block.issueLabel || issueLang.toUpperCase());
+      const langs = sameLang
+        ? `<span class="recipe-lang">${originLabel}</span>`
+        : `<span class="recipe-lang recipe-lang--origin">${originLabel}</span><span class="recipe-arrow" aria-hidden="true">→</span><span class="recipe-lang recipe-lang--issue">${issueLabel}</span>`;
+      const head = `<header class="recipe-head">
+  <p class="recipe-langs">${langs}</p>
+  <h3 class="recipe-title">${parseFormattedText(block.title || '')}</h3>
+</header>`;
+      const sides = sameLang
+        ? `<div class="recipe-cols recipe-cols--single">
+  <div class="recipe-col recipe-col--origin" lang="${escapeHtml(originLang)}">${renderSide(block.original, originLang)}</div>
+</div>`
+        : `<div class="recipe-cols">
+  <div class="recipe-col recipe-col--origin" lang="${escapeHtml(originLang)}">${renderSide(block.original, originLang)}</div>
+  <div class="recipe-col recipe-col--issue" lang="${escapeHtml(issueLang)}">${renderSide(block.issue, issueLang)}</div>
+</div>`;
+      const footer = Array.isArray(block.footer) && block.footer.length
+        ? `<div class="recipe-footer">${renderSide(block.footer, issueLang)}</div>`
+        : '';
+      const intro = Array.isArray(block.intro) && block.intro.length
+        ? `<div class="recipe-intro">${renderSide(block.intro, issueLang)}</div>`
+        : '';
+      return `<hr class="page-break-hint">
+<section class="recipe${sameLang ? ' recipe--single' : ''}" data-origin="${escapeHtml(originLang)}">
+${head}
+${intro}
+${sides}
+${footer}
+</section>`;
     }
     case 'links': {
       return `

@@ -6,14 +6,14 @@
   "desk": "Words",
   "section": "words_desk",
   "format": "list",
-  "level": "A1 / A2",
+  "level": "A1–A2",
   "issue": {
     "number": "Vol. 2027.01",
     "title": "Ξεκινώ από την αρχή",
     "label": "Τεύχος 01"
   },
   "date": "2027-02-01",
-  "title": "Τα 10 βασικά ρήματα στα Ελληνικά, Μέρος 3 (A1 / A2)",
+  "title": "Τα 10 βασικά ρήματα στα Ελληνικά, Μέρος 3 (A1–A2)",
   "kicker": "ΟΔΗΓΟΣ ΕΛΛΗΝΙΚΩΝ — ΜΕΡΟΣ 3 ΑΠΟ 3",
   "dek": "Ανακαλύψτε τα επόμενα 10 βασικά ρήματα (επιλέγω/αγοράζω/πληρώνω, θυμάμαι/ξεχνώ, νιώθω, συναντώ, αποφασίζω, γράφω/διαβάζω/πληκτρολογώ, ξοδεύω/σπαταλώ, παίζω, συμφωνώ/διαφωνώ, στέλνω/παίρνω). Πίνακες κλίσης στο COSYtools.",
   "tags": [
@@ -1637,7 +1637,7 @@
           "Rencontrer / Croiser",
           "Meet / Encounter",
           "Встречать / Знакомиться",
-          "Очрашу / Осрашыу / Тĕл пулма",
+          "Очрашу / Осрашыу / Тӗл пулма",
           "შეხვედრა / გაცნობა"
         ],
         [
@@ -1661,7 +1661,7 @@
           "Être d'accord / Disconvenir",
           "Agree / Disagree",
           "Соглашаться / Не соглашаться",
-          "Килешү / Килешеү / Килĕшме",
+          "Килешү / Килешеү / Килӗшме",
           "დათანხმება / უარყოფა"
         ]
       ]
@@ -1669,7 +1669,7 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "Γραμματικές Δομές (A1 / A2)"
+      "text": "Γραμματικές Δομές (A1–A2)"
     },
     {
       "type": "paragraph",
@@ -1682,7 +1682,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Εξασκηθείτε στο [COSYpractice](https://cosylanguages.github.io/COSYpractice/), διαβάστε το [Μέρος 1](top-10-verbs-el.html), το [Μέρος 2](top-10-verbs-part-2-el.html) και το [Μέρος 3](top-10-verbs-part-3-el.html), και συμβουλευτείτε το [COSYtools](https://cosylanguages.github.io/COSYtools/)."
+      "text": "Εξασκηθείτε στο [COSYpractice](https://cosylanguages.github.io/COSYpractice/), διαβάστε το [Μέρος 1](top-10-verbs-el.html) και το [Μέρος 2](top-10-verbs-part-2-el.html), και συμβουλευτείτε το [COSYtools](https://cosylanguages.github.io/COSYtools/)."
     },
     {
       "type": "heading",
@@ -1716,5 +1716,18 @@
     }
   ],
   "draft": true,
-  "status": "in-review"
+  "status": "in-review",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "",
+    "ledger": {
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "done"
+    }
+  }
 }

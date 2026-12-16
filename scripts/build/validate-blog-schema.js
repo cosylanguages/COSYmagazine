@@ -23,7 +23,7 @@ const ALLOWED_SECTIONS = new Set([
   'debatable_relatable', 'student_teacher_spotlight', 'mind_matters', 'words_desk', 'if_you_were',
   'grammar_made_cosy', 'science_expander', 'wonder_contest_showcase', 'life_with_without',
   'community_challenge', 'greatest_quotes', 'culinary_salon', 'cultural_salon', 'thematic_crossword',
-  'in_conversation', 'idiom_detective', 'cosy_sightings'
+  'in_conversation', 'idiom_detective', 'cosy_sightings', 'test_yourself'
 ]);
 
 const ALLOWED_DESKS = new Set([
@@ -69,6 +69,7 @@ const ALLOWED_BLOCK_TYPES = new Set([
   'mistake-card',
   'quote-wall',
   'crossword',
+  'recipe',
   'links'
 ]);
 
@@ -103,7 +104,7 @@ function validatePostSchema(postObj, sourceName = 'object') {
     errors.push(`[${sourceName}] Optional field "draft" must be a boolean.`);
   }
 
-  const ALLOWED_PRESENTATIONS = new Set(['handwritten-letter', 'handwritten-facsimile']);
+  const ALLOWED_PRESENTATIONS = new Set(['handwritten-letter', 'handwritten-facsimile', 'recipe-book']);
   if (postObj.presentation !== undefined && !ALLOWED_PRESENTATIONS.has(postObj.presentation)) {
     errors.push(`[${sourceName}] Invalid presentation "${postObj.presentation}". Must be one of: ${Array.from(ALLOWED_PRESENTATIONS).join(', ')}.`);
   }
@@ -375,6 +376,38 @@ function validatePostSchema(postObj, sourceName = 'object') {
               }
               if (entry && typeof entry.answer !== 'string') {
                 errors.push(`[${blockRef}] crossword.${dir}[${i}] requires a string "answer" so the key can print.`);
+              }
+            });
+          }
+          break;
+        }
+        case 'recipe': {
+          if (typeof block.title !== 'string' || !block.title.trim()) {
+            errors.push(`[${blockRef}] Block "recipe" requires a "title".`);
+          }
+          if (typeof block.originLang !== 'string' || !block.originLang.trim()) {
+            errors.push(`[${blockRef}] Block "recipe" requires "originLang" (the language the recipe is written in).`);
+          } else if (!ALLOWED_LANGUAGES.has(block.originLang)) {
+            errors.push(`[${blockRef}] recipe.originLang "${block.originLang}" is not one of the supported languages.`);
+          }
+          if (!Array.isArray(block.original) || block.original.length === 0) {
+            errors.push(`[${blockRef}] Block "recipe" requires a non-empty "original" block array (the left side).`);
+          }
+          if (!Array.isArray(block.issue) || block.issue.length === 0) {
+            errors.push(`[${blockRef}] Block "recipe" requires a non-empty "issue" block array (the right side).`);
+          }
+          for (const side of ['original', 'issue', 'footer']) {
+            const list = block[side];
+            if (list === undefined) continue;
+            if (!Array.isArray(list)) {
+              errors.push(`[${blockRef}] recipe.${side} must be an array of blocks.`);
+              continue;
+            }
+            list.forEach((inner, i) => {
+              if (!inner || typeof inner !== 'object') {
+                errors.push(`[${blockRef}] recipe.${side}[${i}] must be a block object.`);
+              } else if (!ALLOWED_BLOCK_TYPES.has(inner.type) || inner.type === 'recipe') {
+                errors.push(`[${blockRef}] recipe.${side}[${i}] has unsupported nested type "${inner && inner.type}".`);
               }
             });
           }

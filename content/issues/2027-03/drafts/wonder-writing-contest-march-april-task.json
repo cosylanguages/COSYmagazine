@@ -1,0 +1,107 @@
+{
+  "id": "post-wonder-writing-contest-march-april-task",
+  "slug": "wonder-writing-contest-march-april-task",
+  "language": "en",
+  "desk": "Words",
+  "section": "wonder_contest_showcase",
+  "format": "essay",
+  "level": "A2–B2",
+  "issue": {
+    "number": "Vol. 2027.03",
+    "title": "March–April",
+    "label": "Issue 03"
+  },
+  "date": "2027-04-01",
+  "title": "Wonder Writing Contest: A Hundred Words About a Beginning",
+  "kicker": "WONDER WRITING CONTEST · CALL FOR ENTRIES",
+  "dek": "The contest reopens for the March–April issue with the task we set for Start Over: a hundred words, in the language you are learning, about a beginning that did not go as planned.",
+  "tags": [
+    "Wonder Writing Contest",
+    "Reader writing",
+    "Speaking Club",
+    "March–April"
+  ],
+  "readingTime": 2,
+  "printOrder": 120,
+  "artDirection": {
+    "palette": [
+      "#0F6E56",
+      "#FAF7F2",
+      "#993C1D",
+      "#D97706"
+    ],
+    "fonts": {
+      "display": "Fraunces",
+      "text": "Commissioner",
+      "accent": "Caveat"
+    },
+    "layout": "magazine-spread",
+    "motif": "notebook-handwritten",
+    "seed": "wonder-writing-contest-march-april-task",
+    "coverOverride": null
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "The Wonder Writing Contest is open again. The task is the same one we set for <em>Start Over</em>: a hundred words, in the language you are learning, about a beginning that did not go the way you planned. We are keeping it because it is the shortest honest test we know of whether a language has started to belong to you.",
+      "say": "The Wonder Writing Contest is open again. The task is the same one we set for Start Over: a hundred words, in the language you are learning, about a beginning that did not go the way you planned."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "The task"
+    },
+    {
+      "type": "paragraph",
+      "text": "Write about one hundred words in the language you are learning. Tell us about a first time that went wrong, or sideways, or better than you expected: a first lesson, a first phone call, a first meal ordered in a language you did not trust yourself to speak. Keep it to one moment. You do not need a moral.",
+      "say": "Write about one hundred words in the language you are learning. Tell us about a first time that went wrong, or sideways, or better than you expected."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "What we are looking for"
+    },
+    {
+      "type": "list-item",
+      "items": [
+        "**A real moment**, not a summary of a year. One scene, with a place in it.",
+        "**One object or one person** that you can see when you close your eyes.",
+        "**A sentence you would actually say out loud**, even if you said it badly at the time."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "How to enter"
+    },
+    {
+      "type": "list-item",
+      "items": [
+        "**Length:** 100 words, give or take ten. The word count is part of the exercise.",
+        "**Language:** the language you are learning, not your first language. Any of the fourteen we publish.",
+        "**Send it to** ⚠ [address to be confirmed] **by** ⚠ [date to be confirmed].",
+        "**Include:** your level (A1–C2), your first name as you want it printed, and one line saying you agree to publication."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Nothing is published without written permission, and no entry is published with a full surname unless you ask for it. The winner appears in the next issue with a short note from the editors; the runners-up are read at the speaking club, not printed.",
+      "say": "Nothing is published without written permission. The winner appears in the next issue; the runners-up are read at the speaking club, not printed."
+    }
+  ],
+  "draft": true,
+  "status": "draft",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "Staged for Vol. 2027.03 (March–April), which has no theme or folder yet. The Issue 01 showcase was withdrawn because the winner's consent could not be verified; the task itself is carried over so the department does not disappear. ⚠ marks the submission address and the deadline, which the editor has to set before publishing.",
+    "ledger": {
+      "quotesVerified": "na",
+      "claimsAttributed": "na",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "done"
+    }
+  }
+}

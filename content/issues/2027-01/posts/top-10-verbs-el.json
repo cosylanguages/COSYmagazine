@@ -6,14 +6,14 @@
   "desk": "Words",
   "section": "words_desk",
   "format": "list",
-  "level": "A1 / A2",
+  "level": "A1–A2",
   "issue": {
     "number": "Vol. 2027.01",
     "title": "Ξεκινώ από την αρχή",
     "label": "Τεύχος 01"
   },
   "date": "2027-02-01",
-  "title": "Τα 10 Βασικά Ρήματα στην Ελληνική Γλώσσα για Αρχάριους (A1 / A2)",
+  "title": "Τα 10 Βασικά Ρήματα στην Ελληνική Γλώσσα για Αρχάριους (A1–A2)",
   "kicker": "ΟΔΗΓΟΣ ΕΛΛΗΝΙΚΩΝ — ΜΕΡΟΣ 1 ΑΠΟ 2",
   "dek": "Μάθετε τα πρώτα 10 βασικά ρήματα (είμαι, έχω, νομίζω/σκέφτομαι, ξέρω/γνωρίζω, μου αρέσει/αγαπώ, θέλω/θα ήθελα, δουλεύω/σπουδάζω/μαθαίνω, πηγαίνω/πάω, μπορώ, τρώω/πίνω). Πίνακες κλίσης στο COSYtools.",
   "tags": [
@@ -1439,8 +1439,8 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "Κατάλληλες γραμματικές δομές (A1 / A2)",
-      "say": "Κατάλληλες γραμματικές δομές (A1 / A2)"
+      "text": "Κατάλληλες γραμματικές δομές (A1–A2)",
+      "say": "Κατάλληλες γραμματικές δομές (A1–A2)"
     },
     {
       "type": "list-item",
@@ -1919,7 +1919,7 @@
           "faire / fare / hacer / fazer",
           "do, make / machen, tun",
           "делать / κάνω / ober / անել",
-          "эшләү / эшләү / тăвасси",
+          "эшләү / эшләү / тӑвасси",
           "կետება (keteba)"
         ],
         [
@@ -1948,7 +1948,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Κάντε ασκήσεις στο [COSYpractice](https://cosylanguages.github.io/COSYpractice/), διαβάστε το [Μέρος 1](top-10-verbs-el.html) και το [Μέρος 2](top-10-verbs-part-2-el.html), και συμβουλευτείτε την κλίση των ρημάτων στο [COSYtools](https://cosylanguages.github.io/COSYtools/).",
+      "text": "Κάντε ασκήσεις στο [COSYpractice](https://cosylanguages.github.io/COSYpractice/), διαβάστε το [Μέρος 2](top-10-verbs-part-2-el.html), και συμβουλευτείτε την κλίση των ρημάτων στο [COSYtools](https://cosylanguages.github.io/COSYtools/).",
       "say": "Κάντε ασκήσεις στο COSYpractice, διαβάστε το Μέρος 1 και το Μέρος 2, και συμβουλευτείτε την κλίση των ρημάτων στο COSYtools."
     },
     {
@@ -1983,5 +1983,18 @@
     }
   ],
   "draft": false,
-  "printOrder": 70
+  "printOrder": 70,
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "",
+    "ledger": {
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "done"
+    }
+  }
 }

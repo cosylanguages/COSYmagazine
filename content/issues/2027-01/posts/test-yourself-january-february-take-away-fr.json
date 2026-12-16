@@ -3,7 +3,7 @@
   "slug": "test-yourself-january-february-take-away-fr",
   "language": "fr",
   "desk": "Words",
-  "section": "words_desk",
+  "section": "test_yourself",
   "format": "quiz",
   "level": "A2–C1",
   "issue": {
@@ -57,19 +57,19 @@
       "type": "list-item",
       "ordered": false,
       "items": [
-        "1. evidence",
-        "2. humiliated",
-        "3. embarrassment",
-        "4. simmer",
+        "1. preuve",
+        "2. humilié",
+        "3. gêne",
+        "4. mijoter",
         "5. slogan",
-        "6. fresh start"
+        "6. nouveau départ"
       ]
     },
     {
       "type": "list-item",
       "ordered": false,
       "items": [
-        "a. un sentiment de honte ou de gêne devant les autres",
+        "a. un sentiment de honte ou de malaise devant les autres",
         "b. une phrase courte et mémorable utilisée pour vendre ou persuader",
         "c. des faits qui montrent si quelque chose est vrai",
         "d. une chance de recommencer mieux",
@@ -117,7 +117,7 @@
       "type": "list-item",
       "ordered": false,
       "items": [
-        "1. Si je pouvais répéter cette conversation, je ____ choisir celle du marché.",
+        "1. Si je pouvais répéter une conversation de ce numéro, je ____ celle d’*Un jour sans fin*.",
         "2. Je n’ai jamais ____ (trouver) le mot juste pour cela."
       ]
     },
@@ -130,17 +130,17 @@
     {
       "type": "paragraph",
       "text": "**Dites-le :** Utilisez le présent simple avec un adverbe pour décrire une chose que vous faites chaque année.",
-      "say": "**Dites-le :** Utilisez le présent simple avec un adverbe pour décrire une chose que vous faites chaque année."
+      "say": "Dites-le : Utilisez le présent simple avec un adverbe pour décrire une chose que vous faites chaque année."
     },
     {
       "type": "paragraph",
       "text": "**Écrivez-le :** Écrivez la première phrase de votre propre histoire de bad trip (voir la chronique Wonder), puis lisez-la à voix haute.",
-      "say": "**Écrivez-le :** Écrivez la première phrase de votre propre histoire de bad trip (voir la chronique Wonder), puis lisez-la à voix haute."
+      "say": "Écrivez-le : Écrivez la première phrase de votre propre histoire de bad trip (voir la chronique Wonder), puis lisez-la à voix haute."
     },
     {
       "type": "paragraph",
-      "text": "**Clé.** Associations : 1c · 2e · 3a · 4f · 5b · 6d. Vrai ou faux : 1 faux (cela peut durer une année scolaire entière) · 2 vrai · 3 faux (elle est en écossais) · 4 vrai. Choix : 1a · 2a. Trous : 1 would · 2 found. Dites-le / écrivez-le : réponses ouvertes ; partagez-les dans un club de conversation.",
-      "say": "**Clé.** Associations : 1c · 2e · 3a · 4f · 5b · 6d. Vrai ou faux : 1 faux (cela peut durer une année scolaire entière) · 2 vrai · 3 faux (elle est en écossais) · 4 vrai. Choix : 1a · 2a. Trous : 1 would · 2 found. Dites-le / écrivez-le : réponses ouvertes ; partagez-les dans un club de conversation."
+      "text": "**Clé.** Associations : 1c · 2e · 3a · 4f · 5b · 6d. Vrai ou faux : 1 faux (cela peut durer une année scolaire entière) · 2 vrai · 3 faux (elle est en écossais) · 4 vrai. Choix : 1a · 2a. Trous : 1 choisirais · 2 trouvé. Dites-le / écrivez-le : réponses ouvertes ; partagez-les dans un club de conversation.",
+      "say": "Clé. Associations : 1c · 2e · 3a · 4f · 5b · 6d. Vrai ou faux : 1 faux (cela peut durer une année scolaire entière) · 2 vrai · 3 faux (elle est en écossais) · 4 vrai. Choix : 1a · 2a. Trous : 1 choisirais · 2 trouvé. Dites-le / écrivez-le : réponses ouvertes ; partagez-les dans un club de conversation."
     }
   ],
   "draft": false,
@@ -150,12 +150,12 @@
     "featuresRealPerson": false,
     "notes": "Adaptation française du proof anglais.",
     "ledger": {
-      "quotesVerified": "todo",
-      "claimsAttributed": "todo",
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
       "consentOnFile": "na",
       "imageLicencesRecorded": "na",
       "noProtectedLyrics": "na",
-      "proofread": "todo"
+      "proofread": "done"
     }
   },
   "translationOf": "test-yourself-january-february-take-away"

@@ -13,7 +13,7 @@
   },
   "date": "2027-02-01",
   "title": "Détective des expressions : l’affaire du recommencement",
-  "kicker": "IDIOM DETECTIVE · B1–C2",
+  "kicker": "DÉTECTIVE DES EXPRESSIONS · B1–C2",
   "dek": "Cinq langues, cinq façons de dire « retour au départ » — et le détail que chacune cache.",
   "tags": [
     "Idiomes",
@@ -50,7 +50,7 @@
     {
       "type": "paragraph",
       "text": "Français : <em>reprendre à zéro</em> — reprendre depuis zéro. Le verbe est <em>reprendre</em>, qui suppose que vous l’avez déjà tenu. Italien : <em>ricominciare da capo</em> — recommencer depuis la tête, depuis le haut de la page. Russe : <em>начать с чистого листа</em> — commencer à partir d’une feuille propre, la feuille que vous avez arrachée. Grec : <em>ξαναρχίζω από την αρχή</em> — je recommence depuis le début, avec la répétition intégrée dans le verbe. Anglais : <em>back to square one</em>, qui est un jeu de plateau, pas une page.",
-      "say": "Français : <em>reprendre à zéro</em> — reprendre depuis zéro. Le verbe est <em>reprendre</em>, qui suppose que vous l’avez déjà tenu. Italien : <em>ricominciare da capo</em> — recommencer depuis la tête, depuis le haut de la page. Russe : <em>начать с чистого листа</em> — commencer à partir d’une feuille propre, la feuille que vous avez arrachée. Grec : <em>ξαναρχίζω από την αρχή</em> — je recommence depuis le début, avec la répétition intégrée dans le verbe. Anglais : <em>back to square one</em>, qui est un jeu de plateau, pas une page."
+      "say": "Français : reprendre à zéro — reprendre depuis zéro. Le verbe est reprendre, qui suppose que vous l’avez déjà tenu. Italien : ricominciare da capo — recommencer depuis la tête, depuis le haut de la page. Russe : начать с чистого листа — commencer à partir d’une feuille propre, la feuille que vous avez arrachée. Grec : ξαναρχίζω από την αρχή — je recommence depuis le début, avec la répétition intégrée dans le verbe. Anglais : back to square one, qui est un jeu de plateau, pas une page."
     },
     {
       "type": "paragraph",
@@ -60,7 +60,7 @@
     {
       "type": "paragraph",
       "text": "La règle du détective : ne faites pas confiance à la traduction, faites confiance à l’image. Demandez à quoi ressemblerait l’expression si vous la dessiniez. <em>Feuille propre</em> vous donne du papier. <em>Case départ</em> vous donne un plateau. <em>Da capo</em> vous donne une page que vous avez déjà tournée. L’image vous dit ce que la langue croit du temps — si un commencement est un retour, une remise à zéro ou une petite humiliation — et cette croyance apparaîtra dans la façon dont les gens utilisent l’expression à leur propre sujet.",
-      "say": "La règle du détective : ne faites pas confiance à la traduction, faites confiance à l’image. Demandez à quoi ressemblerait l’expression si vous la dessiniez. <em>Feuille propre</em> vous donne du papier. <em>Case départ</em> vous donne un plateau. <em>Da capo</em> vous donne une page que vous avez déjà tournée. L’image vous dit ce que la langue croit du temps — si un commencement est un retour, une remise à zéro ou une petite humiliation — et cette croyance apparaîtra dans la façon dont les gens utilisent l’expression à leur propre sujet."
+      "say": "La règle du détective : ne faites pas confiance à la traduction, faites confiance à l’image. Demandez à quoi ressemblerait l’expression si vous la dessiniez. Feuille propre vous donne du papier. Case départ vous donne un plateau. Da capo vous donne une page que vous avez déjà tournée. L’image vous dit ce que la langue croit du temps — si un commencement est un retour, une remise à zéro ou une petite humiliation — et cette croyance apparaîtra dans la façon dont les gens utilisent l’expression à leur propre sujet."
     },
     {
       "type": "heading",
@@ -96,12 +96,12 @@
     "featuresRealPerson": false,
     "notes": "Adaptation française du proof anglais.",
     "ledger": {
-      "quotesVerified": "todo",
-      "claimsAttributed": "todo",
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
       "consentOnFile": "na",
       "imageLicencesRecorded": "na",
       "noProtectedLyrics": "na",
-      "proofread": "todo"
+      "proofread": "done"
     }
   },
   "translationOf": "idiom-detective-january-february-beginning-again"

@@ -95,12 +95,16 @@ module.exports = {
   "in-conversation-founder-january-february": {
     "en": [
       {
+        "term": "bad trip",
+        "def": "a language experience you then avoided"
+      },
+      {
         "term": "bad experience",
         "def": "an experience with a language that made you step back"
       },
       {
-        "term": "pulled away",
-        "def": "moved away from the language"
+        "term": "pull away",
+        "def": "to move away from the language"
       },
       {
         "term": "overcome",
@@ -121,16 +125,21 @@ module.exports = {
     ],
     "fr": [
       {
+        "term": "bad trip",
+        "def": "une expérience linguistique que l’on a ensuite évitée"
+      },
+      {
         "term": "mauvaise expérience",
         "def": "une expérience avec la langue qui fait reculer"
       },
       {
-        "term": "honte",
-        "def": "gêne ou humiliation devant les autres"
+        "term": "peur",
+        "def": "l’émotion qui fait reculer avant de parler"
       },
       {
-        "term": "s’est éloigné",
-        "def": "a cessé de faire quelque chose ou s’est écarté"
+        "term": "s’éloigner",
+        "match": "s’éloigne",
+        "def": "prendre ses distances avec la langue"
       },
       {
         "term": "surmonter",
@@ -147,17 +156,22 @@ module.exports = {
     ],
     "ru": [
       {
+        "term": "bad trip",
+        "def": "опыт с языком, после которого вы его избегали"
+      },
+      {
         "term": "плохой опыт",
         "match": "плохим опытом",
         "def": "опыт с языком, после которого хочется отступить"
       },
       {
-        "term": "стыдно",
-        "def": "чувство стыда перед другими"
+        "term": "страшно",
+        "def": "чувство страха, которое мешает говорить"
       },
       {
-        "term": "отдалились",
-        "def": "перестали что-то делать или отошли в сторону"
+        "term": "отдаляться",
+        "match": "отдаляемся",
+        "def": "переставать что-то делать или отходить в сторону"
       },
       {
         "term": "преодолеть",
@@ -377,8 +391,8 @@ module.exports = {
         "def": "clair et exact, pas général"
       },
       {
-        "term": "soutien",
-        "def": "aide temporaire pour acquérir une compétence"
+        "term": "étayer",
+        "def": "soutenir une phrase en construction"
       },
       {
         "term": "s’effondrer",
@@ -626,8 +640,8 @@ module.exports = {
         "def": "pense que quelque chose est vrai"
       },
       {
-        "term": "en réalité",
-        "def": "dans les faits"
+        "term": "image",
+        "def": "ce que la phrase fait voir quand on la dessine"
       }
     ],
     "ru": [

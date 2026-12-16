@@ -6,14 +6,14 @@
   "desk": "Words",
   "section": "words_desk",
   "format": "list",
-  "level": "A1 / A2",
+  "level": "A1–A2",
   "issue": {
     "number": "Vol. 2027.01",
     "title": "დაწყება თავიდან",
     "label": "ნომერი 01"
   },
   "date": "2027-02-01",
-  "title": "10 ძირითადი ზმნა ქართულ ენაში დამწყებთათვის (A1 / A2)",
+  "title": "10 ძირითადი ზმნა ქართულ ენაში დამწყებთათვის (A1–A2)",
   "kicker": "ქართული ენის სახელმძღვანელო — ნაწილი 1 (სულ 2 ნაწილი)",
   "dek": "ისწავლეთ პირველი 10 ძირითადი ზმნა (ყოფნა, ქონა/ყოლა, ფიქრი, ცოდნა/ცნობა, მოწონება/სიყვარული, ნდომა, მუშაობა/სწავლა, წასვლა, შეძლება, ჭამა/სმა). უღვლილების ცხრილები იხილეთ COSYtools-ზე.",
   "tags": [
@@ -1061,7 +1061,7 @@
           "faire / fare / hacer / fazer",
           "do, make / machen, tun",
           "делать / κάνω / ober / անել",
-          "эшләү / эшләү / тăвасси",
+          "эшләү / эшләү / тӑвасси",
           "կետება (keteba)"
         ],
         [
@@ -1085,7 +1085,7 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "გრამატიკა A1 / A2 დონისათვის"
+      "text": "გრამატიკა A1–A2 დონისათვის"
     },
     {
       "type": "paragraph",
@@ -1098,7 +1098,7 @@
     },
     {
       "type": "paragraph",
-      "text": "ივარჯიშეთ [COSYpractice](https://cosylanguages.github.io/COSYpractice/)-ზე, წაიკითხეთ [1-ელი ნაწილი](top-10-verbs-ka.html) და [მე-2 ნაწილი](top-10-verbs-part-2-ka.html), ხოლო ზმნათა უღვლილება იხილეთ [COSYtools](https://cosylanguages.github.io/COSYtools/)-ზე."
+      "text": "ივარჯიშეთ [COSYpractice](https://cosylanguages.github.io/COSYpractice/)-ზე, წაიკითხეთ [მე-2 ნაწილი](top-10-verbs-part-2-ka.html), ხოლო ზმნათა უღვლილება იხილეთ [COSYtools](https://cosylanguages.github.io/COSYtools/)-ზე."
     },
     {
       "type": "heading",
@@ -1126,5 +1126,18 @@
     }
   ],
   "draft": false,
-  "printOrder": 70
+  "printOrder": 70,
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "Structural audit only: no mistake card, no quiz and no example blocks, so the error-card engine the other editions carry is absent; prose needs a native speaker (see content/DRAFTS.md).",
+    "ledger": {
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "todo"
+    }
+  }
 }

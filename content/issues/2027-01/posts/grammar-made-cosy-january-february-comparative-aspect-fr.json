@@ -72,7 +72,7 @@
         ],
         [
           "Russe",
-          "заговорить",
+          "заговорил",
           "Le préfixe за- transforme говорить (parler) en interrupteur qui s’allume."
         ],
         [
@@ -101,12 +101,12 @@
     "featuresRealPerson": false,
     "notes": "Adaptation française du proof anglais.",
     "ledger": {
-      "quotesVerified": "todo",
-      "claimsAttributed": "todo",
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
       "consentOnFile": "na",
       "imageLicencesRecorded": "na",
       "noProtectedLyrics": "na",
-      "proofread": "todo"
+      "proofread": "done"
     }
   },
   "translationOf": "grammar-made-cosy-january-february-comparative-aspect"

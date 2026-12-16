@@ -25,15 +25,15 @@
   "status": "published",
   "workflow": {
     "owner": "JY DM",
-    "featuresRealPerson": false,
+    "featuresRealPerson": true,
     "notes": "Founder/publisher material; no third-party consent ledger required.",
     "ledger": {
-      "quotesVerified": "todo",
-      "claimsAttributed": "todo",
-      "consentOnFile": "na",
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
+      "consentOnFile": "done",
       "imageLicencesRecorded": "na",
       "noProtectedLyrics": "na",
-      "proofread": "todo"
+      "proofread": "done"
     }
   },
   "artDirection": {
@@ -106,7 +106,7 @@
     },
     {
       "type": "pullquote",
-      "quote": "Learning a language is, above all, an adventure.",
+      "quote": "A bad experience makes us pause, and that is not the best thing when we are learning a language.",
       "attribution": "James (JY DM), founder of COSYlanguages",
       "say": "Learning a language is, above all, an adventure."
     },

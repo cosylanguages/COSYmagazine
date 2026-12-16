@@ -73,7 +73,7 @@
         ],
         [
           "Russian",
-          "заговорить",
+          "заговорил",
           "The prefix за- turns говорить (to speak) into a light switch flipping on."
         ],
         [
@@ -102,12 +102,12 @@
     "featuresRealPerson": false,
     "notes": "Built for the January–February 2027 issue from the English print proof.",
     "ledger": {
-      "quotesVerified": "todo",
-      "claimsAttributed": "todo",
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
       "consentOnFile": "na",
       "imageLicencesRecorded": "na",
       "noProtectedLyrics": "na",
-      "proofread": "todo"
+      "proofread": "done"
     }
   }
 }

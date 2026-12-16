@@ -13,7 +13,7 @@
   },
   "date": "2027-02-01",
   "title": "In Conversation: The Teacher’s Room — The First Ten Minutes",
-  "kicker": "THE TEACHING DESK",
+  "kicker": "IN CONVERSATION · A2–C1 · THE TEACHING DESK",
   "dek": "The founder interview asked why adults freeze at the classroom door. This one asks what a teacher does about it once the door is closed: reading a room, what to do when a group goes stiff, when to correct and when to say nothing, and why the method has to change shape for a sixteen-year-old, a tired parent and a seventy-year-old. Interview by Alfinur M.",
   "tags": [
     "Founder",
@@ -25,15 +25,15 @@
   "status": "published",
   "workflow": {
     "owner": "JY DM",
-    "featuresRealPerson": false,
+    "featuresRealPerson": true,
     "notes": "Founder/publisher material; no third-party consent ledger required.",
     "ledger": {
-      "quotesVerified": "todo",
-      "claimsAttributed": "todo",
-      "consentOnFile": "na",
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
+      "consentOnFile": "done",
       "imageLicencesRecorded": "na",
       "noProtectedLyrics": "na",
-      "proofread": "todo"
+      "proofread": "done"
     }
   },
   "artDirection": {
@@ -156,7 +156,7 @@
     },
     {
       "type": "pullquote",
-      "quote": "If you correct every mistake, you will not motivate anyone.",
+      "quote": "But if you correct every mistake, you will not motivate anyone.",
       "attribution": "James (JY DM), founder of COSYlanguages",
       "say": "If you correct every mistake, you will not motivate anyone."
     },
@@ -167,8 +167,8 @@
     },
     {
       "type": "paragraph",
-      "text": "What changed was me, not the learner’s age. At the beginning of my teaching I never corrected at all. I had just finished university, I was twenty-three, still a rebel, and I was fighting against correction. Then I saw that correcting every mistake creates another bad trip: “I am corrected all the time, so I cannot speak well.” Now I let the student finish, correct what is serious or what we have already learned, and leave the rest. The principle is the same at any age: let them finish, correct what blocks meaning, and do not turn the lesson into a red-pen session.",
-      "say": "What changed was me, not the learner’s age. At the beginning of my teaching I never corrected at all. I had just finished university, I was twenty-three, still a rebel, and I was fighting against correction. Then I saw that correcting every mistake creates another bad trip: “I am corrected all the time, so I cannot speak well.” Now I let the student finish, correct what is serious or what we have already learned, and leave the rest. The principle is the same at any age: let them finish, correct what blocks meaning, and do not turn the lesson into a red-pen session."
+      "text": "**JAMES:** What changed was me, not the learner’s age. A sixteen-year-old and a seventy-year-old both need the same thing first — to finish a sentence without being interrupted — but they need different proof that it is safe to speak. With a teenager I stay light and quick, and I never make the correction public. With an adult who has been corrected for thirty years, I often have to say the rule out loud before anything else: here, in this room, mistakes are information. The correction barely changes with age. The permission does.",
+      "say": "James: What changed was me, not the learner’s age. A sixteen-year-old and a seventy-year-old both need the same thing first — to finish a sentence without being interrupted — but they need different proof that it is safe to speak. With a teenager I stay light and quick, and I never make the correction public. With an adult who has been corrected for thirty years, I often have to say the rule out loud before anything else: here, in this room, mistakes are information. The correction barely changes with age. The permission does."
     },
     {
       "type": "paragraph",

@@ -14,7 +14,7 @@
   "date": "2027-02-01",
   "title": "La liste du mois : un film, une chanson, un livre",
   "kicker": "SALON CULTUREL · A2–C1",
-  "dek": "Trois choses à emporter dans une nouvelle année : un film sur un jour qui recommence chaque matin, une chanson en écossais chantée à minuit, et un mémoire sur l’apprentissage d’une vie dans une nouvelle langue.",
+  "dek": "Trois choses à emporter dans une nouvelle année : un film sur un jour qui recommence chaque matin, une chanson en écossais chantée à minuit, et un récit sur l’apprentissage d’une vie dans une nouvelle langue.",
   "tags": [
     "Salon culturel",
     "Film",
@@ -82,7 +82,7 @@
     {
       "type": "paragraph",
       "text": "**Parlez-en :** Si vous pouviez répéter une conversation dans votre langue cible jusqu’à ce qu’elle se passe bien, laquelle choisiriez-vous ? Répondez au conditionnel : *Si je pouvais répéter…, je…*",
-      "say": "**Parlez-en :** Si vous pouviez répéter une conversation dans votre langue cible jusqu’à ce qu’elle se passe bien, laquelle choisiriez-vous ? Répondez au conditionnel : *Si je pouvais répéter…, je…*"
+      "say": "Parlez-en : Si vous pouviez répéter une conversation dans votre langue cible jusqu’à ce qu’elle se passe bien, laquelle choisiriez-vous ? Répondez au conditionnel : Si je pouvais répéter…, je…"
     },
     {
       "type": "heading",
@@ -113,7 +113,7 @@
     {
       "type": "paragraph",
       "text": "**Parlez-en :** Quelle chanson votre pays, ou votre famille, chante-t-il à minuit ? Expliquez son titre au groupe en anglais : *It means…*",
-      "say": "**Parlez-en :** Quelle chanson votre pays, ou votre famille, chante-t-il à minuit ? Expliquez son titre au groupe en anglais : *It means…*"
+      "say": "Parlez-en : Quelle chanson votre pays, ou votre famille, chante-t-il à minuit ? Expliquez son titre au groupe en anglais : It means…"
     },
     {
       "type": "heading",
@@ -144,7 +144,7 @@
     {
       "type": "paragraph",
       "text": "**Parlez-en :** Quel mot de votre première langue n’a pas de maison dans la nouvelle ? Décrivez-le en trois phrases au passé composé : *Je n’ai jamais trouvé…*",
-      "say": "**Parlez-en :** Quel mot de votre première langue n’a pas de maison dans la nouvelle ? Décrivez-le en trois phrases au passé composé : *Je n’ai jamais trouvé…*"
+      "say": "Parlez-en : Quel mot de votre première langue n’a pas de maison dans la nouvelle ? Décrivez-le en trois phrases au passé composé : Je n’ai jamais trouvé…"
     },
     {
       "type": "heading",
@@ -192,12 +192,12 @@
     "featuresRealPerson": false,
     "notes": "Adaptation française du proof anglais.",
     "ledger": {
-      "quotesVerified": "todo",
-      "claimsAttributed": "todo",
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
       "consentOnFile": "na",
       "imageLicencesRecorded": "na",
       "noProtectedLyrics": "na",
-      "proofread": "todo"
+      "proofread": "done"
     }
   },
   "translationOf": "the-months-list-january-february"
