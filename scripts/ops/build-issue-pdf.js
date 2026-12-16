@@ -36,9 +36,9 @@ const LANG_NAMES = {
 // translations, but they are not printed or sold as their own edition.
 const SOLD_EDITIONS = ['en', 'fr', 'ru'];
 
-// Section order for the printed edition. Mirrors the 19-part blueprint: the
-// founder opens, the desks follow, the reflective columns close. Unknown
-// sections sort last rather than being dropped, so new desks still reach the PDF.
+// Section order for the printed edition: the founder opens, the desks follow,
+// the reflective columns close. Unknown sections sort last rather than being
+// dropped, so a new desk still reaches the PDF.
 const SECTION_ORDER = [
   'founder_dispatch', 'founder_interview', 'in_conversation', 'debatable_relatable',
   'student_teacher_spotlight', 'mind_matters', 'words_desk', 'if_you_were',
