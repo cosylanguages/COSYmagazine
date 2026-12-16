@@ -1,0 +1,214 @@
+{
+  "id": "post-the-issues-list-january-february-fr",
+  "slug": "the-issues-list-january-february-fr",
+  "language": "fr",
+  "desk": "Culture & Quotes",
+  "section": "cultural_salon",
+  "format": "list",
+  "level": "A2–C1",
+  "issue": {
+    "number": "Vol. 2027.01",
+    "title": "Recommencer",
+    "label": "Numéro 01"
+  },
+  "date": "2027-02-01",
+  "title": "La liste du numéro",
+  "kicker": "SALON CULTUREL · A2–C1",
+  "dek": "Un film, une chanson, un livre — dans chacune des cinq langues de ce numéro.",
+  "tags": [
+    "Salon culturel",
+    "Cinéma",
+    "Chanson",
+    "Livre",
+    "Langues",
+    "Recommencer"
+  ],
+  "readingTime": 6,
+  "printOrder": 190,
+  "artDirection": {
+    "palette": [
+      "#0F6E56",
+      "#FAF7F2",
+      "#993C1D",
+      "#D97706"
+    ],
+    "fonts": {
+      "display": "Fraunces",
+      "text": "Commissioner",
+      "accent": "Caveat"
+    },
+    "layout": "magazine-spread",
+    "motif": "notebook-handwritten",
+    "seed": "the-months-list-january-february-fr",
+    "coverOverride": null
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Cette liste n’est pas un programme. Si ces quinze propositions sont là, c’est que chacune pose la question que ce numéro ne cesse de poser : que faut-il pour recommencer ? Un film, une chanson et un livre pour chacune des cinq langues du numéro — le russe, l’anglais, le français, l’italien et le grec — et chaque fois quelqu’un repart de zéro, parfois malgré lui.",
+      "say": "Cette liste n’est pas un programme. Si ces quinze propositions sont là, c’est que chacune pose la question que ce numéro ne cesse de poser : que faut-il pour recommencer ? Un film, une chanson et un livre pour chacune des cinq langues du numéro — le russe, l’anglais, le français, l’italien et le grec — et chaque fois quelqu’un repart de zéro, parfois malgré lui."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "I Film : cinq commencements",
+      "say": "I Film : cinq commencements"
+    },
+    {
+      "type": "paragraph",
+      "text": "**RU · L’Ironie du sort (1975).** La comédie d’Eldar Riazanov : un Moscovite s’envole par erreur pour Léningrad et se retrouve dans l’appartement d’une inconnue, à la même adresse, où quelqu’un d’autre l’attend. La Russie la regarde chaque 31 décembre, et tout le film parle d’une vie qui recommence au pire moment — sur le canapé de quelqu’un d’autre.",
+      "say": "RU · L’Ironie du sort (1975). La comédie d’Eldar Riazanov : un Moscovite s’envole par erreur pour Léningrad et se retrouve dans l’appartement d’une inconnue, à la même adresse, où quelqu’un d’autre l’attend. La Russie la regarde chaque 31 décembre, et tout le film parle d’une vie qui recommence au pire moment — sur le canapé de quelqu’un d’autre."
+    },
+    {
+      "type": "paragraph",
+      "text": "**EN · Un jour sans fin (1993).** La comédie de Harold Ramis : un présentateur météo aigri reste coincé le 2 février et revit la même journée sans fin. Pour un apprenant, c’est le rêve d’un entraînement sans honte : la même conversation autant de fois qu’il le faut, et personne ne punit un essai raté.",
+      "say": "EN · Un jour sans fin (1993). La comédie de Harold Ramis : un présentateur météo aigri reste coincé le 2 février et revit la même journée sans fin. Pour un apprenant, c’est le rêve d’un entraînement sans honte : la même conversation autant de fois qu’il le faut, et personne ne punit un essai raté."
+    },
+    {
+      "type": "paragraph",
+      "text": "**FR · Entre les murs (2008).** Le film de Laurent Cantet, Palme d’or 2008, tourné dans un collège parisien où un professeur de français et sa classe passent l’année à apprendre à se parler. Ici, la langue n’est pas une matière : c’est la manière dont on vous juge, et on entend très exactement à quoi ressemble la peur de dire une bêtise.",
+      "say": "FR · Entre les murs (2008). Le film de Laurent Cantet, Palme d’or 2008, tourné dans un collège parisien où un professeur de français et sa classe passent l’année à apprendre à se parler. Ici, la langue n’est pas une matière : c’est la manière dont on vous juge, et on entend très exactement à quoi ressemble la peur de dire une bêtise."
+    },
+    {
+      "type": "paragraph",
+      "text": "**IT · Pain et tulipes (2000).** Rosalba, femme au foyer de Pavie, est oubliée sur une aire d’autoroute, rejoint Venise en stop et y recommence sa vie. La comédie douce de Silvio Soldini sur le fait de repartir de zéro à tout âge, avec une seule valise.",
+      "say": "IT · Pain et tulipes (2000). Rosalba, femme au foyer de Pavie, est oubliée sur une aire d’autoroute, rejoint Venise en stop et y recommence sa vie. La comédie douce de Silvio Soldini sur le fait de repartir de zéro à tout âge, avec une seule valise."
+    },
+    {
+      "type": "paragraph",
+      "text": "**EL · Un goût de cumin (2003).** Fanis, Grec d’Istanbul, revient quarante ans plus tard dans la ville de son enfance et découvre que la langue, la cuisine et la mémoire se souviennent mieux que lui. Le film de Tassos Boulmetis sur le retour : pas toujours là d’où l’on est parti, mais toujours vers soi.",
+      "say": "EL · Un goût de cumin (2003). Fanis, Grec d’Istanbul, revient quarante ans plus tard dans la ville de son enfance et découvre que la langue, la cuisine et la mémoire se souviennent mieux que lui. Le film de Tassos Boulmetis sur le retour : pas toujours là d’où l’on est parti, mais toujours vers soi."
+    },
+    {
+      "type": "paragraph",
+      "text": "**Parlez-en :** Quel film sur le recommencement offririez-vous à quelqu’un qui a peur de commencer ? Décrivez une scène en cinq phrases sans raconter la fin : *Dans ce film, il y a une scène où…*",
+      "say": "Parlez-en : Quel film sur le recommencement offririez-vous à quelqu’un qui a peur de commencer ? Décrivez une scène en cinq phrases sans raconter la fin : Dans ce film, il y a une scène où…"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "II Chanson : cinq voix",
+      "say": "II Chanson : cinq voix"
+    },
+    {
+      "type": "paragraph",
+      "text": "**RU · « Cinq minutes » (1956).** Tirée de « La Nuit du carnaval » de Riazanov : cinq minutes avant minuit, et tout peut encore se faire. Paroles de Vladimir Lifchits, musique d’Anatoli Lépine, chantée par Lioudmila Gourtchenko — un texte où presque chaque mot s’apprend la première année.",
+      "say": "RU · « Cinq minutes » (1956). Tirée de « La Nuit du carnaval » de Riazanov : cinq minutes avant minuit, et tout peut encore se faire. Paroles de Vladimir Lifchits, musique d’Anatoli Lépine, chantée par Lioudmila Gourtchenko — un texte où presque chaque mot s’apprend la première année."
+    },
+    {
+      "type": "paragraph",
+      "text": "**EN · Auld Lang Syne (1796).** Les paroles sont attribuées à Robert Burns, qui a recueilli et retravaillé une vieille chanson écossaise ; elle paraît en 1796, l’année de sa mort. Le titre signifie à peu près « il y a longtemps » : une chanson sur la mémoire, chantée au moment où quelque chose commence.",
+      "say": "EN · Auld Lang Syne (1796). Les paroles sont attribuées à Robert Burns, qui a recueilli et retravaillé une vieille chanson écossaise ; elle paraît en 1796, l’année de sa mort. Le titre signifie à peu près « il y a longtemps » : une chanson sur la mémoire, chantée au moment où quelque chose commence."
+    },
+    {
+      "type": "paragraph",
+      "text": "**FR · « Non, je ne regrette rien » (1960).** Édith Piaf chante que le passé est balayé et que la page est blanche : paroles de Michel Vaucaire, musique de Charles Dumont. Pour les apprenants, c’est aussi une leçon de voyelles nasales — mais d’abord, écoutez simplement ce que ça fait d’entendre de la détermination.",
+      "say": "FR · « Non, je ne regrette rien » (1960). Édith Piaf chante que le passé est balayé et que la page est blanche : paroles de Michel Vaucaire, musique de Charles Dumont. Pour les apprenants, c’est aussi une leçon de voyelles nasales — mais d’abord, écoutez simplement ce que ça fait d’entendre de la détermination."
+    },
+    {
+      "type": "paragraph",
+      "text": "**IT · « L’anno che verrà » (1979).** Lucio Dalla a écrit une lettre à l’année qui n’est pas encore arrivée : elle ne promet pas que ce sera plus facile, seulement que ce sera différent. On la chante le soir du Nouvel An, et c’est le futuro semplice en action.",
+      "say": "IT · « L’anno che verrà » (1979). Lucio Dalla a écrit une lettre à l’année qui n’est pas encore arrivée : elle ne promet pas que ce sera plus facile, seulement que ce sera différent. On la chante le soir du Nouvel An, et c’est le futuro semplice en action."
+    },
+    {
+      "type": "paragraph",
+      "text": "**EL · « Une hirondelle » (1964).** Poème d’Odysséas Elytis, musique de Mikis Théodorakis, tiré de « Axion Esti » : une hirondelle, et c’est déjà le printemps. Une chanson sur ce qui annonce un commencement — exactement ce que l’on ressent en revenant à une langue.",
+      "say": "EL · « Une hirondelle » (1964). Poème d’Odysséas Elytis, musique de Mikis Théodorakis, tiré de « Axion Esti » : une hirondelle, et c’est déjà le printemps. Une chanson sur ce qui annonce un commencement — exactement ce que l’on ressent en revenant à une langue."
+    },
+    {
+      "type": "paragraph",
+      "text": "**Parlez-en :** Quelle chanson passe chez vous à minuit, et que représente-t-elle pour vous ? Expliquez son titre au groupe : *Ça veut dire…*",
+      "say": "Parlez-en : Quelle chanson passe chez vous à minuit, et que représente-t-elle pour vous ? Expliquez son titre au groupe : Ça veut dire…"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "III Livre : cinq langues",
+      "say": "III Livre : cinq langues"
+    },
+    {
+      "type": "paragraph",
+      "text": "**RU · « Vivant comme la vie » — Korneï Tchoukovski (1962).** Un livre sur le russe comme langue qui bouge sans arrêt : les mots nouveaux, la langue de bois, et pourquoi on ne peut pas interdire une langue. Pour qui a peur de mal dire, c’est le meilleur remède : la langue est vivante, donc il y a de la place pour vous dedans.",
+      "say": "RU · « Vivant comme la vie » — Korneï Tchoukovski (1962). Un livre sur le russe comme langue qui bouge sans arrêt : les mots nouveaux, la langue de bois, et pourquoi on ne peut pas interdire une langue. Pour qui a peur de mal dire, c’est le meilleur remède : la langue est vivante, donc il y a de la place pour vous dedans."
+    },
+    {
+      "type": "paragraph",
+      "text": "**EN · Lost in Translation — Eva Hoffman (1989).** Eva Hoffman quitte Cracovie pour Vancouver à treize ans. Ses mémoires racontent ce qui se passe à l’intérieur de quelqu’un quand les mots qui semblaient siens cessent de fonctionner et que les nouveaux ne sont pas encore là.",
+      "say": "EN · Lost in Translation — Eva Hoffman (1989). Eva Hoffman quitte Cracovie pour Vancouver à treize ans. Ses mémoires racontent ce qui se passe à l’intérieur de quelqu’un quand les mots qui semblaient siens cessent de fonctionner et que les nouveaux ne sont pas encore là."
+    },
+    {
+      "type": "paragraph",
+      "text": "**FR · « Kiffe kiffe demain » — Faïza Guène (2004).** Faïza Guène a écrit son premier roman à dix-neuf ans : Doria, quinze ans, tient son journal dans une banlieue parisienne et apprend à parler pour elle. Le titre vient de l’arabe et de l’argot — « demain, ce sera mieux » ; des chapitres courts et une langue vivante, pour entrer dans un français qui n’est pas dans les manuels.",
+      "say": "FR · « Kiffe kiffe demain » — Faïza Guène (2004). Faïza Guène a écrit son premier roman à dix-neuf ans : Doria, quinze ans, tient son journal dans une banlieue parisienne et apprend à parler pour elle. Le titre vient de l’arabe et de l’argot — « demain, ce sera mieux » ; des chapitres courts et une langue vivante, pour entrer dans un français qui n’est pas dans les manuels."
+    },
+    {
+      "type": "paragraph",
+      "text": "**IT · « Lexique familial » — Natalia Ginzburg (1963).** Natalia Ginzburg a fait le lexique de sa propre famille : des mots qui comptaient plus dans cette maison que dans n’importe quel dictionnaire, et à travers eux on voit comment une langue rend les gens proches. Un livre sur la langue maternelle comme voix, pas comme règles.",
+      "say": "IT · « Lexique familial » — Natalia Ginzburg (1963). Natalia Ginzburg a fait le lexique de sa propre famille : des mots qui comptaient plus dans cette maison que dans n’importe quel dictionnaire, et à travers eux on voit comment une langue rend les gens proches. Un livre sur la langue maternelle comme voix, pas comme règles."
+    },
+    {
+      "type": "paragraph",
+      "text": "**EL · « Alexis Zorba » — Nikos Kazantzakis (1946).** Un roman sur un homme qui recommence à tout âge : Zorba ne craint ni ses erreurs ni le jugement des autres. L’épitaphe de Kazantzakis lui-même : « Je n’espère rien, je ne crains rien, je suis libre. »",
+      "say": "EL · « Alexis Zorba » — Nikos Kazantzakis (1946). Un roman sur un homme qui recommence à tout âge : Zorba ne craint ni ses erreurs ni le jugement des autres. L’épitaphe de Kazantzakis lui-même : « Je n’espère rien, je ne crains rien, je suis libre. »"
+    },
+    {
+      "type": "paragraph",
+      "text": "**Parlez-en :** Quel mot de votre première langue n’a jamais trouvé sa place dans la nouvelle ? Décrivez-le en trois phrases : *Je n’ai jamais retrouvé…*",
+      "say": "Parlez-en : Quel mot de votre première langue n’a jamais trouvé sa place dans la nouvelle ? Décrivez-le en trois phrases : Je n’ai jamais retrouvé…"
+    },
+    {
+      "type": "heading",
+      "text": "IV. 21 février : Journée internationale de la langue maternelle",
+      "level": 2,
+      "say": "IV. 21 février : Journée internationale de la langue maternelle"
+    },
+    {
+      "type": "paragraph",
+      "text": "La Journée internationale de la langue maternelle de l’UNESCO, le 21 février, célèbre la diversité linguistique et culturelle et le multilinguisme. Sa date commémore les étudiants tués à Dhaka en 1952 alors qu’ils demandaient la reconnaissance de leur langue, le bengali. La version du Salon est petite : apportez un mot de votre première langue dans un club de conversation et enseignez-le.",
+      "say": "La Journée internationale de la langue maternelle de l’UNESCO, le 21 février, célèbre la diversité linguistique et culturelle et le multilinguisme. Sa date commémore les étudiants tués à Dhaka en 1952 alors qu’ils demandaient la reconnaissance de leur langue, le bengali. La version du Salon est petite : apportez un mot de votre première langue dans un club de conversation et enseignez-le."
+    },
+    {
+      "type": "culture-bite",
+      "title": "Ce pourrait être une bonne question de recherche",
+      "content": "Enseigner un mot de sa première langue à d’autres apprenants change-t-il la confiance des locuteurs multilingues lorsqu’ils utilisent leurs autres langues ? Demandez à douze locuteurs d’enseigner un mot chacun, puis mesurez leur envie de parler avant et après."
+    },
+    {
+      "type": "heading",
+      "text": "Dates à noter",
+      "level": 3,
+      "say": "Dates à noter"
+    },
+    {
+      "type": "list-item",
+      "ordered": false,
+      "items": [
+        "6 janvier : Épiphanie",
+        "24 janvier : Journée internationale de l’éducation (Nations unies)",
+        "25 janvier : Burns Night",
+        "2 février : jour de la marmotte, et Chandeleur en France",
+        "21 février : Journée internationale de la langue maternelle"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "La liste change à chaque numéro. Si l’une de ces quinze propositions a déplacé votre regard sur ce que recommencer veut dire, écrivez au Salon et dites quelle scène, quelle ligne ou quelle page l’a fait.",
+      "say": "La liste change à chaque numéro. Si l’une de ces quinze propositions a déplacé votre regard sur ce que recommencer veut dire, écrivez au Salon et dites quelle scène, quelle ligne ou quelle page l’a fait."
+    }
+  ],
+  "draft": false,
+  "status": "published",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "Adaptation française du proof anglais.",
+    "ledger": {
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "done"
+    }
+  },
+  "translationOf": "the-issues-list-january-february"
+}

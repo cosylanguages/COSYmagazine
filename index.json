@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-12-16T12:46:01.229Z",
+  "generatedAt": "2026-12-16T13:07:13.101Z",
   "stats": {
     "totalPosts": 161,
     "totalDesks": 13,
@@ -1255,7 +1255,7 @@
         "January–February",
         "Start Over"
       ],
-      "readingTime": 4,
+      "readingTime": 5,
       "printOrder": 20,
       "artDirection": {
         "palette": [
@@ -3180,8 +3180,8 @@
       }
     },
     {
-      "id": "post-the-months-list-january-february-en",
-      "slug": "the-months-list-january-february-en",
+      "id": "post-the-issues-list-january-february-en",
+      "slug": "the-issues-list-january-february-en",
       "language": "en",
       "desk": "Culture & Quotes",
       "section": "cultural_salon",
@@ -3193,18 +3193,18 @@
         "label": "Issue 01"
       },
       "date": "2027-02-01",
-      "title": "The Month’s List: One Film, One Song, One Book",
+      "title": "The Issue’s List",
       "kicker": "CULTURAL SALON · A2–C1",
-      "dek": "Three things to take into a new year: a film about a day that starts again every morning, a song in Scots that is sung at midnight, and a memoir about learning to live in a new language.",
+      "dek": "One film, one song, one book — in each of the five languages of this issue.",
       "tags": [
         "Cultural Salon",
         "Film",
         "Song",
         "Book",
-        "January–February",
+        "Languages",
         "Start Over"
       ],
-      "readingTime": 6,
+      "readingTime": 11,
       "printOrder": 190,
       "artDirection": {
         "palette": [
@@ -3238,11 +3238,11 @@
           "proofread": "done"
         }
       },
-      "translationOf": "the-months-list-january-february"
+      "translationOf": "the-issues-list-january-february"
     },
     {
-      "id": "post-the-months-list-january-february-fr",
-      "slug": "the-months-list-january-february-fr",
+      "id": "post-the-issues-list-january-february-fr",
+      "slug": "the-issues-list-january-february-fr",
       "language": "fr",
       "desk": "Culture & Quotes",
       "section": "cultural_salon",
@@ -3254,18 +3254,18 @@
         "label": "Numéro 01"
       },
       "date": "2027-02-01",
-      "title": "La liste du mois : un film, une chanson, un livre",
+      "title": "La liste du numéro",
       "kicker": "SALON CULTUREL · A2–C1",
-      "dek": "Trois choses à emporter dans une nouvelle année : un film sur un jour qui recommence chaque matin, une chanson en écossais chantée à minuit, et un récit sur l’apprentissage d’une vie dans une nouvelle langue.",
+      "dek": "Un film, une chanson, un livre — dans chacune des cinq langues de ce numéro.",
       "tags": [
         "Salon culturel",
-        "Film",
+        "Cinéma",
         "Chanson",
         "Livre",
-        "Janvier–février",
+        "Langues",
         "Recommencer"
       ],
-      "readingTime": 7,
+      "readingTime": 12,
       "printOrder": 190,
       "artDirection": {
         "palette": [
@@ -3299,11 +3299,11 @@
           "proofread": "done"
         }
       },
-      "translationOf": "the-months-list-january-february"
+      "translationOf": "the-issues-list-january-february"
     },
     {
-      "id": "post-the-months-list-january-february",
-      "slug": "the-months-list-january-february",
+      "id": "post-the-issues-list-january-february",
+      "slug": "the-issues-list-january-february",
       "language": "ru",
       "desk": "Culture & Quotes",
       "section": "cultural_salon",
@@ -3315,17 +3315,18 @@
         "label": "Номер 01"
       },
       "date": "2027-02-01",
-      "title": "Список месяца: один фильм, одна песня, одна книга",
+      "title": "Список номера",
       "kicker": "КУЛЬТУРНЫЙ САЛОН · A2–C1",
-      "dek": "Три вещи, которые стоит взять в новый год: фильм о дне, который начинается заново каждое утро, песня на шотландском, которую поют в полночь, и мемуары о том, как учиться жить на новом языке.",
+      "dek": "Один фильм, одна песня, одна книга — на каждом из пяти языков этого номера.",
       "tags": [
         "Культурный салон",
         "Кино",
         "Музыка",
         "Книги",
+        "Языки",
         "Новый год"
       ],
-      "readingTime": 5,
+      "readingTime": 10,
       "status": "published",
       "workflow": {
         "owner": "JY DM",

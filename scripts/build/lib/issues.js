@@ -52,6 +52,13 @@ const ISSUE_META = {
     month: 'January–February',
     anchor: 'january',
     vibe: 'New beginnings, bad trips, returning to language, and the first official issue.'
+  },
+  '2027.03': {
+    title: 'Me vs the Plateau',
+    tag: 'Intermediate Plateau Issue',
+    month: 'March–April',
+    anchor: 'march',
+    vibe: 'The flat middle: me against the intermediate plateau, progress you cannot feel, fossilised errors and the nerve to keep speaking when nothing sounds new.'
   }
 };
 
