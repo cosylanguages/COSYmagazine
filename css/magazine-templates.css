@@ -437,14 +437,14 @@ h4.editorial-heading { font-size: var(--blog-text-lg, 1.25rem); color: var(--pos
 
 /* Marginalia & Callout Cards */
 .gazette-marginalia {
-  background: #fef3c7;
-  border: 1px solid #fde68a;
-  border-left: 5px solid #d97706;
+  background: #f7f5f2;
+  border: 1px solid #dcd5cb;
+  border-left: 5px solid #b9ae9f;
   border-radius: 8px;
   padding: 1.25rem;
   font-size: var(--blog-text-sm, 0.875rem);
-  color: #78350f;
-  box-shadow: var(--blog-shadow-paper, 0 4px 20px rgba(217, 119, 6, 0.08));
+  color: #4b4238;
+  box-shadow: var(--blog-shadow-paper, 0 4px 20px rgba(107, 91, 78, 0.08));
   margin: 1.75rem 0;
 }
 
@@ -454,7 +454,7 @@ h4.editorial-heading { font-size: var(--blog-text-lg, 1.25rem); color: var(--pos
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: #b45309;
+  color: #6b5b4e;
   margin-bottom: 0.5rem;
   display: flex;
   align-items: center;
@@ -467,13 +467,13 @@ h4.editorial-heading { font-size: var(--blog-text-lg, 1.25rem); color: var(--pos
 }
 .gazette-marginalia.research-question .gazette-marginalia-title { color: #5b4b8a; }
 .gazette-marginalia.did-you-know {
-  background: #eef4f9; border-color: #c9dbe8; border-left-color: #2f6f8f; color: #1f3f52;
+  background: #fbf3e1; border-color: #e7d3a8; border-left-color: #a97b12; color: #5c4708;
 }
-.gazette-marginalia.did-you-know .gazette-marginalia-title { color: #1e5f7a; }
+.gazette-marginalia.did-you-know .gazette-marginalia-title { color: #8a6410; }
 .gazette-marginalia.working-definition {
-  background: #f0f6ef; border-color: #cdddca; border-left-color: #4c7a52; color: #31452f;
+  background: #eff4e6; border-color: #cddabc; border-left-color: #5a7538; color: #33421f;
 }
-.gazette-marginalia.working-definition .gazette-marginalia-title { color: #3f6b4a; }
+.gazette-marginalia.working-definition .gazette-marginalia-title { color: #4a6330; }
 
 /* Designed Phrase Comparisons & Upgrade Cards */
 

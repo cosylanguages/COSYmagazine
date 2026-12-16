@@ -367,18 +367,21 @@ const LEGEND_LABELS = {
     title: 'How to read this issue',
     say: 'Say it', listen: 'Listen', write: 'Write it',
     words: 'Words to take away', research: 'Research question',
+    didYouKnow: 'Did you know', definition: 'Working definition',
     note: 'Level badge: one dot = A (easy), two = B (medium), three = C (hard). Highlighted words are explained after each article and indexed at the back.'
   },
   fr: {
     title: 'Comment lire ce numéro',
     say: 'Dites-le', listen: 'Écoutez', write: 'Écrivez',
     words: 'Mots à emporter', research: 'Question de recherche',
+    didYouKnow: 'Le saviez-vous', definition: 'Définition de travail',
     note: 'Niveau\u00A0: un point = A (facile), deux = B (moyen), trois = C (difficile). Les mots surlignés sont expliqués après chaque article et indexés à la fin.'
   },
   ru: {
     title: 'Как читать этот номер',
     say: 'Скажите', listen: 'Слушайте', write: 'Напишите',
     words: 'Слова, которые стоит забрать', research: 'Вопрос для исследования',
+    didYouKnow: 'А вы знали', definition: 'Рабочее определение',
     note: 'Уровень: одна точка = A (просто), две = B (средне), три = C (сложно). Выделенные слова объяснены после каждой статьи и собраны в указателе в конце.'
   }
 };
@@ -414,6 +417,10 @@ function proofArtCss() {
 .dark-opener { position: relative; }
 .dark-doodle { position: absolute; right: 22mm; bottom: 22mm; width: 62mm; margin: 0; }
 .dark-doodle img { display: block; width: 100%; height: auto; }
+.toc-legend-item.legend-kind { font-weight: 700; }
+.toc-legend-item.research-question { color: #5B4B8A; }
+.toc-legend-item.did-you-know { color: #8A6410; }
+.toc-legend-item.working-definition { color: #4A6330; }
 .study-takeaway .study-label, .research-question .gazette-marginalia-title,
 .did-you-know .gazette-marginalia-title, .working-definition .gazette-marginalia-title,
 .icon-head { display: inline-flex; align-items: center; gap: 2mm; }
@@ -429,7 +436,7 @@ function proofArtCss() {
 .icon-lightbulb::before { ${icon('lightbulb', '3.3mm')} }
 .icon-flask::before { ${icon('flask', '3.3mm')} }
 .toc-legend {
-  margin-top: 7mm; padding-top: 4mm; border-top: .8pt solid var(--proof-rule);
+  margin-top: 4mm; padding-top: 3mm; border-top: .8pt solid var(--proof-rule);
   break-inside: avoid;
 }
 .toc-legend-title {
@@ -444,7 +451,7 @@ function proofArtCss() {
 }
 .toc-legend-note {
   font-family: __PROOF_SERIF__; font-style: italic; font-size: 8.2pt;
-  line-height: 1.4; color: var(--proof-muted); margin: 3mm 0 0; max-width: 160mm;
+  line-height: 1.4; color: var(--proof-muted); margin: 2.5mm 0 0; max-width: 175mm;
 }
 /* French titles run longer than the English ones; tighten the contents so the legend
    stays on the same page instead of becoming a page of its own. */
@@ -765,17 +772,18 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
 .example-context { margin: 0; font-size: 8pt; color: #6B5B4E; font-style: italic; }
 .gazette-marginalia-title {
   font-family: __SANS__; font-size: 7pt; font-weight: 700; letter-spacing: .14em;
-  text-transform: uppercase; color: #A2532F; margin-bottom: 1.4mm;
+  text-transform: uppercase; color: #6B5B4E; margin-bottom: 1.4mm;
 }
 /* A marginal note is labelled, and the label says what kind of note it is. Each kind
    gets its own ink so the reader knows before reading: violet asks, sky tells, sage
    defines, and the plain terracotta note stays for everything else. */
+.gazette-marginalia { background: #F7F5F2; border-color: #DCD5CB; }
 .gazette-marginalia.research-question { background: #F4F1F8; border-color: #CFC3E0; border-left: 1.4pt solid #6B5B95; }
 .gazette-marginalia.research-question .gazette-marginalia-title { color: #5B4B8A; }
-.gazette-marginalia.did-you-know { background: #EDF3F8; border-color: #C2D6E4; border-left: 1.4pt solid #2F6F8F; }
-.gazette-marginalia.did-you-know .gazette-marginalia-title { color: #1E5F7A; }
-.gazette-marginalia.working-definition { background: #EFF5EE; border-color: #C7DAC4; border-left: 1.4pt solid #4C7A52; }
-.gazette-marginalia.working-definition .gazette-marginalia-title { color: #3F6B4A; }
+.gazette-marginalia.did-you-know { background: #FBF3E1; border-color: #E7D3A8; border-left: 1.4pt solid #A97B12; }
+.gazette-marginalia.did-you-know .gazette-marginalia-title { color: #8A6410; }
+.gazette-marginalia.working-definition { background: #EFF4E6; border-color: #CDDABC; border-left: 1.4pt solid #5A7538; }
+.gazette-marginalia.working-definition .gazette-marginalia-title { color: #4A6330; }
 .marginalia-body { margin: 0; }
 
 /* ---- Lexicon cards (the A1 vocabulary chains) ---- */
@@ -1869,7 +1877,9 @@ async function buildHtml(volume, lang) {
       <span class="toc-legend-item icon-head icon-headphones">${escapeHtml(legend.listen)}</span>
       <span class="toc-legend-item icon-head icon-pencil">${escapeHtml(legend.write)}</span>
       <span class="toc-legend-item icon-head icon-lightbulb">${escapeHtml(legend.words)}</span>
-      <span class="toc-legend-item icon-head icon-flask">${escapeHtml(legend.research)}</span>
+      <span class="toc-legend-item icon-head icon-flask legend-kind research-question">${escapeHtml(legend.research)}</span>
+      <span class="toc-legend-item icon-head icon-lightbulb legend-kind did-you-know">${escapeHtml(legend.didYouKnow)}</span>
+      <span class="toc-legend-item icon-head icon-book-open legend-kind working-definition">${escapeHtml(legend.definition)}</span>
     </div>
     <p class="toc-legend-note">${escapeHtml(legend.note)}</p>
   </div>
