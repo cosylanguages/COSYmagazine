@@ -51,7 +51,7 @@ const ISSUE_META = {
     tag: 'New Year Issue',
     month: 'January–February',
     anchor: 'january',
-    vibe: 'New beginnings, bad trips, returning to language, and the first official issue.'
+    vibe: 'New beginnings and returns — a new year, a new language, coming back to what once did not work — and the February turn towards love. Bad trips, the fear of judgement, and speaking out loud.'
   },
   '2027.03': {
     title: 'Me vs the Plateau',

@@ -455,6 +455,10 @@ html[lang="fr"] .toc-title { font-size: 9.1pt; line-height: 1.08; }
 html[lang="fr"] .toc-legend { margin-top: 4mm; padding-top: 3mm; }
 html[lang="fr"] .toc-legend-note { font-size: 7.4pt; line-height: 1.3; }
 html[lang="fr"] .article-doodle { width: 50mm; }
+/* The French letter runs longer than the English one; a touch smaller keeps the
+   signature on the sheet instead of leaving it alone on the next page. */
+html[lang="fr"] .page.article.handwritten-letter .article-body { font-size: 16pt; line-height: 1.3; }
+html[lang="fr"] .page.article.handwritten-letter .article-doodle { width: 34mm; }
 html[lang="fr"] .article-doodle--wonder { width: 66mm; }
 .notes-page { padding-top: 16mm; }
 .notes-page .wi-title, .word-index .wi-title { color: var(--proof-ink); }
@@ -595,6 +599,7 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
 .contents-page { display: flex; flex-direction: column; }
 .contents-title { font-size: 26pt; margin: 0 0 4mm; }
 .contents-intro { font-size: 10.2pt; line-height: 1.5; color: #4A3E35; margin: 0 0 5mm; max-width: 152mm; }
+.contents-langs { font-size: 9.4pt; font-style: italic; color: #6B5B4E; margin: -4mm 0 4mm; max-width: 152mm; }
 .toc-zone { margin-bottom: 6mm; break-inside: avoid; }
 .toc-zone-note { font-size: 9.2pt; font-style: italic; color: #6B5B4E; margin: 1.6mm 0 0; }
 .toc-zone-head {
@@ -1144,9 +1149,9 @@ h4 { font-family: __PROOF_SANS__; font-size: 8.4pt; font-weight: 500; letter-spa
 .page.article.handwritten-letter .article-head { border: 0; margin-bottom: 6mm; }
 .page.article.handwritten-letter .article-body {
   column-count: 1; text-align: left; hyphens: none;
-  font-family: __PROOF_HAND__; font-size: 17pt; line-height: 1.38; font-weight: 500; color: #1e3a8a;
+  font-family: __PROOF_HAND__; font-size: 17pt; line-height: 1.33; font-weight: 500; color: #1e3a8a;
 }
-.page.article.handwritten-letter .article-body p { margin: 0 0 3mm; }
+.page.article.handwritten-letter .article-body p { margin: 0 0 2.6mm; }
 .page.article.handwritten-letter .article-body p:first-of-type::first-letter {
   font: inherit; float: none; margin: 0; color: inherit;
 }
@@ -1158,8 +1163,10 @@ h4 { font-family: __PROOF_SANS__; font-size: 8.4pt; font-weight: 500; letter-spa
 .page.article.handwritten-letter .article-body .gazette-pullquote p { margin: 0; }
 .page.article.handwritten-letter .article-body .gazette-pullquote::before,
 .page.article.handwritten-letter .article-body .gazette-pullquote p::before { content: none; }
+.page.article.handwritten-letter .article-doodle { width: 40mm; margin-top: 3mm; }
 .page.article.handwritten-letter .article-body > p:last-of-type {
-  margin: 6mm 0 0; padding-top: 3mm; border-top: .5pt solid #c9bda8;
+  break-inside: avoid; page-break-inside: avoid;
+  margin: 4.5mm 0 0; padding-top: 3mm; border-top: .5pt solid #c9bda8;
   font-family: __PROOF_SANS__; font-size: 6.4pt; line-height: 1.5;
   letter-spacing: .08em; text-transform: uppercase; color: var(--proof-muted);
 }
@@ -1291,6 +1298,10 @@ caption { font-family: __PROOF_SANS__; color: var(--proof-muted); }
 .contents-intro {
   font-family: __PROOF_SERIF__; font-style: italic; font-size: 13pt;
   line-height: 1.35; color: var(--proof-ink); margin: 0 0 7mm; max-width: 150mm;
+}
+.contents-langs {
+  font-family: __PROOF_SERIF__; font-style: italic; font-size: 9.6pt;
+  color: var(--proof-teal); margin: 0 0 6mm; max-width: 150mm;
 }
 .toc-grid { column-count: 2; column-gap: 12mm; }
 .toc-zone { margin: 0; break-inside: auto; }
@@ -1855,6 +1866,11 @@ async function buildHtml(volume, lang) {
     en: 'JANUARY–FEBRUARY 2027', fr: 'JANVIER–FÉVRIER 2027', ru: 'ЯНВАРЬ–ФЕВРАЛЬ 2027'
   }[lang] || 'JANUARY–FEBRUARY 2027';
   const issueWord = { en: 'ISSUE', fr: 'NUMÉRO', ru: 'НОМЕР' }[lang] || 'ISSUE';
+  const contentsLangs = {
+    en: 'This issue is published in three languages: English, Russian and French.',
+    fr: 'Ce numéro paraît en trois langues\u00a0: français, russe et anglais.',
+    ru: 'Номер выходит на трёх языках: русском, английском и французском.'
+  }[lang] || 'This issue is published in three languages: English, Russian and French.';
   const tocItems = plan.flatMap((group) => group.articles);
   const legend = LEGEND_LABELS[lang] || LEGEND_LABELS.en;
   const wordIndexLabel = (STUDY_LABELS[lang] || STUDY_LABELS.en).indexTitle;
@@ -1863,6 +1879,7 @@ async function buildHtml(volume, lang) {
   <div class="mast"><span>${escapeHtml(contentsLabel)}</span><span>${escapeHtml(label)}</span></div>
   <h2 class="contents-title">${escapeHtml(contentsHeading)}</h2>
   <p class="contents-issue">${escapeHtml(issueWord)} 01 · ${escapeHtml(issueMonths)} · ${escapeHtml(title)}</p>
+  <p class="contents-langs">${escapeHtml(contentsLangs)}</p>
   ${issueVibe ? `<p class="contents-intro">${escapeHtml(issueVibe)}</p>` : ''}
   <div class="toc-grid">
     ${tocItems.map((item) => `<div class="toc-item">
