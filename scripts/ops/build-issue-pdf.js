@@ -3,7 +3,7 @@
  * Builds a print-ready PDF for one issue edition (volume + language) from the same
  * JSON sources the site renders from:
  *
- *   content/blueprint.json            front matter: the 19-part anatomy
+ *   content/blueprint.json            the editorial charter (not printed; see docs)
  *   content/issues/<volume>/posts/*   the published articles for that language
  *
  * One PDF per language, because the editions are sold separately.
@@ -24,7 +24,6 @@ const { selectEditionPosts } = require('../build/lib/print-edition.js');
 const pacing = require('../../js/pacing.js');
 
 const ROOT = path.resolve(__dirname, '..', '..');
-const BLUEPRINT_FILE = path.join(ROOT, 'content', 'blueprint.json');
 const ISSUES_DIR = path.join(ROOT, 'content', 'issues');
 
 const LANG_NAMES = {
@@ -647,9 +646,6 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
 .article { break-before: auto; }
 .article.print-new-page { break-before: page; page-break-before: always; }
 .page:not(.article) { break-before: page; }
-/* The appendix runs on too: the sheet the last article leaves half empty is the only
-   place a two-column list of 19 entries can start without wasting paper. */
-.page.back-matter { break-before: auto; page-break-before: auto; }
 .article-head { border-bottom: 1.6pt solid #1E1A17; padding-bottom: 3.2mm; margin-bottom: 5mm;
   break-after: avoid; break-inside: avoid; }
 .article-meta {
@@ -770,17 +766,6 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
   text-transform: uppercase; color: #A2532F; margin-bottom: 1.4mm;
 }
 .marginalia-body { margin: 0; }
-
-/* ---- Editorial blueprint (back matter) ---- */
-.bp-intro { font-size: 9.6pt; line-height: 1.45; color: #4A3E35; margin: 0 0 5mm; max-width: 168mm; }
-.bp-list { column-count: 3; column-gap: 6mm; }
-.bp-item { break-inside: avoid; margin: 0 0 1.4mm; }
-.bp-num {
-  font-family: __SANS__; font-size: 6.4pt; font-weight: 700; letter-spacing: .14em;
-  text-transform: uppercase; color: #A2532F;
-}
-.bp-title { font-size: 9.6pt; font-weight: 700; margin: .4mm 0 .5mm; }
-.bp-desc { font-size: 7.6pt; line-height: 1.24; color: #4A3E35; margin: 0; }
 
 /* ---- Lexicon cards (the A1 vocabulary chains) ---- */
 .lex-card {
@@ -1593,34 +1578,6 @@ function renderBlocks(post, volume, blocks) {
   ));
 }
 
-/**
- * Blueprint copy is authored in English; `translations[lang]` overrides it per
- * edition so a French or Russian PDF never prints English front matter.
- */
-function blueprintFor(lang) {
-  const base = JSON.parse(fs.readFileSync(BLUEPRINT_FILE, 'utf8'));
-  const translationFile = path.join(ROOT, 'content', `blueprint.${lang}.json`);
-  const override = fs.existsSync(translationFile)
-    ? JSON.parse(fs.readFileSync(translationFile, 'utf8'))
-    : {};
-
-  const elements = base.elements.map((element, index) => {
-    const translated = (override.elements || [])[index] || {};
-    return {
-      ...element,
-      label: stripEmoji(translated.label || element.label),
-      title: stripEmoji(translated.title || element.title),
-      description: stripEmoji(translated.description || element.description),
-      tags: (translated.tags || element.tags || []).map(stripEmoji)
-    };
-  });
-  return {
-    kicker: stripEmoji(override.kicker || base.kicker),
-    title: stripEmoji(override.title || base.title),
-    lede: stripEmoji(override.lede || base.lede),
-    elements
-  };
-}
 
 /**
  * The PDF is assembled as HTML in private-issues/ and loaded from a file:// URL, where a
@@ -1799,7 +1756,6 @@ html, body { margin: 0; padding: 0; background: #1F2333; }
 }
 
 async function buildHtml(volume, lang) {
-  const blueprint = blueprintFor(lang);
   const posts = loadEdition(volume, lang);
   if (!posts.length) throw new Error(`No published ${lang} posts for ${volume}`);
   const studyEntries = collectStudyEntries(volume, posts, lang);
@@ -1849,8 +1805,6 @@ async function buildHtml(volume, lang) {
   const sectionDict = dict.section || {};
   const sectionName = (post) => sectionDict[post.section]
     || String(post.section || '').replace(/_/g, ' ');
-  const blueprintLabel = catalog.blueprint_label || 'Editorial blueprint';
-  const methodLabel = catalog.about_edition || blueprintLabel;
   const articleCount = posts.length;
   const totalWords = plan.reduce((sum, group) => sum + group.words, 0);
 
@@ -1889,13 +1843,6 @@ async function buildHtml(volume, lang) {
         <span class="toc-title">${escapeHtml(item.post.title)}</span>
       </div>
     </div>`).join('')}
-    <div class="toc-item toc-backmatter">
-      <span data-toc-page="__backmatter__" data-toc-pad="2" class="toc-pages">—</span>
-      <div>
-        <span class="toc-sec">${escapeHtml(blueprintLabel)}</span>
-        <span class="toc-title">${escapeHtml(blueprint.title)}</span>
-      </div>
-    </div>
     ${studyEntries.length ? `<div class="toc-item toc-backmatter">
       <span data-toc-page="__wordindex__" data-toc-pad="2" class="toc-pages">—</span>
       <div>
@@ -2030,22 +1977,6 @@ async function buildHtml(volume, lang) {
 </section>`);
     });
   });
-
-  // The editorial charter closes the edition. It is production-facing copy, so it reads
-  // as an appendix rather than opening the magazine, and the internal production tags
-  // are left out of print.
-  pages.push(`<section class="page back-matter" data-backmatter="true">
-  <div class="mast"><span>${escapeHtml(blueprintLabel)}</span><span>${escapeHtml(label)}</span></div>
-  <h2>${escapeHtml(blueprint.title)}</h2>
-  <p class="bp-intro">${escapeHtml(blueprint.lede)}</p>
-  <div class="bp-list">
-  ${blueprint.elements.map((el) => `<div class="bp-item">
-    <span class="bp-num">${escapeHtml(el.number)} · ${escapeHtml(el.label)}</span>
-    <div class="bp-title">${escapeHtml(el.title)}</div>
-    <p class="bp-desc">${escapeHtml(el.description)}</p>
-  </div>`).join('')}
-  </div>
-</section>`);
 
   if (studyEntries.length) pages.push(wordIndexHtml(studyEntries, lang, label));
 
@@ -2194,10 +2125,10 @@ function normaliseForSearch(text) {
  * `break-inside` rule or a spanning block pushes content to another page. Reading the
  * actual text layer is exact: each article opens with its own headline.
  *
- * Returns `{ [slug]: page, __backmatter__: page }` in physical page numbers (the cover
- * is page 1), or null when any headline cannot be found.
+ * Returns `{ [slug]: page }` in physical page numbers (the cover is page 1), or null
+ * when any headline cannot be found.
  */
-async function locateArticles(bodyBytes, articles, backTitle, contentsLabel) {
+async function locateArticles(bodyBytes, articles, contentsLabel) {
   const pdfjs = await import('pdfjs-dist/legacy/build/pdf.mjs');
   const loadingTask = pdfjs.getDocument({
     data: new Uint8Array(bodyBytes),
@@ -2223,7 +2154,7 @@ async function locateArticles(bodyBytes, articles, backTitle, contentsLabel) {
       if (text.includes(contentsNeedle) || headlineHits >= 5) cursor += 1;
       else break;
     }
-    for (const article of [...articles, { slug: '__backmatter__', title: backTitle }]) {
+    for (const article of articles) {
       const needle = normaliseForSearch(article.title);
       let found = -1;
       for (let i = cursor; i < pages.length; i += 1) {
@@ -2420,9 +2351,6 @@ function runningDesks(volume, lang, posts, located, sparse, pageCount) {
       desk: sectionDict[post.section] || String(post.section || '').replace(/_/g, ' ')
     });
   }
-  if (located.__backmatter__) {
-    starts.push({ page: located.__backmatter__, desk: catalog.blueprint_label || 'Editorial blueprint' });
-  }
   if (located.__wordindex__) {
     starts.push({ page: located.__wordindex__, desk: (STUDY_LABELS[lang] || STUDY_LABELS.en).indexTitle });
   }
@@ -2453,7 +2381,6 @@ async function buildPdf(volume, lang, outPath, keepHtml) {
   const posts = loadEdition(volume, lang);
   const studyEntries = collectStudyEntries(volume, posts, lang);
   const studyLabels = STUDY_LABELS[lang] || STUDY_LABELS.en;
-  const backTitle = blueprintFor(lang).title;
   const contentsLabel = (i18nDict(lang).catalog || {}).contents || 'Contents';
   let locatedPages = null;
   let sparsePages = null;
@@ -2481,7 +2408,7 @@ async function buildPdf(volume, lang, outPath, keepHtml) {
     // read back from that PDF and written in. The second print keeps the same pagination
     // because the numbers occupy a fixed-width column, and the page count is checked to
     // prove it; if anything moved, the word counts stay rather than print wrong numbers.
-    const inspection = await locateArticles(bodyBytes, posts, backTitle, contentsLabel);
+    const inspection = await locateArticles(bodyBytes, posts, contentsLabel);
     if (inspection) {
       const { located } = inspection;
       const before = countPdfPages(bodyBytes);
@@ -2528,7 +2455,7 @@ async function buildPdf(volume, lang, outPath, keepHtml) {
     desks: runningDesks(volume, lang, posts, locatedPages, sparsePages, merged.getPageCount()),
     darkPages,
     startPages,
-    backmatterPage: locatedPages && locatedPages.__backmatter__,
+    backmatterPage: locatedPages && locatedPages.__wordindex__,
     darkColor: rgb(0.75, 0.90, 0.87),
     label
   });
@@ -2572,4 +2499,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { buildHtml, buildPdf, loadEdition, editionLanguages, runningDesks };
+module.exports = { buildHtml, buildPdf, loadEdition, editionLanguages, runningDesks, STUDY_LABELS };

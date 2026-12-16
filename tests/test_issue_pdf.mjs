@@ -6,13 +6,13 @@ import { createRequire } from 'node:module';
 
 const require = createRequire(import.meta.url);
 const ROOT = path.resolve(import.meta.dirname, '..');
-const { buildHtml, loadEdition, editionLanguages, runningDesks } = require(path.join(ROOT, 'scripts/ops/build-issue-pdf.js'));
+const { buildHtml, loadEdition, editionLanguages, runningDesks, STUDY_LABELS } = require(path.join(ROOT, 'scripts/ops/build-issue-pdf.js'));
 const { escapeHtml } = require(path.join(ROOT, 'scripts/build/lib/text.js'));
 const pacing = require(path.join(ROOT, 'js/pacing.js'));
 
 const BLUEPRINT = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/blueprint.json'), 'utf8'));
 
-test('blueprint carries every editorial element out of the retired page', () => {
+test('the editorial charter still lists all nineteen elements', () => {
   assert.equal(BLUEPRINT.elements.length, 19);
   assert.ok(BLUEPRINT.title.includes('19'), 'the blueprint title must state the real element count');
   for (const element of BLUEPRINT.elements) {
@@ -47,10 +47,11 @@ const blueprintTitle = (lang) => {
   return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')).title : BLUEPRINT.title;
 };
 
-test('the rendered edition carries the blueprint and no draft placeholders', async () => {
+test('the rendered edition leaves the editorial charter out and carries no draft placeholders', async () => {
   for (const lang of ['en', 'fr', 'ru']) {
     const html = await buildHtml('2026.08', lang);
-    assert.ok(html.includes(blueprintTitle(lang)), `${lang} edition is missing the blueprint`);
+    assert.ok(!html.includes(blueprintTitle(lang)), `${lang} edition still prints the editorial charter`);
+    assert.ok(!html.includes('class="bp-num"'), `${lang} edition still prints charter elements`);
     assert.ok(html.includes('id="blueprint"') === false, 'no anchor ids are needed in print');
     assert.ok(!/RESPONSE PENDING|NOT FOR RELEASE|SETTING TO CONFIRM/.test(html),
       `${lang} edition leaks an editorial placeholder`);
@@ -145,7 +146,6 @@ test('an authored running order prints as one sequence, in the order the issue d
 
   const decode = (value) => value.replace(/&#39;/g, "'").replace(/&amp;/g, '&');
   const titles = [...html.matchAll(/class="toc-title">([^<]+)</g)].map((m) => decode(m[1]));
-  if (titles[titles.length - 1] === BLUEPRINT.title) titles.pop(); // the appendix has its own row
   const expected = posts.map((post) => decode(post.title));
   assert.deepEqual(titles, expected, 'the contents page follows the same order as the body');
 });
@@ -183,25 +183,13 @@ test('articles run on, while the contents page and openers start a fresh page', 
     'an article must not force a page break, or a short piece leaves three-quarters of a sheet blank');
   assert.ok(/\.page:not\(\.article\)\s*\{[^}]*break-before:\s*page/.test(html),
     'zone openers and the contents page still open on a new page');
-  assert.ok(/\.page\.back-matter\s*\{[^}]*break-before:\s*auto/.test(html),
-    'the appendix runs on into the sheet the last article leaves empty');
-});
-
-test('the appendix prints every element once, in order', async () => {
-  const html = await buildHtml('2026.08', 'en');
-  const sections = html.match(/<section class="page back-matter"[^>]*>/g) || [];
-  assert.equal(sections.length, 1, 'one flowing appendix, not hand-split pages');
-  const numbers = [...html.matchAll(/class="bp-num">(\d+)/g)].map((m) => Number(m[1]));
-  assert.deepEqual(numbers, BLUEPRINT.elements.map((e) => Number(e.number)),
-    'the appendix must print every element once, in order');
-  assert.equal((html.match(/class="bp-intro"/g) || []).length, 1, 'the lede is printed once');
 });
 
 test('the running foot names the desk, in the edition language', () => {
   const posts = loadEdition('2026.08', 'ru');
   const located = {};
   posts.forEach((post, index) => { located[post.slug] = 4 + index * 3; });
-  located.__backmatter__ = 4 + posts.length * 3;
+  located.__wordindex__ = 4 + posts.length * 3;
   const sparse = new Array(80).fill(false);
   const pageCount = 4 + posts.length * 3 + 2;
   const desks = runningDesks('2026.08', 'ru', posts, located, sparse, pageCount);
@@ -210,7 +198,7 @@ test('the running foot names the desk, in the edition language', () => {
   assert.equal(desks.get(4), first, 'the article start page carries its desk');
   assert.equal(desks.get(6), first, 'so does the continuation page, which has no mast of its own');
   assert.ok(/[^\x00-\x7F]/.test(first), 'Russian desks must print in Cyrillic, not the raw id');
-  assert.equal(desks.get(pageCount), dict.catalog.blueprint_label, 'the appendix owns the tail');
+  assert.equal(desks.get(pageCount), STUDY_LABELS.ru.indexTitle, 'the word index owns the tail');
   assert.equal(desks.get(1), undefined, 'the cover carries no running foot');
   const withOpener = runningDesks('2026.08', 'ru', posts, located, sparse.map((_, i) => i === 4), pageCount);
   assert.equal(withOpener.get(6), undefined, 'a near-empty zone opener names its own zone and gets no desk');

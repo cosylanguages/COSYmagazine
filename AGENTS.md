@@ -266,11 +266,13 @@ changes; the JPEGs are committed and used by `og:image`.
 - Body copy carries its own volume strings (`"Vol. 2026 — Master Editorial Hub"`). The build
   rewrites a bare `Vol. YYYY` to `Vol. YYYY.MM`; without it every edition of a year prints
   the same, wrong volume.
-- The editorial blueprint has 19 entries, more than one page holds, and it **runs on** from
-  the last article rather than opening a fresh page: that tail sheet is the only place a
-  two-column list can start without wasting paper. Hand-splitting it into "balanced halves"
-  was worse — two `column-count` containers do not flow into each other, so the second half
-  jumped to a new page and left one 15% full.
+- The editorial blueprint is **not printed**. `content/blueprint.json` (19 elements) stays as
+  planning data, but the appendix page that used to close every edition was cut: a reader
+  does not buy the magazine to read its production rules, and the contents page carried a
+  row for a page no one turns to. Back matter is now the word index, the notes page and the
+  colophon, and the running head stops at the word index
+  (`backmatterPage: locatedPages.__wordindex__`). `tests/test_issue_pdf.mjs` asserts an
+  edition does not print the charter.
 - The edition closes with a dedicated **colophon page** (`colophon-page`), not a colophon
   block inside the contents flex column. A colophon in the contents flow overflows the page
   and pushes the whole TOC to a blank second sheet; keep the contents page to the TOC alone.
