@@ -86,7 +86,7 @@ function issueMetaFor(canonicalNumber) {
   return {
     tag: 'Special Issue',
     month: monthName ? monthName.charAt(0).toUpperCase() + monthName.slice(1) : '',
-    anchor: 'blueprint',
+    anchor: 'special-issue',
     vibe: ''
   };
 }

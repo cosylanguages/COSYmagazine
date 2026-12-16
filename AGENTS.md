@@ -273,6 +273,16 @@ changes; the JPEGs are committed and used by `og:image`.
   colophon, and the running head stops at the word index
   (`backmatterPage: locatedPages.__wordindex__`). `tests/test_issue_pdf.mjs` asserts an
   edition does not print the charter.
+- A marginal note says what kind of note it is, in colour as well as in its label.
+  `marginaliaKind()` in `scripts/build/lib/blocks.js` reads the authored title and emits
+  `research-question` (violet, flask), `did-you-know` (gold, eye) or `working-definition`
+  (olive, book); an explicit `kind` on the block wins, and anything else stays the plain
+  paper note. The stems are per language because titles are written in the post's language,
+  so a new label family needs its stem added there or it prints as a plain note. The
+  contents legend carries the same three colours under *How to read this issue*, and the
+  key is its own row: merged into the reading row it wraps raggedly in Russian, split into
+  a separate block it overflows the contents page in English. Site and print share the
+  palette (`css/magazine-templates.css` mirrors the print values).
 - The edition closes with a dedicated **colophon page** (`colophon-page`), not a colophon
   block inside the contents flex column. A colophon in the contents flow overflows the page
   and pushes the whole TOC to a blank second sheet; keep the contents page to the TOC alone.

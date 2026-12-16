@@ -417,6 +417,7 @@ function proofArtCss() {
 .dark-opener { position: relative; }
 .dark-doodle { position: absolute; right: 22mm; bottom: 22mm; width: 62mm; margin: 0; }
 .dark-doodle img { display: block; width: 100%; height: auto; }
+.toc-legend-kinds { margin-top: 1.6mm; }
 .toc-legend-item.legend-kind { font-weight: 700; }
 .toc-legend-item.research-question { color: #5B4B8A; }
 .toc-legend-item.did-you-know { color: #8A6410; }
@@ -426,7 +427,7 @@ function proofArtCss() {
 .icon-head { display: inline-flex; align-items: center; gap: 2mm; }
 .study-takeaway .study-label::before { ${icon('lightbulb', '3.9mm')} }
 .research-question .gazette-marginalia-title::before { ${icon('flask', '3.5mm')} }
-.did-you-know .gazette-marginalia-title::before { ${icon('lightbulb', '3.5mm')} }
+.did-you-know .gazette-marginalia-title::before { ${icon('eye', '3.5mm')} }
 .working-definition .gazette-marginalia-title::before { ${icon('book-open', '3.5mm')} }
 .icon-eye::before { ${icon('eye', '3.3mm')} }
 .icon-headphones::before { ${icon('headphones', '3.3mm')} }
@@ -436,7 +437,7 @@ function proofArtCss() {
 .icon-lightbulb::before { ${icon('lightbulb', '3.3mm')} }
 .icon-flask::before { ${icon('flask', '3.3mm')} }
 .toc-legend {
-  margin-top: 4mm; padding-top: 3mm; border-top: .8pt solid var(--proof-rule);
+  margin-top: 3mm; padding-top: 2.5mm; border-top: .8pt solid var(--proof-rule);
   break-inside: avoid;
 }
 .toc-legend-title {
@@ -1312,7 +1313,7 @@ caption { font-family: __PROOF_SANS__; color: var(--proof-muted); }
 .toc-zone-head, .toc-zone-note { display: none; }
 .toc-item {
   display: grid; grid-template-columns: 14mm 1fr; column-gap: 3.5mm;
-  align-items: start; padding: 1.65mm 0; border-bottom: .5pt solid var(--proof-rule);
+  align-items: start; padding: 1.5mm 0; border-bottom: .5pt solid var(--proof-rule);
   break-inside: avoid;
 }
 .toc-pages {
@@ -1877,8 +1878,10 @@ async function buildHtml(volume, lang) {
       <span class="toc-legend-item icon-head icon-headphones">${escapeHtml(legend.listen)}</span>
       <span class="toc-legend-item icon-head icon-pencil">${escapeHtml(legend.write)}</span>
       <span class="toc-legend-item icon-head icon-lightbulb">${escapeHtml(legend.words)}</span>
+    </div>
+    <div class="toc-legend-items toc-legend-kinds">
       <span class="toc-legend-item icon-head icon-flask legend-kind research-question">${escapeHtml(legend.research)}</span>
-      <span class="toc-legend-item icon-head icon-lightbulb legend-kind did-you-know">${escapeHtml(legend.didYouKnow)}</span>
+      <span class="toc-legend-item icon-head icon-eye legend-kind did-you-know">${escapeHtml(legend.didYouKnow)}</span>
       <span class="toc-legend-item icon-head icon-book-open legend-kind working-definition">${escapeHtml(legend.definition)}</span>
     </div>
     <p class="toc-legend-note">${escapeHtml(legend.note)}</p>

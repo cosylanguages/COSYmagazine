@@ -212,7 +212,7 @@ async function build() {
       .sort((a, b) => new Date(b.base.date) - new Date(a.base.date));
     if (!articles.length) return '';
     const isLatestIssue = issue === issues[0];
-    const anchor = isPodcast(issue.number) ? 'podcast-special' : (issue.anchor || 'blueprint');
+    const anchor = isPodcast(issue.number) ? 'podcast-special' : (issue.anchor || 'special-issue');
     const heading = isPodcast(issue.number)
       ? c('podcast_series', issue.title || 'Saturday Mistakes')
       : issueTitleFor(issue, enDict);
@@ -316,7 +316,7 @@ ${renderList(featured)}${more}
           </div>
           <div class="cat-issue-actions">
             <span class="cat-issue-count">${editionCount}<span data-i18n-count="catalog.count_article" data-count="${articles.length}">${articles.length} articles</span> · <span data-i18n-count="catalog.count_language" data-count="${languages.length}">${languages.length} languages</span></span>
-            ${isPodcast(issue.number) ? `<a class="cat-btn" href="podcast.html"><span data-i18n="catalog.blueprint">${esc(c('blueprint', 'Issue blueprint →'))}</span></a>` : ''}
+            ${isPodcast(issue.number) ? `<a class="cat-btn" href="podcast.html"><span data-i18n="catalog.podcast_link">${esc(c('podcast_link', 'Listen to the special →'))}</span></a>` : ''}
           </div>
         </header>
         ${articleList}
@@ -324,7 +324,7 @@ ${renderList(featured)}${more}
   }).join('');
 
   const coverWall = `<nav class="cat-wall" aria-label="${esc(c('all_issues', 'All issues'))}" data-i18n-aria-label="catalog.all_issues">${issues.map((issue) => {
-    const anchor = isPodcast(issue.number) ? 'podcast-special' : (issue.anchor || 'blueprint');
+    const anchor = isPodcast(issue.number) ? 'podcast-special' : (issue.anchor || 'special-issue');
     const label = isPodcast(issue.number)
       ? c('podcast_series', issue.title || 'Saturday Mistakes')
       : issueTitleFor(issue, enDict);
