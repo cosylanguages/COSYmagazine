@@ -295,7 +295,8 @@ changes; the JPEGs are committed and used by `og:image`.
   edition's language. The band rides on the article head that crosses the line, so the turn
   opens a page with the band and the first piece of the second half underneath — a seam that
   gets a sheet of its own leaves a 90%-empty page. Issue 01 uses it: the fear half ends with
-  the teacher conversation, then «Часть вторая · Поворот к любви».
+  the teacher conversation, then «Часть вторая · Поворот к любви» opens on the issue's list,
+  whose February section is where the issue declares the turn.
 - When checking a build, look for pages under ~45% fill. Zone openers are deliberately
   sparse; anything else is a pagination bug. Measure content only: blocks ending above
   y≈795 pt, or the footer reads as full text.

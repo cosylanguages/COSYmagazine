@@ -46,17 +46,17 @@ const PART_SEAMS = {
   en: {
     kicker: 'Part two',
     title: 'The turn to love',
-    note: 'The first half of this issue was about fear: bad trips, other people\u2019s judgment, the ten minutes before a first lesson. This half is about what people love in a language \u2014 a grammar that clicks, words that finally get said out loud, tables people talk across. February starts here.'
+    note: 'The first half was about fear: bad trips, other people\u2019s judgment, the ten minutes before a first lesson. This half opens with the list \u2014 films, songs, books and five ways to say I love you \u2014 then goes to what people love in a language: a grammar that clicks, words that finally get said out loud, tables people talk across.'
   },
   fr: {
     kicker: 'Partie deux',
     title: 'Le tournant vers l\u2019amour',
-    note: 'La premi\u00e8re moiti\u00e9 de ce num\u00e9ro parlait de peur\u00a0: les bad trips, le jugement des autres, les dix minutes avant un premier cours. Celle-ci parle de ce qu\u2019on aime dans une langue\u00a0: une grammaire qui s\u2019embo\u00eete, des mots qu\u2019on ose enfin dire, des tables o\u00f9 l\u2019on parle. F\u00e9vrier commence ici.'
+    note: 'La premi\u00e8re moiti\u00e9 parlait de peur\u00a0: les bad trips, le jugement des autres, les dix minutes avant un premier cours. Celle-ci s\u2019ouvre sur la liste \u2014 des films, des chansons, des livres et cinq fa\u00e7ons de dire je t\u2019aime \u2014 puis va vers ce qu\u2019on aime dans une langue\u00a0: une grammaire qui s\u2019embo\u00eete, des mots qu\u2019on ose enfin dire, des tables o\u00f9 l\u2019on parle.'
   },
   ru: {
     kicker: 'Часть вторая',
     title: 'Поворот к любви',
-    note: 'Первая половина номера была о страхе: bad trip, чужая оценка, десять минут перед первым уроком. Вторая — о том, что в языке любят: грамматика, которая складывается, слова, которые наконец произносятся вслух, столы, за которыми говорят. Февраль начинается здесь.'
+    note: 'Первая половина была о страхе: bad trip, чужая оценка, десять минут перед первым уроком. Вторая начинается со списка — фильмы, песни, книги и пять способов сказать «я тебя люблю», — а дальше о том, что в языке любят: грамматика, которая складывается, слова, которые наконец произносятся, столы, за которыми говорят.'
   }
 };
 function partSeamHtml(lang) {
