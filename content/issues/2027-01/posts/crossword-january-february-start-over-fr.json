@@ -50,7 +50,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Une réponse compte deux mots, donc ses cases se suivent : c’est l’expérience que ce numéro vous invite à nommer, et celle dont nous espérons que vous parlerez à votre club de conversation.",
+      "text": "Une réponse compte deux mots, donc ses cases se suivent : c’est l’expérience que ce numéro vous invite à nommer, et celle dont nous espérons que vous parlerez à votre club de conversation. Les accents sont omis, comme dans les mots croisés français. Dites chaque mot à voix haute en le posant.",
       "say": "Une réponse compte deux mots, donc ses cases se suivent : c’est l’expérience que ce numéro vous invite à nommer, et celle dont nous espérons que vous parlerez à votre club de conversation."
     },
     {
@@ -175,11 +175,6 @@
         }
       ],
       "showAnswers": false
-    },
-    {
-      "type": "paragraph",
-      "text": "Les réponses sont imprimées sous la grille, sans leurs numéros : à vous de trouver où chacune se place. Les accents sont omis, comme dans les mots croisés français. Dites chaque mot à voix haute en le posant.",
-      "say": "La clé est imprimée au bas de la grille. Les accents sont omis, comme dans les mots croisés français. Essayez de ne pas regarder."
     }
   ],
   "draft": false,

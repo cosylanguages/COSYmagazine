@@ -999,16 +999,20 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
 .quote-tile-author { font-family: __SANS__; font-size: 6.6pt; letter-spacing: .12em; text-transform: uppercase; color: #8A7A6D; }
 
 /* ---- Crossword: the grid is drawn from the letters, so it prints without JS ---- */
-.page.crossword-page { break-before: page; page-break-before: always; }
+/* The stamped running head sits 12 mm down, so the kicker starts below it instead of
+   printing on top of it. */
+.page.article.crossword-page { padding-top: 17mm; }
 .crossword-page .cw-page-body { column-count: 1; }
 .crossword-page .cw-page-title {
   font-size: 21pt; line-height: 1.12; margin: 0 0 5mm; color: #1E1A17;
 }
 .crossword-page .kicker { margin-bottom: 2.5mm; }
-.crossword-page .cw-page-dek { margin: 0 0 4mm; font-size: 9.6pt; }
-/* Grid, clues and word bank share the sheet with the how-to copy, so the grid is
-   capped at what the page has left rather than the 122mm an article body allows. */
-.crossword-page .crossword-grid { --cw-max-h: 82mm; }
+/* The puzzle owns its sheet, so the grid can use the room an article body would
+   give a column of text instead of the 82 mm it had beside the how-to copy. */
+.crossword-page .crossword-grid {
+  --cw-max-h: 165mm;
+  width: min(155mm, calc(var(--cw-max-h) * var(--cw-cols, 15) / var(--cw-rows, 15)));
+}
 .crossword-page .crossword-clue-list li { font-size: 7.9pt; line-height: 1.3; margin-bottom: .7mm; }
 .crossword-page .crossword-clue-head { margin-bottom: 1.1mm; }
 
@@ -1029,7 +1033,9 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
   align-items: center; justify-content: center;
   border: .5pt solid #6B5B4E; font-size: 9.6pt; font-weight: 600; color: #1E1A17;
 }
-.cw-block { background: #1E1A17; border-color: #1E1A17; }
+/* The puzzle is drawn as a floating lattice: only the letter cells carry a rule, so
+   blocked cells read as paper and the silhouette of the grid does the work. */
+.cw-block { background: transparent; border: 0; }
 .cw-blank { border: 0; background: transparent; }
 .cw-num { position: absolute; top: .3mm; left: .7mm; font-family: __SANS__; font-size: 5.2pt; color: #6B5B4E; }
 .crossword-clues { column-count: 2; column-gap: 8mm; }
@@ -1045,6 +1051,7 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
   break-inside: avoid; margin-top: 3mm; border-top: .5pt solid #D9CFC4; padding-top: 2mm;
   font-size: 7.4pt; line-height: 1.6; letter-spacing: .07em; text-transform: uppercase;
   color: #57534E; text-align: center;
+  hyphens: none; -webkit-hyphens: none;
 }
 .crossword-wordbank-label { display: block; font-weight: 700; font-size: 6.2pt; letter-spacing: .18em; margin-bottom: 1mm; }
 
@@ -1982,12 +1989,19 @@ async function buildHtml(volume, lang) {
         const before = (post.blocks || []).slice(0, puzzleAt);
         const puzzle = (post.blocks || [])[puzzleAt];
         const after = (post.blocks || []).slice(puzzleAt + 1);
+        if (before.length) {
+          pages.push(`<section class="${articleClasses}">
+  ${articleHead}
+  ${studyBoxHtml(studyFor(volume, post.slug, lang), lang)}
+  <div class="article-body">${renderBlocks(post, volume, before)}</div>
+</section>`);
+        }
+        // No mast here: the page already carries the stamped running head, and a printed
+        // mast under it printed the section name twice.
         pages.push(`<section class="page article crossword-page">
-  <div class="mast"><span>${escapeHtml(sectionName(post))}</span><span>${escapeHtml(label)}</span></div>
   <p class="kicker">${escapeHtml(post.kicker || sectionName(post))}</p>
   <h1 class="cw-page-title">${escapeHtml(post.title)}</h1>
-  ${post.dek ? `<p class="dek cw-page-dek">${escapeHtml(post.dek)}</p>` : ''}
-  <div class="article-body cw-page-body">${renderBlocks(post, volume, [...before, { ...puzzle, title: '' }, ...after])}</div>
+  <div class="article-body cw-page-body">${renderBlocks(post, volume, [{ ...puzzle, title: '' }, ...after])}</div>
 </section>`);
         return;
       }

@@ -50,7 +50,7 @@
     },
     {
       "type": "paragraph",
-      "text": "One answer is two words, so its squares run together: it is the experience this issue asks you to name, and the one we hope you will talk about at your speaking club.",
+      "text": "One answer is two words, so its squares run together: it is the experience this issue asks you to name, and the one we hope you will talk about at your speaking club. Say every word out loud as you write it in.",
       "say": "One answer is two words, so its squares run together: it is the experience this issue asks you to name, and the one we hope you will talk about at your speaking club."
     },
     {
@@ -177,11 +177,6 @@
         }
       ],
       "showAnswers": false
-    },
-    {
-      "type": "paragraph",
-      "text": "The answers are printed under the grid, without their numbers: find where each one fits. Say every word out loud as you place it.",
-      "say": "The key is printed at the foot of the grid. Try not to peek."
     }
   ],
   "draft": false,
