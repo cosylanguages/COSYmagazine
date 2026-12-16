@@ -842,6 +842,18 @@ h4.editorial-heading { font-size: var(--blog-text-lg, 1.25rem); color: var(--pos
   color: var(--blog-ink-primary, #1c1917);
 }
 .cw-clue-num { font-weight: 700; font-variant-numeric: tabular-nums; margin-right: .15rem; }
+.crossword-wordbank {
+  margin-top: 1.2rem; border-top: 1px solid var(--blog-border, #d6d3d1); padding-top: .8rem;
+  font-family: var(--post-font-text, 'Commissioner', sans-serif);
+  font-size: .74rem; line-height: 1.7; letter-spacing: .06em;
+  color: var(--blog-ink-muted, #57534e); text-align: center;
+}
+.crossword-wordbank-label {
+  display: block; font-weight: 700; font-size: .62rem;
+  letter-spacing: .16em; text-transform: uppercase; margin-bottom: .3rem;
+}
+.crossword-wordbank-body { text-transform: uppercase; }
+
 .crossword-answers { margin-top: 1.4rem; border-top: 1px solid var(--blog-border, #d6d3d1); padding-top: .8rem; }
 .crossword-answers-title {
   font-family: var(--post-font-text, 'Commissioner', sans-serif);

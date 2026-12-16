@@ -84,7 +84,7 @@
         {
           "number": 2,
           "clue": "Une expérience linguistique qui vous a laissé humilié ou anxieux, au point d’éviter la langue ensuite (3,4)",
-          "answer": "BADTRIP"
+          "answer": "BAD TRIP"
         },
         {
           "number": 4,
@@ -174,11 +174,11 @@
           "answer": "CLASSE"
         }
       ],
-      "showAnswers": true
+      "showAnswers": false
     },
     {
       "type": "paragraph",
-      "text": "La clé est imprimée au bas de la grille. Les accents sont omis, comme dans les mots croisés français. Essayez de ne pas regarder.",
+      "text": "Les réponses sont imprimées sous la grille, sans leurs numéros : à vous de trouver où chacune se place. Les accents sont omis, comme dans les mots croisés français. Dites chaque mot à voix haute en le posant.",
       "say": "La clé est imprimée au bas de la grille. Les accents sont omis, comme dans les mots croisés français. Essayez de ne pas regarder."
     }
   ],

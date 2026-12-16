@@ -148,7 +148,7 @@
         {
           "number": 8,
           "clue": "A language experience that left you humiliated or anxious, so you avoided the language afterwards (3,4)",
-          "answer": "BADTRIP"
+          "answer": "BAD TRIP"
         },
         {
           "number": 9,
@@ -176,11 +176,11 @@
           "answer": "FLUENT"
         }
       ],
-      "showAnswers": true
+      "showAnswers": false
     },
     {
       "type": "paragraph",
-      "text": "The key is printed at the foot of the grid. Try not to peek.",
+      "text": "The answers are printed under the grid, without their numbers: find where each one fits. Say every word out loud as you place it.",
       "say": "The key is printed at the foot of the grid. Try not to peek."
     }
   ],

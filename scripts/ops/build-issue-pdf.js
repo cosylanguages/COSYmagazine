@@ -999,6 +999,19 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
 .quote-tile-author { font-family: __SANS__; font-size: 6.6pt; letter-spacing: .12em; text-transform: uppercase; color: #8A7A6D; }
 
 /* ---- Crossword: the grid is drawn from the letters, so it prints without JS ---- */
+.page.crossword-page { break-before: page; page-break-before: always; }
+.crossword-page .cw-page-body { column-count: 1; }
+.crossword-page .cw-page-title {
+  font-size: 21pt; line-height: 1.12; margin: 0 0 5mm; color: #1E1A17;
+}
+.crossword-page .kicker { margin-bottom: 2.5mm; }
+.crossword-page .cw-page-dek { margin: 0 0 4mm; font-size: 9.6pt; }
+/* Grid, clues and word bank share the sheet with the how-to copy, so the grid is
+   capped at what the page has left rather than the 122mm an article body allows. */
+.crossword-page .crossword-grid { --cw-max-h: 82mm; }
+.crossword-page .crossword-clue-list li { font-size: 7.9pt; line-height: 1.3; margin-bottom: .7mm; }
+.crossword-page .crossword-clue-head { margin-bottom: 1.1mm; }
+
 .crossword { column-span: all; margin: 0; max-width: 100%; }
 .crossword-title {
   font-family: __SANS__; font-size: 7.4pt; font-weight: 700; letter-spacing: .16em;
@@ -1028,6 +1041,13 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
 .crossword-clue-list { list-style: none; margin: 0 0 3mm; padding: 0; }
 .crossword-clue-list li { font-size: 8.2pt; line-height: 1.34; margin: 0 0 1mm; }
 .cw-clue-num { font-weight: 700; margin-right: .6mm; }
+.crossword-wordbank {
+  break-inside: avoid; margin-top: 3mm; border-top: .5pt solid #D9CFC4; padding-top: 2mm;
+  font-size: 7.4pt; line-height: 1.6; letter-spacing: .07em; text-transform: uppercase;
+  color: #57534E; text-align: center;
+}
+.crossword-wordbank-label { display: block; font-weight: 700; font-size: 6.2pt; letter-spacing: .18em; margin-bottom: 1mm; }
+
 .crossword-answers { break-inside: avoid; border-top: .5pt solid #D9CFC4; padding-top: 2mm; margin-top: 2mm; }
 .crossword-answers-title {
   font-family: __SANS__; font-size: 6.2pt; font-weight: 700; letter-spacing: .14em;
@@ -1950,6 +1970,25 @@ async function buildHtml(volume, lang) {
   <div class="article-body">${renderBlocks(post, volume, tail)}</div>
 </section>`);
         }
+        return;
+      }
+
+      // The crossword is a page, not a block in the flow: the grid, the two clue columns
+      // and the word bank sit together on one sheet, and the how-to copy keeps the page
+      // before it. A grid that flowed on from the prose pushed the clues to a second
+      // page and left the reader holding a puzzle with nothing to solve it by.
+      const puzzleAt = (post.blocks || []).findIndex((block) => block && block.type === 'crossword');
+      if (puzzleAt >= 0) {
+        const before = (post.blocks || []).slice(0, puzzleAt);
+        const puzzle = (post.blocks || [])[puzzleAt];
+        const after = (post.blocks || []).slice(puzzleAt + 1);
+        pages.push(`<section class="page article crossword-page">
+  <div class="mast"><span>${escapeHtml(sectionName(post))}</span><span>${escapeHtml(label)}</span></div>
+  <p class="kicker">${escapeHtml(post.kicker || sectionName(post))}</p>
+  <h1 class="cw-page-title">${escapeHtml(post.title)}</h1>
+  ${post.dek ? `<p class="dek cw-page-dek">${escapeHtml(post.dek)}</p>` : ''}
+  <div class="article-body cw-page-body">${renderBlocks(post, volume, [...before, { ...puzzle, title: '' }, ...after])}</div>
+</section>`);
         return;
       }
 

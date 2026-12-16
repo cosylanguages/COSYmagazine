@@ -44,14 +44,14 @@ const QUIZ_LABELS = {
 // Crossword chrome. The puzzle itself is authored in the post; only these three words
 // are interface copy, so they follow the edition language like the rest of the page.
 const CROSSWORD_LABELS = {
-  en: { across: 'Across', down: 'Down', answers: 'Answers' },
-  fr: { across: 'Horizontal', down: 'Vertical', answers: 'Solutions' },
-  it: { across: 'Orizzontali', down: 'Verticali', answers: 'Soluzioni' },
-  ru: { across: 'По горизонтали', down: 'По вертикали', answers: 'Ответы' },
-  el: { across: 'Οριζόντια', down: 'Κάθετα', answers: 'Λύσεις' },
-  es: { across: 'Horizontales', down: 'Verticales', answers: 'Soluciones' },
-  de: { across: 'Waagerecht', down: 'Senkrecht', answers: 'Lösungen' },
-  pt: { across: 'Horizontais', down: 'Verticais', answers: 'Soluções' }
+  en: { across: 'Across', down: 'Down', answers: 'Answers', wordBank: 'Word bank' },
+  fr: { across: 'Horizontal', down: 'Vertical', answers: 'Solutions', wordBank: 'Banque de mots' },
+  it: { across: 'Orizzontali', down: 'Verticali', answers: 'Soluzioni', wordBank: 'Banca delle parole' },
+  ru: { across: 'По горизонтали', down: 'По вертикали', answers: 'Ответы', wordBank: 'Слова-ответы' },
+  el: { across: 'Οριζόντια', down: 'Κάθετα', answers: 'Λύσεις', wordBank: 'Τράπεζα λέξεων' },
+  es: { across: 'Horizontales', down: 'Verticales', answers: 'Soluciones', wordBank: 'Banco de palabras' },
+  de: { across: 'Waagerecht', down: 'Senkrecht', answers: 'Lösungen', wordBank: 'Wörterliste' },
+  pt: { across: 'Horizontais', down: 'Verticais', answers: 'Soluções', wordBank: 'Banco de palavras' }
 };
 
 /**
@@ -76,6 +76,12 @@ function crosswordNumbering(grid) {
   return numbers;
 }
 
+function bankKey(word) {
+  let h = 7;
+  for (let i = 0; i < word.length; i += 1) h = (h * 31 + word.charCodeAt(i)) % 100003;
+  return h;
+}
+
 function renderCrosswordHtml(block, lang) {
   const t = CROSSWORD_LABELS[lang] || CROSSWORD_LABELS.en;
   const grid = Array.isArray(block.grid) ? block.grid : [];
@@ -83,11 +89,13 @@ function renderCrosswordHtml(block, lang) {
   const cols = Math.max(...grid.map((row) => row.length));
   const numbers = crosswordNumbering(grid);
 
+  // The grid is the puzzle, not the solution: the authored letters only feed the word
+  // bank, so every open cell prints empty and carries nothing but its clue number.
   const cells = grid.map((row, r) => row.split('').map((ch, c) => {
     if (ch === '#') return '<span class="cw-cell cw-block" aria-hidden="true"></span>';
     if (ch === '.') return '<span class="cw-cell cw-blank" aria-hidden="true"></span>';
     const num = numbers[r][c] ? `<span class="cw-num">${numbers[r][c]}</span>` : '';
-    return `<span class="cw-cell">${num}<span class="cw-letter">${escapeHtml(ch.toUpperCase())}</span></span>`;
+    return `<span class="cw-cell">${num}<span class="cw-letter"></span></span>`;
   }).join('')).join('');
 
   // Authored entries may arrive in any order; readers expect clue numbers to climb.
@@ -95,6 +103,19 @@ function renderCrosswordHtml(block, lang) {
 
   const clueList = (entries) => byNumber(entries).map((entry) => `
       <li><span class="cw-clue-num">${entry.number}</span> ${parseFormattedText(entry.clue)}</li>`).join('');
+
+  // A word bank gives the answers without their positions, which is what makes the
+  // puzzle solvable at A2. Order by a stable hash so it never follows the clue order.
+  const bankWords = [...new Set([...(block.across || []), ...(block.down || [])]
+    .map((entry) => String(entry.answer || '').trim().toUpperCase())
+    .filter(Boolean))]
+    .sort((a, b) => (bankKey(a) - bankKey(b)) || a.localeCompare(b));
+  const wordBank = bankWords.length && block.wordBank !== false
+    ? `<div class="crossword-wordbank">
+    <span class="crossword-wordbank-label">${escapeHtml(t.wordBank)}</span>
+    <span class="crossword-wordbank-body">${bankWords.map((w) => escapeHtml(w)).join(' · ')}</span>
+  </div>`
+    : '';
 
   const answers = block.showAnswers
     ? `<div class="crossword-answers">
@@ -119,6 +140,7 @@ function renderCrosswordHtml(block, lang) {
       <ul class="crossword-clue-list">${clueList(block.down)}</ul>
     </div>
   </div>
+  ${wordBank}
   ${answers}
 </figure>`;
 }
