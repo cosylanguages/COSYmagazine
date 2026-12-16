@@ -1,0 +1,108 @@
+{
+  "id": "post-wonder-writing-contest-march-april-task-fr",
+  "slug": "wonder-writing-contest-march-april-task-fr",
+  "language": "fr",
+  "desk": "Words",
+  "section": "wonder_contest_showcase",
+  "format": "essay",
+  "level": "A2–B2",
+  "issue": {
+    "number": "Vol. 2027.03",
+    "title": "March–April",
+    "label": "Issue 03"
+  },
+  "date": "2027-04-01",
+  "title": "Concours d’écriture Wonder : cent mots pour un commencement",
+  "kicker": "CONCOURS D’ÉCRITURE WONDER · APPEL À TEXTES",
+  "dek": "Le concours rouvre pour le numéro de mars–avril avec la consigne donnée pour Recommencer : cent mots, dans la langue que vous apprenez, sur un commencement qui ne s’est pas passé comme prévu.",
+  "tags": [
+    "Concours d’écriture Wonder",
+    "Textes de lecteurs",
+    "Club de conversation",
+    "Mars–avril"
+  ],
+  "readingTime": 2,
+  "printOrder": 120,
+  "artDirection": {
+    "palette": [
+      "#0F6E56",
+      "#FAF7F2",
+      "#993C1D",
+      "#D97706"
+    ],
+    "fonts": {
+      "display": "Fraunces",
+      "text": "Commissioner",
+      "accent": "Caveat"
+    },
+    "layout": "magazine-spread",
+    "motif": "notebook-handwritten",
+    "seed": "wonder-writing-contest-march-april-task-fr",
+    "coverOverride": null
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Le concours d’écriture Wonder rouvre. La consigne est celle que nous avions donnée pour <em>Recommencer</em> : cent mots, dans la langue que vous apprenez, sur un commencement qui ne s’est pas passé comme prévu. Nous la gardons parce que c’est le test le plus court et le plus honnête que nous connaissions pour savoir si une langue a commencé à vous appartenir.",
+      "say": "Le concours d’écriture Wonder rouvre. La consigne est celle que nous avions donnée pour Recommencer : cent mots sur un commencement qui ne s’est pas passé comme prévu."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "La consigne"
+    },
+    {
+      "type": "paragraph",
+      "text": "Écrivez une centaine de mots dans la langue que vous apprenez. Racontez une première fois qui a mal tourné, ou de travers, ou mieux que prévu : un premier cours, un premier appel, un premier repas commandé dans une langue que vous ne vous faisiez pas confiance pour parler. Tenez-vous-en à un seul moment. Vous n’avez pas besoin d’une morale.",
+      "say": "Écrivez une centaine de mots dans la langue que vous apprenez. Racontez une première fois qui a mal tourné, ou de travers, ou mieux que prévu."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Ce que nous cherchons"
+    },
+    {
+      "type": "list-item",
+      "items": [
+        "**Un moment réel**, pas le résumé d’une année. Une scène, avec un lieu.",
+        "**Un objet ou une personne** que vous voyez encore quand vous fermez les yeux.",
+        "**Une phrase que vous diriez vraiment à voix haute**, même si vous l’avez mal dite sur le moment."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Comment participer"
+    },
+    {
+      "type": "list-item",
+      "items": [
+        "**Longueur :** 100 mots, à dix près. Le compte fait partie de l’exercice.",
+        "**Langue :** celle que vous apprenez, pas votre langue maternelle. N’importe laquelle des quatorze que nous publions.",
+        "**Envoyez votre texte à** ⚠ [adresse à confirmer] **avant le** ⚠ [date à confirmer].",
+        "**Indiquez :** votre niveau (A1–C2), votre prénom tel que vous voulez le voir imprimé, et une ligne disant que vous acceptez la publication."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Rien n’est publié sans autorisation écrite, et aucun texte n’est publié avec un nom de famille complet si vous ne le demandez pas. Le texte gagnant paraît dans le numéro suivant avec une note des éditeurs ; les textes finalistes sont lus au club de conversation, pas imprimés.",
+      "say": "Rien n’est publié sans autorisation écrite. Le texte gagnant paraît dans le numéro suivant ; les textes finalistes sont lus au club de conversation."
+    }
+  ],
+  "draft": true,
+  "status": "draft",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "Staged for Vol. 2027.03 (March–April), which has no theme or folder yet. The Issue 01 showcase was withdrawn because the winner's consent could not be verified; the task itself is carried over so the department does not disappear. ⚠ marks the submission address and the deadline, which the editor has to set before publishing.",
+    "ledger": {
+      "quotesVerified": "na",
+      "claimsAttributed": "na",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "done"
+    }
+  },
+  "translationOf": "wonder-writing-contest-march-april-task"
+}

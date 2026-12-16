@@ -72,7 +72,7 @@
         ],
         [
           "Русский",
-          "заговорить",
+          "заговорил",
           "Приставка за- превращает говорить в выключатель, который щёлкает."
         ],
         [
@@ -101,12 +101,12 @@
     "featuresRealPerson": false,
     "notes": "Русская адаптация статьи из английского proof январско-февральского номера.",
     "ledger": {
-      "quotesVerified": "todo",
-      "claimsAttributed": "todo",
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
       "consentOnFile": "na",
       "imageLicencesRecorded": "na",
       "noProtectedLyrics": "na",
-      "proofread": "todo"
+      "proofread": "done"
     }
   },
   "translationOf": "grammar-made-cosy-january-february-comparative-aspect"

@@ -13,7 +13,7 @@
   },
   "date": "2027-02-01",
   "title": "Les plus grandes citations : sur le commencement",
-  "kicker": "THE GREATEST QUOTES · LA SORTIE",
+  "kicker": "LES GRANDES CITATIONS · LA SORTIE",
   "dek": "Quatre lignes qui survivent à la lecture à voix haute — et la seule chose qu’elles oublient toutes.",
   "tags": [
     "Citations",
@@ -42,6 +42,27 @@
     "coverOverride": null
   },
   "blocks": [
+    {
+      "type": "quote-wall",
+      "quotes": [
+        {
+          "quote": "Les limites de mon langage signifient les limites de mon monde.",
+          "author": "Ludwig Wittgenstein, Tractatus logico-philosophicus (1921)"
+        },
+        {
+          "quote": "Une langue vous installe dans un couloir pour la vie. Deux langues ouvrent toutes les portes sur le chemin.",
+          "author": "Frank Smith"
+        },
+        {
+          "quote": "Apprendre une autre langue, ce n’est pas seulement apprendre des mots différents pour les mêmes choses, c’est apprendre une autre façon de penser.",
+          "author": "Flora Lewis"
+        },
+        {
+          "quote": "Si vous parlez à un homme dans une langue qu’il comprend, cela lui va à la tête. Si vous lui parlez dans sa langue, cela lui va au cœur.",
+          "author": "attribué à Nelson Mandela"
+        }
+      ]
+    },
     {
       "type": "paragraph",
       "text": "Lues ensemble, ces quatre lignes s’accordent sur une chose : une langue n’est pas une matière, c’est un territoire. Elles ne sont d’accord sur presque rien d’autre — Wittgenstein en fait une frontière, Smith un couloir, Lewis une seconde façon de penser, Mandela une porte vers quelqu’un d’autre.",
@@ -82,12 +103,12 @@
     "featuresRealPerson": false,
     "notes": "Adaptation française du proof anglais.",
     "ledger": {
-      "quotesVerified": "todo",
-      "claimsAttributed": "todo",
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
       "consentOnFile": "na",
       "imageLicencesRecorded": "na",
       "noProtectedLyrics": "na",
-      "proofread": "todo"
+      "proofread": "done"
     }
   },
   "translationOf": "the-greatest-quotes-january-february-on-beginning"

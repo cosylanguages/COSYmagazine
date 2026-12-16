@@ -13,7 +13,7 @@
   },
   "date": "2027-02-01",
   "title": "La Science au quotidien : pourquoi les cent premiers mots valent plus que les mille suivants",
-  "kicker": "SPEAKING CLUB · B1–C2 · OUVRE LE CAHIER DU TOP 100",
+  "kicker": "CLUB DE CONVERSATION · B1–C2 · OUVRE LE COIN DES MOTS",
   "dek": "La fréquence n’est pas un raccourci. C’est la forme de la langue, et c’est pourquoi la section de ce numéro se termine avec cent mots plutôt qu’un millier.",
   "tags": [
     "Science",
@@ -49,8 +49,8 @@
     },
     {
       "type": "paragraph",
-      "text": "C’est pourquoi la section qui suit imprime cent mots et non mille. Cent éléments bien choisis donnent à un débutant une vraie part du texte et de la parole quotidiens. Les mille suivants donnent un rendement plus faible pour beaucoup plus d’effort — et, surtout, ils retardent le moment où l’apprenant dit quelque chose à voix haute. La liste n’est pas un test. C’est un plancher.",
-      "say": "C’est pourquoi la section qui suit imprime cent mots et non mille. Cent éléments bien choisis donnent à un débutant une vraie part du texte et de la parole quotidiens. Les mille suivants donnent un rendement plus faible pour beaucoup plus d’effort — et, surtout, ils retardent le moment où l’apprenant dit quelque chose à voix haute. La liste n’est pas un test. C’est un plancher."
+      "text": "C’est pourquoi la section qui suit imprime cent mots et non mille. Cent éléments bien choisis donnent à un débutant une vraie part du texte et de la parole quotidiens. Les mille suivants donnent un rendement plus faible pour beaucoup plus d’effort — et, surtout, ils retardent le moment où l’apprenant dit quelque chose à voix haute. La liste n’est pas un test. C’est un minimum.",
+      "say": "C’est pourquoi la section qui suit imprime cent mots et non mille. Cent éléments bien choisis donnent à un débutant une vraie part du texte et de la parole quotidiens. Les mille suivants donnent un rendement plus faible pour beaucoup plus d’effort — et, surtout, ils retardent le moment où l’apprenant dit quelque chose à voix haute. La liste n’est pas un test. C’est un minimum."
     },
     {
       "type": "paragraph",
@@ -91,12 +91,12 @@
     "featuresRealPerson": false,
     "notes": "Adaptation française du proof anglais.",
     "ledger": {
-      "quotesVerified": "todo",
-      "claimsAttributed": "todo",
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
       "consentOnFile": "na",
       "imageLicencesRecorded": "na",
       "noProtectedLyrics": "na",
-      "proofread": "todo"
+      "proofread": "done"
     }
   },
   "translationOf": "keeping-up-with-science-january-february-first-hundred-words"

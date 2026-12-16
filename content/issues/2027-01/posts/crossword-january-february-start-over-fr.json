@@ -13,7 +13,7 @@
   },
   "date": "2027-02-01",
   "title": "Les mots croisés du Nouvel An : recommencer",
-  "kicker": "LE CROSSWORD THÉMATIQUE · A2–C1 · DOUBLE PAGE",
+  "kicker": "MOTS CROISÉS THÉMATIQUES · A2–C1 · DOUBLE PAGE",
   "dek": "Dix-huit mots pour un nouveau départ. Résolvez-le avec un partenaire, et gardez la clé à portée de main.",
   "tags": [
     "Crossword",
@@ -45,8 +45,8 @@
   "blocks": [
     {
       "type": "paragraph",
-      "text": "Remplissez la grille ensemble. Lisez chaque définition à voix haute, dites la réponse avant de l’écrire, et remarquez les mots que vous trustez déjà et ceux dont vous ne vous souvenez qu’à moitié.",
-      "say": "Remplissez la grille ensemble. Lisez chaque définition à voix haute, dites la réponse avant de l’écrire, et remarquez les mots que vous trustez déjà et ceux dont vous ne vous souvenez qu’à moitié."
+      "text": "Remplissez la grille ensemble. Lisez chaque définition à voix haute, dites la réponse avant de l’écrire, et remarquez les mots auxquels vous faites déjà confiance et ceux dont vous ne vous souvenez qu’à moitié.",
+      "say": "Remplissez la grille ensemble. Lisez chaque définition à voix haute, dites la réponse avant de l’écrire, et remarquez les mots auxquels vous faites déjà confiance et ceux dont vous ne vous souvenez qu’à moitié."
     },
     {
       "type": "paragraph",
@@ -94,7 +94,7 @@
         {
           "number": 10,
           "clue": "Ce qu’une nouvelle langue demande au cerveau — et pourquoi un départ tardif fonctionne encore",
-          "answer": "NEUROPLASTICITÉ"
+          "answer": "NEUROPLASTICITE"
         },
         {
           "number": 12,
@@ -118,7 +118,7 @@
         },
         {
           "number": 16,
-          "clue": "Pas un défaut ; un lieu d’où l’on vient",
+          "clue": "Pas un défaut ; un lieu d’où l’on vient",
           "answer": "ACCENT"
         },
         {
@@ -135,13 +135,13 @@
         },
         {
           "number": 3,
-          "clue": "Une promesse faite le 1er janvier : mieux vaut la garder petite et gentille",
-          "answer": "RÉSOLUTION"
+          "clue": "Une promesse faite le 1er janvier : mieux vaut la garder petite et gentille",
+          "answer": "RESOLUTION"
         },
         {
           "number": 5,
           "clue": "Une heure, une page, une idée",
-          "answer": "LEÇON"
+          "answer": "LECON"
         },
         {
           "number": 6,
@@ -155,18 +155,18 @@
         },
         {
           "number": 8,
-          "clue": "Ce qu’est l’apprentissage d’une langue, avant tout : un … fascinant",
+          "clue": "Ce qu’est l’apprentissage d’une langue, avant tout : un … fascinant",
           "answer": "VOYAGE"
         },
         {
           "number": 9,
           "clue": "Où vit un mot jusqu’à ce que vous le disiez à voix haute",
-          "answer": "MÉMOIRE"
+          "answer": "MEMOIRE"
         },
         {
           "number": 11,
           "clue": "La moitié de toute conversation, et celle que l’école saute",
-          "answer": "ÉCOUTER"
+          "answer": "ECOUTER"
         },
         {
           "number": 13,
@@ -178,8 +178,8 @@
     },
     {
       "type": "paragraph",
-      "text": "La clé est imprimée au bas de la grille. Essayez de ne pas regarder.",
-      "say": "La clé est imprimée au bas de la grille. Essayez de ne pas regarder."
+      "text": "La clé est imprimée au bas de la grille. Les accents sont omis, comme dans les mots croisés français. Essayez de ne pas regarder.",
+      "say": "La clé est imprimée au bas de la grille. Les accents sont omis, comme dans les mots croisés français. Essayez de ne pas regarder."
     }
   ],
   "draft": false,
@@ -189,12 +189,12 @@
     "featuresRealPerson": false,
     "notes": "Grille française construite à partir des réponses du proof anglais.",
     "ledger": {
-      "quotesVerified": "na",
-      "claimsAttributed": "na",
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
       "consentOnFile": "na",
       "imageLicencesRecorded": "na",
       "noProtectedLyrics": "na",
-      "proofread": "todo"
+      "proofread": "done"
     }
   },
   "translationOf": "crossword-january-february-start-over"

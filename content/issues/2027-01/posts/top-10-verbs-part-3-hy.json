@@ -6,14 +6,14 @@
   "desk": "Words",
   "section": "words_desk",
   "format": "list",
-  "level": "A1 / A2",
+  "level": "A1–A2",
   "issue": {
     "number": "Vol. 2027.01",
     "title": "Սկսել նորից",
     "label": "Համար 01"
   },
   "date": "2027-02-01",
-  "title": "Թոփ 10 հիմնական բայերը հայերենում, Մաս 3 (A1 / A2)",
+  "title": "Թոփ 10 հիմնական բայերը հայերենում, Մաս 3 (A1–A2)",
   "kicker": "ՀԱՅԵՐԵՆԻ ՈՒՂԵՑՈՒՅՑ — ՄԱՍ 3",
   "dek": "Բացահայտեք հաջորդ 10 կարևոր բայերը (ընտրել/գնել/վճարել, հիշել/մոռանալ, զգալ, հանդիպել, որոշել, գրել/կարդալ/տպագրել, ծախսել/վատնել, խաղալ, համաձայնել, ուղարկել/ստանալ): Խոնարհման աղյուսակները COSYtools-ում:",
   "tags": [
@@ -229,7 +229,7 @@
           "Rencontrer / Croiser",
           "Meet / Encounter",
           "Встречать / Знакомиться",
-          "Очрашу / Осрашыу / Тĕл пулма",
+          "Очрашу / Осрашыу / Тӗл пулма",
           "შეხვედრა / გაცნობა"
         ],
         [
@@ -253,7 +253,7 @@
           "Être d'accord / Disconvenir",
           "Agree / Disagree",
           "Соглашаться / Не соглашаться",
-          "Килешү / Килешеү / Килĕшме",
+          "Килешү / Килешеү / Килӗшме",
           "დათანხმება / უარყოფა"
         ]
       ]
@@ -261,7 +261,7 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "Քերականական կառուցվածքներ (A1 / A2)"
+      "text": "Քերականական կառուցվածքներ (A1–A2)"
     },
     {
       "type": "paragraph",
@@ -274,7 +274,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Մարզվեք [COSYpractice](https://cosylanguages.github.io/COSYpractice/)-ում, կարդացեք [Մաս 1-ը](top-10-verbs-hy.html), [Մաս 2-ը](top-10-verbs-part-2-hy.html) և [Մաս 3-ը](top-10-verbs-part-3-hy.html), իսկ խոնարհումները տեսեք [COSYtools](https://cosylanguages.github.io/COSYtools/)-ում:"
+      "text": "Մարզվեք [COSYpractice](https://cosylanguages.github.io/COSYpractice/)-ում, կարդացեք [Մաս 1-ը](top-10-verbs-hy.html), [Մաս 2-ը](top-10-verbs-part-2-hy.html), իսկ խոնարհումները տեսեք [COSYtools](https://cosylanguages.github.io/COSYtools/)-ում:"
     },
     {
       "type": "heading",
@@ -302,5 +302,18 @@
     }
   ],
   "draft": true,
-  "status": "in-review"
+  "status": "in-review",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "Structural audit only: no mistake card, no quiz and no example blocks, so the error-card engine the other editions carry is absent; prose needs a native speaker (see content/DRAFTS.md).",
+    "ledger": {
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "todo"
+    }
+  }
 }

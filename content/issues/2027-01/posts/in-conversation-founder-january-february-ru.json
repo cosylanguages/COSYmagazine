@@ -25,15 +25,15 @@
   "status": "published",
   "workflow": {
     "owner": "JY DM",
-    "featuresRealPerson": false,
+    "featuresRealPerson": true,
     "notes": "Founder/publisher material; no third-party consent ledger required.",
     "ledger": {
-      "quotesVerified": "todo",
-      "claimsAttributed": "todo",
-      "consentOnFile": "na",
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
+      "consentOnFile": "done",
       "imageLicencesRecorded": "na",
       "noProtectedLyrics": "na",
-      "proofread": "todo"
+      "proofread": "done"
     }
   },
   "artDirection": {
@@ -106,7 +106,7 @@
     },
     {
       "type": "pullquote",
-      "quote": "Изучение языка — это прежде всего увлекательное путешествие.",
+      "quote": "Плохой опыт заставляет нас сделать паузу, а это не самое лучшее, когда мы учим язык.",
       "attribution": "Джеймс (JY DM), основатель COSYlanguages",
       "say": "Изучение языка — это прежде всего увлекательное путешествие."
     },

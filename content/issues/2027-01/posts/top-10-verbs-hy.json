@@ -6,14 +6,14 @@
   "desk": "Words",
   "section": "words_desk",
   "format": "list",
-  "level": "A1 / A2",
+  "level": "A1–A2",
   "issue": {
     "number": "Vol. 2027.01",
     "title": "Սկսել նորից",
     "label": "Համար 01"
   },
   "date": "2027-02-01",
-  "title": "Հայերենի 10 հիմնական բայերը սկսնակների համար (A1 / A2)",
+  "title": "Հայերենի 10 հիմնական բայերը սկսնակների համար (A1–A2)",
   "kicker": "ՀԱՅԵՐԵՆԻ ՈՒՂԵՑՈՒՅՑ — ՄԱՍ 1 (ԸՆԴՀԱՆՈՒՐ 2 ՄԱՍ)",
   "dek": "Սովորեք առաջին 10 հիմնական բայերը (լինել, ունենալ, մտածել, իմանալ/ճանաչել, սիրել, ուզել, աշխատել/սովորել, գնալ, կարողանալ, ուտել/խմել)։ Խոնարհման աղյուսակները հասանելի են COSYtools-ում։",
   "tags": [
@@ -1066,7 +1066,7 @@
           "faire / fare / hacer / fazer",
           "do, make / machen, tun",
           "делать / κάνω / ober / անել",
-          "эшләү / эшләү / тăвасси",
+          "эшләү / эшләү / тӑвасси",
           "կետება (keteba)"
         ],
         [
@@ -1090,7 +1090,7 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "Քերականություն A1 / A2 մակարդակի համար"
+      "text": "Քերականություն A1–A2 մակարդակի համար"
     },
     {
       "type": "paragraph",
@@ -1103,7 +1103,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Կատարեք վարժություններ [COSYpractice](https://cosylanguages.github.io/COSYpractice/)-ում, կարդացեք [Մաս 1-ը](top-10-verbs-hy.html) և [Մաս 2-ը](top-10-verbs-part-2-hy.html), իսկ խոնարհման աղյուսակները տես [COSYtools](https://cosylanguages.github.io/COSYtools/)-ում։"
+      "text": "Կատարեք վարժություններ [COSYpractice](https://cosylanguages.github.io/COSYpractice/)-ում, կարդացեք [Մաս 2-ը](top-10-verbs-part-2-hy.html), իսկ խոնարհման աղյուսակները տես [COSYtools](https://cosylanguages.github.io/COSYtools/)-ում։"
     },
     {
       "type": "heading",
@@ -1131,5 +1131,18 @@
     }
   ],
   "draft": false,
-  "printOrder": 70
+  "printOrder": 70,
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "Structural audit only: no mistake card, no quiz and no example blocks, so the error-card engine the other editions carry is absent; prose needs a native speaker (see content/DRAFTS.md).",
+    "ledger": {
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "todo"
+    }
+  }
 }

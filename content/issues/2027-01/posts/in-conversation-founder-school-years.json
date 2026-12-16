@@ -13,7 +13,7 @@
   },
   "date": "2027-02-01",
   "title": "In Conversation: The Student Years — James on the Classroom He Came From",
-  "kicker": "SCHOOL MEMORIES DESK",
+  "kicker": "IN CONVERSATION · A2–C1 · SCHOOL MEMORIES",
   "dek": "Before he taught anyone, he was a teenager who loved English, skipped the subjects that bored him, and learned mostly what he wanted to learn. The founder’s own account of the language he was made to study, the pressure that arrived with every report card, the teachers who changed the temperature of the room, and the years he spent away before he came back. Interview by Alfinur M.",
   "tags": [
     "Founder",
@@ -25,15 +25,15 @@
   "status": "published",
   "workflow": {
     "owner": "JY DM",
-    "featuresRealPerson": false,
+    "featuresRealPerson": true,
     "notes": "Founder/publisher material; no third-party consent ledger required.",
     "ledger": {
-      "quotesVerified": "todo",
-      "claimsAttributed": "todo",
-      "consentOnFile": "na",
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
+      "consentOnFile": "done",
       "imageLicencesRecorded": "na",
       "noProtectedLyrics": "na",
-      "proofread": "todo"
+      "proofread": "done"
     }
   },
   "artDirection": {
@@ -170,7 +170,7 @@
     },
     {
       "type": "pullquote",
-      "quote": "The only real limit is your own brain and your own vision. The rest? We live on a small ball somewhere in the universe. Who cares? Enjoy life. Enjoy learning.",
+      "quote": "The only real limit is your own brain and your own vision. The rest? We live on a small ball somewhere in the universe. Who cares? Enjoy life. Enjoy learning. Enjoy the language.",
       "attribution": "James (JY DM), founder of COSYlanguages",
       "say": "The only real limit is your own brain and your own vision. The rest? We live on a small ball somewhere in the universe. Who cares? Enjoy life. Enjoy learning."
     },

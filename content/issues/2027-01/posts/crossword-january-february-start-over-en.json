@@ -105,8 +105,8 @@
         },
         {
           "number": 10,
-          "clue": "Half of every conversation, and the half schools skip",
-          "answer": "LISTEN"
+          "clue": "The skill every article in this issue asks you to use out loud",
+          "answer": "SPEAKING"
         },
         {
           "number": 14,
@@ -191,12 +191,12 @@
     "featuresRealPerson": false,
     "notes": "Crossword built from the English print proof. Grid regenerated to fit the 18 proof answers.",
     "ledger": {
-      "quotesVerified": "na",
-      "claimsAttributed": "na",
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
       "consentOnFile": "na",
       "imageLicencesRecorded": "na",
       "noProtectedLyrics": "na",
-      "proofread": "todo"
+      "proofread": "done"
     }
   },
   "translationOf": "crossword-january-february-start-over"

@@ -13,7 +13,7 @@
   },
   "date": "2027-02-01",
   "title": "Наблюдения COSYlanguages: язык Нового года",
-  "kicker": "COSYlanguages SIGHTINGS · A1–C1",
+  "kicker": "НАБЛЮДЕНИЯ COSYlanguages · A1–C1",
   "dek": "Где слова этого сезона встречаются в обычных местах: на витрине, на двери спортзала, у прилавка булочной, на открытке.",
   "tags": [
     "COSYlanguages Sightings",
@@ -28,12 +28,12 @@
     "featuresRealPerson": false,
     "notes": "Sightings по печатному proof «Начать заново», стр. 22.",
     "ledger": {
-      "quotesVerified": "na",
-      "claimsAttributed": "todo",
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
       "consentOnFile": "na",
       "imageLicencesRecorded": "na",
       "noProtectedLyrics": "na",
-      "proofread": "todo"
+      "proofread": "done"
     }
   },
   "artDirection": {
@@ -62,7 +62,7 @@
     },
     {
       "type": "heading",
-      "level": 2,
+      "level": 3,
       "text": "Что искать",
       "say": "Что искать"
     },
@@ -98,7 +98,7 @@
     },
     {
       "type": "heading",
-      "level": 2,
+      "level": 3,
       "text": "Ваши наблюдения",
       "say": "Ваши наблюдения"
     },

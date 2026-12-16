@@ -6,14 +6,14 @@
   "desk": "Words",
   "section": "words_desk",
   "format": "list",
-  "level": "A1 / A2",
+  "level": "A1–A2",
   "issue": {
     "number": "Vol. 2027.01",
     "title": "Empezar de nuevo",
     "label": "Número 01"
   },
   "date": "2027-02-01",
-  "title": "Los 10 verbos esenciales en español, Parte 3 (A1 / A2)",
+  "title": "Los 10 verbos esenciales en español, Parte 3 (A1–A2)",
   "kicker": "GUÍA DE ESPAÑOL — PARTE 3 DE 3",
   "dek": "Descubre los siguientes 10 verbos clave (elegir/comprar/pagar, recordar/olvidar, sentirse, conocer/encontrarse, decidir, escribir/leer/teclear, gastar/desperdiciar, jugar/tocar, estar de acuerdo/discrepar, enviar/recibir). Tablas de conjugación en COSYtools.",
   "tags": [
@@ -1541,7 +1541,7 @@
           "Rencontrer / Croiser",
           "Meet / Encounter",
           "Встречать / Знакомиться",
-          "Очрашу / Осрашыу / Тĕл пулма",
+          "Очрашу / Осрашыу / Тӗл пулма",
           "შეხვედრა / გაცნობა"
         ],
         [
@@ -1565,7 +1565,7 @@
           "Être d'accord / Disconvenir",
           "Agree / Disagree",
           "Соглашаться / Не соглашаться",
-          "Килешү / Килешеү / Килĕшме",
+          "Килешү / Килешеү / Килӗшме",
           "დათანხმება / უარყოფა"
         ]
       ]
@@ -1573,8 +1573,8 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "Estructuras gramaticales (A1 / A2)",
-      "say": "Estructuras gramaticales (A1 / A2)"
+      "text": "Estructuras gramaticales (A1–A2)",
+      "say": "Estructuras gramaticales (A1–A2)"
     },
     {
       "type": "list-item",
@@ -1645,7 +1645,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Practica en [COSYpractice](https://cosylanguages.github.io/COSYpractice/), lee la [Parte 1](top-10-verbs-es.html), la [Parte 2](top-10-verbs-part-2-es.html) y la [Parte 3](top-10-verbs-part-3-es.html), y consulta las conjugaciones en [COSYtools](https://cosylanguages.github.io/COSYtools/).",
+      "text": "Practica en [COSYpractice](https://cosylanguages.github.io/COSYpractice/), lee la [Parte 1](top-10-verbs-es.html) y la [Parte 2](top-10-verbs-part-2-es.html), y consulta las conjugaciones en [COSYtools](https://cosylanguages.github.io/COSYtools/).",
       "say": "Practica en COSYpractice, lee la Parte 1, la Parte 2 y la Parte 3, y consulta las conjugaciones en COSYtools."
     },
     {
@@ -1680,5 +1680,18 @@
     }
   ],
   "draft": true,
-  "status": "in-review"
+  "status": "in-review",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "",
+    "ledger": {
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "done"
+    }
+  }
 }

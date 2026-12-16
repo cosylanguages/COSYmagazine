@@ -242,6 +242,15 @@ changes; the JPEGs are committed and used by `og:image`.
   has to open at the top of one.
   `CROSSWORD_LABELS` covers eight languages; add labels before publishing a crossword in
   one of the others, or the chrome falls back to English.
+- The **Culinary Salon** is a recipe book: `presentation: "recipe-book"` plus one `recipe`
+  block per dish, and every recipe prints on its own page with the language it came from on
+  the left and the edition's language on the right. `build-issue-pdf.js` emits the masthead
+  and the menu first, then a page per recipe, so the sheet break is structural rather than a
+  `break-before` that multicol may drop. When `originLang` equals the edition language the
+  page prints one full-width column instead of the same recipe twice. The block renders an
+  `<hr class="page-break-hint">` so the flipbook would start a new page — but a recipe-book
+  article is not paginated at all (`data-recipe-book`), because a 580px flipbook page cannot
+  hold a recipe in two languages above reading size.
 
 ### Print pagination
 

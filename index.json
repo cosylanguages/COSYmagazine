@@ -1,8 +1,8 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-12-16T09:34:31.298Z",
+  "generatedAt": "2026-12-16T11:39:30.354Z",
   "stats": {
-    "totalPosts": 164,
+    "totalPosts": 161,
     "totalDesks": 13,
     "totalIssues": 7
   },
@@ -196,12 +196,12 @@
         "featuresRealPerson": false,
         "notes": "Built for the January–February 2027 issue from the English print proof.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "cosy-sightings-january-february-new-year"
@@ -221,7 +221,7 @@
       },
       "date": "2027-02-01",
       "title": "Observations COSYlanguages : la langue du Nouvel An",
-      "kicker": "COSYLANGUAGES SIGHTINGS · A1–C1",
+      "kicker": "OBSERVATIONS COSYlanguages · A1–C1",
       "dek": "Où les mots de la saison apparaissent dans des lieux ordinaires : une vitrine, une porte de salle de sport, un comptoir de boulangerie, une carte de vœux.",
       "tags": [
         "Sightings",
@@ -256,12 +256,12 @@
         "featuresRealPerson": false,
         "notes": "Adaptation française du proof anglais.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "cosy-sightings-january-february-new-year"
@@ -281,7 +281,7 @@
       },
       "date": "2027-02-01",
       "title": "Наблюдения COSYlanguages: язык Нового года",
-      "kicker": "COSYlanguages SIGHTINGS · A1–C1",
+      "kicker": "НАБЛЮДЕНИЯ COSYlanguages · A1–C1",
       "dek": "Где слова этого сезона встречаются в обычных местах: на витрине, на двери спортзала, у прилавка булочной, на открытке.",
       "tags": [
         "COSYlanguages Sightings",
@@ -296,12 +296,12 @@
         "featuresRealPerson": false,
         "notes": "Sightings по печатному proof «Начать заново», стр. 22.",
         "ledger": {
-          "quotesVerified": "na",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "artDirection": {
@@ -374,12 +374,12 @@
         "featuresRealPerson": false,
         "notes": "Crossword built from the English print proof. Grid regenerated to fit the 18 proof answers.",
         "ledger": {
-          "quotesVerified": "na",
-          "claimsAttributed": "na",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "crossword-january-february-start-over"
@@ -399,7 +399,7 @@
       },
       "date": "2027-02-01",
       "title": "Les mots croisés du Nouvel An : recommencer",
-      "kicker": "LE CROSSWORD THÉMATIQUE · A2–C1 · DOUBLE PAGE",
+      "kicker": "MOTS CROISÉS THÉMATIQUES · A2–C1 · DOUBLE PAGE",
       "dek": "Dix-huit mots pour un nouveau départ. Résolvez-le avec un partenaire, et gardez la clé à portée de main.",
       "tags": [
         "Crossword",
@@ -435,12 +435,12 @@
         "featuresRealPerson": false,
         "notes": "Grille française construite à partir des réponses du proof anglais.",
         "ledger": {
-          "quotesVerified": "na",
-          "claimsAttributed": "na",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "crossword-january-february-start-over"
@@ -475,12 +475,12 @@
         "featuresRealPerson": false,
         "notes": "Кроссворд по печатному proof «Начать заново», стр. 30–31. Сетка восстановлена из PDF; ключ совпадает с proof.",
         "ledger": {
-          "quotesVerified": "na",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "artDirection": {
@@ -528,7 +528,7 @@
         "January–February",
         "Start Over"
       ],
-      "readingTime": 10,
+      "readingTime": 13,
       "printOrder": 200,
       "artDirection": {
         "palette": [
@@ -554,15 +554,16 @@
         "featuresRealPerson": false,
         "notes": "Recipes from the English print proof. Not yet kitchen-tested.",
         "ledger": {
-          "quotesVerified": "na",
-          "claimsAttributed": "na",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
-      "translationOf": "culinary-salon-january-february"
+      "translationOf": "culinary-salon-january-february",
+      "presentation": "recipe-book"
     },
     {
       "id": "post-culinary-salon-january-february-fr",
@@ -589,7 +590,7 @@
         "Janvier–février",
         "Recommencer"
       ],
-      "readingTime": 12,
+      "readingTime": 14,
       "printOrder": 200,
       "artDirection": {
         "palette": [
@@ -615,15 +616,16 @@
         "featuresRealPerson": false,
         "notes": "Adaptation française du proof anglais. Recettes non testées en cuisine.",
         "ledger": {
-          "quotesVerified": "na",
-          "claimsAttributed": "na",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
-      "translationOf": "culinary-salon-january-february"
+      "translationOf": "culinary-salon-january-february",
+      "presentation": "recipe-book"
     },
     {
       "id": "post-culinary-salon-january-february",
@@ -649,19 +651,19 @@
         "Новый год",
         "Языки"
       ],
-      "readingTime": 9,
+      "readingTime": 11,
       "status": "published",
       "workflow": {
         "owner": "JY DM",
         "featuresRealPerson": false,
         "notes": "Кулинарный салон по печатному proof «Начать заново», стр. 26–29. Рецепты в proof помечены как черновики, не проверенные на кухне журнала.",
         "ledger": {
-          "quotesVerified": "na",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "artDirection": {
@@ -681,7 +683,8 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 200
+      "printOrder": 200,
+      "presentation": "recipe-book"
     },
     {
       "id": "post-debatable-relatable-january-february-school-or-you-fr",
@@ -698,7 +701,7 @@
       },
       "date": "2027-02-01",
       "title": "Débat & Vécu : l’école, ou vous ?",
-      "kicker": "SPEAKING CLUB · B1–C2 · OUVRE LA CONVERSATION ÉTUDIANTE",
+      "kicker": "CLUB DE CONVERSATION · B1–C2 · OUVRE LA CONVERSATION ÉTUDIANTE",
       "dek": "Deux positions défendables sur un même souvenir. Choisissez un camp, puis cherchez l’histoire en dessous.",
       "tags": [
         "Débat",
@@ -733,12 +736,12 @@
         "featuresRealPerson": false,
         "notes": "Adaptation française du proof anglais.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "debatable-relatable-january-february-school-or-you"
@@ -759,7 +762,7 @@
       "date": "2027-02-01",
       "title": "Спорно и близко: школа — или вы?",
       "kicker": "РАЗГОВОРНЫЙ КЛУБ · B1–C2 · ОТКРЫВАЕТ РАЗГОВОР СО СТУДЕНТОМ",
-      "dek": "Две защитимые позиции об одном воспоминании. Выберите сторону, а потом найдите историю под ней.",
+      "dek": "Две обоснованные позиции об одном воспоминании. Выберите сторону, а потом найдите историю под ней.",
       "tags": [
         "Спор",
         "Школа",
@@ -793,12 +796,12 @@
         "featuresRealPerson": false,
         "notes": "Русская адаптация статьи из английского proof.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "debatable-relatable-january-february-school-or-you"
@@ -853,12 +856,12 @@
         "featuresRealPerson": false,
         "notes": "Ported from the August 2026 issue into the January–February 2027 issue to match the English print proof.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
-          "consentOnFile": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       }
     },
@@ -913,12 +916,12 @@
         "featuresRealPerson": false,
         "notes": "Built for the January–February 2027 issue from the English print proof.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "editors-letter-january-february",
@@ -974,12 +977,12 @@
         "featuresRealPerson": false,
         "notes": "Adaptation française du proof anglais.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "editors-letter-january-february",
@@ -1000,7 +1003,7 @@
       },
       "date": "2027-02-01",
       "title": "Слово редактора",
-      "kicker": "L’ÉDITO · СЛОВО РЕДАКТОРА",
+      "kicker": "ПИСЬМО РЕДАКТОРА",
       "dek": "Письмо от редактора: почему первый номер начинается с нового года, с начал и с вопроса, который многие взрослые носят с собой со школы.",
       "tags": [
         "Слово редактора",
@@ -1015,12 +1018,12 @@
         "featuresRealPerson": false,
         "notes": "Founder/publisher material; no third-party consent ledger required.",
         "ledger": {
-          "quotesVerified": "na",
-          "claimsAttributed": "na",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "artDirection": {
@@ -1098,12 +1101,12 @@
         "featuresRealPerson": false,
         "notes": "Adaptation française du proof anglais.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "grammar-made-cosy-january-february-comparative-aspect"
@@ -1158,12 +1161,12 @@
         "featuresRealPerson": false,
         "notes": "Русская адаптация статьи из английского proof январско-февральского номера.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "grammar-made-cosy-january-february-comparative-aspect"
@@ -1219,12 +1222,12 @@
         "featuresRealPerson": false,
         "notes": "Built for the January–February 2027 issue from the English print proof.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       }
     },
@@ -1278,12 +1281,12 @@
         "featuresRealPerson": false,
         "notes": "January–February adaptation of the Wonder column from the English proof.",
         "ledger": {
-          "quotesVerified": "na",
-          "claimsAttributed": "na",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "i-couldnt-help-but-wonder-january-february-who-decided"
@@ -1302,8 +1305,8 @@
         "label": "Numéro 01"
       },
       "date": "2027-02-01",
-      "title": "Je ne peux pas m’empêcher de me demander : qui a décidé que vous étiez mauvais en langues ?",
-      "kicker": "JE NE PEUX PAS M’EMPÊCHER DE ME DEMANDER · B1–C2 · OUVRE LA CONVERSATION DU FONDATEUR",
+      "title": "Et là je m’intéresse : qui a décidé que vous étiez mauvais en langues ?",
+      "kicker": "ET LÀ JE M’INTÉRESSE · B1–C2 · OUVRE LA CONVERSATION DU FONDATEUR",
       "dek": "Apprendre une langue, c’est des hauts et des bas, et derrière beaucoup d’entre eux se tient une même peur : que quelqu’un nous juge. Ce numéro demande d’où vient ce juge.",
       "tags": [
         "Chronique Wonder",
@@ -1338,12 +1341,12 @@
         "featuresRealPerson": false,
         "notes": "Adaptation française de la chronique Wonder du proof anglais.",
         "ledger": {
-          "quotesVerified": "na",
-          "claimsAttributed": "na",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "i-couldnt-help-but-wonder-january-february-who-decided"
@@ -1363,7 +1366,7 @@
       },
       "date": "2027-02-01",
       "title": "Не могу не спросить: кто решил, что языки — не для вас?",
-      "kicker": "РАЗГОВОРНЫЙ КЛУБ · B1–C2 · ОТКРЫВАЕТ БЕСЕДУ С ОСНОВАТЕЛЕМ",
+      "kicker": "НЕ МОГУ НЕ СПРОСИТЬ · B1–C2 · ОТКРЫВАЕТ БЕСЕДУ С ОСНОВАТЕЛЕМ",
       "dek": "Изучение языка — это взлёты и падения, и за многими из них стоит один страх: что нас кто-то оценивает. Этот номер спрашивает, откуда взялся этот судья.",
       "tags": [
         "Разговорный клуб",
@@ -1378,12 +1381,12 @@
         "featuresRealPerson": false,
         "notes": "Русская колонка-открытие по печатному proof «Начать заново». Текст сверен с PDF, стр. 2–4.",
         "ledger": {
-          "quotesVerified": "na",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "artDirection": {
@@ -1420,7 +1423,7 @@
       },
       "date": "2027-02-01",
       "title": "Détective des expressions : l’affaire du recommencement",
-      "kicker": "IDIOM DETECTIVE · B1–C2",
+      "kicker": "DÉTECTIVE DES EXPRESSIONS · B1–C2",
       "dek": "Cinq langues, cinq façons de dire « retour au départ » — et le détail que chacune cache.",
       "tags": [
         "Idiomes",
@@ -1455,12 +1458,12 @@
         "featuresRealPerson": false,
         "notes": "Adaptation française du proof anglais.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "idiom-detective-january-february-beginning-again"
@@ -1480,7 +1483,7 @@
       },
       "date": "2027-02-01",
       "title": "Детектив идиом: дело о начале заново",
-      "kicker": "IDIOM DETECTIVE · B1–C2",
+      "kicker": "ДЕТЕКТИВ ИДИОМ · B1–C2",
       "dek": "Пять языков, пять способов сказать «снова с начала» — и одна деталь, которую каждый скрывает.",
       "tags": [
         "Идиомы",
@@ -1515,12 +1518,12 @@
         "featuresRealPerson": false,
         "notes": "Русская адаптация статьи из английского proof.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "idiom-detective-january-february-beginning-again"
@@ -1574,12 +1577,12 @@
         "featuresRealPerson": false,
         "notes": "Ported from the August 2026 issue into the January–February 2027 issue to match the English print proof.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
-          "consentOnFile": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       }
     },
@@ -1598,7 +1601,7 @@
       },
       "date": "2027-02-01",
       "title": "Si vous étiez le professeur d’une salle d’adultes effrayés",
-      "kicker": "SPEAKING CLUB · B1–C2 · OUVRE LA CONVERSATION ENSEIGNANTE",
+      "kicker": "CLUB DE CONVERSATION · B1–C2 · OUVRE LA CONVERSATION ENSEIGNANTE",
       "dek": "Une hypothèse qui mord : quatre-vingt-dix minutes, douze adultes, et une salle qui a déjà décidé de ne pas parler.",
       "tags": [
         "Enseignement",
@@ -1633,12 +1636,12 @@
         "featuresRealPerson": false,
         "notes": "Adaptation française du proof anglais.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "if-you-were-january-february-teacher-of-frightened-adults"
@@ -1693,12 +1696,12 @@
         "featuresRealPerson": false,
         "notes": "Русская адаптация статьи из английского proof.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "if-you-were-january-february-teacher-of-frightened-adults"
@@ -1753,12 +1756,12 @@
         "featuresRealPerson": false,
         "notes": "Ported from the August 2026 issue into the January–February 2027 issue to match the English print proof.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
-          "consentOnFile": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       }
     },
@@ -1777,8 +1780,8 @@
         "label": "Numéro 01"
       },
       "date": "2027-02-01",
-      "title": "Entretien : la salle du professeur — les dix premières minutes",
-      "kicker": "LE CAHIER DE L’ENSEIGNANT",
+      "title": "Entretien : la salle du professeur — les dix premières minutes",
+      "kicker": "ENTRETIEN · A2–C1 · LE CAHIER DE L’ENSEIGNANT",
       "dek": "L’entretien avec le fondateur demandait pourquoi les adultes se figent devant la porte de la classe. Celui-ci demande ce que fait un professeur une fois la porte fermée : lire une salle, que faire quand un groupe se raidit, quand corriger et quand ne rien dire, et pourquoi la méthode doit changer de forme pour un adolescent de seize ans, un parent fatigué et une personne de soixante-dix ans. Entretien par Alfinur M.",
       "tags": [
         "Fondateur",
@@ -1790,15 +1793,15 @@
       "status": "published",
       "workflow": {
         "owner": "JY DM",
-        "featuresRealPerson": false,
+        "featuresRealPerson": true,
         "notes": "Founder/publisher material; no third-party consent ledger required.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
-          "consentOnFile": "na",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "done",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "artDirection": {
@@ -1836,7 +1839,7 @@
       },
       "date": "2027-02-01",
       "title": "Беседа: учительская комната — первые десять минут",
-      "kicker": "УЧИТЕЛЬСКИЙ СТОЛ",
+      "kicker": "БЕСЕДА · A2–C1 · УЧИТЕЛЬСКИЙ СТОЛ",
       "dek": "Беседа с основателем спрашивала, почему взрослые замирают у двери класса. Эта беседа спрашивает, что делает учитель, когда дверь уже закрыта: как читать класс, что делать, когда группа зажимается, когда исправлять и когда молчать, и почему метод должен менять форму для шестнадцатилетнего подростка, уставшего родителя и семидесятилетнего человека. Беседу вела Алфинур М.",
       "tags": [
         "Основатель",
@@ -1848,15 +1851,15 @@
       "status": "published",
       "workflow": {
         "owner": "JY DM",
-        "featuresRealPerson": false,
+        "featuresRealPerson": true,
         "notes": "Founder/publisher material; no third-party consent ledger required.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
-          "consentOnFile": "na",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "done",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "artDirection": {
@@ -1893,7 +1896,7 @@
       },
       "date": "2027-02-01",
       "title": "In Conversation: The Teacher’s Room — The First Ten Minutes",
-      "kicker": "THE TEACHING DESK",
+      "kicker": "IN CONVERSATION · A2–C1 · THE TEACHING DESK",
       "dek": "The founder interview asked why adults freeze at the classroom door. This one asks what a teacher does about it once the door is closed: reading a room, what to do when a group goes stiff, when to correct and when to say nothing, and why the method has to change shape for a sixteen-year-old, a tired parent and a seventy-year-old. Interview by Alfinur M.",
       "tags": [
         "Founder",
@@ -1905,15 +1908,15 @@
       "status": "published",
       "workflow": {
         "owner": "JY DM",
-        "featuresRealPerson": false,
+        "featuresRealPerson": true,
         "notes": "Founder/publisher material; no third-party consent ledger required.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
-          "consentOnFile": "na",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "done",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "artDirection": {
@@ -1951,7 +1954,7 @@
       },
       "date": "2027-02-01",
       "title": "Entretien avec James : bad trips, nouveaux départs et pourquoi nous avons créé ce magazine",
-      "kicker": "ENTRETIEN · A2–C1 · ENTRETIEN AVEC LE FONDATEUR",
+      "kicker": "ENTRETIEN · A2–C1 · AVEC LE FONDATEUR",
       "dek": "Nous avons posé au fondateur de COSYlanguages la question qui ouvre ce numéro, et lui avons demandé pourquoi une simple idée de blog est devenue un magazine.",
       "tags": [
         "Fondateur",
@@ -1963,15 +1966,15 @@
       "status": "published",
       "workflow": {
         "owner": "JY DM",
-        "featuresRealPerson": false,
+        "featuresRealPerson": true,
         "notes": "Founder/publisher material; no third-party consent ledger required.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
-          "consentOnFile": "na",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "done",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "artDirection": {
@@ -2020,15 +2023,15 @@
       "status": "published",
       "workflow": {
         "owner": "JY DM",
-        "featuresRealPerson": false,
+        "featuresRealPerson": true,
         "notes": "Founder/publisher material; no third-party consent ledger required.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
-          "consentOnFile": "na",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "done",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "artDirection": {
@@ -2078,15 +2081,15 @@
       "status": "published",
       "workflow": {
         "owner": "JY DM",
-        "featuresRealPerson": false,
+        "featuresRealPerson": true,
         "notes": "Founder/publisher material; no third-party consent ledger required.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
-          "consentOnFile": "na",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "done",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "artDirection": {
@@ -2123,8 +2126,8 @@
         "label": "Numéro 01"
       },
       "date": "2027-02-01",
-      "title": "Entretien : les années d’école — James sur la classe d’où il vient",
-      "kicker": "CAHIER DES SOUVENIRS D’ÉCOLE",
+      "title": "Entretien : les années d’école — James sur la classe d’où il vient",
+      "kicker": "ENTRETIEN · A2–C1 · SOUVENIRS D’ÉCOLE",
       "dek": "Avant d’enseigner à quiconque, il était un adolescent qui aimait l’anglais, séchait les matières qui l’ennuyaient et apprenait surtout ce qu’il voulait apprendre. Le récit du fondateur sur la langue qu’on lui a fait étudier, la pression qui arrivait avec chaque bulletin, les professeurs qui ont changé la température de la pièce, et les années passées loin des langues avant son retour. Entretien par Alfinur M.",
       "tags": [
         "Fondateur",
@@ -2136,15 +2139,15 @@
       "status": "published",
       "workflow": {
         "owner": "JY DM",
-        "featuresRealPerson": false,
+        "featuresRealPerson": true,
         "notes": "Founder/publisher material; no third-party consent ledger required.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
-          "consentOnFile": "na",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "done",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "artDirection": {
@@ -2182,7 +2185,7 @@
       },
       "date": "2027-02-01",
       "title": "Беседа: школьные годы — Джеймс о классе, из которого он вышел",
-      "kicker": "ШКОЛЬНЫЕ ВОСПОМИНАНИЯ",
+      "kicker": "БЕСЕДА · A2–C1 · ШКОЛЬНЫЕ ВОСПОМИНАНИЯ",
       "dek": "До того как он кого-то учил, он был подростком, который любил английский, прогуливал скучные предметы и учил в основном то, что хотел. Рассказ основателя о языке, который ему пришлось учить, о давлении, приходившем с каждым табелем, об учителях, которые изменили температуру в комнате, и о годах вне языков до возвращения. Беседу вела Алфинур М.",
       "tags": [
         "Основатель",
@@ -2194,15 +2197,15 @@
       "status": "published",
       "workflow": {
         "owner": "JY DM",
-        "featuresRealPerson": false,
+        "featuresRealPerson": true,
         "notes": "Founder/publisher material; no third-party consent ledger required.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
-          "consentOnFile": "na",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "done",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "artDirection": {
@@ -2239,7 +2242,7 @@
       },
       "date": "2027-02-01",
       "title": "In Conversation: The Student Years — James on the Classroom He Came From",
-      "kicker": "SCHOOL MEMORIES DESK",
+      "kicker": "IN CONVERSATION · A2–C1 · SCHOOL MEMORIES",
       "dek": "Before he taught anyone, he was a teenager who loved English, skipped the subjects that bored him, and learned mostly what he wanted to learn. The founder’s own account of the language he was made to study, the pressure that arrived with every report card, the teachers who changed the temperature of the room, and the years he spent away before he came back. Interview by Alfinur M.",
       "tags": [
         "Founder",
@@ -2251,15 +2254,15 @@
       "status": "published",
       "workflow": {
         "owner": "JY DM",
-        "featuresRealPerson": false,
+        "featuresRealPerson": true,
         "notes": "Founder/publisher material; no third-party consent ledger required.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
-          "consentOnFile": "na",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "done",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "artDirection": {
@@ -2296,7 +2299,7 @@
       },
       "date": "2027-02-01",
       "title": "La Science au quotidien : pourquoi les cent premiers mots valent plus que les mille suivants",
-      "kicker": "SPEAKING CLUB · B1–C2 · OUVRE LE CAHIER DU TOP 100",
+      "kicker": "CLUB DE CONVERSATION · B1–C2 · OUVRE LE COIN DES MOTS",
       "dek": "La fréquence n’est pas un raccourci. C’est la forme de la langue, et c’est pourquoi la section de ce numéro se termine avec cent mots plutôt qu’un millier.",
       "tags": [
         "Science",
@@ -2331,12 +2334,12 @@
         "featuresRealPerson": false,
         "notes": "Adaptation française du proof anglais.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "keeping-up-with-science-january-february-first-hundred-words"
@@ -2356,7 +2359,7 @@
       },
       "date": "2027-02-01",
       "title": "Наука рядом: почему первые сто слов стоят больше следующих тысячи",
-      "kicker": "РАЗГОВОРНЫЙ КЛУБ · B1–C2 · ОТКРЫВАЕТ СТОЛ TOP 100",
+      "kicker": "РАЗГОВОРНЫЙ КЛУБ · B1–C2 · ОТКРЫВАЕТ СТОЛ СЛОВ",
       "dek": "Частотность — не короткий путь. Это форма языка, и поэтому раздел этого номера заканчивается сотней слов, а не тысячей.",
       "tags": [
         "Наука",
@@ -2391,12 +2394,12 @@
         "featuresRealPerson": false,
         "notes": "Русская адаптация статьи из английского proof.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "keeping-up-with-science-january-february-first-hundred-words"
@@ -2451,12 +2454,12 @@
         "featuresRealPerson": false,
         "notes": "Ported from the August 2026 issue into the January–February 2027 issue to match the English print proof.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
-          "consentOnFile": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       }
     },
@@ -2475,8 +2478,8 @@
       },
       "date": "2027-02-01",
       "title": "L’Esprit en question : l’imposteur au tableau",
-      "kicker": "SPEAKING CLUB · B1–C2 · OUVRE LE CAHIER DES MOTS",
-      "dek": "Pourquoi le premier jour d’un cours de langue ressemble à une imposture — et ce que le cahier qui suit est construit pour y faire.",
+      "kicker": "CLUB DE CONVERSATION · B1–C2 · OUVRE LE COIN DES MOTS",
+      "dek": "Pourquoi le premier jour d’un cours de langue ressemble à une imposture — et comment le cahier qui suit y répond.",
       "tags": [
         "Psychologie",
         "Imposteur",
@@ -2510,12 +2513,12 @@
         "featuresRealPerson": false,
         "notes": "Adaptation française du proof anglais.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "mind-matters-january-february-imposter-at-the-front"
@@ -2570,12 +2573,12 @@
         "featuresRealPerson": false,
         "notes": "Русская адаптация статьи из английского proof.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "mind-matters-january-february-imposter-at-the-front"
@@ -2630,12 +2633,12 @@
         "featuresRealPerson": false,
         "notes": "Ported from the August 2026 issue into the January–February 2027 issue to match the English print proof.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
-          "consentOnFile": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       }
     },
@@ -2654,7 +2657,7 @@
       },
       "date": "2027-02-01",
       "title": "Ma vie avec et sans : les idiomes",
-      "kicker": "SPEAKING CLUB · B1–C2 · OUVRE IDIOM DETECTIVE ET COSYLANGUAGES SIGHTINGS",
+      "kicker": "CLUB DE CONVERSATION · B1–C2 · OUVRE LE DÉTECTIVE DES EXPRESSIONS ET LES OBSERVATIONS COSYlanguages",
       "dek": "Avec eux, vous sonnez comme une personne. Sans eux, vous sonnez comme un guide de conversation très bien élevé.",
       "tags": [
         "Idiomes",
@@ -2663,7 +2666,7 @@
         "Janvier–février",
         "Recommencer"
       ],
-      "readingTime": 3,
+      "readingTime": 4,
       "printOrder": 150,
       "artDirection": {
         "palette": [
@@ -2689,12 +2692,12 @@
         "featuresRealPerson": false,
         "notes": "Adaptation française du proof anglais.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "my-life-with-without-january-february-idioms"
@@ -2714,7 +2717,7 @@
       },
       "date": "2027-02-01",
       "title": "Моя жизнь с идиомами и без них",
-      "kicker": "РАЗГОВОРНЫЙ КЛУБ · B1–C2 · ОТКРЫВАЕТ IDIOM DETECTIVE И COSYLANGUAGES SIGHTINGS",
+      "kicker": "РАЗГОВОРНЫЙ КЛУБ · B1–C2 · ОТКРЫВАЕТ ДЕТЕКТИВА ИДИОМ И НАБЛЮДЕНИЯ COSYlanguages",
       "dek": "С ними вы звучите как человек. Без них — как очень воспитанный разговорник.",
       "tags": [
         "Идиомы",
@@ -2749,12 +2752,12 @@
         "featuresRealPerson": false,
         "notes": "Русская адаптация статьи из английского proof.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "my-life-with-without-january-february-idioms"
@@ -2809,12 +2812,12 @@
         "featuresRealPerson": false,
         "notes": "Ported from the August 2026 issue into the January–February 2027 issue to match the English print proof.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
-          "consentOnFile": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       }
     },
@@ -2823,7 +2826,7 @@
       "slug": "test-yourself-january-february-take-away-fr",
       "language": "fr",
       "desk": "Words",
-      "section": "words_desk",
+      "section": "test_yourself",
       "format": "quiz",
       "level": "A2–C1",
       "issue": {
@@ -2868,12 +2871,12 @@
         "featuresRealPerson": false,
         "notes": "Adaptation française du proof anglais.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "test-yourself-january-february-take-away"
@@ -2883,7 +2886,7 @@
       "slug": "test-yourself-january-february-take-away-ru",
       "language": "ru",
       "desk": "Words",
-      "section": "words_desk",
+      "section": "test_yourself",
       "format": "quiz",
       "level": "A2–C1",
       "issue": {
@@ -2928,12 +2931,12 @@
         "featuresRealPerson": false,
         "notes": "Русская адаптация статьи из английского proof январско-февральского номера.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "test-yourself-january-february-take-away"
@@ -2943,7 +2946,7 @@
       "slug": "test-yourself-january-february-take-away",
       "language": "en",
       "desk": "Words",
-      "section": "words_desk",
+      "section": "test_yourself",
       "format": "quiz",
       "level": "A2–C1",
       "issue": {
@@ -2989,12 +2992,12 @@
         "featuresRealPerson": false,
         "notes": "Built for the January–February 2027 issue from the English print proof.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       }
     },
@@ -3013,7 +3016,7 @@
       },
       "date": "2027-02-01",
       "title": "Les plus grandes citations : sur le commencement",
-      "kicker": "THE GREATEST QUOTES · LA SORTIE",
+      "kicker": "LES GRANDES CITATIONS · LA SORTIE",
       "dek": "Quatre lignes qui survivent à la lecture à voix haute — et la seule chose qu’elles oublient toutes.",
       "tags": [
         "Citations",
@@ -3022,7 +3025,7 @@
         "Janvier–février",
         "Recommencer"
       ],
-      "readingTime": 3,
+      "readingTime": 4,
       "printOrder": 180,
       "artDirection": {
         "palette": [
@@ -3048,12 +3051,12 @@
         "featuresRealPerson": false,
         "notes": "Adaptation française du proof anglais.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "the-greatest-quotes-january-february-on-beginning"
@@ -3073,7 +3076,7 @@
       },
       "date": "2027-02-01",
       "title": "Великие цитаты: о начале",
-      "kicker": "THE GREATEST QUOTES · ФИНАЛ",
+      "kicker": "ВЕЛИКИЕ ЦИТАТЫ · ФИНАЛ",
       "dek": "Четыре строки, которые выдерживают чтение вслух, — и одна вещь, которую все они опускают.",
       "tags": [
         "Цитаты",
@@ -3082,7 +3085,7 @@
         "Январь–февраль",
         "Начать заново"
       ],
-      "readingTime": 2,
+      "readingTime": 3,
       "printOrder": 180,
       "artDirection": {
         "palette": [
@@ -3108,12 +3111,12 @@
         "featuresRealPerson": false,
         "notes": "Русская адаптация статьи из английского proof.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "the-greatest-quotes-january-february-on-beginning"
@@ -3167,12 +3170,12 @@
         "featuresRealPerson": false,
         "notes": "Ported from the August 2026 issue into the January–February 2027 issue to match the English print proof.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
-          "consentOnFile": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       }
     },
@@ -3227,12 +3230,12 @@
         "featuresRealPerson": false,
         "notes": "Built for the January–February 2027 issue from the English print proof.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "the-months-list-january-february"
@@ -3253,7 +3256,7 @@
       "date": "2027-02-01",
       "title": "La liste du mois : un film, une chanson, un livre",
       "kicker": "SALON CULTUREL · A2–C1",
-      "dek": "Trois choses à emporter dans une nouvelle année : un film sur un jour qui recommence chaque matin, une chanson en écossais chantée à minuit, et un mémoire sur l’apprentissage d’une vie dans une nouvelle langue.",
+      "dek": "Trois choses à emporter dans une nouvelle année : un film sur un jour qui recommence chaque matin, une chanson en écossais chantée à minuit, et un récit sur l’apprentissage d’une vie dans une nouvelle langue.",
       "tags": [
         "Salon culturel",
         "Film",
@@ -3288,12 +3291,12 @@
         "featuresRealPerson": false,
         "notes": "Adaptation française du proof anglais.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "the-months-list-january-february"
@@ -3329,12 +3332,12 @@
         "featuresRealPerson": false,
         "notes": "Культурный салон по печатному proof «Начать заново», стр. 23–24. Проверить даты, метаданные фильма и песни, права на цитаты.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "artDirection": {
@@ -3364,14 +3367,14 @@
       "desk": "Words",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Яңынан башлау",
         "label": "Номер 01"
       },
       "date": "2027-02-01",
-      "title": "Башҡорт теле буйынса иң мөһим 10 ҡылым (A1 / A2)",
+      "title": "Башҡорт теле буйынса иң мөһим 10 ҡылым (A1–A2)",
       "kicker": "БАШҠОРТ ТЕЛЕ МӘҒАРИФЫ — 1-СЕ ӨЛӨШ (БАРАЛЫҒЫ 2 ӨЛӨШ)",
       "dek": "Төп 10 ҡылымды өйрәнегеҙ (булыу, бар булыу, уйлау, белеү, яратыу/оҡшатыу, теләү, эшләү/уҡыу/өйрәнеү, барыу, булдырыу/алыу, ашау/эсеү). Ҡылымдарҙы үҙгәртеү таблицалары COSYtools битендә.",
       "tags": [
@@ -3399,7 +3402,20 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 70
+      "printOrder": 70,
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Structural audit only: no mistake card, no quiz and no example blocks, so the error-card engine the other editions carry is absent; prose needs a native speaker (see content/DRAFTS.md).",
+        "ledger": {
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      }
     },
     {
       "id": "post-top-10-verbs-br",
@@ -3409,14 +3425,14 @@
       "desk": "Words",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Kregiñ en-dro",
         "label": "Niverenn 01"
       },
       "date": "2027-02-01",
-      "title": "Ar 10 verb pennañ e brezhoneg evit ar re dhazerañ (A1 / A2)",
+      "title": "Ar 10 verb pennañ e brezhoneg evit ar re dhazerañ (A1–A2)",
       "kicker": "KAVLEVR BREZHONEG — RANN 1 EUS 2",
       "dek": "Deskit ar 10 verb pennañ e brezhoneg (bezañ, kaout, soñjal, gouzout/anavezout, plijout, c'hoant kaout, labourat/studiñ/deskiñ, mont, gallout, debriñ/evañ). Taolennoù conjugazhon war COSYtools.",
       "tags": [
@@ -3444,7 +3460,20 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 70
+      "printOrder": 70,
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Structural audit only: no mistake card, no quiz and no example blocks, so the error-card engine the other editions carry is absent; prose needs a native speaker (see content/DRAFTS.md).",
+        "ledger": {
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      }
     },
     {
       "id": "post-top-10-verbs-cv",
@@ -3454,14 +3483,14 @@
       "desk": "Words",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Ҫӗнӗрен пуҫла",
         "label": "Номер 01"
       },
       "date": "2027-02-01",
-      "title": "Чӑваш чӗлхинчи чи кирлӗ 10 глагол (A1 / A2)",
+      "title": "Чӑваш чӗлхинчи чи кирлӗ 10 глагол (A1–A2)",
       "kicker": "ЧӐВАШ ЧӖЛХИН СУМЛӐ ГИДӖ — 1-МӖШ ПАЙ (ПӖТӖМПЕ 2 ПАЙ)",
       "dek": "Тӗп 10 глагола вӗренӗр (пулма, пур пулма, шухӑшлама, пӗлме, кӑмӑллама, тӑвас килме, ӗҫлеме/вӗренме, кайма, пултарасси, ҫиме/ӗҫме). Глагол формисен таблицисем COSYtools битенче.",
       "tags": [
@@ -3489,7 +3518,20 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 70
+      "printOrder": 70,
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Structural audit only: no mistake card, no quiz and no example blocks, so the error-card engine the other editions carry is absent; prose needs a native speaker (see content/DRAFTS.md).",
+        "ledger": {
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      }
     },
     {
       "id": "post-top-10-verbs-de",
@@ -3499,14 +3541,14 @@
       "desk": "Words",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Neu anfangen",
         "label": "Ausgabe 01"
       },
       "date": "2027-02-01",
-      "title": "Die 10 wichtigsten Verben im Deutschen für Anfänger (A1 / A2)",
+      "title": "Die 10 wichtigsten Verben im Deutschen für Anfänger (A1–A2)",
       "kicker": "DEUTSCHER VERBEN-LEITFADEN — TEIL 1 VON 2",
       "dek": "Lernen Sie die ersten 10 Grundverben im Deutschen (sein, haben, denken, wissen/kennen, mögen/gefallen, wollen/möchte, arbeiten/studieren/lernen, gehen, können, essen/trinken). Konjugationstabellen sind auf COSYtools abrufbar.",
       "tags": [
@@ -3534,7 +3576,20 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 70
+      "printOrder": 70,
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "",
+        "ledger": {
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "done"
+        }
+      }
     },
     {
       "id": "post-top-10-verbs-el",
@@ -3544,14 +3599,14 @@
       "desk": "Words",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Ξεκινώ από την αρχή",
         "label": "Τεύχος 01"
       },
       "date": "2027-02-01",
-      "title": "Τα 10 Βασικά Ρήματα στην Ελληνική Γλώσσα για Αρχάριους (A1 / A2)",
+      "title": "Τα 10 Βασικά Ρήματα στην Ελληνική Γλώσσα για Αρχάριους (A1–A2)",
       "kicker": "ΟΔΗΓΟΣ ΕΛΛΗΝΙΚΩΝ — ΜΕΡΟΣ 1 ΑΠΟ 2",
       "dek": "Μάθετε τα πρώτα 10 βασικά ρήματα (είμαι, έχω, νομίζω/σκέφτομαι, ξέρω/γνωρίζω, μου αρέσει/αγαπώ, θέλω/θα ήθελα, δουλεύω/σπουδάζω/μαθαίνω, πηγαίνω/πάω, μπορώ, τρώω/πίνω). Πίνακες κλίσης στο COSYtools.",
       "tags": [
@@ -3579,7 +3634,20 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 70
+      "printOrder": 70,
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "",
+        "ledger": {
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "done"
+        }
+      }
     },
     {
       "id": "post-top-10-verbs-en",
@@ -3589,14 +3657,14 @@
       "desk": "Words",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Start Over",
         "label": "Issue 01"
       },
       "date": "2027-02-01",
-      "title": "Top 10 Essential English Verbs for Absolute Beginners (A1 / A2 Master Guide)",
+      "title": "Top 10 Essential English Verbs for Absolute Beginners (A1–A2)",
       "kicker": "ENGLISH CORE GUIDE — PART 1 OF 2",
       "dek": "A complete magazine spread for absolute beginners discovering English. Master the top 10 core verbs step-by-step (be, have, think, know, like, want/would like, work/study/learn, go/be going to, can, eat/drink) with full conjugations, usage patterns, and real-world sentence frames.",
       "tags": [
@@ -3623,7 +3691,20 @@
         "seed": "top-10-verbs-en",
         "coverOverride": null
       },
-      "printOrder": 71
+      "printOrder": 71,
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "",
+        "ledger": {
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "done"
+        }
+      }
     },
     {
       "id": "post-top-10-verbs-es",
@@ -3633,14 +3714,14 @@
       "desk": "Words",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Empezar de nuevo",
         "label": "Número 01"
       },
       "date": "2027-02-01",
-      "title": "Los 10 verbos esenciales en español para principiantes (A1 / A2)",
+      "title": "Los 10 verbos esenciales en español para principiantes (A1–A2)",
       "kicker": "GUÍA DE ESPAÑOL — PARTE 1 DE 2",
       "dek": "Aprende los primeros 10 verbos fundamentales en español (ser/estar, tener, pensar, saber/conocer, gustar, querer/quisiera, trabajar/estudiar/aprender, ir/ir a, poder, comer/beber). Conjugaciones consultables en COSYtools.",
       "tags": [
@@ -3668,7 +3749,20 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 70
+      "printOrder": 70,
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "",
+        "ledger": {
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "done"
+        }
+      }
     },
     {
       "id": "post-top-10-verbs-fr-january-february",
@@ -3677,15 +3771,15 @@
       "desk": "Words",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Recommencer",
         "label": "Numéro 01"
       },
       "date": "2027-02-01",
-      "title": "Les 10 verbes essentiels en français pour débutants (A1 / A2)",
-      "kicker": "CAHIER DES MOTS · A1",
+      "title": "Les 10 verbes essentiels en français pour débutants (A1–A2)",
+      "kicker": "GUIDE DU FRANÇAIS — PARTIE 1 SUR 2",
       "dek": "Les dix verbes dont tout débutant a besoin en premier : être, avoir, penser, savoir, aimer, vouloir, travailler et étudier, aller, pouvoir, manger et boire. Dites chaque exemple à voix haute avant de continuer.",
       "tags": [
         "Verbes",
@@ -3720,12 +3814,12 @@
         "featuresRealPerson": false,
         "notes": "Adaptation française du cahier de mots de janvier–février 2027.",
         "ledger": {
-          "quotesVerified": "na",
-          "claimsAttributed": "na",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "top-10-verbs-january-february"
@@ -3738,14 +3832,14 @@
       "desk": "Words",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Սկսել նորից",
         "label": "Համար 01"
       },
       "date": "2027-02-01",
-      "title": "Հայերենի 10 հիմնական բայերը սկսնակների համար (A1 / A2)",
+      "title": "Հայերենի 10 հիմնական բայերը սկսնակների համար (A1–A2)",
       "kicker": "ՀԱՅԵՐԵՆԻ ՈՒՂԵՑՈՒՅՑ — ՄԱՍ 1 (ԸՆԴՀԱՆՈՒՐ 2 ՄԱՍ)",
       "dek": "Սովորեք առաջին 10 հիմնական բայերը (լինել, ունենալ, մտածել, իմանալ/ճանաչել, սիրել, ուզել, աշխատել/սովորել, գնալ, կարողանալ, ուտել/խմել)։ Խոնարհման աղյուսակները հասանելի են COSYtools-ում։",
       "tags": [
@@ -3773,7 +3867,20 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 70
+      "printOrder": 70,
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Structural audit only: no mistake card, no quiz and no example blocks, so the error-card engine the other editions carry is absent; prose needs a native speaker (see content/DRAFTS.md).",
+        "ledger": {
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      }
     },
     {
       "id": "post-top-10-verbs-it",
@@ -3783,14 +3890,14 @@
       "desk": "Words",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Ricominciare",
         "label": "Numero 01"
       },
       "date": "2027-02-01",
-      "title": "I 10 verbi essenziali in italiano per principianti (A1 / A2)",
+      "title": "I 10 verbi essenziali in italiano per principianti (A1–A2)",
       "kicker": "GUIDA ALL'ITALIANO — PARTE 1 DI 2",
       "dek": "Impara i primi 10 verbi fondamentali della lingua italiana (essere, avere, pensare, sapere/conoscere, piacere, volere/vorrei, lavorare/studiare/imparare, andare, potere, mangiare/bere). Coniugazioni consultabili su COSYtools.",
       "tags": [
@@ -3818,7 +3925,20 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 70
+      "printOrder": 70,
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "",
+        "ledger": {
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "done"
+        }
+      }
     },
     {
       "id": "post-top-10-verbs-january-february",
@@ -3827,7 +3947,7 @@
       "desk": "Words",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Start Over",
@@ -3878,12 +3998,12 @@
         "featuresRealPerson": false,
         "notes": "Ported from the August 2026 issue into the January–February 2027 issue to match the English print proof.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
-          "consentOnFile": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       }
     },
@@ -3895,14 +4015,14 @@
       "desk": "Words",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "დაწყება თავიდან",
         "label": "ნომერი 01"
       },
       "date": "2027-02-01",
-      "title": "10 ძირითადი ზმნა ქართულ ენაში დამწყებთათვის (A1 / A2)",
+      "title": "10 ძირითადი ზმნა ქართულ ენაში დამწყებთათვის (A1–A2)",
       "kicker": "ქართული ენის სახელმძღვანელო — ნაწილი 1 (სულ 2 ნაწილი)",
       "dek": "ისწავლეთ პირველი 10 ძირითადი ზმნა (ყოფნა, ქონა/ყოლა, ფიქრი, ცოდნა/ცნობა, მოწონება/სიყვარული, ნდომა, მუშაობა/სწავლა, წასვლა, შეძლება, ჭამა/სმა). უღვლილების ცხრილები იხილეთ COSYtools-ზე.",
       "tags": [
@@ -3930,7 +4050,20 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 70
+      "printOrder": 70,
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Structural audit only: no mistake card, no quiz and no example blocks, so the error-card engine the other editions carry is absent; prose needs a native speaker (see content/DRAFTS.md).",
+        "ledger": {
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      }
     },
     {
       "id": "post-top-10-verbs-pt",
@@ -3940,14 +4073,14 @@
       "desk": "Words",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Recomeçar",
         "label": "Edição 01"
       },
       "date": "2027-02-01",
-      "title": "Os 10 verbos essenciais em português para principiantes (A1 / A2)",
+      "title": "Os 10 verbos essenciais em português para principiantes (A1–A2)",
       "kicker": "GUIA DE PORTUGUÊS — PARTE 1 DE 2",
       "dek": "Aprenda os primeiros 10 verbos fundamentais em português (ser/estar, ter, pensar, saber/conhecer, gostar, querer/gostaria, trabalhar/estudar/aprender, ir/ir a, poder, comer/beber). Tabelas de conjugação no COSYtools.",
       "tags": [
@@ -3975,7 +4108,20 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 70
+      "printOrder": 70,
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "",
+        "ledger": {
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "done"
+        }
+      }
     },
     {
       "id": "post-top-10-verbs-ru-january-february",
@@ -3984,14 +4130,14 @@
       "desk": "Words",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Начать заново",
         "label": "Номер 01"
       },
       "date": "2027-02-01",
-      "title": "Топ-10 главных глаголов русского языка для начинающих (A1 / A2)",
+      "title": "Топ-10 главных глаголов русского языка для начинающих (A1–A2)",
       "kicker": "ГИД ПО РУССКОМУ ЯЗЫКУ — ЧАСТЬ 1 ИЗ 2",
       "dek": "Освойте первые 10 базовых глаголов русского языка (быть, иметь/у меня есть, думать, знать, нравиться, хотеть, работать/учиться/изучать, идти/ехать, мочь, есть/пить). Таблицы спряжения доступны на COSYtools.",
       "tags": [
@@ -4021,7 +4167,20 @@
       "draft": false,
       "printOrder": 70,
       "status": "published",
-      "translationOf": "top-10-verbs-january-february"
+      "translationOf": "top-10-verbs-january-february",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "",
+        "ledger": {
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "done"
+        }
+      }
     },
     {
       "id": "post-top-10-verbs-tt",
@@ -4031,14 +4190,14 @@
       "desk": "Words",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Яңадан башлау",
         "label": "Номер 01"
       },
       "date": "2027-02-01",
-      "title": "Татар теле буенча иң мөһим 10 фигыль (A1 / A2)",
+      "title": "Татар теле буенча иң мөһим 10 фигыль (A1–A2)",
       "kicker": "ТАТАР ТЕЛЕ МӘГАРИФЕ — 1 ӨЛЕШ (БАРЛЫҒЫ 2 ӨЛЕШ)",
       "dek": "Алдан килгән 10 төп фигыльне өйрәнегез (булу, бар булу, уйлау, белү, ярату/ошату, теләү, эшләү/уку/өйрәнү, бару, булдыру/алу, ашау/эчү). Фигыльләрне төрләндерү җадвәле COSYtools битендә.",
       "tags": [
@@ -4066,7 +4225,20 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 70
+      "printOrder": 70,
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "Structural audit only: no mistake card, no quiz and no example blocks, so the error-card engine the other editions carry is absent; prose needs a native speaker (see content/DRAFTS.md).",
+        "ledger": {
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "todo"
+        }
+      }
     },
     {
       "id": "guide-top-100-a1-armenian",
@@ -4076,16 +4248,16 @@
       "desk": "Long Reads",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Սկսել նորից",
         "label": "Համար 01"
       },
       "date": "2027-02-01",
-      "title": "Հայերենի 100 հիմնականները (A1)",
+      "title": "Հայերենի հիմնականները (A1)",
       "kicker": "ՀԱՅԵՐԵՆԻ A1 ՑԱՆԿ",
-      "dek": "A1 գոյականներ, բայեր, ածականներ և արտահայտություններ՝ հայերեն միալեզու սահմանումներով։",
+      "dek": "A1 գոյականներ, բայեր, ածականներ, արտահայտություններ և թվականներ՝ հայերեն օրինակներով։",
       "tags": [
         "Հայերեն",
         "Բառապաշար",
@@ -4109,7 +4281,20 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 120
+      "printOrder": 120,
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "",
+        "ledger": {
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "done"
+        }
+      }
     },
     {
       "id": "guide-top-100-a1-bashkir",
@@ -4119,16 +4304,16 @@
       "desk": "Long Reads",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Яңынан башлау",
         "label": "Номер 01"
       },
       "date": "2027-02-01",
-      "title": "Башҡорт теленең 100 төп нигеҙе (A1)",
+      "title": "Башҡорт теленең төп нигеҙе (A1)",
       "kicker": "БАШҠОРТ A1 ИСЕМЛЕГЕ",
-      "dek": "A1 исемдәр, ҡылымдар, сифаттар һәм әйтемдәр башҡорт телендә бер телле аңлатмалар менән.",
+      "dek": "A1 исемдәр, ҡылымдар, сифаттар, әйтемдәр һәм һандар башҡорт телендә миҫалдар менән.",
       "tags": [
         "Башҡортса",
         "Һүҙлек",
@@ -4152,7 +4337,20 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 120
+      "printOrder": 120,
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "",
+        "ledger": {
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "done"
+        }
+      }
     },
     {
       "id": "guide-top-100-a1-breton",
@@ -4162,16 +4360,16 @@
       "desk": "Long Reads",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Kregiñ en-dro",
         "label": "Niverenn 01"
       },
       "date": "2027-02-01",
-      "title": "100 diazez ar brezhoneg (A1)",
+      "title": "Diazez ar brezhoneg (A1)",
       "kicker": "ROLL PENNAÑ BREZHONEG A1",
-      "dek": "Anvioù-kadarn, verboù, anvioù-gwan hag eztaolioù A1 gant termenadurioù unyezhek e brezhoneg.",
+      "dek": "Anvioù-kadarn, verboù, anvioù-gwan, eztaolioù ha niveroù A1 gant skouerioù e brezhoneg.",
       "tags": [
         "Brezhoneg",
         "Geriaoueg",
@@ -4195,7 +4393,20 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 120
+      "printOrder": 120,
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "",
+        "ledger": {
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "done"
+        }
+      }
     },
     {
       "id": "guide-top-100-a1-chuvash",
@@ -4205,16 +4416,16 @@
       "desk": "Long Reads",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Ҫӗнӗрен пуҫла",
         "label": "Номер 01"
       },
       "date": "2027-02-01",
-      "title": "Чӑваш чӗлхин 100 тӗп сӑмахӗ (A1)",
+      "title": "Чӑваш чӗлхин тӗп сӑмахӗ (A1)",
       "kicker": "ЧӐВАШ A1 СӐМАХ ЙЫШӖ",
-      "dek": "A1 шайӗнчи тӗп ятсем, глаголсем, паллӑ ятсем тата пурнӑҫ валли сӑмах майлашӗвӗсем — чӑваш чӗлхинче пӗр чӗлхеллӗ ӑнлантарнисемпе.",
+      "dek": "A1 шайӗнчи тӗп ятсем, глаголсем, паллӑ ятсем, сӑмах майлашӗвӗсем тата хисепсем — чӑваш чӗлхинче тӗслӗхсемпе.",
       "tags": [
         "Чӑвашла",
         "Сӑмахсар",
@@ -4238,7 +4449,20 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 120
+      "printOrder": 120,
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "",
+        "ledger": {
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "done"
+        }
+      }
     },
     {
       "id": "post-top-100-a1-english-january-february",
@@ -4247,16 +4471,16 @@
       "desk": "Long Reads",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Start Over",
         "label": "Issue 01"
       },
       "date": "2027-02-01",
-      "title": "Top 100 English A1 Master Guide",
+      "title": "The English A1 Core List",
       "kicker": "ENGLISH A1 MASTER LIST",
-      "dek": "The ultimate Top 100 A1 English vocabulary blueprint: essential nouns, action verbs, descriptive adjectives, and survival phrase patterns for beginners.",
+      "dek": "The ultimate A1 English vocabulary blueprint: essential nouns, action verbs, descriptive adjectives, and survival phrase patterns for beginners.",
       "tags": [
         "English",
         "Vocabulary",
@@ -4289,12 +4513,12 @@
         "featuresRealPerson": false,
         "notes": "Ported from the August 2026 issue into the January–February 2027 issue to match the English print proof.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
-          "consentOnFile": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       }
     },
@@ -4305,16 +4529,16 @@
       "desk": "Long Reads",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Recommencer",
         "label": "Numéro 01"
       },
       "date": "2027-02-01",
-      "title": "Les 100 essentiels du français (A1)",
+      "title": "Les essentiels du français (A1)",
       "kicker": "LISTE MAÎTRESSE A1 · FRANÇAIS",
-      "dek": "Le guide maître des 100 mots A1 du français : noms essentiels, verbes d’action, adjectifs descriptifs et phrases de survie pour les débutants.",
+      "dek": "Le guide maître du vocabulaire A1 en français : noms essentiels, verbes d’action, adjectifs descriptifs, expressions et mots-outils pour les débutants.",
       "tags": [
         "Français",
         "A1",
@@ -4347,12 +4571,12 @@
         "featuresRealPerson": false,
         "notes": "Adaptation française du cahier de mots de janvier–février 2027.",
         "ledger": {
-          "quotesVerified": "na",
-          "claimsAttributed": "na",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       }
     },
@@ -4364,16 +4588,16 @@
       "desk": "Long Reads",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "დაწყება თავიდან",
         "label": "ნომერი 01"
       },
       "date": "2027-02-01",
-      "title": "ქართული ენის 100 ძირითადი საფუძველი (A1)",
+      "title": "ქართული ენის ძირითადი საფუძველი (A1)",
       "kicker": "ქართული A1 სია",
-      "dek": "A1 არსებითი სახელები, ზმნები, ზედსართავები და გამოთქმები ქართული ერთენოვანი განმარტებებით.",
+      "dek": "A1 არსებითი სახელები, ზმნები, ზედსართავები, გამოთქმები და რიცხვები ქართული მაგალითებით.",
       "tags": [
         "ქართული",
         "ლექსიკა",
@@ -4397,7 +4621,20 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 120
+      "printOrder": 120,
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "",
+        "ledger": {
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "done"
+        }
+      }
     },
     {
       "id": "guide-top-100-a1-german",
@@ -4407,16 +4644,16 @@
       "desk": "Long Reads",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Neu anfangen",
         "label": "Ausgabe 01"
       },
       "date": "2027-02-01",
-      "title": "Die 100 wichtigsten Grundlagen des Deutschen (A1)",
+      "title": "Die wichtigsten Grundlagen des Deutschen (A1)",
       "kicker": "DEUTSCHE A1-MEISTERLISTE",
-      "dek": "A1-Substantive, Verben, Adjektive und Ausdrücke mit einsprachigen deutschen Definitionen.",
+      "dek": "A1-Substantive, Verben, Adjektive, Ausdrücke und Zahlen mit deutschen Beispielsätzen.",
       "tags": [
         "Deutsch",
         "Wortschatz",
@@ -4440,7 +4677,20 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 120
+      "printOrder": 120,
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "",
+        "ledger": {
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "done"
+        }
+      }
     },
     {
       "id": "guide-top-100-a1-greek",
@@ -4450,16 +4700,16 @@
       "desk": "Long Reads",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Ξεκινώ από την αρχή",
         "label": "Τεύχος 01"
       },
       "date": "2027-02-01",
-      "title": "Τα 100 βασικά των ελληνικών (A1)",
+      "title": "Τα βασικά των ελληνικών (A1)",
       "kicker": "ΕΛΛΗΝΙΚΗ ΛΙΣΤΑ A1",
-      "dek": "Ουσιαστικά, ρήματα, επίθετα και εκφράσεις A1 με μονόγλωσσους ορισμούς στα ελληνικά.",
+      "dek": "Ουσιαστικά, ρήματα, επίθετα, εκφράσεις και αριθμοί A1 με παραδείγματα στα ελληνικά.",
       "tags": [
         "Ελληνικά",
         "Λεξιλόγιο",
@@ -4483,7 +4733,20 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 120
+      "printOrder": 120,
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "",
+        "ledger": {
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "done"
+        }
+      }
     },
     {
       "id": "guide-top-100-a1-italian",
@@ -4493,16 +4756,16 @@
       "desk": "Long Reads",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Ricominciare",
         "label": "Numero 01"
       },
       "date": "2027-02-01",
-      "title": "I 100 essenziali dell'italiano (A1)",
+      "title": "Gli essenziali dell'italiano (A1)",
       "kicker": "LISTA MAESTRA ITALIANO A1",
-      "dek": "Sostantivi, verbi, aggettivi ed espressioni A1 con definizioni monolingui in italiano.",
+      "dek": "Sostantivi, verbi, aggettivi, espressioni e numeri A1 con esempi in italiano.",
       "tags": [
         "Italiano",
         "Vocabolario",
@@ -4526,7 +4789,20 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 120
+      "printOrder": 120,
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "",
+        "ledger": {
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "done"
+        }
+      }
     },
     {
       "id": "post-top-100-a1-january-february-fr",
@@ -4535,19 +4811,19 @@
       "desk": "Long Reads",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Recommencer",
         "label": "Numéro 01"
       },
       "date": "2027-02-01",
-      "title": "Liste maîtresse sémantique A1 (14 langues)",
+      "title": "Liste maîtresse sémantique A1 (10 domaines)",
       "kicker": "ARBRE SÉMANTIQUE MAÎTRE",
-      "dek": "Cent chaînes sémantiques progressives dans dix domaines ordonnés, avec des objectifs jalons, des définitions monolingues et des liens directs vers les dépôts de vocabulaire COSYdata.",
+      "dek": "Cent chaînes sémantiques progressives dans dix domaines ordonnés, avec des objectifs jalons et des définitions en anglais.",
       "tags": [
         "Liste maîtresse",
-        "14 langues",
+        "10 domaines",
         "A1",
         "Sémantique",
         "Janvier–février",
@@ -4576,14 +4852,14 @@
       "workflow": {
         "owner": "JY DM",
         "featuresRealPerson": false,
-        "notes": "Cadre français ; le tableau des 14 langues reste aligné sur la version anglaise pour ne pas casser les correspondances.",
+        "notes": "Cadre français ; le tableau des 10 domaines reste aligné sur la version anglaise pour ne pas casser les correspondances.",
         "ledger": {
-          "quotesVerified": "na",
-          "claimsAttributed": "na",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "top-100-a1-january-february"
@@ -4595,19 +4871,19 @@
       "desk": "Long Reads",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Начать заново",
         "label": "Номер 01"
       },
       "date": "2027-02-01",
-      "title": "Семантический мастер-список A1 (14 языков)",
+      "title": "Семантический мастер-список A1 (10 доменов)",
       "kicker": "СЕМАНТИЧЕСКОЕ ДРЕВО",
-      "dek": "100 прогрессивных семантических цепочек в 10 упорядоченных доменах с целями, одноязычными определениями и прямыми ссылками на словарные репозитории COSYdata.",
+      "dek": "100 прогрессивных семантических цепочек в 10 упорядоченных доменах с целями и определениями на английском.",
       "tags": [
         "Мастер-список",
-        "14 языков",
+        "10 доменов",
         "A1",
         "Семантика",
         "Январь–февраль",
@@ -4636,14 +4912,14 @@
       "workflow": {
         "owner": "JY DM",
         "featuresRealPerson": false,
-        "notes": "Русская рамка; таблица 14 языков остаётся на английском, чтобы не сломать соответствия.",
+        "notes": "Русская рамка; таблица 10 доменов остаётся на английском, чтобы не сломать соответствия.",
         "ledger": {
-          "quotesVerified": "na",
-          "claimsAttributed": "na",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       },
       "translationOf": "top-100-a1-january-february"
@@ -4655,16 +4931,16 @@
       "desk": "Long Reads",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Start Over",
         "label": "Issue 01"
       },
       "date": "2027-02-01",
-      "title": "Top 100 A1 Semantic Master List (14 Languages)",
+      "title": "Top 100 A1 Semantic Master List (10 Domains)",
       "kicker": "SEMANTIC MASTER TREE",
-      "dek": "100 progressive semantic chains across 10 ordered domains with milestone goals, monolingual definitions, and direct live links to COSYdata vocabulary repositories.",
+      "dek": "100 progressive semantic chains across 10 ordered domains with milestone goals and one-line definitions in English.",
       "tags": [
         "Top100",
         "Vocabulary",
@@ -4698,12 +4974,12 @@
         "featuresRealPerson": false,
         "notes": "Ported from the August 2026 issue into the January–February 2027 issue to match the English print proof.",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
-          "consentOnFile": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       }
     },
@@ -4715,16 +4991,16 @@
       "desk": "Long Reads",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Recomeçar",
         "label": "Edição 01"
       },
       "date": "2027-02-01",
-      "title": "Os 100 essenciais do português (A1)",
+      "title": "Os essenciais do português (A1)",
       "kicker": "LISTA MESTRA PORTUGUÊS A1",
-      "dek": "Substantivos, verbos, adjetivos e expressões A1 com definições monolíngues em português.",
+      "dek": "Substantivos, verbos, adjetivos, expressões e números A1 com exemplos em português.",
       "tags": [
         "Português",
         "Vocabulário",
@@ -4748,7 +5024,20 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 120
+      "printOrder": 120,
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "",
+        "ledger": {
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "done"
+        }
+      }
     },
     {
       "id": "guide-top-100-a1-russian-january-february",
@@ -4757,16 +5046,16 @@
       "desk": "Long Reads",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Начать заново",
         "label": "Номер 01"
       },
       "date": "2027-02-01",
-      "title": "100 главных основ русского языка (A1)",
+      "title": "Главные основы русского языка (A1)",
       "kicker": "РУССКИЙ СПИСОК A1",
-      "dek": "Существительные, глаголы, прилагательные и выражения уровня A1 с одноязычными определениями на русском.",
+      "dek": "Существительные, глаголы, прилагательные, выражения и служебные слова уровня A1 с примерами на русском.",
       "tags": [
         "Русский",
         "Лексика",
@@ -4791,7 +5080,20 @@
       },
       "draft": false,
       "printOrder": 130,
-      "status": "published"
+      "status": "published",
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "",
+        "ledger": {
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "done"
+        }
+      }
     },
     {
       "id": "guide-top-100-a1-spanish",
@@ -4801,16 +5103,16 @@
       "desk": "Long Reads",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Empezar de nuevo",
         "label": "Número 01"
       },
       "date": "2027-02-01",
-      "title": "Los 100 esenciales del español (A1)",
+      "title": "Los esenciales del español (A1)",
       "kicker": "LISTA MAESTRA ESPAÑOL A1",
-      "dek": "Sustantivos, verbos, adjetivos y expresiones A1 con definiciones monolingües en español.",
+      "dek": "Sustantivos, verbos, adjetivos, expresiones y números A1 con ejemplos en español.",
       "tags": [
         "Español",
         "Vocabulario",
@@ -4834,7 +5136,20 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 120
+      "printOrder": 120,
+      "workflow": {
+        "owner": "JY DM",
+        "featuresRealPerson": false,
+        "notes": "",
+        "ledger": {
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
+          "consentOnFile": "na",
+          "imageLicencesRecorded": "na",
+          "noProtectedLyrics": "na",
+          "proofread": "done"
+        }
+      }
     },
     {
       "id": "guide-top-100-a1-tatar",
@@ -4844,16 +5159,16 @@
       "desk": "Long Reads",
       "section": "words_desk",
       "format": "list",
-      "level": "A1 / A2",
+      "level": "A1–A2",
       "issue": {
         "number": "Vol. 2027.01",
         "title": "Яңадан башлау",
         "label": "Номер 01"
       },
       "date": "2027-02-01",
-      "title": "Татар теленең 100 төп нигезе (A1)",
+      "title": "Татар теленең төп нигезе (A1)",
       "kicker": "ТАТАР A1 ИСЕМЛЕГЕ",
-      "dek": "A1 исемнәр, фигыльләр, сыйфатлар һәм әйтемнәр татар телендә бертелле аңлатмалар белән.",
+      "dek": "A1 исемнәр, фигыльләр, сыйфатлар, әйтемнәр һәм саннар татар телендә мисаллар белән.",
       "tags": [
         "Татарча",
         "Сүзлек",
@@ -4877,185 +5192,18 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 120
-    },
-    {
-      "id": "post-wonder-writing-contest-january-february-red-schoolbag-fr",
-      "slug": "wonder-writing-contest-january-february-red-schoolbag-fr",
-      "language": "fr",
-      "desk": "Words",
-      "section": "wonder_contest_showcase",
-      "format": "essay",
-      "level": "B1–B2",
-      "issue": {
-        "number": "Vol. 2027.01",
-        "title": "Recommencer",
-        "label": "Numéro 01"
-      },
-      "date": "2027-02-01",
-      "title": "Le cartable rouge",
-      "kicker": "CONCOURS D’ÉCRITURE WONDER",
-      "dek": "La gagnante de ce mois est une micro-essai poignant envoyé par Elena M. (apprenante d’italien et de français, B1).",
-      "tags": [
-        "Concours d’écriture",
-        "Témoignage",
-        "Langues",
-        "Janvier–février",
-        "Recommencer"
-      ],
-      "readingTime": 1,
       "printOrder": 120,
-      "artDirection": {
-        "palette": [
-          "#0F6E56",
-          "#FAF7F2",
-          "#993C1D",
-          "#D97706"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Caveat"
-        },
-        "layout": "magazine-spread",
-        "motif": "notebook-handwritten",
-        "seed": "wonder-writing-contest-january-february-red-schoolbag-fr",
-        "coverOverride": null
-      },
-      "draft": false,
-      "status": "published",
       "workflow": {
         "owner": "JY DM",
         "featuresRealPerson": false,
-        "notes": "Reader submission supplied in the proof; consent handled editorially.",
+        "notes": "",
         "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
+          "quotesVerified": "done",
+          "claimsAttributed": "done",
           "consentOnFile": "na",
           "imageLicencesRecorded": "na",
           "noProtectedLyrics": "na",
-          "proofread": "todo"
-        }
-      },
-      "translationOf": "wonder-writing-contest-january-february-red-schoolbag"
-    },
-    {
-      "id": "post-wonder-writing-contest-january-february-red-schoolbag-ru",
-      "slug": "wonder-writing-contest-january-february-red-schoolbag-ru",
-      "language": "ru",
-      "desk": "Words",
-      "section": "wonder_contest_showcase",
-      "format": "essay",
-      "level": "B1–B2",
-      "issue": {
-        "number": "Vol. 2027.01",
-        "title": "Начать заново",
-        "label": "Номер 01"
-      },
-      "date": "2027-02-01",
-      "title": "Красный школьный рюкзак",
-      "kicker": "КОНКУРС WONDER",
-      "dek": "Победительница этого месяца — пронзительное микроэссе Елены М. (изучает итальянский и французский, B1).",
-      "tags": [
-        "Конкурс",
-        "История читателя",
-        "Языки",
-        "Январь–февраль",
-        "Начать заново"
-      ],
-      "readingTime": 2,
-      "printOrder": 120,
-      "artDirection": {
-        "palette": [
-          "#0F6E56",
-          "#FAF7F2",
-          "#993C1D",
-          "#D97706"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Caveat"
-        },
-        "layout": "magazine-spread",
-        "motif": "notebook-handwritten",
-        "seed": "wonder-writing-contest-january-february-red-schoolbag-ru",
-        "coverOverride": null
-      },
-      "draft": false,
-      "status": "published",
-      "workflow": {
-        "owner": "JY DM",
-        "featuresRealPerson": false,
-        "notes": "Reader submission supplied in the proof; consent handled editorially.",
-        "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
-          "consentOnFile": "na",
-          "imageLicencesRecorded": "na",
-          "noProtectedLyrics": "na",
-          "proofread": "todo"
-        }
-      },
-      "translationOf": "wonder-writing-contest-january-february-red-schoolbag"
-    },
-    {
-      "id": "post-wonder-writing-contest-january-february-red-schoolbag",
-      "slug": "wonder-writing-contest-january-february-red-schoolbag",
-      "language": "en",
-      "desk": "Words",
-      "section": "wonder_contest_showcase",
-      "format": "essay",
-      "level": "B1–B2",
-      "issue": {
-        "number": "Vol. 2027.01",
-        "title": "Start Over",
-        "label": "Issue 01"
-      },
-      "date": "2027-02-01",
-      "title": "The Red Schoolbag",
-      "kicker": "WONDER WRITING CONTEST SHOWCASE",
-      "dek": "This month’s showcase winner is a poignant micro-essay submitted by Elena M. (learner of Italian & French, B1).",
-      "tags": [
-        "Wonder Writing Contest",
-        "Reader story",
-        "Languages",
-        "School",
-        "January–February",
-        "Start Over"
-      ],
-      "readingTime": 1,
-      "printOrder": 120,
-      "artDirection": {
-        "palette": [
-          "#0F6E56",
-          "#FAF7F2",
-          "#993C1D",
-          "#D97706"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Caveat"
-        },
-        "layout": "magazine-spread",
-        "motif": "notebook-handwritten",
-        "seed": "wonder-writing-contest-january-february-red-schoolbag",
-        "coverOverride": null
-      },
-      "draft": false,
-      "status": "published",
-      "workflow": {
-        "owner": "JY DM",
-        "featuresRealPerson": false,
-        "notes": "Reader submission supplied in the proof; consent handled editorially.",
-        "ledger": {
-          "quotesVerified": "todo",
-          "claimsAttributed": "todo",
-          "consentOnFile": "na",
-          "imageLicencesRecorded": "na",
-          "noProtectedLyrics": "na",
-          "proofread": "todo"
+          "proofread": "done"
         }
       }
     },
@@ -5705,7 +5853,7 @@
         "title": "Winter Grammar & High Frequency Verbs"
       },
       "date": "2026-12-01",
-      "title": "Top 10 Essential Verbs across All 14 Languages, Part 2 (CEFR A1)",
+      "title": "Top 10 Essential Verbs across All 14 Languages, Part 2 (A1–A2)",
       "kicker": "14-LANGUAGE CORE GUIDE — PART 2",
       "dek": "Part 2 explores 10 high-frequency verbs: do/make, speak/talk/say/tell, look/watch/see, listen/hear, must/have to/should, come/leave, take/get/give, ask/answer, wait, and live across 14 languages.",
       "tags": [

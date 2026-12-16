@@ -1,0 +1,108 @@
+{
+  "id": "post-wonder-writing-contest-march-april-task-ru",
+  "slug": "wonder-writing-contest-march-april-task-ru",
+  "language": "ru",
+  "desk": "Words",
+  "section": "wonder_contest_showcase",
+  "format": "essay",
+  "level": "A2–B2",
+  "issue": {
+    "number": "Vol. 2027.03",
+    "title": "March–April",
+    "label": "Issue 03"
+  },
+  "date": "2027-04-01",
+  "title": "Конкурс Wonder: сто слов о начале",
+  "kicker": "КОНКУРС WONDER · ПРИЁМ РАБОТ",
+  "dek": "Конкурс открывается снова для номера «март–апрель» с тем же заданием, что и для «Начать заново»: сто слов на языке, который вы учите, о начале, которое пошло не так, как вы планировали.",
+  "tags": [
+    "Конкурс Wonder",
+    "Тексты читателей",
+    "Разговорный клуб",
+    "Март–апрель"
+  ],
+  "readingTime": 2,
+  "printOrder": 120,
+  "artDirection": {
+    "palette": [
+      "#0F6E56",
+      "#FAF7F2",
+      "#993C1D",
+      "#D97706"
+    ],
+    "fonts": {
+      "display": "Fraunces",
+      "text": "Commissioner",
+      "accent": "Caveat"
+    },
+    "layout": "magazine-spread",
+    "motif": "notebook-handwritten",
+    "seed": "wonder-writing-contest-march-april-task-ru",
+    "coverOverride": null
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Конкурс Wonder открывается снова. Задание то же, что мы давали для номера «Начать заново»: сто слов на языке, который вы учите, о начале, которое пошло не так, как вы планировали. Мы сохраняем его, потому что это самая короткая и честная проверка того, начал ли язык вам принадлежать.",
+      "say": "Конкурс Wonder открывается снова. Задание то же: сто слов на языке, который вы учите, о начале, которое пошло не так, как вы планировали."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Задание"
+    },
+    {
+      "type": "paragraph",
+      "text": "Напишите около ста слов на языке, который вы учите. Расскажите об одном первом разе, который пошёл не так, или боком, или лучше, чем вы ждали: первый урок, первый звонок, первый заказ в кафе на языке, которому вы ещё не доверяли. Держитесь одного момента. Мораль не нужна.",
+      "say": "Напишите около ста слов на языке, который вы учите. Расскажите об одном первом разе, который пошёл не так, или боком, или лучше, чем вы ждали."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Что мы ищем"
+    },
+    {
+      "type": "list-item",
+      "items": [
+        "**Настоящий момент**, а не итог года. Одна сцена, и в ней есть место.",
+        "**Один предмет или один человек**, которых вы видите, закрыв глаза.",
+        "**Фразу, которую вы правда сказали бы вслух**, даже если тогда сказали её плохо."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Как участвовать"
+    },
+    {
+      "type": "list-item",
+      "items": [
+        "**Объём:** 100 слов, плюс-минус десять. Счёт входит в упражнение.",
+        "**Язык:** тот, который вы учите, а не родной. Любой из четырнадцати, которые мы издаём.",
+        "**Присылайте** ⚠ [адрес уточняется] **до** ⚠ [дата уточняется].",
+        "**Укажите:** свой уровень (A1–C2), имя так, как вы хотите его видеть в печати, и одну строку о согласии на публикацию."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Без письменного разрешения мы не публикуем ничего, и никогда не печатаем полную фамилию, если вы сами об этом не попросите. Победивший текст выходит в следующем номере с короткой заметкой редакции; финалистов читают в разговорном клубе, а не печатают.",
+      "say": "Без письменного разрешения мы не публикуем ничего. Победивший текст выходит в следующем номере; финалистов читают в разговорном клубе."
+    }
+  ],
+  "draft": true,
+  "status": "draft",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "Staged for Vol. 2027.03 (March–April), which has no theme or folder yet. The Issue 01 showcase was withdrawn because the winner's consent could not be verified; the task itself is carried over so the department does not disappear. ⚠ marks the submission address and the deadline, which the editor has to set before publishing.",
+    "ledger": {
+      "quotesVerified": "na",
+      "claimsAttributed": "na",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "done"
+    }
+  },
+  "translationOf": "wonder-writing-contest-march-april-task"
+}

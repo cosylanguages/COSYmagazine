@@ -87,10 +87,9 @@
       
       <g class="cover-text-overlay" filter="url(#cover-140-shadow)">
         <!-- Warm paper card overlay -->
-        <rect class="cover-overlay-box" x="24" y="448" width="1152" height="158" rx="8" fill="#FCF9F2" opacity="0.96" stroke="#6bbd7f" stroke-width="1.2" />
-        <text x="54" y="486" fill="#254E63" font-family="Fraunces, 'Lora', Georgia, serif" font-size="17" font-weight="bold" letter-spacing="1.5">ROLL PENNAÑ BREZHONEG A1 • Vol. 2027.01</text>
-        <text x="54" y="529" fill="#2c7a45" font-family="Fraunces, 'Lora', Georgia, serif" font-size="33" font-weight="bold">100 diazez ar brezhoneg</text>
-<text x="54" y="571" fill="#2c7a45" font-family="Fraunces, 'Lora', Georgia, serif" font-size="33" font-weight="bold">(A1)</text>
+        <rect class="cover-overlay-box" x="24" y="490" width="1152" height="116" rx="8" fill="#FCF9F2" opacity="0.96" stroke="#6bbd7f" stroke-width="1.2" />
+        <text x="54" y="528" fill="#254E63" font-family="Fraunces, 'Lora', Georgia, serif" font-size="17" font-weight="bold" letter-spacing="1.5">ROLL PENNAÑ BREZHONEG A1 • Vol. 2027.01</text>
+        <text x="54" y="571" fill="#2c7a45" font-family="Fraunces, 'Lora', Georgia, serif" font-size="33" font-weight="bold">Diazez ar brezhoneg (A1)</text>
       </g>
     
       <rect width="1200" height="630" filter="url(#cover-140-grain)" opacity="0.18" pointer-events="none" />

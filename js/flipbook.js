@@ -64,6 +64,12 @@
             this.container = document.querySelector('.post-full-content');
             if (!this.container) return;
 
+            // A recipe book lays each recipe out as one page with two sides. A 580px flipbook
+            // page cannot hold a recipe in two languages without shrinking it past reading
+            // size, so the Culinary Salon keeps its full-width page layout instead of being
+            // re-paginated.
+            if (this.container.hasAttribute('data-recipe-book')) return;
+
             this.issueId = String((document.body && document.body.dataset && document.body.dataset.issueVolume) || '').trim();
             const issueKey = String((document.body && document.body.dataset && document.body.dataset.issue) || '').trim();
             this.paywallEnabled = PAYWALL_ISSUES.has(issueKey);
@@ -373,7 +379,11 @@
             } else if (tag === 'p') {
                 return this.splitParagraph(node, body, fits);
             } else if (['div', 'section', 'aside', 'article', 'blockquote', 'details', 'figure'].includes(tag) &&
-                       !node.classList.contains('gazette-quiz-card') && !node.classList.contains('mc-sides')) {
+                       !node.classList.contains('gazette-quiz-card') && !node.classList.contains('mc-sides') &&
+                       // A recipe is one page with two sides; splitting it would put the
+                       // origin column and its translation on different sheets. It is
+                       // scaled to fit instead (fitToPage).
+                       !node.classList.contains('recipe')) {
                 // A wrapper (card, section, callout): flow its children over the pages
                 const kids = Array.from(node.children).filter(k => k.tagName.toLowerCase() !== 'script' && k.tagName.toLowerCase() !== 'style');
                 const INLINE = ['span', 'a', 'strong', 'em', 'b', 'i', 'mark', 'code', 'small', 'sup', 'sub', 'br', 'img', 'svg', 'label', 'button', 'input', 'audio', 'select', 'u', 's', 'abbr', 'cite', 'time'];

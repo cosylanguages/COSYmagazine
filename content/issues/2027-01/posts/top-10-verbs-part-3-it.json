@@ -6,14 +6,14 @@
   "desk": "Words",
   "section": "words_desk",
   "format": "list",
-  "level": "A1 / A2",
+  "level": "A1–A2",
   "issue": {
     "number": "Vol. 2027.01",
     "title": "Ricominciare",
     "label": "Numero 01"
   },
   "date": "2027-02-01",
-  "title": "I 10 verbi essenziali in italiano, Parte 3 (A1 / A2)",
+  "title": "I 10 verbi essenziali in italiano, Parte 3 (A1–A2)",
   "kicker": "GUIDA ALL'ITALIANO — PARTE 3 DI 3",
   "dek": "Scopri i 10 verbi fondamentali (scegliere/comprare/pagare, ricordare/dimenticare, sentirsi, incontrare, decidere, scrivere/leggere/digitare, spendere/sprecare, giocare/suonare, essere d'accordo/discordare, inviare/ricevere). Tabelle di coniugazione su COSYtools.",
   "tags": [
@@ -1529,7 +1529,7 @@
           "Rencontrer / Croiser",
           "Meet / Encounter",
           "Встречать / Знакомиться",
-          "Очрашу / Осрашыу / Тĕл пулма",
+          "Очрашу / Осрашыу / Тӗл пулма",
           "შეხვედრა / გაცნობა"
         ],
         [
@@ -1553,7 +1553,7 @@
           "Être d'accord / Disconvenir",
           "Agree / Disagree",
           "Соглашаться / Не соглашаться",
-          "Килешү / Килешеү / Килĕшме",
+          "Килешү / Килешеү / Килӗшме",
           "დათანხმება / უარყოფა"
         ]
       ]
@@ -1561,8 +1561,8 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "Strutture grammaticali (A1 / A2)",
-      "say": "Strutture grammaticali (A1 / A2)"
+      "text": "Strutture grammaticali (A1–A2)",
+      "say": "Strutture grammaticali (A1–A2)"
     },
     {
       "type": "list-item",
@@ -1633,7 +1633,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Esercitati su [COSYpractice](https://cosylanguages.github.io/COSYpractice/), leggi la [Parte 1](top-10-verbs-it.html), la [Parte 2](top-10-verbs-part-2-it.html) e la [Parte 3](top-10-verbs-part-3-it.html), e consulta le coniugazioni su [COSYtools](https://cosylanguages.github.io/COSYtools/).",
+      "text": "Esercitati su [COSYpractice](https://cosylanguages.github.io/COSYpractice/), leggi la [Parte 1](top-10-verbs-it.html) e la [Parte 2](top-10-verbs-part-2-it.html), e consulta le coniugazioni su [COSYtools](https://cosylanguages.github.io/COSYtools/).",
       "say": "Esercitati su COSYpractice, leggi la Parte 1, la Parte 2 e la Parte 3, e consulta le coniugazioni su COSYtools."
     },
     {
@@ -1668,5 +1668,18 @@
     }
   ],
   "draft": true,
-  "status": "in-review"
+  "status": "in-review",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "",
+    "ledger": {
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "done"
+    }
+  }
 }

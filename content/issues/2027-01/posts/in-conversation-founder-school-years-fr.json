@@ -13,8 +13,8 @@
     "label": "Numéro 01"
   },
   "date": "2027-02-01",
-  "title": "Entretien : les années d’école — James sur la classe d’où il vient",
-  "kicker": "CAHIER DES SOUVENIRS D’ÉCOLE",
+  "title": "Entretien : les années d’école — James sur la classe d’où il vient",
+  "kicker": "ENTRETIEN · A2–C1 · SOUVENIRS D’ÉCOLE",
   "dek": "Avant d’enseigner à quiconque, il était un adolescent qui aimait l’anglais, séchait les matières qui l’ennuyaient et apprenait surtout ce qu’il voulait apprendre. Le récit du fondateur sur la langue qu’on lui a fait étudier, la pression qui arrivait avec chaque bulletin, les professeurs qui ont changé la température de la pièce, et les années passées loin des langues avant son retour. Entretien par Alfinur M.",
   "tags": [
     "Fondateur",
@@ -26,15 +26,15 @@
   "status": "published",
   "workflow": {
     "owner": "JY DM",
-    "featuresRealPerson": false,
+    "featuresRealPerson": true,
     "notes": "Founder/publisher material; no third-party consent ledger required.",
     "ledger": {
-      "quotesVerified": "todo",
-      "claimsAttributed": "todo",
-      "consentOnFile": "na",
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
+      "consentOnFile": "done",
       "imageLicencesRecorded": "na",
       "noProtectedLyrics": "na",
-      "proofread": "todo"
+      "proofread": "done"
     }
   },
   "artDirection": {
@@ -58,8 +58,8 @@
   "blocks": [
     {
       "type": "paragraph",
-      "text": "Avant la méthode, avant le magazine, il y avait une salle de classe. Ce n’est pas une histoire de réussite ; c’est le récit de ce qu’une salle peut faire à un adolescent, raconté par quelqu’un qui y a passé des années comme élève avant de se tenir devant une classe comme professeur. Les professeurs ne sont pas nommés ici, et les souvenirs sont les siens — c’est un récit personnel, pas le portrait de qui que ce soit.",
-      "say": "Avant la méthode, avant le magazine, il y avait une salle de classe. Ce n’est pas une histoire de réussite ; c’est le récit de ce qu’une salle peut faire à un adolescent, raconté par quelqu’un qui y a passé des années comme élève avant de se tenir devant une classe comme professeur. Les professeurs ne sont pas nommés ici, et les souvenirs sont les siens — c’est un récit personnel, pas le portrait de qui que ce soit."
+      "text": "Avant la méthode, avant le magazine, il y avait une salle de classe. Ce n’est pas une histoire de réussite ; c’est le récit de ce qu’une salle peut faire à un adolescent, raconté par quelqu’un qui y a passé des années comme élève avant de se tenir devant une classe comme professeur. Les professeurs ne sont pas nommés ici, et les souvenirs sont les siens — c’est un récit personnel, pas le portrait de qui que ce soit.",
+      "say": "Avant la méthode, avant le magazine, il y avait une salle de classe. Ce n’est pas une histoire de réussite ; c’est le récit de ce qu’une salle peut faire à un adolescent, raconté par quelqu’un qui y a passé des années comme élève avant de se tenir devant une classe comme professeur. Les professeurs ne sont pas nommés ici, et les souvenirs sont les siens — c’est un récit personnel, pas le portrait de qui que ce soit."
     },
     {
       "type": "paragraph",
@@ -74,13 +74,13 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Partie I : La salle d’où il vient",
-      "say": "Partie I : La salle d’où il vient"
+      "text": "Partie I : La salle d’où il vient",
+      "say": "Partie I : La salle d’où il vient"
     },
     {
       "type": "paragraph",
-      "text": "**ALFINUR M. :** Avant COSYlanguages, avant l’enseignement, avant tout cela — quel élève étiez-vous dans une classe de langue à quatorze ans ?",
-      "say": "Alfinur M. : Avant COSYlanguages, avant l’enseignement, avant tout cela — quel élève étiez-vous dans une classe de langue à quatorze ans ?"
+      "text": "**ALFINUR M. :** Avant COSYlanguages, avant l’enseignement, avant tout cela — quel élève étiez-vous dans une classe de langue à quatorze ans ?",
+      "say": "Alfinur M. : Avant COSYlanguages, avant l’enseignement, avant tout cela — quel élève étiez-vous dans une classe de langue à quatorze ans ?"
     },
     {
       "type": "paragraph",
@@ -110,13 +110,13 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Partie II : Le professeur qui a changé la température",
-      "say": "Partie II : Le professeur qui a changé la température"
+      "text": "Partie II : Le professeur qui a changé la température",
+      "say": "Partie II : Le professeur qui a changé la température"
     },
     {
       "type": "paragraph",
-      "text": "**ALFINUR M. :** Y a-t-il eu un professeur qui vous a aidé ? Qu’a-t-il fait que les autres ne faisaient pas ?",
-      "say": "Alfinur M. : Y a-t-il eu un professeur qui vous a aidé ? Qu’a-t-il fait que les autres ne faisaient pas ?"
+      "text": "**ALFINUR M. :** Y a-t-il eu un professeur qui vous a aidé ? Qu’a-t-il fait que les autres ne faisaient pas ?",
+      "say": "Alfinur M. : Y a-t-il eu un professeur qui vous a aidé ? Qu’a-t-il fait que les autres ne faisaient pas ?"
     },
     {
       "type": "paragraph",
@@ -136,8 +136,8 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Partie III : Partir, et revenir",
-      "say": "Partie III : Partir, et revenir"
+      "text": "Partie III : Partir, et revenir",
+      "say": "Partie III : Partir, et revenir"
     },
     {
       "type": "paragraph",
@@ -151,8 +151,8 @@
     },
     {
       "type": "paragraph",
-      "text": "**ALFINUR M. :** Vous avez arrêté, et des années plus tard, vous êtes revenu. Qu’est-ce qui a rendu le retour possible ?",
-      "say": "Alfinur M. : Vous avez arrêté, et des années plus tard, vous êtes revenu. Qu’est-ce qui a rendu le retour possible ?"
+      "text": "**ALFINUR M. :** Vous avez arrêté, et des années plus tard, vous êtes revenu. Qu’est-ce qui a rendu le retour possible ?",
+      "say": "Alfinur M. : Vous avez arrêté, et des années plus tard, vous êtes revenu. Qu’est-ce qui a rendu le retour possible ?"
     },
     {
       "type": "paragraph",
@@ -171,7 +171,7 @@
     },
     {
       "type": "pullquote",
-      "quote": "La seule vraie limite, c’est votre propre cerveau et votre propre vision. Le reste ? Nous vivons sur une petite boule quelque part dans l’univers. Qui s’en soucie ? Profitez de la vie. Profitez de l’apprentissage.",
+      "quote": "La seule vraie limite, c’est ton cerveau et ta propre vision. Le reste ? Nous vivons sur une petite boule quelque part dans l’univers. Qui s’en soucie ? Profite de la vie. Profite de l’apprentissage. Profite de la langue.",
       "attribution": "James (JY DM), fondateur de COSYlanguages",
       "say": "La seule vraie limite, c’est votre propre cerveau et votre propre vision. Le reste ? Nous vivons sur une petite boule quelque part dans l’univers. Qui s’en soucie ? Profitez de la vie. Profitez de l’apprentissage."
     },
@@ -183,7 +183,7 @@
     {
       "type": "culture-bite",
       "title": "Une bonne question de recherche",
-      "content": "Si l’on demande à des adultes qui décrivent une expérience scolaire décourageante de raconter un souvenir de classe dans la langue cible, ce récit change-t-il leur envie de parler lors de la séance suivante — et dans quel sens ?"
+      "content": "Si l’on demande à des adultes qui décrivent une expérience scolaire décourageante de raconter un souvenir de classe dans la langue cible, ce récit change-t-il leur envie de parler lors de la séance suivante — et dans quel sens ?"
     }
   ]
 }

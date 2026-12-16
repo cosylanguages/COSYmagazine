@@ -13,7 +13,7 @@
   },
   "date": "2027-02-01",
   "title": "Ma vie avec et sans : les idiomes",
-  "kicker": "SPEAKING CLUB · B1–C2 · OUVRE IDIOM DETECTIVE ET COSYLANGUAGES SIGHTINGS",
+  "kicker": "CLUB DE CONVERSATION · B1–C2 · OUVRE LE DÉTECTIVE DES EXPRESSIONS ET LES OBSERVATIONS COSYlanguages",
   "dek": "Avec eux, vous sonnez comme une personne. Sans eux, vous sonnez comme un guide de conversation très bien élevé.",
   "tags": [
     "Idiomes",
@@ -49,13 +49,13 @@
     },
     {
       "type": "paragraph",
-      "text": "La vie sans idiomes est parfaitement fonctionnelle. Vous pouvez commander, vous excuser, expliquer et être compris pendant des années. Ce que vous ne pouvez pas faire, c’est être drôle, ou bref, ou signaler que vous appartenez. La vie avec eux est un autre type de risque : mal utilisé, vous sonnez comme un touriste dans le chapeau local. Bien utilisé, la salle se détend.",
-      "say": "La vie sans idiomes est parfaitement fonctionnelle. Vous pouvez commander, vous excuser, expliquer et être compris pendant des années. Ce que vous ne pouvez pas faire, c’est être drôle, ou bref, ou signaler que vous appartenez. La vie avec eux est un autre type de risque : mal utilisé, vous sonnez comme un touriste dans le chapeau local. Bien utilisé, la salle se détend."
+      "text": "La vie sans idiomes est parfaitement fonctionnelle. Vous pouvez commander, vous excuser, expliquer et être compris pendant des années. Ce que vous ne pouvez pas faire, c’est être drôle, ou bref, ou signaler que vous appartenez. La vie avec eux est un autre type de risque : mal utilisé, vous avez l’air d’un touriste affublé d’un chapeau local. Bien utilisé, la salle se détend.",
+      "say": "La vie sans idiomes est parfaitement fonctionnelle. Vous pouvez commander, vous excuser, expliquer et être compris pendant des années. Ce que vous ne pouvez pas faire, c’est être drôle, ou bref, ou signaler que vous appartenez. La vie avec eux est un autre type de risque : mal utilisé, vous avez l’air d’un touriste affublé d’un chapeau local. Bien utilisé, la salle se détend."
     },
     {
       "type": "paragraph",
       "text": "Le test n’est pas de savoir si vous connaissez l’idiome. C’est de savoir quand ne pas l’utiliser. <em>Être dans le même bateau</em>, offert à quelqu’un qui vient de perdre son travail, est une gentillesse ; offert à quelqu’un qui vient d’être promu, c’est une insulte. La grammaire d’un idiome est fixe, mais sa grammaire sociale ne l’est pas, et c’est la partie qu’aucune liste ne peut enseigner. Elle s’apprend en regardant qui le dit, à qui, et ce qui se passe ensuite.",
-      "say": "Le test n’est pas de savoir si vous connaissez l’idiome. C’est de savoir quand ne pas l’utiliser. <em>Être dans le même bateau</em>, offert à quelqu’un qui vient de perdre son travail, est une gentillesse ; offert à quelqu’un qui vient d’être promu, c’est une insulte. La grammaire d’un idiome est fixe, mais sa grammaire sociale ne l’est pas, et c’est la partie qu’aucune liste ne peut enseigner. Elle s’apprend en regardant qui le dit, à qui, et ce qui se passe ensuite."
+      "say": "Le test n’est pas de savoir si vous connaissez l’idiome. C’est de savoir quand ne pas l’utiliser. Être dans le même bateau, offert à quelqu’un qui vient de perdre son travail, est une gentillesse ; offert à quelqu’un qui vient d’être promu, c’est une insulte. La grammaire d’un idiome est fixe, mais sa grammaire sociale ne l’est pas, et c’est la partie qu’aucune liste ne peut enseigner. Elle s’apprend en regardant qui le dit, à qui, et ce qui se passe ensuite."
     },
     {
       "type": "heading",
@@ -91,12 +91,12 @@
     "featuresRealPerson": false,
     "notes": "Adaptation française du proof anglais.",
     "ledger": {
-      "quotesVerified": "todo",
-      "claimsAttributed": "todo",
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
       "consentOnFile": "na",
       "imageLicencesRecorded": "na",
       "noProtectedLyrics": "na",
-      "proofread": "todo"
+      "proofread": "done"
     }
   },
   "translationOf": "my-life-with-without-january-february-idioms"

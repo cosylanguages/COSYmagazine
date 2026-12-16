@@ -46,7 +46,7 @@ const SECTION_ORDER = [
   'grammar', 'grammar_made_cosy', 'science', 'science_expander',
   'wonder_contest_showcase', 'life_with_without', 'wonder', 'essay',
   'philosophy', 'culture', 'cultural_salon', 'culinary_salon', 'recipes',
-  'fiction', 'poetry', 'greatest_quotes', 'quiz', 'crossword'
+  'fiction', 'poetry', 'greatest_quotes', 'test_yourself', 'quiz', 'crossword'
 ];
 
 function parseArgs(argv) {
@@ -683,6 +683,36 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
 .article-body > .cards-grid,
 .article-body > .chains-grid,
 .article-body > .warning-callout { column-span: all; }
+
+/* ---- Culinary Salon: one recipe per page, origin language | edition language ---- */
+/* Each recipe is emitted on its own .page, so the sheet break is structural, not a
+   break-before that multicol may drop. Inside it the body is one column and the recipe
+   paints its own two sides. */
+.page.recipe-page { break-before: page; page-break-before: always; }
+.recipe-page .article-body { column-count: 1; text-align: left; }
+.recipe { column-span: all; }
+.recipe-head { border-bottom: 1pt solid #C9BFB4; padding-bottom: 2.5mm; margin-bottom: 4mm; break-after: avoid; }
+.recipe-langs {
+  font-family: __SANS__; font-size: 6.8pt; letter-spacing: .12em; text-transform: uppercase;
+  color: #993C1D; margin: 0 0 1.5mm;
+}
+.recipe-arrow { opacity: .55; }
+.recipe-title { font-size: 15pt; line-height: 1.15; margin: 0; color: #1E1A17; }
+.recipe-cols { display: grid; grid-template-columns: 1fr 1fr; column-gap: 7mm; align-items: start; }
+.recipe-cols--single { grid-template-columns: 1fr; }
+.recipe-col--origin { padding-right: 7mm; border-right: .5pt solid #C9BFB4; }
+.recipe-cols--single .recipe-col--origin { border-right: 0; padding-right: 0; }
+.recipe-col h2, .recipe-col h3, .recipe-col h4,
+.recipe-footer h2, .recipe-footer h3, .recipe-footer h4 {
+  font-family: __SANS__; font-size: 6.8pt; letter-spacing: .12em; text-transform: uppercase;
+  color: #8A7A6D; margin: 3mm 0 1.5mm; break-after: avoid;
+}
+.recipe-col > :first-child, .recipe-footer > :first-child { margin-top: 0; }
+.recipe-col ul, .recipe-col ol, .recipe-footer ul, .recipe-footer ol {
+  margin: 0 0 2mm; padding-left: 4mm; font-size: 9pt; line-height: 1.45;
+}
+.recipe-col li, .recipe-footer li { margin-bottom: 1mm; break-inside: avoid; }
+.recipe-footer { margin-top: 4mm; padding-top: 3mm; border-top: .5pt solid #C9BFB4; column-span: all; }
 
 /* ---- Drop cap ---- */
 .gazette-drop-cap::first-letter {
@@ -1494,7 +1524,7 @@ function wordIndexHtml(entries, lang, label) {
 </section>`;
 }
 
-function renderBlocks(post, volume) {
+function renderBlocks(post, volume, blocks) {
   if (post.presentation === 'handwritten-facsimile' && post.facsimile?.url) {
     return `<figure class="gazette-figure facsimile-figure">
   <img src="${escapeHtml(post.facsimile.url)}" alt="${escapeHtml(post.facsimile.alt || '')}" class="gazette-figure-img">
@@ -1504,7 +1534,7 @@ function renderBlocks(post, volume) {
   const state = { isFirstParagraph: true, slug: post.slug, lang: post.language };
   const entries = studyFor(volume, post.slug, post.language);
   const marked = new Set();
-  const html = stripEmoji((post.blocks || [])
+  const html = stripEmoji(((blocks || post.blocks) || [])
     .filter((block) => block && block.medium !== 'digital' && !PRINT_SKIP_BLOCKS.has(block.type))
     .map((block, index) => {
       // The drop cap belongs to the opening paragraph only. An article that opens with
@@ -1884,14 +1914,47 @@ async function buildHtml(volume, lang) {
         seenDark.add(post.section);
         pages.push(darkOpener(post));
       }
-      pages.push(`<section class="page article${item.longRead ? ' long-read' : ''}${post.printPageBreak ? ' print-new-page' : ''}${post.presentation === 'handwritten-letter' ? ' handwritten-letter' : ''}${post.presentation === 'handwritten-facsimile' ? ' handwritten-facsimile' : ''}">
-  <header class="article-head">
+      const articleHead = `<header class="article-head">
     <div class="mast"><span>${escapeHtml(sectionName(post))}</span><span>${escapeHtml(label)}</span></div>
     <p class="kicker">${escapeHtml(post.kicker || sectionName(post))}</p>
     <h1>${escapeHtml(post.title)}</h1>
     ${post.dek ? `<p class="dek">${escapeHtml(post.dek)}</p>` : ''}
     ${levelBadgeHtml(post, lang)}
-  </header>
+  </header>`;
+      const articleClasses = `page article${item.longRead ? ' long-read' : ''}${post.printPageBreak ? ' print-new-page' : ''}${post.presentation === 'handwritten-letter' ? ' handwritten-letter' : ''}${post.presentation === 'handwritten-facsimile' ? ' handwritten-facsimile' : ''}`;
+
+      // A recipe book prints one recipe per sheet: the masthead and the menu open the
+      // piece, then every recipe gets its own page with the origin language on the left
+      // and the edition's language on the right.
+      if (post.presentation === 'recipe-book') {
+        const intro = [];
+        const recipes = [];
+        const tail = [];
+        let inRecipes = false;
+        for (const block of post.blocks || []) {
+          if (block && block.type === 'recipe') { inRecipes = true; recipes.push(block); }
+          else (inRecipes ? tail : intro).push(block);
+        }
+        pages.push(`<section class="${articleClasses}">
+  ${articleHead}
+  ${studyBoxHtml(studyFor(volume, post.slug, lang), lang)}
+  <div class="article-body">${renderBlocks(post, volume, intro)}</div>
+</section>`);
+        for (const recipe of recipes) {
+          pages.push(`<section class="page article recipe-page" data-recipe="${escapeHtml(recipe.title || '')}">
+  <div class="article-body">${renderBlocks(post, volume, [recipe])}</div>
+</section>`);
+        }
+        if (tail.length) {
+          pages.push(`<section class="page article recipe-page">
+  <div class="article-body">${renderBlocks(post, volume, tail)}</div>
+</section>`);
+        }
+        return;
+      }
+
+      pages.push(`<section class="${articleClasses}">
+  ${articleHead}
   ${studyBoxHtml(studyFor(volume, post.slug, lang), lang)}
   <div class="article-body">${articleBodyHtml(post, volume)}</div>
 </section>`);

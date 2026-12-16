@@ -6,14 +6,14 @@
   "desk": "Words",
   "section": "words_desk",
   "format": "list",
-  "level": "A1 / A2",
+  "level": "A1–A2",
   "issue": {
     "number": "Vol. 2027.01",
     "title": "Start Over",
     "label": "Issue 01"
   },
   "date": "2027-02-01",
-  "title": "Top 10 Essential Verbs in English, Part 3 (CEFR A1 / A2)",
+  "title": "Top 10 Essential Verbs in English, Part 3 (CEFR A1–A2)",
   "kicker": "ENGLISH CORE GUIDE — PART 3 OF 3",
   "dek": "Master the third 10 high-frequency verbs in English: choose/buy/pay, remember/forget, feel, meet, decide (don't say 'decide a problem'), write/read/type, spend/waste, play (all variations), agree/disagree, and send/get. Conjugation tables on COSYtools.",
   "tags": [
@@ -1557,7 +1557,7 @@
           "Rencontrer / Croiser",
           "Meet / Encounter",
           "Встречать / Знакомиться",
-          "Очрашу / Осрашыу / Тĕл пулма",
+          "Очрашу / Осрашыу / Тӗл пулма",
           "შეხვედრა / გაცნობა"
         ],
         [
@@ -1581,7 +1581,7 @@
           "Être d'accord / Disconvenir",
           "Agree / Disagree",
           "Соглашаться / Не соглашаться",
-          "Килешү / Килешеү / Килĕшме",
+          "Килешү / Килешеү / Килӗшме",
           "დათანხმება / უარყოფა"
         ]
       ]
@@ -1589,7 +1589,7 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "Grammar & Structure for A1 / A2 Learners"
+      "text": "Grammar & Structure for A1–A2 Learners"
     },
     {
       "type": "paragraph",
@@ -1650,7 +1650,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Test your skills in [COSYpractice](https://cosylanguages.github.io/COSYpractice/), read [Part 1](top-10-verbs-en.html), [Part 2](top-10-verbs-part-2-en.html), and [Part 3](top-10-verbs-part-3-en.html), and consult full verb conjugations on [COSYtools](https://cosylanguages.github.io/COSYtools/)."
+      "text": "Test your skills in [COSYpractice](https://cosylanguages.github.io/COSYpractice/), read [Part 1](top-10-verbs-en.html), [Part 2](top-10-verbs-part-2-en.html), and consult full verb conjugations on [COSYtools](https://cosylanguages.github.io/COSYtools/)."
     },
     {
       "type": "heading",
@@ -1684,5 +1684,18 @@
     }
   ],
   "draft": true,
-  "status": "in-review"
+  "status": "in-review",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "",
+    "ledger": {
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "done"
+    }
+  }
 }

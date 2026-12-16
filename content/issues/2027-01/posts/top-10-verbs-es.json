@@ -6,14 +6,14 @@
   "desk": "Words",
   "section": "words_desk",
   "format": "list",
-  "level": "A1 / A2",
+  "level": "A1–A2",
   "issue": {
     "number": "Vol. 2027.01",
     "title": "Empezar de nuevo",
     "label": "Número 01"
   },
   "date": "2027-02-01",
-  "title": "Los 10 verbos esenciales en español para principiantes (A1 / A2)",
+  "title": "Los 10 verbos esenciales en español para principiantes (A1–A2)",
   "kicker": "GUÍA DE ESPAÑOL — PARTE 1 DE 2",
   "dek": "Aprende los primeros 10 verbos fundamentales en español (ser/estar, tener, pensar, saber/conocer, gustar, querer/quisiera, trabajar/estudiar/aprender, ir/ir a, poder, comer/beber). Conjugaciones consultables en COSYtools.",
   "tags": [
@@ -1834,7 +1834,7 @@
           "faire / fare / hacer / fazer",
           "do, make / machen, tun",
           "делать / κάνω / ober / անել",
-          "эшләү / эшләү / тăвасси",
+          "эшләү / эшләү / тӑвасси",
           "կետება (keteba)"
         ],
         [
@@ -1858,8 +1858,8 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "Estructuras gramaticales para el nivel A1 / A2",
-      "say": "Estructuras gramaticales para el nivel A1 / A2"
+      "text": "Estructuras gramaticales para el nivel A1–A2",
+      "say": "Estructuras gramaticales para el nivel A1–A2"
     },
     {
       "type": "list-item",
@@ -1928,7 +1928,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Practica en [COSYpractice](https://cosylanguages.github.io/COSYpractice/), lee la [Parte 1](top-10-verbs-es.html) y la [Parte 2](top-10-verbs-part-2-es.html), y consulta las conjugaciones de los verbos en [COSYtools](https://cosylanguages.github.io/COSYtools/)."
+      "text": "Practica en [COSYpractice](https://cosylanguages.github.io/COSYpractice/), lee la [Parte 2](top-10-verbs-part-2-es.html), y consulta las conjugaciones de los verbos en [COSYtools](https://cosylanguages.github.io/COSYtools/)."
     },
     {
       "type": "heading",
@@ -1962,5 +1962,18 @@
     }
   ],
   "draft": false,
-  "printOrder": 70
+  "printOrder": 70,
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "",
+    "ledger": {
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "done"
+    }
+  }
 }

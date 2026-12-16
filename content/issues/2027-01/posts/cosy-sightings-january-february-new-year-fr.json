@@ -13,7 +13,7 @@
   },
   "date": "2027-02-01",
   "title": "Observations COSYlanguages : la langue du Nouvel An",
-  "kicker": "COSYLANGUAGES SIGHTINGS · A1–C1",
+  "kicker": "OBSERVATIONS COSYlanguages · A1–C1",
   "dek": "Où les mots de la saison apparaissent dans des lieux ordinaires : une vitrine, une porte de salle de sport, un comptoir de boulangerie, une carte de vœux.",
   "tags": [
     "Sightings",
@@ -56,32 +56,32 @@
     {
       "type": "paragraph",
       "text": "**En français :** *Bonne année* et *meilleurs vœux* sur les cartes et les portes des magasins, *soldes* dans les vitrines à partir de la mi-janvier, et, à la boulangerie, une *galette des rois* avec sa couronne en papier.",
-      "say": "**En français :** *Bonne année* et *meilleurs vœux* sur les cartes et les portes des magasins, *soldes* dans les vitrines à partir de la mi-janvier, et, à la boulangerie, une *galette des rois* avec sa couronne en papier."
+      "say": "En français : Bonne année et meilleurs vœux sur les cartes et les portes des magasins, soldes dans les vitrines à partir de la mi-janvier, et, à la boulangerie, une galette des rois avec sa couronne en papier."
     },
     {
       "type": "paragraph",
       "text": "**En italien :** *Buon anno* et *auguri*, *saldi* dans les vitrines une fois les fêtes passées, et, vers le 6 janvier, la *Befana*, la gentille sorcière qui apporte des bonbons, dans les vitrines.",
-      "say": "**En italien :** *Buon anno* et *auguri*, *saldi* dans les vitrines une fois les fêtes passées, et, vers le 6 janvier, la *Befana*, la gentille sorcière qui apporte des bonbons, dans les vitrines."
+      "say": "En italien : Buon anno et auguri, saldi dans les vitrines une fois les fêtes passées, et, vers le 6 janvier, la Befana, la gentille sorcière qui apporte des bonbons, dans les vitrines."
     },
     {
       "type": "paragraph",
       "text": "**En grec :** *Καλή χρονιά* et *Χρόνια πολλά*, *εκπτώσεις* (soldes) sur les portes des magasins, et le 1er janvier une *βασιλόπιτα* à la boulangerie.",
-      "say": "**En grec :** *Καλή χρονιά* et *Χρόνια πολλά*, *εκπτώσεις* (soldes) sur les portes des magasins, et le 1er janvier une *βασιλόπιτα* à la boulangerie."
+      "say": "En grec : Καλή χρονιά et Χρόνια πολλά, εκπτώσεις (soldes) sur les portes des magasins, et le 1er janvier une βασιλόπιτα à la boulangerie."
     },
     {
       "type": "paragraph",
       "text": "**En russe :** *С Новым годом !* et *С Рождеством !* sur les affiches et les cartes, et *скидки* (réductions) dans les vitrines.",
-      "say": "**En russe :** *С Новым годом !* et *С Рождеством !* sur les affiches et les cartes, et *скидки* (réductions) dans les vitrines."
+      "say": "En russe : С Новым годом ! et С Рождеством ! sur les affiches et les cartes, et скидки (réductions) dans les vitrines."
     },
     {
       "type": "paragraph",
       "text": "**En anglais :** *Happy New Year*, *Sale*, *New year, new you* sur les portes des salles de sport et les couvertures de magazines, et *Dry January* sur les menus de pubs et les rayons de supermarché.",
-      "say": "**En anglais :** *Happy New Year*, *Sale*, *New year, new you* sur les portes des salles de sport et les couvertures de magazines, et *Dry January* sur les menus de pubs et les rayons de supermarché."
+      "say": "En anglais : Happy New Year, Sale, New year, new you sur les portes des salles de sport et les couvertures de magazines, et Dry January sur les menus de pubs et les rayons de supermarché."
     },
     {
       "type": "paragraph",
       "text": "Sightings est aussi un test de la liste des cent mots. Si la liste fait son travail, un débutant devrait reconnaître une bonne part de ce qu’une rue dit en janvier : *new, year, open, closed, sale, good, luck, again*.",
-      "say": "Sightings est aussi un test de la liste des cent mots. Si la liste fait son travail, un débutant devrait reconnaître une bonne part de ce qu’une rue dit en janvier : *new, year, open, closed, sale, good, luck, again*."
+      "say": "Sightings est aussi un test de la liste des cent mots. Si la liste fait son travail, un débutant devrait reconnaître une bonne part de ce qu’une rue dit en janvier : new, year, open, closed, sale, good, luck, again."
     },
     {
       "type": "heading",
@@ -116,12 +116,12 @@
     "featuresRealPerson": false,
     "notes": "Adaptation française du proof anglais.",
     "ledger": {
-      "quotesVerified": "todo",
-      "claimsAttributed": "todo",
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
       "consentOnFile": "na",
       "imageLicencesRecorded": "na",
       "noProtectedLyrics": "na",
-      "proofread": "todo"
+      "proofread": "done"
     }
   },
   "translationOf": "cosy-sightings-january-february-new-year"

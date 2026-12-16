@@ -14,7 +14,7 @@
   },
   "date": "2027-02-01",
   "title": "Entretien avec James : bad trips, nouveaux départs et pourquoi nous avons créé ce magazine",
-  "kicker": "ENTRETIEN · A2–C1 · ENTRETIEN AVEC LE FONDATEUR",
+  "kicker": "ENTRETIEN · A2–C1 · AVEC LE FONDATEUR",
   "dek": "Nous avons posé au fondateur de COSYlanguages la question qui ouvre ce numéro, et lui avons demandé pourquoi une simple idée de blog est devenue un magazine.",
   "tags": [
     "Fondateur",
@@ -26,15 +26,15 @@
   "status": "published",
   "workflow": {
     "owner": "JY DM",
-    "featuresRealPerson": false,
+    "featuresRealPerson": true,
     "notes": "Founder/publisher material; no third-party consent ledger required.",
     "ledger": {
-      "quotesVerified": "todo",
-      "claimsAttributed": "todo",
-      "consentOnFile": "na",
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
+      "consentOnFile": "done",
       "imageLicencesRecorded": "na",
       "noProtectedLyrics": "na",
-      "proofread": "todo"
+      "proofread": "done"
     }
   },
   "artDirection": {
@@ -77,13 +77,13 @@
     },
     {
       "type": "paragraph",
-      "text": "**ALFINUR M. :** Vous ouvrez le numéro par ces mots : « Je ne peux pas m’empêcher de me demander : qui a décidé que les langues n’étaient pas pour vous ? » Pourquoi cette question ?",
-      "say": "ALFINUR M. : Vous ouvrez le numéro par ces mots : « Je ne peux pas m’empêcher de me demander : qui a décidé que les langues n’étaient pas pour vous ? » Pourquoi cette question ?"
+      "text": "**ALFINUR M. :** Vous ouvrez le numéro par ces mots : « Et là je m’intéresse : qui a décidé que les langues n’étaient pas pour vous ? » Pourquoi cette question ?",
+      "say": "ALFINUR M. : Vous ouvrez le numéro par ces mots : « Et là je m’intéresse : qui a décidé que les langues n’étaient pas pour vous ? » Pourquoi cette question ?"
     },
     {
       "type": "paragraph",
-      "text": "**JAMES** *(réfléchit, boit une gorgée de café) :* Bonne question. D’abord, pourquoi « Je ne peux pas m’empêcher de me demander » vient avant la réponse du fondateur. C’est le nom d’un club de conversation. Il vient de la phrase « I couldn’t help but wonder » dans Sex and the City, où l’héroïne se pose sans cesse des questions et cherche des réponses. Je suis ce genre de personne moi aussi : je pose des questions et je cherche des réponses. Alors j’ai pensé : pourquoi ne pas transformer cela en club de conversation et chercher des réponses avec les étudiants — pratiquer la langue et élargir notre pensée philosophique ? Nous ne sommes pas limités par un programme. Et la question « qui a décidé que les langues n’étaient pas pour vous ? » est celle que les étudiants et les enseignants se posent sans cesse. Pourquoi les étudiants ressentent-ils cette auto-limitation, croient-ils qu’une langue demande du talent, ou que cette langue n’est tout simplement pas pour eux ? Si vous avez déjà appris une langue — votre langue maternelle — vous y êtes arrivé d’une manière ou d’une autre, donc vous n’avez pas besoin de talent. Et si le talent existe, pourquoi ne pas continuer avec d’autres langues ? « Qui a décidé » est une vraie question ouverte : quelqu’un nous a influencés, ou nous avons décidé nous-mêmes. Dans ce numéro, nous l’abordons aussi d’un point de vue scientifique et nous essayons de trouver une réponse. Qui sait — peut-être que nous en proposerons une un peu plus loin.",
-      "say": "JAMES: Bonne question. D’abord, pourquoi « Je ne peux pas m’empêcher de me demander » vient avant la réponse du fondateur. C’est le nom d’un club de conversation. Il vient de la phrase « I couldn’t help but wonder » dans Sex and the City, où l’héroïne se pose sans cesse des questions et cherche des réponses. Je suis ce genre de personne moi aussi : je pose des questions et je cherche des réponses. Alors j’ai pensé : pourquoi ne pas transformer cela en club de conversation et chercher des réponses avec les étudiants — pratiquer la langue et élargir notre pensée philosophique ? Nous ne sommes pas limités par un programme. Et la question « qui a décidé que les langues n’étaient pas pour vous ? » est celle que les étudiants et les enseignants se posent sans cesse. Pourquoi les étudiants ressentent-ils cette auto-limitation, croient-ils qu’une langue demande du talent, ou que cette langue n’est tout simplement pas pour eux ? Si vous avez déjà appris une langue — votre langue maternelle — vous y êtes arrivé d’une manière ou d’une autre, donc vous n’avez pas besoin de talent. Et si le talent existe, pourquoi ne pas continuer avec d’autres langues ? « Qui a décidé » est une vraie question ouverte : quelqu’un nous a influencés, ou nous avons décidé nous-mêmes. Dans ce numéro, nous l’abordons aussi d’un point de vue scientifique et nous essayons de trouver une réponse. Qui sait — peut-être que nous en proposerons une un peu plus loin."
+      "text": "**JAMES** *(réfléchit, boit une gorgée de café) :* Bonne question. D’abord, pourquoi « Et là je m’intéresse » vient avant la réponse du fondateur. C’est le nom d’un club de conversation. En anglais, il vient de la phrase « I couldn’t help but wonder » dans Sex and the City, où l’héroïne se pose sans cesse des questions et cherche des réponses. Je suis ce genre de personne moi aussi : je pose des questions et je cherche des réponses. Alors j’ai pensé : pourquoi ne pas transformer cela en club de conversation et chercher des réponses avec les étudiants — pratiquer la langue et élargir notre pensée philosophique ? Nous ne sommes pas limités par un programme. Et la question « qui a décidé que les langues n’étaient pas pour vous ? » est celle que les étudiants et les enseignants se posent sans cesse. Pourquoi les étudiants ressentent-ils cette auto-limitation, croient-ils qu’une langue demande du talent, ou que cette langue n’est tout simplement pas pour eux ? Si vous avez déjà appris une langue — votre langue maternelle — vous y êtes arrivé d’une manière ou d’une autre, donc vous n’avez pas besoin de talent. Et si le talent existe, pourquoi ne pas continuer avec d’autres langues ? « Qui a décidé » est une vraie question ouverte : quelqu’un nous a influencés, ou nous avons décidé nous-mêmes. Dans ce numéro, nous l’abordons aussi d’un point de vue scientifique et nous essayons de trouver une réponse. Qui sait — peut-être que nous en proposerons une un peu plus loin.",
+      "say": "JAMES: Bonne question. D’abord, pourquoi « Et là je m’intéresse » vient avant la réponse du fondateur. C’est le nom d’un club de conversation. En anglais, il vient de la phrase « I couldn’t help but wonder » dans Sex and the City, où l’héroïne se pose sans cesse des questions et cherche des réponses. Je suis ce genre de personne moi aussi : je pose des questions et je cherche des réponses. Alors j’ai pensé : pourquoi ne pas transformer cela en club de conversation et chercher des réponses avec les étudiants — pratiquer la langue et élargir notre pensée philosophique ? Nous ne sommes pas limités par un programme. Et la question « qui a décidé que les langues n’étaient pas pour vous ? » est celle que les étudiants et les enseignants se posent sans cesse. Pourquoi les étudiants ressentent-ils cette auto-limitation, croient-ils qu’une langue demande du talent, ou que cette langue n’est tout simplement pas pour eux ? Si vous avez déjà appris une langue — votre langue maternelle — vous y êtes arrivé d’une manière ou d’une autre, donc vous n’avez pas besoin de talent. Et si le talent existe, pourquoi ne pas continuer avec d’autres langues ? « Qui a décidé » est une vraie question ouverte : quelqu’un nous a influencés, ou nous avons décidé nous-mêmes. Dans ce numéro, nous l’abordons aussi d’un point de vue scientifique et nous essayons de trouver une réponse. Qui sait — peut-être que nous en proposerons une un peu plus loin."
     },
     {
       "type": "paragraph",
@@ -102,12 +102,12 @@
     },
     {
       "type": "paragraph",
-      "text": "**JAMES** *(soupire, puis sourit) :* Bien sûr. Le moment psychologique est central. Je crois que c’est possible, et c’est le cœur de ce numéro : surmonter les traumatismes et les peurs du passé et revenir sur le chemin. Nous n’avons pas de preuve, mais nous aimerions voir comment ces passages vers l’apprentissage d’une langue peuvent être testés. Autrement, c’est assez simple : dites-vous « je peux », « je vais traverser cela », « je vais franchir cette mauvaise expérience et revenir à la langue ». La barrière psychologique est une porte, et la clé est dans votre main. Il ne reste qu’à la mettre dans la serrure.",
+      "text": "**JAMES** *(soupire, puis sourit) :* Bien sûr. Le moment psychologique est central. Je crois que c’est possible, et c’est le cœur de ce numéro : surmonter les traumatismes et les peurs du passé et revenir sur le chemin. Nous n’avons pas de preuve, mais nous aimerions voir comment ces passages vers l’apprentissage d’une langue peuvent être testés. Autrement, c’est assez simple : dites-vous « je peux », « je vais traverser cela », « je vais franchir cette mauvaise expérience et revenir à la langue ». La barrière psychologique est une porte, et la clé est dans votre main. Il ne reste qu’à la mettre dans la serrure.",
       "say": "JAMES : Bien sûr. Le moment psychologique est central. Je crois que c’est possible, et c’est le cœur de ce numéro : surmonter les traumatismes et les peurs du passé et revenir sur le chemin. Nous n’avons pas de preuve, mais nous aimerions voir comment ces passages vers l’apprentissage d’une langue peuvent être testés. Autrement, c’est assez simple : dites-vous « je peux », « je vais traverser cela », « je vais franchir cette mauvaise expérience et revenir à la langue ». La barrière psychologique est une porte, et la clé est dans votre main. Il ne reste qu’à la mettre dans la serrure."
     },
     {
       "type": "pullquote",
-      "quote": "Apprendre une langue est avant tout une aventure.",
+      "quote": "Une mauvaise expérience nous fait faire une pause, et ce n’est pas l’idéal quand on apprend une langue.",
       "attribution": "James (JY DM), fondateur de COSYlanguages",
       "say": "Apprendre une langue est avant tout une aventure."
     },

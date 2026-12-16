@@ -6,14 +6,14 @@
   "desk": "Words",
   "section": "words_desk",
   "format": "list",
-  "level": "A1 / A2",
+  "level": "A1–A2",
   "issue": {
     "number": "Vol. 2027.01",
     "title": "Начать заново",
     "label": "Номер 01"
   },
   "date": "2027-02-01",
-  "title": "Топ-10 главных глаголов русского языка, Часть 3 (A1 / A2)",
+  "title": "Топ-10 главных глаголов русского языка, Часть 3 (A1–A2)",
   "kicker": "ГИД ПО РУССКОМУ ЯЗЫКУ — ЧАСТЬ 3 ИЗ 3",
   "dek": "Изучите следующие 10 глаголов (выбирать/покупать/платить, помнить/забывать, чувствовать, встречаться, решать, писать/читать/печатать, тратить/терять впустую, играть, соглашаться, отправлять/получать). Таблицы спряжения на COSYtools.",
   "tags": [
@@ -1659,7 +1659,7 @@
           "Rencontrer / Croiser",
           "Meet / Encounter",
           "Встречать / Знакомиться",
-          "Очрашу / Осрашыу / Тĕл пулма",
+          "Очрашу / Осрашыу / Тӗл пулма",
           "შეხვედრა / გაცნობა"
         ],
         [
@@ -1683,7 +1683,7 @@
           "Être d'accord / Disconvenir",
           "Agree / Disagree",
           "Соглашаться / Не соглашаться",
-          "Килешү / Килешеү / Килĕшме",
+          "Килешү / Килешеү / Килӗшме",
           "დათანხმება / უარყოფა"
         ]
       ]
@@ -1691,7 +1691,7 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "Грамматика и структуры для уровня A1 / A2"
+      "text": "Грамматика и структуры для уровня A1–A2"
     },
     {
       "type": "paragraph",
@@ -1758,7 +1758,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Тренируйтесь на [COSYpractice](https://cosylanguages.github.io/COSYpractice/), читайте [Часть 1](top-10-verbs-ru-january-february.html), [Часть 2](top-10-verbs-part-2-ru.html) и [Часть 3](top-10-verbs-part-3-ru.html), а таблицы спряжения смотрите на [COSYtools](https://cosylanguages.github.io/COSYtools/)."
+      "text": "Тренируйтесь на [COSYpractice](https://cosylanguages.github.io/COSYpractice/), читайте [Часть 1](top-10-verbs-ru-january-february.html), [Часть 2](top-10-verbs-part-2-ru.html), а таблицы спряжения смотрите на [COSYtools](https://cosylanguages.github.io/COSYtools/)."
     },
     {
       "type": "heading",
@@ -1792,5 +1792,18 @@
     }
   ],
   "draft": true,
-  "status": "in-review"
+  "status": "in-review",
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "",
+    "ledger": {
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "done"
+    }
+  }
 }

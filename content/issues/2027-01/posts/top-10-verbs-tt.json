@@ -6,14 +6,14 @@
   "desk": "Words",
   "section": "words_desk",
   "format": "list",
-  "level": "A1 / A2",
+  "level": "A1–A2",
   "issue": {
     "number": "Vol. 2027.01",
     "title": "Яңадан башлау",
     "label": "Номер 01"
   },
   "date": "2027-02-01",
-  "title": "Татар теле буенча иң мөһим 10 фигыль (A1 / A2)",
+  "title": "Татар теле буенча иң мөһим 10 фигыль (A1–A2)",
   "kicker": "ТАТАР ТЕЛЕ МӘГАРИФЕ — 1 ӨЛЕШ (БАРЛЫҒЫ 2 ӨЛЕШ)",
   "dek": "Алдан килгән 10 төп фигыльне өйрәнегез (булу, бар булу, уйлау, белү, ярату/ошату, теләү, эшләү/уку/өйрәнү, бару, булдыру/алу, ашау/эчү). Фигыльләрне төрләндерү җадвәле COSYtools битендә.",
   "tags": [
@@ -754,7 +754,7 @@
           "faire / fare / hacer / fazer",
           "do, make / machen, tun",
           "делать / κάνω / ober / անել",
-          "эшләү / эшләү / тăвасси",
+          "эшләү / эшләү / тӑвасси",
           "կետება (keteba)"
         ],
         [
@@ -791,7 +791,7 @@
     },
     {
       "type": "paragraph",
-      "text": "[COSYpractice](https://cosylanguages.github.io/COSYpractice/) битендә белемегезне тикшерегез, [1-нче өлеш](top-10-verbs-tt.html) һәм [2-нче өлеш](top-10-verbs-part-2-tt.html) мәкаләләрен укыгыз, фигыль төрләнешен [COSYtools](https://cosylanguages.github.io/COSYtools/) битендә карагыз."
+      "text": "[COSYpractice](https://cosylanguages.github.io/COSYpractice/) битендә белемегезне тикшерегез, [2-нче өлеш](top-10-verbs-part-2-tt.html) мәкаләләрен укыгыз, фигыль төрләнешен [COSYtools](https://cosylanguages.github.io/COSYtools/) битендә карагыз."
     },
     {
       "type": "heading",
@@ -819,5 +819,18 @@
     }
   ],
   "draft": false,
-  "printOrder": 70
+  "printOrder": 70,
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "Structural audit only: no mistake card, no quiz and no example blocks, so the error-card engine the other editions carry is absent; prose needs a native speaker (see content/DRAFTS.md).",
+    "ledger": {
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "todo"
+    }
+  }
 }

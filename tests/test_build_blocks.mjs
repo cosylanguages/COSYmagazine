@@ -87,3 +87,57 @@ test('mistake-card labels follow the page language and still allow post override
   assert.match(overridden, /Custom rule/);
   assert.doesNotMatch(overridden, /Ο κανόνας COSYlanguages/);
 });
+
+// The Culinary Salon prints one recipe per page: the language the recipe came from on the
+// left, the edition's language on the right, and a flipbook page break above the pair.
+
+test('a recipe block prints both sides with the origin language on the left', () => {
+  const html = renderBlockToHtml({
+    type: 'recipe',
+    title: 'Greece: vasilopita',
+    originLang: 'el',
+    originLabel: 'Ελληνικά',
+    issueLabel: 'English',
+    original: [{ type: 'list-item', items: ['200 γρ. βούτυρο'] }],
+    issue: [{ type: 'list-item', items: ['200 g soft butter'] }],
+    footer: [{ type: 'paragraph', text: '**Talk about it:** go on.' }]
+  }, { isFirstParagraph: true, slug: 's', lang: 'en' });
+
+  assert.match(html, /class="page-break-hint"/, 'the flipbook needs a page break above each recipe');
+  assert.match(html, /recipe-col--origin" lang="el"/);
+  assert.match(html, /recipe-col--issue" lang="en"/);
+  assert.ok(html.indexOf('200 γρ. βούτυρο') < html.indexOf('200 g soft butter'), 'origin side comes first');
+  assert.match(html, /Ελληνικά/);
+  assert.match(html, /English/);
+  assert.match(html, /recipe-footer/);
+});
+
+test('a recipe already in the edition language prints one full-width column', () => {
+  const html = renderBlockToHtml({
+    type: 'recipe',
+    title: 'England: cranachan',
+    originLang: 'en',
+    original: [{ type: 'list-item', items: ['50 g rolled oats'] }],
+    issue: [{ type: 'list-item', items: ['50 g rolled oats'] }]
+  }, { isFirstParagraph: true, slug: 's', lang: 'en' });
+
+  assert.match(html, /recipe--single/);
+  assert.doesNotMatch(html, /recipe-col--issue/);
+  assert.equal((html.match(/50 g rolled oats/g) || []).length, 1, 'the recipe must not print twice');
+});
+
+test('every Culinary Salon recipe carries an origin language and both sides', () => {
+  const files = ['culinary-salon-january-february-en', 'culinary-salon-january-february-fr', 'culinary-salon-january-february'];
+  for (const slug of files) {
+    const file = path.join(REPO_ROOT, 'content/issues/2027-01/posts', `${slug}.json`);
+    const post = JSON.parse(fs.readFileSync(file, 'utf-8'));
+    assert.equal(post.presentation, 'recipe-book', `${slug} must print as a recipe book`);
+    const recipes = post.blocks.filter((b) => b.type === 'recipe');
+    assert.equal(recipes.length, 5, `${slug} should hold five recipes`);
+    for (const recipe of recipes) {
+      assert.ok(recipe.originLang, `${slug}/${recipe.title} needs originLang`);
+      assert.ok(recipe.original.length, `${slug}/${recipe.title} needs a left side`);
+      assert.ok(recipe.issue.length, `${slug}/${recipe.title} needs a right side`);
+    }
+  }
+});

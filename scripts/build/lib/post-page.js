@@ -168,7 +168,7 @@ function renderPostPage(ctx) {
 
         <!-- Main Gazette Content Spread -->
         <main class="gazette-reading-view">
-            <article class="post-full-content gazette-article${post.presentation === 'handwritten-letter' ? ' handwritten-letter' : ''}${post.presentation === 'handwritten-facsimile' ? ' handwritten-facsimile' : ''}">
+            <article class="post-full-content gazette-article${post.presentation === 'handwritten-letter' ? ' handwritten-letter' : ''}${post.presentation === 'handwritten-facsimile' ? ' handwritten-facsimile' : ''}"${post.presentation === 'recipe-book' ? ' data-recipe-book="true"' : ''}>
                 ${renderedBlocksHtml}
             </article>
 

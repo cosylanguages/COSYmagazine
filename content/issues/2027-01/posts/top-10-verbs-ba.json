@@ -6,14 +6,14 @@
   "desk": "Words",
   "section": "words_desk",
   "format": "list",
-  "level": "A1 / A2",
+  "level": "A1–A2",
   "issue": {
     "number": "Vol. 2027.01",
     "title": "Яңынан башлау",
     "label": "Номер 01"
   },
   "date": "2027-02-01",
-  "title": "Башҡорт теле буйынса иң мөһим 10 ҡылым (A1 / A2)",
+  "title": "Башҡорт теле буйынса иң мөһим 10 ҡылым (A1–A2)",
   "kicker": "БАШҠОРТ ТЕЛЕ МӘҒАРИФЫ — 1-СЕ ӨЛӨШ (БАРАЛЫҒЫ 2 ӨЛӨШ)",
   "dek": "Төп 10 ҡылымды өйрәнегеҙ (булыу, бар булыу, уйлау, белеү, яратыу/оҡшатыу, теләү, эшләү/уҡыу/өйрәнеү, барыу, булдырыу/алыу, ашау/эсеү). Ҡылымдарҙы үҙгәртеү таблицалары COSYtools битендә.",
   "tags": [
@@ -753,7 +753,7 @@
           "faire / fare / hacer / fazer",
           "do, make / machen, tun",
           "делать / κάνω / ober / անել",
-          "эшләү / эшләү / тăвасси",
+          "эшләү / эшләү / тӑвасси",
           "կետება (keteba)"
         ],
         [
@@ -790,7 +790,7 @@
     },
     {
       "type": "paragraph",
-      "text": "[COSYpractice](https://cosylanguages.github.io/COSYpractice/) битендә тикшерегеҙ, [1-се өлөш](top-10-verbs-ba.html) һәм [2-се өлөш](top-10-verbs-part-2-ba.html) мәҡәләләрен уҡығыҙ, [COSYtools](https://cosylanguages.github.io/COSYtools/) битенә инегеҙ."
+      "text": "[COSYpractice](https://cosylanguages.github.io/COSYpractice/) битендә тикшерегеҙ, [2-се өлөш](top-10-verbs-part-2-ba.html) мәҡәләләрен уҡығыҙ, [COSYtools](https://cosylanguages.github.io/COSYtools/) битенә инегеҙ."
     },
     {
       "type": "heading",
@@ -818,5 +818,18 @@
     }
   ],
   "draft": false,
-  "printOrder": 70
+  "printOrder": 70,
+  "workflow": {
+    "owner": "JY DM",
+    "featuresRealPerson": false,
+    "notes": "Structural audit only: no mistake card, no quiz and no example blocks, so the error-card engine the other editions carry is absent; prose needs a native speaker (see content/DRAFTS.md).",
+    "ledger": {
+      "quotesVerified": "done",
+      "claimsAttributed": "done",
+      "consentOnFile": "na",
+      "imageLicencesRecorded": "na",
+      "noProtectedLyrics": "na",
+      "proofread": "todo"
+    }
+  }
 }
