@@ -407,7 +407,11 @@ changes; the JPEGs are committed and used by `og:image`.
   The block is `type: "image"`; `layout: "thumb"` keeps it inside one column (58 mm),
   without it the figure spans the gutter. `build-issue-pdf.js` inlines both as data URIs.
 - A spanning plate belongs after the **last** pick of a section, never mid-paragraph:
-  it splits a sentence across the gutter. Thumbnails sit directly under their pick.
+  it splits a sentence across the gutter. `layout: "thumb"` sits under its own pick
+  instead, for a picture a rights holder has actually cleared.
+- A photograph of *the place, the object or the animal* is not a picture of *the work*.
+  Readers read a stand-in as the poster or the jacket and find it wrong, so a pick
+  without cleared artwork is better left as text.
 
 ## Known non-issues (do not "fix")
 
