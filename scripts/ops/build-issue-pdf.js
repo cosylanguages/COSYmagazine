@@ -1508,19 +1508,19 @@ const STUDY_LABELS = {
   en: {
     box: 'Words to take away',
     indexTitle: 'Words to take away',
-    indexIntro: 'Every word highlighted in this issue, in alphabetical order, with the page where it first appears. Say each one aloud, then use it in a sentence of your own.',
+    indexIntro: 'Every word highlighted in this issue, in alphabetical order, with the page where we explain it. Say each one aloud, then use it in a sentence of your own.',
     pagePrefix: 'p.'
   },
   fr: {
     box: 'Mots à emporter',
     indexTitle: 'Mots à emporter',
-    indexIntro: 'Chaque mot mis en évidence dans ce numéro, par ordre alphabétique, avec la page où il apparaît pour la première fois. Dites-le à voix haute, puis employez-le dans une phrase à vous.',
+    indexIntro: 'Chaque mot mis en évidence dans ce numéro, par ordre alphabétique, avec la page où nous l’expliquons. Dites-le à voix haute, puis employez-le dans une phrase à vous.',
     pagePrefix: 'p.'
   },
   ru: {
     box: 'Слова, которые стоит забрать',
     indexTitle: 'Слова, которые стоит забрать',
-    indexIntro: 'Каждое выделенное слово этого номера — по алфавиту и с номером страницы, где оно впервые встречается. Произнесите его вслух, а затем употребите в собственном предложении.',
+    indexIntro: 'Каждое выделенное слово этого номера — по алфавиту и с номером страницы, где мы его объясняем. Произнесите его вслух, а затем употребите в собственном предложении.',
     pagePrefix: 'с.'
   }
 };

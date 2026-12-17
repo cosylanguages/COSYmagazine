@@ -337,7 +337,8 @@ changes; the JPEGs are committed and used by `og:image`.
   exceed B2. English, French and Russian are the only A1–C2 tracks.
 - French post copy carries non-breaking spaces before `: ? ! ;` and inside guillemets.
   Without them the flipbook and the printed PDF break `« préparation »` across a line
-  and start the next one with a stray `»`.
+  and start the next one with a stray `»`. `tests/test_french_typography.mjs` scans every
+  French post for an ASCII space in those positions; fix content, never the test.
 
 ## Issue covers
 
