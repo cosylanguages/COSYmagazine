@@ -390,6 +390,21 @@ changes; the JPEGs are committed and used by `og:image`.
   languages and fails on text that leaves the canvas or crosses into the
   subject band.
 
+## List images
+
+- A pick in the issue's list may carry one image, but **never a film poster, a book
+  jacket or an album cover**: those are all rights reserved, and the editions are sold,
+  so no editorial or teaching exception covers them. What ships is a public-domain scan
+  or a CC0 photograph — the 1799 *Auld Lang Syne* score, the place, the object.
+- `images/list/CREDITS.json` records file, title, artist, licence, licence URL, source
+  page, holding collection and the pick it illustrates. `tests/test_list_images.mjs`
+  fails when a file has no credit, a credit has no file, the licence is anything other
+  than public domain / CC0, or a stray image sits in the folder.
+- The caption carries the credit line in the post's own language and names the licence.
+  The block is `type: "image"`; `build-issue-pdf.js` inlines it as a data URI.
+- Place the figure after the **last** pick of a section, never mid-paragraph: it spans
+  the gutter in print, so a mid-paragraph figure splits a sentence across the plate.
+
 ## Known non-issues (do not "fix")
 
 - `content/**/posts/*.json` may reference local audio under `audio/` that is not committed; the
