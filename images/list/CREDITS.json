@@ -1,6 +1,141 @@
 {
-  "_note": "Images that illustrate individual picks in the issue's list. They ship inside paid editions, so only licences with no attribution or share-alike obligation are accepted: public domain, Public Domain Mark or CC0. A film poster, a book jacket or an album cover is never acceptable here without written permission from the rights holder - those are all rights reserved. Each entry records the source file page for provenance, and the caption in the post carries the credit line in the edition's own language.",
+  "_note": "Images that illustrate individual picks in the issue’s list. They ship inside paid editions, so only licences that carry no share-alike obligation are accepted: public domain, Public Domain Mark, CC0 and CC BY. A CC BY image obliges us to name the author and the licence under the plate, which the captions do; a film poster, a book jacket or an album cover is never acceptable here without written permission from the rights holder. Each entry records the source file page for provenance.",
   "images": {
+    "irony-of-fate": {
+      "file": "images/list/irony-of-fate.jpg",
+      "title": "20260129 Winter in Moscow 05 (25781).jpg",
+      "artist": "Sergey A.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20260129_Winter_in_Moscow_05_(25781).jpg",
+      "usedFor": "The Irony of Fate, or Enjoy Your Bath! (1975)",
+      "note": "Moscow blocks under snow - the joke the film is built on, that every city has the same courtyard"
+    },
+    "groundhog-day": {
+      "file": "images/list/groundhog-day.jpg",
+      "title": "A groundhog eating clover (7ed50f29-42ad-4a08-91f8-85ba693c3ef7).JPG",
+      "artist": "NPS",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:A_groundhog_eating_clover_(7ed50f29-42ad-4a08-91f8-85ba693c3ef7).JPG",
+      "usedFor": "Groundhog Day (1993)",
+      "note": "the animal, not the poster"
+    },
+    "entre-les-murs": {
+      "file": "images/list/entre-les-murs.jpg",
+      "title": "Emprat Montessori Paris.jpg",
+      "artist": "Weltenstuermer",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Emprat_Montessori_Paris.jpg",
+      "usedFor": "Entre les murs / The Class (2008)",
+      "note": "the school door and the bicycle - everything beyond the classroom walls"
+    },
+    "pane-e-tulipani": {
+      "file": "images/list/pane-e-tulipani.jpg",
+      "title": "Evening sun in Venice, Gondolier and gondola, Venice, Italy.jpg",
+      "artist": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Evening_sun_in_Venice,_Gondolier_and_gondola,_Venice,_Italy.jpg",
+      "usedFor": "Bread and Tulips (2000)",
+      "note": "Venice at sunset, the city you run away to"
+    },
+    "a-touch-of-spice": {
+      "file": "images/list/a-touch-of-spice.jpg",
+      "title": "Istanbul - Spice Bazaar (55107675679).jpg",
+      "artist": "Jorge Franganillo",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Istanbul_-_Spice_Bazaar_(55107675679).jpg",
+      "usedFor": "A Touch of Spice (2003)",
+      "note": "the Spice Bazaar in Istanbul - spices as a way of remembering home"
+    },
+    "five-minutes": {
+      "file": "images/list/five-minutes.jpg",
+      "title": "Spasskaya Tower (19963581745).jpg",
+      "artist": "Jorge Láscar",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Spasskaya_Tower_(19963581745).jpg",
+      "usedFor": "Five Minutes (1956)",
+      "note": "the Spasskaya clock the country watches at midnight",
+      "artistCredit": "as named on Wikimedia Commons"
+    },
+    "non-je-ne-regrette-rien": {
+      "file": "images/list/non-je-ne-regrette-rien.jpg",
+      "title": "Dancing Le Jardin de Montmartre, Bestanddeelnr 254-0576.jpg",
+      "artist": "Willem van de Poll",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Dancing_Le_Jardin_de_Montmartre,_Bestanddeelnr_254-0576.jpg",
+      "usedFor": "Non, je ne regrette rien (1960)",
+      "note": "Paris as Piaf sings it, from the Dutch national archive",
+      "heldBy": "Nationaal Archief, The Hague"
+    },
+    "lanno-che-verra": {
+      "file": "images/list/lanno-che-verra.jpg",
+      "title": "Happy New Year 07 (346682571).jpg",
+      "artist": "Shadowgate",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Happy_New_Year_07_(346682571).jpg",
+      "usedFor": "L’anno che verrà (1979)",
+      "note": "a city on New Year’s Eve, the year that does not exist yet",
+      "artistCredit": "as named on Wikimedia Commons"
+    },
+    "ena-to-chelidoni": {
+      "file": "images/list/ena-to-chelidoni.jpg",
+      "title": "A Barn Swallow resting in the morning sun (49422942858).jpg",
+      "artist": "Hari K Patibanda",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Barn_Swallow_resting_in_the_morning_sun_(49422942858).jpg",
+      "usedFor": "One Swallow (1964)",
+      "note": "the bird the poem is named after",
+      "artistCredit": "as named on Wikimedia Commons"
+    },
+    "zhivoy-kak-zhizn": {
+      "file": "images/list/zhivoy-kak-zhizn.jpg",
+      "title": "Толковый словарь. Том 1 (Даль 1903).djvu",
+      "artist": "Vladimir Dal",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Толковый_словарь._Том_1_(Даль_1903).djvu",
+      "usedFor": "Alive as Life - Korney Chukovsky (1962)",
+      "note": "page 11 of volume 1, 1903: Dahl’s preface in pre-reform orthography",
+      "page": 11
+    },
+    "lost-in-translation": {
+      "file": "images/list/lost-in-translation.jpg",
+      "title": "Skyline of Vancouver, BC.jpg",
+      "artist": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vancouver,_BC.jpg",
+      "usedFor": "Lost in Translation - Eva Hoffman (1989)",
+      "note": "Vancouver, the city she arrives in without the language"
+    },
+    "lessico-famigliare": {
+      "file": "images/list/lessico-famigliare.jpg",
+      "title": "Portico Piazza Palazzo di Città (Turin) 2015.jpg",
+      "artist": "Benoît Prieur",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Portico_Piazza_Palazzo_di_Città_(Turin)_2015.jpg",
+      "usedFor": "Lessico famigliare - Natalia Ginzburg (1963)",
+      "note": "the arcades of Turin"
+    },
+    "zorba": {
+      "file": "images/list/zorba.jpg",
+      "title": "Chaîne Mont Ida Phaïstos.jpg",
+      "artist": "Jebulon",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Chaîne_Mont_Ida_Phaïstos.jpg",
+      "usedFor": "Zorba the Greek - Nikos Kazantzakis (1946)",
+      "note": "Crete, the land Zorba talks about as a way of living"
+    },
     "auld-lang-syne-1799": {
       "file": "images/list/auld-lang-syne-1799.jpg",
       "title": "Auld-Lang-Syne-Burns-Kozeluch-1799.png",

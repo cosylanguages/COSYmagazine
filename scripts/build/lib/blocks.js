@@ -295,8 +295,9 @@ ${tr}
 </blockquote>`;
     }
     case 'image': {
+      const thumb = block.layout === 'thumb' ? ' gazette-figure--thumb' : '';
       return `
-<figure class="gazette-figure">
+<figure class="gazette-figure${thumb}">
   <img src="${escapeHtml(block.url)}" alt="${escapeHtml(block.alt)}" class="gazette-figure-img">
   ${block.caption ? `<figcaption class="gazette-figure-caption">${parseFormattedText(block.caption)}</figcaption>` : ''}
 </figure>`;

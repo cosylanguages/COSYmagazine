@@ -1120,6 +1120,15 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
 
 /* ---- Figures from blocks.js ---- */
 .gazette-figure { margin: 5mm 0; }
+/* A list thumbnail stays inside its column: five plates per section would
+   otherwise break the flow five times. */
+.article-body > .gazette-figure--thumb {
+  column-span: none; width: 58mm; margin: 3mm 0 4mm;
+  /* The stamped running head sits 12 mm down; a picture that lands at the top
+     of a page would print under it, so the box starts below that line. */
+  padding-top: 3mm;
+}
+.gazette-figure--thumb .gazette-figure-caption { font-size: 6.4pt; line-height: 1.35; }
 .gazette-figure-img { display: block; width: 100%; }
 .gazette-figure-caption { font-family: __SANS__; font-size: 7pt; color: #8A7A6D; margin-top: 1.6mm; }
 .gazette-pronunciation-card { border: .5pt solid #D9CFC4; padding: 2.4mm 3mm; margin: 3mm 0; break-inside: avoid; }

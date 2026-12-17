@@ -60,9 +60,23 @@
       "say": "RU · The Irony of Fate, or Enjoy Your Bath! (1975). Eldar Ryazanov’s comedy: a Moscow man flies to Leningrad by mistake and ends up in a stranger’s flat with the same address, where a woman is waiting for someone else. Russia watches it every New Year’s Eve, and it is entirely about a life starting over at the worst possible moment — on somebody else’s sofa."
     },
     {
+      "type": "image",
+      "layout": "thumb",
+      "url": "images/list/irony-of-fate.jpg",
+      "alt": "Moscow in winter: identical courtyards under snow",
+      "caption": "Moscow, the same courtyards and the same snow: the coincidence the whole film rests on. Photo: Sergey A., CC BY 4.0, Wikimedia Commons."
+    },
+    {
       "type": "paragraph",
       "text": "**EN · Groundhog Day (1993).** Harold Ramis’s comedy: a sour weatherman gets stuck on 2 February and lives the same day again and again. For a language learner it is the dream of practice without embarrassment: the same conversation as many times as you need, and nobody punishes a bad attempt.",
       "say": "EN · Groundhog Day (1993). Harold Ramis’s comedy: a sour weatherman gets stuck on 2 February and lives the same day again and again. For a language learner it is the dream of practice without embarrassment: the same conversation as many times as you need, and nobody punishes a bad attempt."
+    },
+    {
+      "type": "image",
+      "layout": "thumb",
+      "url": "images/list/groundhog-day.jpg",
+      "alt": "A groundhog in the grass",
+      "caption": "The groundhog who decides whether winter is over. Photo: NPS, public domain, Wikimedia Commons."
     },
     {
       "type": "paragraph",
@@ -70,14 +84,35 @@
       "say": "FR · Entre les murs / The Class (2008). Laurent Cantet’s Palme d’Or film, shot in a Paris school where a French teacher and his class spend a year learning to talk to each other. Language here is not a subject but the way you are judged — and you can hear exactly what the fear of saying the wrong thing sounds like."
     },
     {
+      "type": "image",
+      "layout": "thumb",
+      "url": "images/list/entre-les-murs.jpg",
+      "alt": "The front of a Paris school",
+      "caption": "A Paris school: the door, the bicycle, the street — everything beyond the classroom walls. Photo: Weltenstuermer, CC BY 4.0, Wikimedia Commons."
+    },
+    {
       "type": "paragraph",
       "text": "**IT · Bread and Tulips (2000).** Rosalba, a housewife from Pavia, is left behind at a motorway service station, hitches to Venice and starts her life again there. Silvio Soldini’s quiet comedy about beginning from zero at any age, with one suitcase.",
       "say": "IT · Bread and Tulips (2000). Rosalba, a housewife from Pavia, is left behind at a motorway service station, hitches to Venice and starts her life again there. Silvio Soldini’s quiet comedy about beginning from zero at any age, with one suitcase."
     },
     {
+      "type": "image",
+      "layout": "thumb",
+      "url": "images/list/pane-e-tulipani.jpg",
+      "alt": "A Venetian canal at sunset with a gondolier",
+      "caption": "Venice at sunset: the city you run away to in order to start again. Photo: Vyacheslav Argenberg, CC BY 4.0, Wikimedia Commons."
+    },
+    {
       "type": "paragraph",
       "text": "**EL · A Touch of Spice (2003).** Fanis, a Greek from Istanbul, comes back to the city of his childhood forty years later and finds that language, food and memory remember more than he does. Tassos Boulmetis’s film about returning: not always to where you left, but always to yourself.",
       "say": "EL · A Touch of Spice (2003). Fanis, a Greek from Istanbul, comes back to the city of his childhood forty years later and finds that language, food and memory remember more than he does. Tassos Boulmetis’s film about returning: not always to where you left, but always to yourself."
+    },
+    {
+      "type": "image",
+      "layout": "thumb",
+      "url": "images/list/a-touch-of-spice.jpg",
+      "alt": "Inside the Spice Bazaar in Istanbul",
+      "caption": "The Spice Bazaar in Istanbul: spices as a way of remembering home. Photo: Jorge Franganillo, CC BY 4.0, Wikimedia Commons."
     },
     {
       "type": "heading",
@@ -111,6 +146,13 @@
       "say": "RU · Five Minutes (1956). From Ryazanov’s Carnival Night: five minutes to midnight and there is still time to get everything done. Words by Vladimir Lifshitz, music by Anatoly Lepin, sung by Lyudmila Gurchenko — a lyric in which almost every word is first-year vocabulary."
     },
     {
+      "type": "image",
+      "layout": "thumb",
+      "url": "images/list/five-minutes.jpg",
+      "alt": "The Spasskaya Tower of the Moscow Kremlin",
+      "caption": "The Spasskaya Tower: the clock the country watches for the last five minutes of the year. Photo: Jorge Láscar, CC BY 2.0, Wikimedia Commons."
+    },
+    {
       "type": "paragraph",
       "text": "**EN · Auld Lang Syne (1796).** The words are attributed to Robert Burns, who collected and reworked an older Scots song; it was published in 1796, the year he died. The title means roughly “long ago”: a song about memory, sung at the moment something begins.",
       "say": "EN · Auld Lang Syne (1796). The words are attributed to Robert Burns, who collected and reworked an older Scots song; it was published in 1796, the year he died. The title means roughly “long ago”: a song about memory, sung at the moment something begins."
@@ -121,14 +163,35 @@
       "say": "FR · Non, je ne regrette rien (1960). Édith Piaf sings that the past has been swept away and the page is blank: words by Michel Vaucaire, music by Charles Dumont. For learners of French it is also a lesson in nasal vowels — but first just listen to what resolve sounds like."
     },
     {
+      "type": "image",
+      "layout": "thumb",
+      "url": "images/list/non-je-ne-regrette-rien.jpg",
+      "alt": "A Paris street, black and white photograph",
+      "caption": "Paris as Piaf sings it. Photo: Willem van de Poll, CC0, Nationaal Archief."
+    },
+    {
       "type": "paragraph",
       "text": "**IT · L’anno che verrà (1979).** Lucio Dalla wrote a letter to the year that has not arrived yet: it does not promise that things get easier, only that they get different. Italians sing it on New Year’s Eve, and it is the futuro semplice doing its work in public.",
       "say": "IT · L’anno che verrà (1979). Lucio Dalla wrote a letter to the year that has not arrived yet: it does not promise that things get easier, only that they get different. Italians sing it on New Year’s Eve, and it is the futuro semplice doing its work in public."
     },
     {
+      "type": "image",
+      "layout": "thumb",
+      "url": "images/list/lanno-che-verra.jpg",
+      "alt": "A tower lit by New Year fireworks",
+      "caption": "A city on New Year’s Eve: the year that does not exist yet. Photo: Shadowgate, CC BY 2.0, Wikimedia Commons."
+    },
+    {
       "type": "paragraph",
       "text": "**EL · One Swallow (1964).** Words by Odysseas Elytis, music by Mikis Theodorakis, from Axion Esti: one swallow and it is already spring. A song about how a beginning shows itself in a single sign — which is exactly what coming back to a language feels like.",
       "say": "EL · One Swallow (1964). Words by Odysseas Elytis, music by Mikis Theodorakis, from Axion Esti: one swallow and it is already spring. A song about how a beginning shows itself in a single sign — which is exactly what coming back to a language feels like."
+    },
+    {
+      "type": "image",
+      "layout": "thumb",
+      "url": "images/list/ena-to-chelidoni.jpg",
+      "alt": "A barn swallow resting on grass",
+      "caption": "One swallow: where both the spring and the poem begin. Photo: Hari K Patibanda, CC BY 2.0, Wikimedia Commons."
     },
     {
       "type": "image",
@@ -168,9 +231,23 @@
       "say": "RU · Alive as Life — Korney Chukovsky (1962). A book about Russian as a language that keeps changing: new words, officialese, and why you cannot ban a language. For anyone afraid of saying it wrong, it is the best medicine: the language is alive, so there is room in it for you to move."
     },
     {
+      "type": "image",
+      "layout": "thumb",
+      "url": "images/list/zhivoy-kak-zhizn.jpg",
+      "alt": "A page of the preface to Dahl’s dictionary, 1903",
+      "caption": "Dahl’s preface to the first volume, 1903: the language in pre-reform orthography. Scan: Wikimedia Commons, public domain."
+    },
+    {
       "type": "paragraph",
       "text": "**EN · Lost in Translation — Eva Hoffman (1989).** Hoffman left Kraków for Vancouver at thirteen. Her memoir is about what happens inside a person when the words that felt like yours stop working and the new ones have not arrived yet.",
       "say": "EN · Lost in Translation — Eva Hoffman (1989). Hoffman left Kraków for Vancouver at thirteen. Her memoir is about what happens inside a person when the words that felt like yours stop working and the new ones have not arrived yet."
+    },
+    {
+      "type": "image",
+      "layout": "thumb",
+      "url": "images/list/lost-in-translation.jpg",
+      "alt": "The Vancouver skyline",
+      "caption": "Vancouver: the city you arrive in without the language. Photo: Quintin Soloviev, CC BY 4.0, Wikimedia Commons."
     },
     {
       "type": "paragraph",
@@ -183,9 +260,23 @@
       "say": "IT · Family Sayings — Natalia Ginzburg (1963). Ginzburg made a lexicon of her own family: words that meant more inside that house than in any dictionary, and through them you see how a language makes people kin. A book about the first language as voices rather than rules."
     },
     {
+      "type": "image",
+      "layout": "thumb",
+      "url": "images/list/lessico-famigliare.jpg",
+      "alt": "The arcades of Piazza Palazzo di Città in Turin",
+      "caption": "Turin’s arcades: the city Ginzburg described from inside. Photo: Benoît Prieur, CC0, Wikimedia Commons."
+    },
+    {
       "type": "paragraph",
       "text": "**EL · Zorba the Greek — Nikos Kazantzakis (1946).** A novel about a man who starts over at any age: Zorba is afraid of neither mistakes nor other people’s judgement. Kazantzakis’s own epitaph reads: “I hope for nothing, I fear nothing, I am free.”",
       "say": "EL · Zorba the Greek — Nikos Kazantzakis (1946). A novel about a man who starts over at any age: Zorba is afraid of neither mistakes nor other people’s judgement. Kazantzakis’s own epitaph reads: “I hope for nothing, I fear nothing, I am free.”"
+    },
+    {
+      "type": "image",
+      "layout": "thumb",
+      "url": "images/list/zorba.jpg",
+      "alt": "The mountains of Crete above the plain",
+      "caption": "Crete: the land Zorba talks about as a way of living. Photo: Jebulon, CC0, Wikimedia Commons."
     },
     {
       "type": "heading",
