@@ -1301,6 +1301,10 @@ h4 { font-family: __PROOF_SANS__; font-size: 8.4pt; font-weight: 500; letter-spa
 .article-body .domain-goal, .article-body .domain-title, .article-body .milestone-title,
 .article-body .toc-title { hyphens: none; }
 .article-body p { margin: 0 0 3.4mm; }
+/* A domain head is a number, a goal and a name. Split from its cards — or from itself —
+   it reads as a stray figure at the foot of a page. */
+.article-body .domain-head { break-inside: avoid; break-after: avoid; }
+.article-body .domain-num { break-after: avoid; }
 .article-body > h2 { margin-top: 6mm; }
 .article-body > h2, .article-body > h3 { column-span: none; }
 .article-body a { color: var(--proof-teal); }
@@ -1395,6 +1399,7 @@ th, td { border: 0; border-bottom: .5pt solid var(--proof-rule); padding: 2mm 1.
 th {
   background: transparent; font-family: __PROOF_SANS__; font-size: 6.4pt;
   font-weight: 500; letter-spacing: .12em; color: var(--proof-teal);
+  hyphens: none; -webkit-hyphens: none;
 }
 caption { font-family: __PROOF_SANS__; color: var(--proof-muted); }
 .fulllist-bar { border-bottom: .8pt solid var(--proof-gold); color: var(--proof-teal); font-family: __PROOF_SANS__; }

@@ -360,7 +360,10 @@ changes; the JPEGs are committed and used by `og:image`.
 - Top 100 variant `title`, `dek`, `kicker`, body category labels, section headings,
   item counts, cross-link banner and tags are localized. `scripts/content/localize_top100_chains.py`
   localizes the 2027-01 RU and FR master lists (chain heads, domain goals, descriptions, milestones,
-  badge) and keeps the vocabulary pairs in English as the cross-language reference. `scripts/content/localize_top100_body.py`
+  badge) and keeps the vocabulary pairs in English as the cross-language reference.
+  `scripts/content/top100_five_languages.py` adds the appendix the verb guide has: one row per chain
+  in Russian, English, French, Italian and Greek, same arrows (↔ ≠ ➔). It owns the 100 rows, so
+  edit the words there and re-run instead of touching the three JSONs. `scripts/content/localize_top100_body.py`
   holds the glossary and is idempotent; use it when adding a new Top 100 variant.
 - `tests/blog_i18n_script_validation.spec.ts` renders every non-English page and
   asserts no untranslated English UI strings. Its brand allowlist is for legitimate

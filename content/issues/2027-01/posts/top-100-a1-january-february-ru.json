@@ -53,6 +53,727 @@
     {
       "type": "paragraph",
       "text": "<p class=\"chain-legend\"><strong>Как читать цепочки:</strong> <span class=\"chain-rel rel-seq\">➔</span> последовательность · <span class=\"chain-rel rel-pair\">↔</span> пара · <span class=\"chain-rel rel-opp\">≠</span> противоположность</p>\n\n<section class=\"domain-section\" id=\"dom-1\">\n        <div class=\"domain-head\">\n            <div class=\"domain-num\">01</div>\n            <div>\n                <div class=\"domain-goal\">Домен 1: Первый контакт и базовый диалог</div>\n                <h2>Вежливость и общение</h2>\n            </div>\n        </div>\n        <p class=\"domain-desc\">Начало для любого новичка. Открывает приветствия, вежливость, действия с телефоном и главные вопросительные слова первого дня.</p>\n\n        <div class=\"chains-grid\">\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 1 · Приветствия</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>👋 Hello</span> <span class=\"chain-rel rel-pair\">↔</span> <span>🚪 Goodbye</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 2 · Вежливость</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🙏 Please</span> <span class=\"chain-rel rel-pair\">↔</span> <span>💐 Thank you</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 3 · Подтверждение</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>✓ Yes</span> <span class=\"chain-rel rel-opp\">≠</span> <span>✗ No</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 4 · Вопрос и ответ</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>Ask</span> <span class=\"chain-rel rel-pair\">↔</span> <span>Answer</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 5 · Устная речь</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>👂 Listen</span> <span class=\"chain-rel rel-pair\">↔</span> <span>Speak</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 6 · Чтение и письмо</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>Read</span> <span class=\"chain-rel rel-pair\">↔</span> <span>Write</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 7 · Телефонный звонок</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>📱 Call</span> <span class=\"chain-rel rel-seq\">➔</span> <span>Talk</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🤙 Hang up</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 8 · Сообщение</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>Open</span> <span class=\"chain-rel rel-seq\">➔</span> <span>⌨ Type</span> <span class=\"chain-rel rel-seq\">➔</span> <span>✉ Send</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 9 · Включить и выключить</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🔌 Turn on</span> <span class=\"chain-rel rel-opp\">≠</span> <span>Turn off</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 10 · Вопросительные слова</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>Who</span> <span class=\"chain-rel rel-seq\">➔</span> <span>What</span> <span class=\"chain-rel rel-seq\">➔</span> <span>Where</span> <span class=\"chain-rel rel-seq\">➔</span> <span>When</span> <span class=\"chain-rel rel-seq\">➔</span> <span>Why 🧐</span>\n                </div>\n            </div>\n        </div>\n\n        <div class=\"milestone-box\">\n            <div class=\"milestone-title\">Веха 1 · что я умею</div>\n            <p style=\"margin:0; font-size:0.95rem; color:var(--text-main, #1e293b);\">Здоровается, задаёт простые вопросы со словами кто, что, где, вежливо просит и выдерживает первый контакт.</p>\n        </div>\n    </section>\n    <section class=\"domain-section\" id=\"dom-2\">\n        <div class=\"domain-head\">\n            <div class=\"domain-num\">02</div>\n            <div>\n                <div class=\"domain-goal\">👥 Домен 2: Я и связи с людьми</div>\n                <h2>Люди, семья и кто я</h2>\n            </div>\n        </div>\n        <p class=\"domain-desc\">От приветствий к себе: представить себя, назвать свой возраст и описать родных.</p>\n\n        <div class=\"chains-grid\">\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 11 · Местоимения и группа</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🙋 Me</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🫵 You</span> <span class=\"chain-rel rel-seq\">➔</span> <span>👥 Us</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 12 · Мужчина: возраст</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>👦 Boy</span> <span class=\"chain-rel rel-seq\">➔</span> <span>👨 Man</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 13 · Женщина: возраст</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>👧 Girl</span> <span class=\"chain-rel rel-seq\">➔</span> <span>👩 Woman</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 14 · Мужчина и женщина</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>👨 Man</span> <span class=\"chain-rel rel-pair\">↔</span> <span>👩 Woman</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 15 · Взросление</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>👶 Baby</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🧒 Child</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🧑 Adult</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 16 · Возраст</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>👶 Young</span> <span class=\"chain-rel rel-opp\">≠</span> <span>👵 Old</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 17 · Супруги</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🤵 Husband</span> <span class=\"chain-rel rel-pair\">↔</span> <span>👰 Wife</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 18 · Брат и сестра</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>👦 Brother</span> <span class=\"chain-rel rel-pair\">↔</span> <span>👧 Sister</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 19 · Семья</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>👴 Grandparents</span> <span class=\"chain-rel rel-seq\">➔</span> <span>👨👩👧 Parents</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🧒 Children</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 20 · Друзья и знакомые</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🤝 Friend</span> <span class=\"chain-rel rel-opp\">≠</span> <span>👤 Stranger</span>\n                </div>\n            </div>\n        </div>\n\n        <div class=\"milestone-box\">\n            <div class=\"milestone-title\">Веха 2 · что я умею</div>\n            <p style=\"margin:0; font-size:0.95rem; color:var(--text-main, #1e293b);\">Представляется сам и представляет других, называет возрастную группу и ближайших родственников.</p>\n        </div>\n    </section>\n    <section class=\"domain-section\" id=\"dom-3\">\n        <div class=\"domain-head\">\n            <div class=\"domain-num\">03</div>\n            <div>\n                <div class=\"domain-goal\">Домен 3: Ориентация во времени</div>\n                <h2>Время, календарь и порядок</h2>\n            </div>\n        </div>\n        <p class=\"domain-desc\">Ставит действие на шкалу времени: календарь, частота, порядок событий.</p>\n\n        <div class=\"chains-grid\">\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 21 · Сегодня и рядом</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>Before</span> <span class=\"chain-rel rel-seq\">➔</span> <span>Now</span> <span class=\"chain-rel rel-seq\">➔</span> <span>After</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 22 · Время суток</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🌅 Morning</span> <span class=\"chain-rel rel-seq\">➔</span> <span>☀ Afternoon</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🌆 Evening</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🌙 Night</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 23 · Вчера и завтра</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>Yesterday</span> <span class=\"chain-rel rel-seq\">➔</span> <span>Today</span> <span class=\"chain-rel rel-seq\">➔</span> <span>Tomorrow</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 24 · Часы и минуты</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>Minute</span> <span class=\"chain-rel rel-seq\">➔</span> <span>Hour</span> <span class=\"chain-rel rel-seq\">➔</span> <span>Day</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 25 · Будни и выходные</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>Weekday</span> <span class=\"chain-rel rel-seq\">➔</span> <span>Weekend</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 26 · Времена года</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🌸 Spring</span> <span class=\"chain-rel rel-seq\">➔</span> <span>☀ Summer</span> <span class=\"chain-rel rel-seq\">➔</span> <span>Autumn</span> <span class=\"chain-rel rel-seq\">➔</span> <span>❄ Winter</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 27 · Прошлое и будущее</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>Past</span> <span class=\"chain-rel rel-seq\">➔</span> <span>📍 Present</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🔮 Future</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 28 · Порядок действий</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>1 First</span> <span class=\"chain-rel rel-seq\">➔</span> <span>2 Next</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🏁 Last</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 29 · Быстро и медленно</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🐢 Slow</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🚶 Normal</span> <span class=\"chain-rel rel-seq\">➔</span> <span>Fast</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 30 · Как часто</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🔄 Always</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🔀 Sometimes</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🚫 Never</span>\n                </div>\n            </div>\n        </div>\n\n        <div class=\"milestone-box\">\n            <div class=\"milestone-title\">Веха 3 · что я умею</div>\n            <p style=\"margin:0; font-size:0.95rem; color:var(--text-main, #1e293b);\">Говорит об относительном времени, называет дни и времена года, назначает встречу и выстраивает события по порядку.</p>\n        </div>\n    </section>\n    <section class=\"domain-section\" id=\"dom-4\">\n        <div class=\"domain-head\">\n            <div class=\"domain-num\">04</div>\n            <div>\n                <div class=\"domain-goal\">🌅 Домен 4: Привычки и быт</div>\n                <h2>День и повседневные действия</h2>\n            </div>\n        </div>\n        <p class=\"domain-desc\">Соединяет время и себя: привычки, рабочий график, простые бытовые действия.</p>\n\n        <div class=\"chains-grid\">\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 31 · Утро</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>Wake up</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🛏 Get up</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 32 · Гигиена</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🧼 Wash</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🪥 Brush teeth</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 33 · Одеть и снять</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>👔 Put on</span> <span class=\"chain-rel rel-opp\">≠</span> <span>🧥 Take off</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 34 · Рабочий день</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>Start work</span> <span class=\"chain-rel rel-seq\">➔</span> <span>☕ Break</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🏠 Finish work</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 35 · Вечер</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🏠 Go home</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🛋 Relax</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 36 · Сон и отдых</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>😴 Sleep</span> <span class=\"chain-rel rel-opp\">≠</span> <span>Wake up</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 37 · Начать и закончить</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>Start</span> <span class=\"chain-rel rel-opp\">≠</span> <span>Stop</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 38 · Открыть и закрыть</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🔓 Open</span> <span class=\"chain-rel rel-opp\">≠</span> <span>🔒 Close</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 39 · Чисто и грязно</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>Clean</span> <span class=\"chain-rel rel-opp\">≠</span> <span>🧹 Dirty</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 40 · Сухо и мокро</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🌵 Dry</span> <span class=\"chain-rel rel-opp\">≠</span> <span>💧 Wet</span>\n                </div>\n            </div>\n        </div>\n\n        <div class=\"milestone-box\">\n            <div class=\"milestone-title\">Веха 4 · что я умею</div>\n            <p style=\"margin:0; font-size:0.95rem; color:var(--text-main, #1e293b);\">Описывает весь день от подъёма до сна и управляет простыми бытовыми действиями.</p>\n        </div>\n    </section>\n    <section class=\"domain-section\" id=\"dom-5\">\n        <div class=\"domain-head\">\n            <div class=\"domain-num\">05</div>\n            <div>\n                <div class=\"domain-goal\">Домен 5: Дом и жильё</div>\n                <h2>Дом и пространство</h2>\n            </div>\n        </div>\n        <p class=\"domain-desc\">Ближайшее окружение: типы жилья, комнаты, мебель и граница «внутри — снаружи».</p>\n\n        <div class=\"chains-grid\">\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 41 · Дом и квартира</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🏠 House</span> <span class=\"chain-rel rel-pair\">↔</span> <span>🏢 Apartment</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 42 · Вход и комнаты</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🚪 Door</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🛋 Living room</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🛏 Bedroom</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 43 · Кухня и столовая</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🍳 Kitchen</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🍽 Dining room</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 44 · Где находится</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🛋 Inside</span> <span class=\"chain-rel rel-opp\">≠</span> <span>🌳 Outside</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 45 · Мебель</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🪵 Table</span> <span class=\"chain-rel rel-pair\">↔</span> <span>🪑 Chair</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 46 · Кровать и диван</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🛏 Bed</span> <span class=\"chain-rel rel-seq\">➔</span> <span>💤 Sleep</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 47 · Ключ и замок</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🔑 Key</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🔒 Lock</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 48 · Дверь и окно</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🪟 Window</span> <span class=\"chain-rel rel-pair\">↔</span> <span>🚪 Door</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 49 · Стены и потолок</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🧱 Floor</span> <span class=\"chain-rel rel-opp\">≠</span> <span>🏠 Ceiling</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 50 · Свет и темнота</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>Light</span> <span class=\"chain-rel rel-opp\">≠</span> <span>🌙 Dark</span>\n                </div>\n            </div>\n        </div>\n\n        <div class=\"milestone-box\">\n            <div class=\"milestone-title\">Веха 5 · что я умею</div>\n            <p style=\"margin:0; font-size:0.95rem; color:var(--text-main, #1e293b);\">Описывает жильё, называет комнаты и мебель, говорит, где находится вещь — в доме или на улице.</p>\n        </div>\n    </section>\n    <section class=\"domain-section\" id=\"dom-6\">\n        <div class=\"domain-head\">\n            <div class=\"domain-num\">06</div>\n            <div>\n                <div class=\"domain-goal\">🍽 Домен 6: Еда и вкус</div>\n                <h2>Еда, напитки и стол</h2>\n            </div>\n        </div>\n        <p class=\"domain-desc\">Самое нужное за столом: заказать еду, сказать о голоде, назвать вкус и поужинать вне дома.</p>\n\n        <div class=\"chains-grid\">\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 51 · Голод и жажда</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>😋 Hungry</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🍽 Eat</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🫃 Full</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 52 · Завтрак, обед, ужин</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🥣 Breakfast</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🥗 Lunch</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🍲 Dinner</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 53 · Готовить и есть</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🍳 Cook</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🍽 Eat</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🧽 Wash dishes</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 54 · Овощи и фрукты</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🍎 Fruit</span> <span class=\"chain-rel rel-pair\">↔</span> <span>🥦 Vegetable</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 55 · Мясо и рыба</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🥩 Meat</span> <span class=\"chain-rel rel-pair\">↔</span> <span>🐟 Fish</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 56 · Горячее и холодное</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🔥 Hot</span> <span class=\"chain-rel rel-opp\">≠</span> <span>🧊 Cold</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 57 · Соль и сахар</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🧂 Salt</span> <span class=\"chain-rel rel-pair\">↔</span> <span>🍬 Sugar</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 58 · Вкусы</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🍰 Sweet</span> <span class=\"chain-rel rel-opp\">≠</span> <span>🍋 Sour</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 59 · Чай и кофе</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>☕ Coffee</span> <span class=\"chain-rel rel-pair\">↔</span> <span>🍵 Tea</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 60 · Напитки</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🍷 Wine</span> <span class=\"chain-rel rel-pair\">↔</span> <span>🍺 Beer</span>\n                </div>\n            </div>\n        </div>\n\n        <div class=\"milestone-box\">\n            <div class=\"milestone-title\">Веха 6 · что я умею</div>\n            <p style=\"margin:0; font-size:0.95rem; color:var(--text-main, #1e293b);\">Заказывает еду и напитки в кафе, говорит о своих предпочтениях за столом.</p>\n        </div>\n    </section>\n    <section class=\"domain-section\" id=\"dom-7\">\n        <div class=\"domain-head\">\n            <div class=\"domain-num\">07</div>\n            <div>\n                <div class=\"domain-goal\">🛒 Домен 7: Покупки и оплата</div>\n                <h2>Покупки и деньги</h2>\n            </div>\n        </div>\n        <p class=\"domain-desc\">Экономическая самостоятельность: спросить цену, выбрать товар, понять скидку и заплатить.</p>\n\n        <div class=\"chains-grid\">\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 61 · Купить и выбрать</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>💭 Need</span> <span class=\"chain-rel rel-seq\">➔</span> <span>Choose</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🛒 Buy</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 62 · Магазин и рынок</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🛒 Supermarket</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🥦 Market</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 63 · Открыто и закрыто</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🚪 Open</span> <span class=\"chain-rel rel-opp\">≠</span> <span>🔒 Closed</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 64 · Продавец и покупатель</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>👤 Customer</span> <span class=\"chain-rel rel-pair\">↔</span> <span>🧑Cashier</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 65 · Цена и скидка</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🏷 Price</span> <span class=\"chain-rel rel-pair\">↔</span> <span>🏷 Discount</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 66 · Дорого и дёшево</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>💸 Cheap</span> <span class=\"chain-rel rel-opp\">≠</span> <span>💎 Expensive</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 67 · Размер упаковки</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🤏 Small</span> <span class=\"chain-rel rel-opp\">≠</span> <span>🐘 Large</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 68 · Карта и наличные</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>💳 Card</span> <span class=\"chain-rel rel-pair\">↔</span> <span>💵 Cash</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 69 · Оплатить и получить</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🛍 Buy</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🧾 Pay</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🛍 Take home</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 70 · Заработать и потратить</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>💰 Earn</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🏦 Save</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🛍 Spend</span>\n                </div>\n            </div>\n        </div>\n\n        <div class=\"milestone-box\">\n            <div class=\"milestone-title\">Веха 7 · что я умею</div>\n            <p style=\"margin:0; font-size:0.95rem; color:var(--text-main, #1e293b);\">Делает покупки сам, спрашивает цену, выбирает способ оплаты — картой или наличными — и рассчитывается.</p>\n        </div>\n    </section>\n    <section class=\"domain-section\" id=\"dom-8\">\n        <div class=\"domain-head\">\n            <div class=\"domain-num\">08</div>\n            <div>\n                <div class=\"domain-goal\">🗺 Домен 8: Передвижение по городу</div>\n                <h2>Дорога и город</h2>\n            </div>\n        </div>\n        <p class=\"domain-desc\">Свобода движения за пределы дома и магазина: транспорт, дорога, билеты, ночлег.</p>\n\n        <div class=\"chains-grid\">\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 71 · Здесь и там</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>📍 Here</span> <span class=\"chain-rel rel-opp\">≠</span> <span>🫵 There</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 72 · Близко и далеко</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>📏 Near</span> <span class=\"chain-rel rel-opp\">≠</span> <span>🔭 Far</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 73 · Налево и направо</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>⬅ Left</span> <span class=\"chain-rel rel-seq\">➔</span> <span>⬆ Straight</span> <span class=\"chain-rel rel-seq\">➔</span> <span>➡ Right</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 74 · Найти дорогу</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🗺 Map</span> <span class=\"chain-rel rel-seq\">➔</span> <span>📍 Location</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 75 · Автобус и поезд</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🚌 Bus</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🚆 Train</span> <span class=\"chain-rel rel-seq\">➔</span> <span>✈ Plane</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 76 · Остановка и платформа</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🚉 Station</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🚉 Platform</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 77 · Билет</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🎟 Ticket</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🧳 Journey</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 78 · Ехать и идти</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🛬 Arrive</span> <span class=\"chain-rel rel-opp\">≠</span> <span>🛫 Leave</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 79 · Город и деревня</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🏙 City</span> <span class=\"chain-rel rel-opp\">≠</span> <span>Village</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 80 · Отель и хостел</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🏨 Hotel</span> <span class=\"chain-rel rel-pair\">↔</span> <span>🛏 Hostel</span>\n                </div>\n            </div>\n        </div>\n\n        <div class=\"milestone-box\">\n            <div class=\"milestone-title\">Веха 8 · что я умею</div>\n            <p style=\"margin:0; font-size:0.95rem; color:var(--text-main, #1e293b);\">Ориентируется в городе, спрашивает и понимает дорогу, покупает билет и заселяется в гостиницу.</p>\n        </div>\n    </section>\n    <section class=\"domain-section\" id=\"dom-9\">\n        <div class=\"domain-head\">\n            <div class=\"domain-num\">09</div>\n            <div>\n                <div class=\"domain-goal\">🩺 Домен 9: Здоровье и тело</div>\n                <h2>Здоровье и тело</h2>\n            </div>\n        </div>\n        <p class=\"domain-desc\">Страховка на всякий случай: части тела, симптомы, врач и лекарство.</p>\n\n        <div class=\"chains-grid\">\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 81 · Лицо</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>👤 Face</span> <span class=\"chain-rel rel-seq\">➔</span> <span>👁 Eyes</span> <span class=\"chain-rel rel-seq\">➔</span> <span>👃 Nose</span> <span class=\"chain-rel rel-seq\">➔</span> <span>👄 Mouth</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 82 · Руки</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🖐 Hand</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🖐 Fingers</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 83 · Ноги</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🦶 Foot</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🦶 Toes</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 84 · Рука и нога</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🦾 Arm</span> <span class=\"chain-rel rel-pair\">↔</span> <span>🦵 Leg</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 85 · Здоровый и больной</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🏃 Healthy</span> <span class=\"chain-rel rel-opp\">≠</span> <span>🤒 Sick</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 86 · Боль и лекарство</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🩺 Pain</span> <span class=\"chain-rel rel-seq\">➔</span> <span>💊 Medicine</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 87 · Выздоровление</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🌡 Fever</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🛌 Rest</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🔋 Recover</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 88 · Больница и аптека</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>👨⚕ Doctor</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🏥 Hospital</span> <span class=\"chain-rel rel-seq\">➔</span> <span>💊 Pharmacy</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 89 · Врач и пациент</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🤒 Sick</span> <span class=\"chain-rel rel-seq\">➔</span> <span>👨⚕ Doctor</span> <span class=\"chain-rel rel-seq\">➔</span> <span>💊 Medicine</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 90 · Мыть и чистить</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🧼 Wash hands</span> <span class=\"chain-rel rel-seq\">➔</span> <span>🧻 Dry hands</span>\n                </div>\n            </div>\n        </div>\n\n        <div class=\"milestone-box\">\n            <div class=\"milestone-title\">Веха 9 · что я умею</div>\n            <p style=\"margin:0; font-size:0.95rem; color:var(--text-main, #1e293b);\">Объясняет симптомы, показывает части тела, идёт в аптеку или к врачу и выполняет простые предписания.</p>\n        </div>\n    </section>\n    <section class=\"domain-section\" id=\"dom-10\">\n        <div class=\"domain-head\">\n            <div class=\"domain-num\">10</div>\n            <div>\n                <div class=\"domain-goal\">Домен 10: Описание и оттенки чувств</div>\n                <h2>Чувства, качества и противоположности</h2>\n            </div>\n        </div>\n        <p class=\"domain-desc\">Завершающий домен: чувства, оценки, контрасты и полная свобода на уровне A1.</p>\n\n        <div class=\"chains-grid\">\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 91 · Радость и грусть</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>😄 Happy</span> <span class=\"chain-rel rel-opp\">≠</span> <span>😢 Sad</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 92 · Спокойно и зло</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🧘 Calm</span> <span class=\"chain-rel rel-opp\">≠</span> <span>😡 Angry</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 93 · Проснуться и уснуть</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>😴 Awake</span> <span class=\"chain-rel rel-opp\">≠</span> <span>💤 Asleep</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 94 · Хорошо и плохо</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>👍 Good</span> <span class=\"chain-rel rel-opp\">≠</span> <span>👎 Bad</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 95 · Легко и трудно</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🟢 Easy</span> <span class=\"chain-rel rel-opp\">≠</span> <span>Difficult</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 96 · Большой и маленький</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🐘 Big</span> <span class=\"chain-rel rel-opp\">≠</span> <span>🐁 Small</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 97 · Низкий и высокий</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>📏 Short</span> <span class=\"chain-rel rel-opp\">≠</span> <span>🦒 Tall</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 98 · Полный и пустой</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>📦 Full</span> <span class=\"chain-rel rel-opp\">≠</span> <span>📭 Empty</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 99 · Безопасно и опасно</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>🔒 Safe</span> <span class=\"chain-rel rel-opp\">≠</span> <span>Dangerous</span>\n                </div>\n            </div>\n            <div class=\"chain-card\">\n                <div class=\"chain-head\">\n                    <span>Цепочка 100 · Вершина A1</span>\n                    <span class=\"chain-badge\">Уровень A1</span>\n                </div>\n                <div class=\"chain-body\">\n                    <span>💯 100 Words</span> <span class=\"chain-rel rel-seq\">➔</span> <span>A1 Mastery!</span>\n                </div>\n            </div>\n        </div>\n\n        <div class=\"milestone-box\">\n            <div class=\"milestone-title\">Веха 10 · что я умею</div>\n            <p style=\"margin:0; font-size:0.95rem; color:var(--text-main, #1e293b);\">Держит в голове полную карту из 100 цепочек A1 в десяти доменах реальной жизни.</p>\n        </div>\n    </section>"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "100 цепочек в пяти языках"
+    },
+    {
+      "type": "paragraph",
+      "text": "Та же карта, что на карточках выше, но словами пяти языков. Стрелки те же: ↔ пара, ≠ противоположность, ➔ последовательность. Русский столбец первый — с него начинается любой другой."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Русский",
+        "Англ.",
+        "Франц.",
+        "Итал.",
+        "Греч."
+      ],
+      "rows": [
+        [
+          "Привет ↔ До свидания",
+          "Hello ↔ Goodbye",
+          "Bonjour ↔ Au revoir",
+          "Ciao ↔ Arrivederci",
+          "Γεια ↔ Αντίο"
+        ],
+        [
+          "Пожалуйста ↔ Спасибо",
+          "Please ↔ Thank you",
+          "S’il vous plaît ↔ Merci",
+          "Per favore ↔ Grazie",
+          "Παρακαλώ ↔ Ευχαριστώ"
+        ],
+        [
+          "Да ≠ Нет",
+          "Yes ≠ No",
+          "Oui ≠ Non",
+          "Sì ≠ No",
+          "Ναι ≠ Όχι"
+        ],
+        [
+          "Спросить ↔ Ответить",
+          "Ask ↔ Answer",
+          "Demander ↔ Répondre",
+          "Chiedere ↔ Rispondere",
+          "Ρωτώ ↔ Απαντώ"
+        ],
+        [
+          "Слушать ↔ Говорить",
+          "Listen ↔ Speak",
+          "Écouter ↔ Parler",
+          "Ascoltare ↔ Parlare",
+          "Ακούω ↔ Μιλώ"
+        ],
+        [
+          "Читать ↔ Писать",
+          "Read ↔ Write",
+          "Lire ↔ Écrire",
+          "Leggere ↔ Scrivere",
+          "Διαβάζω ↔ Γράφω"
+        ],
+        [
+          "Звонить ➔ Говорить ➔ Положить трубку",
+          "Call ➔ Talk ➔ Hang up",
+          "Appeler ➔ Parler ➔ Raccrocher",
+          "Chiamare ➔ Parlare ➔ Riagganciare",
+          "Καλώ ➔ Μιλώ ➔ Κλείνω"
+        ],
+        [
+          "Открыть ➔ Набрать ➔ Отправить",
+          "Open ➔ Type ➔ Send",
+          "Ouvrir ➔ Écrire ➔ Envoyer",
+          "Aprire ➔ Scrivere ➔ Inviare",
+          "Ανοίγω ➔ Γράφω ➔ Στέλνω"
+        ],
+        [
+          "Включить ≠ Выключить",
+          "Turn on ≠ Turn off",
+          "Allumer ≠ Éteindre",
+          "Accendere ≠ Spegnere",
+          "Ανάβω ≠ Σβήνω"
+        ],
+        [
+          "Кто ➔ Что ➔ Где ➔ Когда ➔ Почему",
+          "Who ➔ What ➔ Where ➔ When ➔ Why",
+          "Qui ➔ Quoi ➔ Où ➔ Quand ➔ Pourquoi",
+          "Chi ➔ Cosa ➔ Dove ➔ Quando ➔ Perché",
+          "Ποιος ➔ Τι ➔ Πού ➔ Πότε ➔ Γιατί"
+        ],
+        [
+          "Я ➔ Ты ➔ Мы",
+          "Me ➔ You ➔ Us",
+          "Moi ➔ Toi ➔ Nous",
+          "Io ➔ Tu ➔ Noi",
+          "Εγώ ➔ Εσύ ➔ Εμείς"
+        ],
+        [
+          "Мальчик ➔ Мужчина",
+          "Boy ➔ Man",
+          "Garçon ➔ Homme",
+          "Ragazzo ➔ Uomo",
+          "Αγόρι ➔ Άντρας"
+        ],
+        [
+          "Девочка ➔ Женщина",
+          "Girl ➔ Woman",
+          "Fille ➔ Femme",
+          "Ragazza ➔ Donna",
+          "Κορίτσι ➔ Γυναίκα"
+        ],
+        [
+          "Мужчина ↔ Женщина",
+          "Man ↔ Woman",
+          "Homme ↔ Femme",
+          "Uomo ↔ Donna",
+          "Άντρας ↔ Γυναίκα"
+        ],
+        [
+          "Младенец ➔ Ребёнок ➔ Взрослый",
+          "Baby ➔ Child ➔ Adult",
+          "Bébé ➔ Enfant ➔ Adulte",
+          "Neonato ➔ Bambino ➔ Adulto",
+          "Μωρό ➔ Παιδί ➔ Ενήλικας"
+        ],
+        [
+          "Молодой ≠ Старый",
+          "Young ≠ Old",
+          "Jeune ≠ Vieux",
+          "Giovane ≠ Vecchio",
+          "Νέος ≠ Γέρος"
+        ],
+        [
+          "Муж ↔ Жена",
+          "Husband ↔ Wife",
+          "Mari ↔ Femme",
+          "Marito ↔ Moglie",
+          "Ο σύζυγος ↔ Η σύζυγος"
+        ],
+        [
+          "Брат ↔ Сестра",
+          "Brother ↔ Sister",
+          "Frère ↔ Sœur",
+          "Fratello ↔ Sorella",
+          "Αδερφός ↔ Αδερφή"
+        ],
+        [
+          "Бабушка и дедушка ➔ Родители ➔ Дети",
+          "Grandparents ➔ Parents ➔ Children",
+          "Grands-parents ➔ Parents ➔ Enfants",
+          "Nonni ➔ Genitori ➔ Figli",
+          "Παππούδες ➔ Γονείς ➔ Παιδιά"
+        ],
+        [
+          "Друг ≠ Незнакомец",
+          "Friend ≠ Stranger",
+          "Ami ≠ Inconnu",
+          "Amico ≠ Sconosciuto",
+          "Φίλος ≠ Άγνωστος"
+        ],
+        [
+          "До ➔ Сейчас ➔ После",
+          "Before ➔ Now ➔ After",
+          "Avant ➔ Maintenant ➔ Après",
+          "Prima ➔ Adesso ➔ Dopo",
+          "Πριν ➔ Τώρα ➔ Μετά"
+        ],
+        [
+          "Утро ➔ День ➔ Вечер ➔ Ночь",
+          "Morning ➔ Afternoon ➔ Evening ➔ Night",
+          "Matin ➔ Après-midi ➔ Soir ➔ Nuit",
+          "Mattina ➔ Pomeriggio ➔ Sera ➔ Notte",
+          "Πρωί ➔ Απόγευμα ➔ Βράδυ ➔ Νύχτα"
+        ],
+        [
+          "Вчера ➔ Сегодня ➔ Завтра",
+          "Yesterday ➔ Today ➔ Tomorrow",
+          "Hier ➔ Aujourd’hui ➔ Demain",
+          "Ieri ➔ Oggi ➔ Domani",
+          "Χθες ➔ Σήμερα ➔ Αύριο"
+        ],
+        [
+          "Минута ➔ Час ➔ День",
+          "Minute ➔ Hour ➔ Day",
+          "Minute ➔ Heure ➔ Jour",
+          "Minuto ➔ Ora ➔ Giorno",
+          "Λεπτό ➔ Ώρα ➔ Μέρα"
+        ],
+        [
+          "Будни ➔ Выходные",
+          "Weekday ➔ Weekend",
+          "Jour de semaine ➔ Week-end",
+          "Giorno feriale ➔ Fine settimana",
+          "Καθημερινή ➔ Σαββατοκύριακο"
+        ],
+        [
+          "Весна ➔ Лето ➔ Осень ➔ Зима",
+          "Spring ➔ Summer ➔ Autumn ➔ Winter",
+          "Printemps ➔ Été ➔ Automne ➔ Hiver",
+          "Primavera ➔ Estate ➔ Autunno ➔ Inverno",
+          "Άνοιξη ➔ Καλοκαίρι ➔ Φθινόπωρο ➔ Χειμώνας"
+        ],
+        [
+          "Прошлое ➔ Настоящее ➔ Будущее",
+          "Past ➔ Present ➔ Future",
+          "Passé ➔ Présent ➔ Futur",
+          "Passato ➔ Presente ➔ Futuro",
+          "Παρελθόν ➔ Παρόν ➔ Μέλλον"
+        ],
+        [
+          "Первый ➔ Потом ➔ Последний",
+          "First ➔ Next ➔ Last",
+          "Premier ➔ Ensuite ➔ Dernier",
+          "Primo ➔ Poi ➔ Ultimo",
+          "Πρώτος ➔ Έπειτα ➔ Τελευταίος"
+        ],
+        [
+          "Медленно ➔ Обычно ➔ Быстро",
+          "Slow ➔ Normal ➔ Fast",
+          "Lent ➔ Normal ➔ Rapide",
+          "Lento ➔ Normale ➔ Veloce",
+          "Αργά ➔ Κανονικά ➔ Γρήγορα"
+        ],
+        [
+          "Всегда ➔ Иногда ➔ Никогда",
+          "Always ➔ Sometimes ➔ Never",
+          "Toujours ➔ Parfois ➔ Jamais",
+          "Sempre ➔ A volte ➔ Mai",
+          "Πάντα ➔ Μερικές φορές ➔ Ποτέ"
+        ],
+        [
+          "Проснуться ➔ Встать",
+          "Wake up ➔ Get up",
+          "Se réveiller ➔ Se lever",
+          "Svegliarsi ➔ Alzarsi",
+          "Ξυπνώ ➔ Σηκώνομαι"
+        ],
+        [
+          "Мыться ➔ Чистить зубы",
+          "Wash ➔ Brush teeth",
+          "Se laver ➔ Se brosser les dents",
+          "Lavarsi ➔ Lavarsi i denti",
+          "Πλένομαι ➔ Βουρτσίζω τα δόντια"
+        ],
+        [
+          "Надеть ≠ Снять",
+          "Put on ≠ Take off",
+          "Mettre ≠ Enlever",
+          "Indossare ≠ Togliere",
+          "Φοράω ≠ Βγάζω"
+        ],
+        [
+          "Начать работу ➔ Перерыв ➔ Закончить",
+          "Start work ➔ Break ➔ Finish work",
+          "Commencer ➔ Pause ➔ Finir",
+          "Iniziare ➔ Pausa ➔ Finire",
+          "Ξεκινώ ➔ Διάλειμμα ➔ Τελειώνω"
+        ],
+        [
+          "Пойти домой ➔ Отдохнуть",
+          "Go home ➔ Relax",
+          "Rentrer ➔ Se détendre",
+          "Tornare a casa ➔ Rilassarsi",
+          "Πάω σπίτι ➔ Χαλαρώνω"
+        ],
+        [
+          "Спать ≠ Проснуться",
+          "Sleep ≠ Wake up",
+          "Dormir ≠ Se réveiller",
+          "Dormire ≠ Svegliarsi",
+          "Κοιμάμαι ≠ Ξυπνώ"
+        ],
+        [
+          "Начать ≠ Остановить",
+          "Start ≠ Stop",
+          "Commencer ≠ Arrêter",
+          "Iniziare ≠ Fermare",
+          "Ξεκινώ ≠ Σταματώ"
+        ],
+        [
+          "Открыть ≠ Закрыть",
+          "Open ≠ Close",
+          "Ouvrir ≠ Fermer",
+          "Aprire ≠ Chiudere",
+          "Ανοίγω ≠ Κλείνω"
+        ],
+        [
+          "Чисто ≠ Грязно",
+          "Clean ≠ Dirty",
+          "Propre ≠ Sale",
+          "Pulito ≠ Sporco",
+          "Καθαρό ≠ Βρόμικο"
+        ],
+        [
+          "Сухо ≠ Мокро",
+          "Dry ≠ Wet",
+          "Sec ≠ Mouillé",
+          "Asciutto ≠ Bagnato",
+          "Στεγνό ≠ Βρεγμένο"
+        ],
+        [
+          "Дом ↔ Квартира",
+          "House ↔ Apartment",
+          "Maison ↔ Appartement",
+          "Casa ↔ Appartamento",
+          "Σπίτι ↔ Διαμέρισμα"
+        ],
+        [
+          "Дверь ➔ Гостиная ➔ Спальня",
+          "Door ➔ Living room ➔ Bedroom",
+          "Porte ➔ Salon ➔ Chambre",
+          "Porta ➔ Soggiorno ➔ Camera",
+          "Πόρτα ➔ Σαλόνι ➔ Κρεβατοκάμαρα"
+        ],
+        [
+          "Кухня ➔ Столовая",
+          "Kitchen ➔ Dining room",
+          "Cuisine ➔ Salle à manger",
+          "Cucina ➔ Sala da pranzo",
+          "Κουζίνα ➔ Τραπεζαρία"
+        ],
+        [
+          "Внутри ≠ Снаружи",
+          "Inside ≠ Outside",
+          "Dedans ≠ Dehors",
+          "Dentro ≠ Fuori",
+          "Μέσα ≠ Έξω"
+        ],
+        [
+          "Стол ↔ Стул",
+          "Table ↔ Chair",
+          "Table ↔ Chaise",
+          "Tavolo ↔ Sedia",
+          "Τραπέζι ↔ Καρέκλα"
+        ],
+        [
+          "Кровать ➔ Спать",
+          "Bed ➔ Sleep",
+          "Lit ➔ Dormir",
+          "Letto ➔ Dormire",
+          "Κρεβάτι ➔ Κοιμάμαι"
+        ],
+        [
+          "Ключ ➔ Замок",
+          "Key ➔ Lock",
+          "Clé ➔ Serrure",
+          "Chiave ➔ Serratura",
+          "Κλειδί ➔ Κλειδαριά"
+        ],
+        [
+          "Окно ↔ Дверь",
+          "Window ↔ Door",
+          "Fenêtre ↔ Porte",
+          "Finestra ↔ Porta",
+          "Παράθυρο ↔ Πόρτα"
+        ],
+        [
+          "Пол ≠ Потолок",
+          "Floor ≠ Ceiling",
+          "Sol ≠ Plafond",
+          "Pavimento ≠ Soffitto",
+          "Πάτωμα ≠ Ταβάνι"
+        ],
+        [
+          "Свет ≠ Темнота",
+          "Light ≠ Dark",
+          "Lumière ≠ Obscurité",
+          "Luce ≠ Buio",
+          "Φως ≠ Σκοτάδι"
+        ],
+        [
+          "Голодный ➔ Есть ➔ Сытый",
+          "Hungry ➔ Eat ➔ Full",
+          "Faim ➔ Manger ➔ Rassasié",
+          "Fame ➔ Mangiare ➔ Sazio",
+          "Πεινασμένος ➔ Τρώω ➔ Χορτάτος"
+        ],
+        [
+          "Завтрак ➔ Обед ➔ Ужин",
+          "Breakfast ➔ Lunch ➔ Dinner",
+          "Petit-déjeuner ➔ Déjeuner ➔ Dîner",
+          "Colazione ➔ Pranzo ➔ Cena",
+          "Πρωινό ➔ Μεσημεριανό ➔ Βραδινό"
+        ],
+        [
+          "Готовить ➔ Есть ➔ Мыть посуду",
+          "Cook ➔ Eat ➔ Wash dishes",
+          "Cuisiner ➔ Manger ➔ Faire la vaisselle",
+          "Cucinare ➔ Mangiare ➔ Lavare i piatti",
+          "Μαγειρεύω ➔ Τρώω ➔ Πλένω τα πιάτα"
+        ],
+        [
+          "Фрукт ↔ Овощ",
+          "Fruit ↔ Vegetable",
+          "Fruit ↔ Légume",
+          "Frutta ↔ Verdura",
+          "Φρούτο ↔ Λαχανικό"
+        ],
+        [
+          "Мясо ↔ Рыба",
+          "Meat ↔ Fish",
+          "Viande ↔ Poisson",
+          "Carne ↔ Pesce",
+          "Κρέας ↔ Ψάρι"
+        ],
+        [
+          "Горячий ≠ Холодный",
+          "Hot ≠ Cold",
+          "Chaud ≠ Froid",
+          "Caldo ≠ Freddo",
+          "Ζεστό ≠ Κρύο"
+        ],
+        [
+          "Соль ↔ Сахар",
+          "Salt ↔ Sugar",
+          "Sel ↔ Sucre",
+          "Sale ↔ Zucchero",
+          "Αλάτι ↔ Ζάχαρη"
+        ],
+        [
+          "Сладкий ≠ Кислый",
+          "Sweet ≠ Sour",
+          "Sucré ≠ Acide",
+          "Dolce ≠ Acido",
+          "Γλυκό ≠ Ξινό"
+        ],
+        [
+          "Кофе ↔ Чай",
+          "Coffee ↔ Tea",
+          "Café ↔ Thé",
+          "Caffè ↔ Tè",
+          "Καφές ↔ Τσάι"
+        ],
+        [
+          "Вино ↔ Пиво",
+          "Wine ↔ Beer",
+          "Vin ↔ Bière",
+          "Vino ↔ Birra",
+          "Κρασί ↔ Μπίρα"
+        ],
+        [
+          "Нужно ➔ Выбрать ➔ Купить",
+          "Need ➔ Choose ➔ Buy",
+          "Besoin ➔ Choisir ➔ Acheter",
+          "Bisogno ➔ Scegliere ➔ Comprare",
+          "Χρειάζομαι ➔ Διαλέγω ➔ Αγοράζω"
+        ],
+        [
+          "Супермаркет ➔ Рынок",
+          "Supermarket ➔ Market",
+          "Supermarché ➔ Marché",
+          "Supermercato ➔ Mercato",
+          "Σούπερ μάρκετ ➔ Αγορά"
+        ],
+        [
+          "Открыто ≠ Закрыто",
+          "Open ≠ Closed",
+          "Ouvert ≠ Fermé",
+          "Aperto ≠ Chiuso",
+          "Ανοιχτό ≠ Κλειστό"
+        ],
+        [
+          "Покупатель ↔ Продавец",
+          "Customer ↔ Cashier",
+          "Client ↔ Caissier",
+          "Cliente ↔ Cassiere",
+          "Πελάτης ↔ Ταμίας"
+        ],
+        [
+          "Цена ↔ Скидка",
+          "Price ↔ Discount",
+          "Prix ↔ Remise",
+          "Prezzo ↔ Sconto",
+          "Τιμή ↔ Έκπτωση"
+        ],
+        [
+          "Дёшево ≠ Дорого",
+          "Cheap ≠ Expensive",
+          "Bon marché ≠ Cher",
+          "Economico ≠ Caro",
+          "Φθηνό ≠ Ακριβό"
+        ],
+        [
+          "Маленький ≠ Большой",
+          "Small ≠ Large",
+          "Petit ≠ Grand",
+          "Piccolo ≠ Grande",
+          "Μικρό ≠ Μεγάλο"
+        ],
+        [
+          "Карта ↔ Наличные",
+          "Card ↔ Cash",
+          "Carte ↔ Espèces",
+          "Carta ↔ Contanti",
+          "Κάρτα ↔ Μετρητά"
+        ],
+        [
+          "Купить ➔ Оплатить ➔ Забрать",
+          "Buy ➔ Pay ➔ Take home",
+          "Acheter ➔ Payer ➔ Emporter",
+          "Comprare ➔ Pagare ➔ Portare a casa",
+          "Αγοράζω ➔ Πληρώνω ➔ Παίρνω"
+        ],
+        [
+          "Заработать ➔ Накопить ➔ Потратить",
+          "Earn ➔ Save ➔ Spend",
+          "Gagner ➔ Économiser ➔ Dépenser",
+          "Guadagnare ➔ Risparmiare ➔ Spendere",
+          "Κερδίζω ➔ Αποταμιεύω ➔ Ξοδεύω"
+        ],
+        [
+          "Здесь ≠ Там",
+          "Here ≠ There",
+          "Ici ≠ Là",
+          "Qui ≠ Là",
+          "Εδώ ≠ Εκεί"
+        ],
+        [
+          "Близко ≠ Далеко",
+          "Near ≠ Far",
+          "Près ≠ Loin",
+          "Vicino ≠ Lontano",
+          "Κοντά ≠ Μακριά"
+        ],
+        [
+          "Налево ➔ Прямо ➔ Направо",
+          "Left ➔ Straight ➔ Right",
+          "Gauche ➔ Tout droit ➔ Droite",
+          "Sinistra ➔ Dritto ➔ Destra",
+          "Αριστερά ➔ Ευθεία ➔ Δεξιά"
+        ],
+        [
+          "Карта ➔ Место",
+          "Map ➔ Location",
+          "Carte ➔ Lieu",
+          "Mappa ➔ Luogo",
+          "Χάρτης ➔ Τοποθεσία"
+        ],
+        [
+          "Автобус ➔ Поезд ➔ Самолёт",
+          "Bus ➔ Train ➔ Plane",
+          "Bus ➔ Train ➔ Avion",
+          "Autobus ➔ Treno ➔ Aereo",
+          "Λεωφορείο ➔ Τρένο ➔ Αεροπλάνο"
+        ],
+        [
+          "Станция ➔ Платформа",
+          "Station ➔ Platform",
+          "Gare ➔ Quai",
+          "Stazione ➔ Binario",
+          "Σταθμός ➔ Αποβάθρα"
+        ],
+        [
+          "Билет ➔ Поездка",
+          "Ticket ➔ Journey",
+          "Billet ➔ Voyage",
+          "Biglietto ➔ Viaggio",
+          "Εισιτήριο ➔ Ταξίδι"
+        ],
+        [
+          "Приехать ≠ Уехать",
+          "Arrive ≠ Leave",
+          "Arriver ≠ Partir",
+          "Arrivare ≠ Partire",
+          "Φτάνω ≠ Φεύγω"
+        ],
+        [
+          "Город ≠ Деревня",
+          "City ≠ Village",
+          "Ville ≠ Village",
+          "Città ≠ Villaggio",
+          "Πόλη ≠ Χωριό"
+        ],
+        [
+          "Отель ↔ Хостел",
+          "Hotel ↔ Hostel",
+          "Hôtel ↔ Auberge",
+          "Hotel ↔ Ostello",
+          "Ξενοδοχείο ↔ Χόστελ"
+        ],
+        [
+          "Лицо ➔ Глаза ➔ Нос ➔ Рот",
+          "Face ➔ Eyes ➔ Nose ➔ Mouth",
+          "Visage ➔ Yeux ➔ Nez ➔ Bouche",
+          "Viso ➔ Occhi ➔ Naso ➔ Bocca",
+          "Πρόσωπο ➔ Μάτια ➔ Μύτη ➔ Στόμα"
+        ],
+        [
+          "Рука ➔ Пальцы",
+          "Hand ➔ Fingers",
+          "Main ➔ Doigts",
+          "Mano ➔ Dita",
+          "Χέρι ➔ Δάχτυλα"
+        ],
+        [
+          "Нога ➔ Пальцы ног",
+          "Foot ➔ Toes",
+          "Pied ➔ Orteils",
+          "Piede ➔ Dita dei piedi",
+          "Πόδι ➔ Δάχτυλα ποδιών"
+        ],
+        [
+          "Рука ↔ Нога",
+          "Arm ↔ Leg",
+          "Bras ↔ Jambe",
+          "Braccio ↔ Gamba",
+          "Χέρι ↔ Πόδι"
+        ],
+        [
+          "Здоровый ≠ Больной",
+          "Healthy ≠ Sick",
+          "Sain ≠ Malade",
+          "Sano ≠ Malato",
+          "Υγιής ≠ Άρρωστος"
+        ],
+        [
+          "Боль ➔ Лекарство",
+          "Pain ➔ Medicine",
+          "Douleur ➔ Médicament",
+          "Dolore ➔ Medicina",
+          "Πόνος ➔ Φάρμακο"
+        ],
+        [
+          "Жар ➔ Отдых ➔ Выздороветь",
+          "Fever ➔ Rest ➔ Recover",
+          "Fièvre ➔ Repos ➔ Guérir",
+          "Febbre ➔ Riposo ➔ Guarire",
+          "Πυρετός ➔ Ξεκούραση ➔ Γιατρεύομαι"
+        ],
+        [
+          "Врач ➔ Больница ➔ Аптека",
+          "Doctor ➔ Hospital ➔ Pharmacy",
+          "Médecin ➔ Hôpital ➔ Pharmacie",
+          "Medico ➔ Ospedale ➔ Farmacia",
+          "Γιατρός ➔ Νοσοκομείο ➔ Φαρμακείο"
+        ],
+        [
+          "Больной ➔ Врач ➔ Лекарство",
+          "Sick ➔ Doctor ➔ Medicine",
+          "Malade ➔ Médecin ➔ Médicament",
+          "Malato ➔ Medico ➔ Medicina",
+          "Άρρωστος ➔ Γιατρός ➔ Φάρμακο"
+        ],
+        [
+          "Мыть руки ➔ Вытирать руки",
+          "Wash hands ➔ Dry hands",
+          "Se laver les mains ➔ S’essuyer les mains",
+          "Lavarsi le mani ➔ Asciugarsi le mani",
+          "Πλένω τα χέρια ➔ Σκουπίζω τα χέρια"
+        ],
+        [
+          "Радостный ≠ Грустный",
+          "Happy ≠ Sad",
+          "Heureux ≠ Triste",
+          "Felice ≠ Triste",
+          "Χαρούμενος ≠ Λυπημένος"
+        ],
+        [
+          "Спокойный ≠ Злой",
+          "Calm ≠ Angry",
+          "Calme ≠ En colère",
+          "Calmo ≠ Arrabbiato",
+          "Ήρεμος ≠ Θυμωμένος"
+        ],
+        [
+          "Проснулся ≠ Спящий",
+          "Awake ≠ Asleep",
+          "Éveillé ≠ Endormi",
+          "Sveglio ≠ Addormentato",
+          "Ξύπνιος ≠ Κοιμισμένος"
+        ],
+        [
+          "Хорошо ≠ Плохо",
+          "Good ≠ Bad",
+          "Bien ≠ Mal",
+          "Bene ≠ Male",
+          "Καλά ≠ Άσχημα"
+        ],
+        [
+          "Легко ≠ Трудно",
+          "Easy ≠ Difficult",
+          "Facile ≠ Difficile",
+          "Facile ≠ Difficile",
+          "Εύκολο ≠ Δύσκολο"
+        ],
+        [
+          "Большой ≠ Маленький",
+          "Big ≠ Small",
+          "Grand ≠ Petit",
+          "Grande ≠ Piccolo",
+          "Μεγάλο ≠ Μικρό"
+        ],
+        [
+          "Низкий ≠ Высокий",
+          "Short ≠ Tall",
+          "Petit ≠ Grand",
+          "Basso ≠ Alto",
+          "Κοντός ≠ Ψηλός"
+        ],
+        [
+          "Полный ≠ Пустой",
+          "Full ≠ Empty",
+          "Plein ≠ Vide",
+          "Pieno ≠ Vuoto",
+          "Γεμάτο ≠ Άδειο"
+        ],
+        [
+          "Безопасно ≠ Опасно",
+          "Safe ≠ Dangerous",
+          "Sûr ≠ Dangereux",
+          "Sicuro ≠ Pericoloso",
+          "Ασφαλές ≠ Επικίνδυνο"
+        ],
+        [
+          "100 слов ➔ уровень A1",
+          "100 words ➔ A1 mastery",
+          "100 mots ➔ niveau A1",
+          "100 parole ➔ livello A1",
+          "100 λέξεις ➔ επίπεδο A1"
+        ]
+      ]
     }
   ],
   "draft": false,
