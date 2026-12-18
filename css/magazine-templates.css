@@ -496,6 +496,13 @@ h4.editorial-heading { font-size: var(--blog-text-lg, 1.25rem); color: var(--pos
   background: #eff4e6; border-color: #cddabc; border-left-color: #5a7538; color: #33421f;
 }
 .gazette-marginalia.working-definition .gazette-marginalia-title { color: #4a6330; }
+/* The issue's own answer to one of its three questions. */
+.gazette-marginalia.issue-answer {
+  background: #e8f5f0; border-color: #b9dcd2; border-left-color: #0f766e; color: #123f38;
+  padding: 0.9rem 1rem;
+  margin: 1rem 0;
+}
+.gazette-marginalia.issue-answer .gazette-marginalia-title { color: #0d5f57; }
 
 /* Designed Phrase Comparisons & Upgrade Cards */
 

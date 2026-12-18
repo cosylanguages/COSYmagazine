@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-12-18T17:09:11.043Z",
+  "generatedAt": "2026-12-18T17:20:31.271Z",
   "stats": {
     "totalPosts": 167,
     "totalDesks": 13,
@@ -710,7 +710,7 @@
         "Janvier–février",
         "Recommencer"
       ],
-      "readingTime": 4,
+      "readingTime": 5,
       "printOrder": 40,
       "artDirection": {
         "palette": [
@@ -831,7 +831,7 @@
         "January–February",
         "Start Over"
       ],
-      "readingTime": 2,
+      "readingTime": 3,
       "printOrder": 40,
       "artDirection": {
         "palette": [
@@ -2200,7 +2200,7 @@
         "Новый номер",
         "COSYlanguages"
       ],
-      "readingTime": 8,
+      "readingTime": 9,
       "status": "published",
       "workflow": {
         "owner": "JY DM",
@@ -3207,7 +3207,7 @@
         "Janvier–février",
         "Recommencer"
       ],
-      "readingTime": 4,
+      "readingTime": 5,
       "printOrder": 190,
       "artDirection": {
         "palette": [
@@ -3301,7 +3301,8 @@
           "proofread": "done"
         }
       },
-      "translationOf": "the-greatest-quotes-january-february-on-beginning"
+      "translationOf": "the-greatest-quotes-january-february-on-beginning",
+      "printDoodle": false
     },
     {
       "id": "post-the-greatest-quotes-january-february-on-beginning",
@@ -3326,7 +3327,7 @@
         "January–February",
         "Start Over"
       ],
-      "readingTime": 2,
+      "readingTime": 3,
       "printOrder": 190,
       "artDirection": {
         "palette": [

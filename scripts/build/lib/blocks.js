@@ -166,7 +166,8 @@ function renderQuizCardHtml(q) {
 const MARGINALIA_KINDS = [
   ['research-question', /research question|research spark|question de recherche|étincelle de recherche|вопрос для исследования|исследовательск|pregunta de investigaci|pergunta de investiga|domanda di ricerca|forschungsfrage|araşdırma/i],
   ['did-you-know', /did you know|le saviez-vous|а вы знали|знали ли вы|sapevi che|lo sapevi|¿sabías|você sabia|wussten sie|wist je|ξέρατε/i],
-  ['working-definition', /working definition|définition de travail|рабочее определение|definición de trabajo|definição de trabalho|definizione di lavoro|arbeitsdefinition|iş tərifi/i]
+  ['working-definition', /working definition|définition de travail|рабочее определение|definición de trabajo|definição de trabalho|definizione di lavoro|arbeitsdefinition|iş tərifi/i],
+  ['issue-answer', /issue answer|answer of the issue|réponse du numéro|ответ номера|respuesta del número|risposta del numero|antwort des heftes/i]
 ];
 
 function marginaliaKind(block) {
