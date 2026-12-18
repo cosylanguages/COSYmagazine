@@ -18,8 +18,19 @@ const path = require('path');
 const { pathToFileURL } = require('url');
 
 const { renderBlockToHtml } = require('../build/lib/blocks.js');
-const { escapeHtml } = require('../build/lib/text.js');
+const { escapeHtml, titleCase } = require('../build/lib/text.js');
 const { issueMetaFor } = require('../build/lib/issues.js');
+
+// The department name is the club: title case, and underlined by hand on the
+// pages that introduce a piece. The level/descriptor tail stays small caps.
+function kickerHtml(value) {
+  const parts = String(value).split(' · ');
+  const club = `<span class="kicker-club">${escapeHtml(titleCase(parts[0]))}</span>`;
+  const tail = parts.length > 1
+    ? `<span class="kicker-tail">${parts.slice(1).map(escapeHtml).join(' · ')}</span>`
+    : '';
+  return club + tail;
+}
 const { selectEditionPosts } = require('../build/lib/print-edition.js');
 const pacing = require('../../js/pacing.js');
 
@@ -614,6 +625,21 @@ body {
   font-size: 7.2pt; font-weight: 700; letter-spacing: .18em;
   text-transform: uppercase; color: #A2532F; margin: 0 0 2.4mm;
 }
+
+/* The department name reads as the club it is: title case, underlined by hand
+   on the pages that open a piece. Page furniture (the running-head mast) keeps
+   its caps. */
+.kicker-club { text-transform: capitalize; }
+.kicker .kicker-club, .dark-kicker .kicker-club {
+  display: inline-block;
+  padding: 0 .4mm 1.2mm;
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 8' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='p' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%233c3830' stop-opacity='.08'/%3E%3Cstop offset='.1' stop-color='%233c3830' stop-opacity='.6'/%3E%3Cstop offset='.62' stop-color='%233c3830' stop-opacity='.64'/%3E%3Cstop offset='.93' stop-color='%233c3830' stop-opacity='.44'/%3E%3Cstop offset='1' stop-color='%233c3830' stop-opacity='.1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M1.2 5.4C13 3.9 24 5.9 37 4.8 50 3.7 61 5.7 74 4.6 87 3.5 101 5.5 118.6 4.3' fill='none' stroke='url(%23p)' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M22 6.6C38 6 54 6.9 70 6.2 86 5.5 100 6.5 108 6.1' fill='none' stroke='%233c3830' stroke-width='.8' stroke-linecap='round' opacity='.18'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: 0 calc(100% - .1mm);
+  background-size: 100% .85mm;
+}
+.dark-kicker .kicker-club { background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 8' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='p' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%2387d7c4' stop-opacity='.08'/%3E%3Cstop offset='.1' stop-color='%2387d7c4' stop-opacity='.6'/%3E%3Cstop offset='.62' stop-color='%2387d7c4' stop-opacity='.64'/%3E%3Cstop offset='.93' stop-color='%2387d7c4' stop-opacity='.44'/%3E%3Cstop offset='1' stop-color='%2387d7c4' stop-opacity='.1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M1.2 5.4C13 3.9 24 5.9 37 4.8 50 3.7 61 5.7 74 4.6 87 3.5 101 5.5 118.6 4.3' fill='none' stroke='url(%23p)' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M22 6.6C38 6 54 6.9 70 6.2 86 5.5 100 6.5 108 6.1' fill='none' stroke='%2387d7c4' stroke-width='.8' stroke-linecap='round' opacity='.18'/%3E%3C/svg%3E"); }
+.kicker-tail { margin-left: 1.1mm; }
 h1 { font-size: 30pt; line-height: 1.04; margin: 0 0 5mm; font-weight: 400; letter-spacing: -.012em; }
 h2 { font-size: 15pt; line-height: 1.18; margin: 0 0 3.4mm; font-weight: 400; }
 h3 { font-size: 10.6pt; margin: 5mm 0 2mm; color: #0F6E56; }
@@ -1790,6 +1816,13 @@ html, body { margin: 0; padding: 0; background: #1F2333; }
   font-weight: 500; letter-spacing: .2em; text-transform: uppercase;
   color: #C9A227; margin-bottom: 2.4mm;
 }
+.cover-kicker .kicker-club {
+  display: inline-block; padding: 0 .3mm 1.1mm; text-transform: capitalize;
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 8' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%23C9A227' stop-opacity='.1'/%3E%3Cstop offset='.1' stop-color='%23C9A227' stop-opacity='.75'/%3E%3Cstop offset='.62' stop-color='%23C9A227' stop-opacity='.8'/%3E%3Cstop offset='.93' stop-color='%23C9A227' stop-opacity='.55'/%3E%3Cstop offset='1' stop-color='%23C9A227' stop-opacity='.12'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M1.2 5.4C13 3.9 24 5.9 37 4.8 50 3.7 61 5.7 74 4.6 87 3.5 101 5.5 118.6 4.3' fill='none' stroke='url(%23g)' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: 0 calc(100% - .1mm);
+  background-size: 100% .8mm;
+}
 .cover-line p {
   margin: 0; font-family: ${PROOF_SERIF_STACK}; font-style: italic;
   font-size: 16.2pt; line-height: 1.18; color: #F9F6F2;
@@ -1819,7 +1852,7 @@ html, body { margin: 0; padding: 0; background: #1F2333; }
   <div class="cover-tag">${escapeHtml(issueTag)}</div>
   <div class="cover-lines">
     ${teasers.map((teaser) => `<div class="cover-line">
-      <span class="cover-kicker">${escapeHtml(teaser.kicker)}</span>
+      <span class="cover-kicker">${kickerHtml(teaser.kicker)}</span>
       <p>${escapeHtml(teaser.line || shortCoverLine(teaser.post.dek || teaser.post.title))}</p>
     </div>`).join('')}
   </div>
@@ -1918,7 +1951,7 @@ async function buildHtml(volume, lang) {
     ${tocItems.map((item) => `<div class="toc-item">
       <span data-toc-page="${escapeHtml(item.post.slug)}" data-toc-pad="2" class="toc-pages">—</span>
       <div>
-        <span class="toc-sec">${escapeHtml(sectionName(item.post))}</span>
+        <span class="toc-sec"><span class="kicker-club">${escapeHtml(titleCase(sectionName(item.post)))}</span></span>
         <span class="toc-title">${escapeHtml(item.post.title)}</span>
       </div>
     </div>`).join('')}
@@ -1961,7 +1994,7 @@ async function buildHtml(volume, lang) {
   }[lang] || '';
   const darkOpener = (post) => `<section class="page dark-opener">
   <div class="dark-inner">
-    <p class="dark-kicker">${escapeHtml(sectionName(post))}</p>
+    <p class="dark-kicker">${kickerHtml(sectionName(post))}</p>
     <h2 class="dark-quote">${escapeHtml(post.section === 'culinary_salon'
       ? culinaryQuote
       : post.section === 'founder_interview'
@@ -1997,7 +2030,7 @@ async function buildHtml(volume, lang) {
       }
       const articleHead = `${seamHtml}<header class="article-head">
     <div class="mast"><span>${escapeHtml(sectionName(post))}</span><span>${escapeHtml(label)}</span></div>
-    <p class="kicker">${escapeHtml(post.kicker || sectionName(post))}</p>
+    <p class="kicker">${kickerHtml(post.kicker || sectionName(post))}</p>
     <h1>${escapeHtml(post.title)}</h1>
     ${post.dek ? `<p class="dek">${escapeHtml(post.dek)}</p>` : ''}
     ${levelBadgeHtml(post, lang)}
@@ -2053,7 +2086,7 @@ async function buildHtml(volume, lang) {
         // No mast here: the page already carries the stamped running head, and a printed
         // mast under it printed the section name twice.
         pages.push(`<section class="page article crossword-page">
-  <p class="kicker">${escapeHtml(post.kicker || sectionName(post))}</p>
+  <p class="kicker">${kickerHtml(post.kicker || sectionName(post))}</p>
   <h1 class="cw-page-title">${escapeHtml(post.title)}</h1>
   <div class="article-body cw-page-body">${renderBlocks(post, volume, [{ ...puzzle, title: '' }, ...after])}</div>
 </section>`);

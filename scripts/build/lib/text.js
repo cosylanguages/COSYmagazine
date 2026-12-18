@@ -70,4 +70,20 @@ function getMetaDescription(text, maxLength = 160) {
   return `${stem}…`;
 }
 
-module.exports = { escapeHtml, parseFormattedText, getDocumentTitle, getMetaDescription };
+const BRAND_CASING = { cosy: 'COSY', cosylanguages: 'COSYlanguages' };
+
+// Department names are authored in caps; the kicker sets them as title case.
+function titleCase(value) {
+  return String(value)
+    .split(/(\s+)/)
+    .map((token) => {
+      if (!/\p{L}/u.test(token)) return token;
+      const bare = token.replace(/[^\p{L}\p{N}]/gu, '');
+      const brand = BRAND_CASING[bare.toLowerCase()];
+      if (brand) return token.replace(bare, brand);
+      return token.toLowerCase().replace(/\p{L}/u, (letter) => letter.toUpperCase());
+    })
+    .join('');
+}
+
+module.exports = { escapeHtml, parseFormattedText, getDocumentTitle, getMetaDescription, titleCase };

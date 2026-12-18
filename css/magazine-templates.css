@@ -196,16 +196,33 @@
 }
 
 .editorial-kicker {
-  display: inline-block;
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem;
   font-size: var(--blog-text-xs, 0.75rem);
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
   color: var(--post-palette-accent, #0d9488);
-  margin-bottom: 0.35rem;
-  background: rgba(13, 148, 136, 0.08);
-  padding: 0.2rem 0.6rem;
-  border-radius: 4px;
+  margin-bottom: 0.4rem;
+}
+
+/* The department name, underlined by hand: a graphite stroke, off true. */
+.kicker-club {
+  font-weight: 800;
+  font-size: 1.1em;
+  letter-spacing: 0.01em;
+  text-transform: capitalize;
+  padding: 0 0.14em 0.2em;
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 8' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='p' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%233c3830' stop-opacity='.08'/%3E%3Cstop offset='.1' stop-color='%233c3830' stop-opacity='.6'/%3E%3Cstop offset='.62' stop-color='%233c3830' stop-opacity='.64'/%3E%3Cstop offset='.93' stop-color='%233c3830' stop-opacity='.34'/%3E%3Cstop offset='1' stop-color='%233c3830' stop-opacity='.1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M1.2 5.4C13 3.9 24 5.9 37 4.8 50 3.7 61 5.7 74 4.6 87 3.5 101 5.5 118.6 4.3' fill='none' stroke='url(%23p)' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M22 6.6C38 6 54 6.9 70 6.2 86 5.5 100 6.5 108 6.1' fill='none' stroke='%233c3830' stroke-width='.7' stroke-linecap='round' opacity='.16'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: 0 calc(100% - 0.05em);
+  background-size: 100% 0.34em;
+}
+
+.kicker-tail {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  opacity: 0.62;
 }
 
 .cover-headline {

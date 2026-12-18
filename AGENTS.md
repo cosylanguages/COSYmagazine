@@ -143,6 +143,16 @@ changes; the JPEGs are committed and used by `og:image`.
   same-issue cards). `relatedPostsFor()` in `scripts/build/build-blog.js` picks the
   cards; `scripts/build/lib/post-page.js` renders them below the article. It is part of
   the reading flow, not chrome, so it stays visible in print and flipbook views.
+- Department ("club") names are set in **title case, underlined by hand**. Kickers are
+  authored in caps; `titleCase()` in `scripts/build/lib/text.js` lowercases them and
+  capitalises each word, keeping the brand tokens `COSY` / `COSYlanguages` intact.
+  `.kicker-club` draws the pencil stroke as an SVG data URI and `.kicker-tail` holds the
+  level and descriptor in small caps. `post-page.js` and `kickerHtml()` in
+  `build-issue-pdf.js` split the same string, so the web page, the printed kicker, the
+  contents, the dark opener and the cover teaser agree. Running heads and the footer desk
+  stamp stay caps: they are page furniture, not the club name. Never reach for
+  `text-decoration` or `text-transform: uppercase` on `.kicker-club`;
+  `tests/test_kicker_treatment.mjs` guards the split, the casing and the stroke.
 - A post may set `presentation: "handwritten-letter"` to render as a clean handwritten
   page: Caveat, one column, cream paper and a signature/credit line. It is a presentation
   flag, not a block type. `post-page.js` adds the class and `build-issue-pdf.js` embeds

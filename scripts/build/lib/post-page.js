@@ -6,7 +6,7 @@
  * without chasing module-level state. build-blog.js assembles `ctx`.
  */
 
-const { escapeHtml, getDocumentTitle, getMetaDescription } = require('./text.js');
+const { escapeHtml, getDocumentTitle, getMetaDescription, titleCase } = require('./text.js');
 const { issueKey } = require('./issues.js');
 const { resolveFont } = require('./fonts.js');
 
@@ -23,6 +23,12 @@ function renderPostPage(ctx) {
     stageModeText, staticPodcastBoxHtml, translatedDesk, translatedKicker,
     writtenByText
   } = ctx;
+
+  const kickerParts = String(translatedKicker).split(' · ');
+  const kickerClubHtml = `<span class="kicker-club"${kickerKey ? ` data-i18n="desk.${kickerKey}"` : ''}>${escapeHtml(titleCase(kickerParts[0]))}</span>`;
+  const kickerTailHtml = kickerParts.length > 1
+    ? `<span class="kicker-tail">${kickerParts.slice(1).map(escapeHtml).join(' · ')}</span>`
+    : '';
 
   const resolvedDisplay = resolveFont(fontDisplay, 'Fraunces');
   const resolvedBody = resolveFont(fontText, 'Commissioner');
@@ -145,7 +151,7 @@ function renderPostPage(ctx) {
             ${coverSvgHtml ? `<div class="gazette-cover-art-container" style="view-transition-name: post-cover">${coverSvgHtml}</div>` : ''}
 
             <div class="gazette-header-content">
-                <span class="editorial-kicker" ${kickerKey ? `data-i18n="desk.${kickerKey}"` : ''}>${escapeHtml(translatedKicker)}</span>
+                <span class="editorial-kicker">${kickerClubHtml}${kickerTailHtml}</span>
                 <h1 class="cover-headline">${escapeHtml(post.title)}</h1>
                 <p class="editorial-dek">${escapeHtml(post.dek)}</p>
 
