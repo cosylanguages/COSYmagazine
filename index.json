@@ -1,8 +1,8 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-12-18T18:19:05.305Z",
+  "generatedAt": "2026-12-18T18:22:38.038Z",
   "stats": {
-    "totalPosts": 167,
+    "totalPosts": 164,
     "totalDesks": 13,
     "totalIssues": 7
   },
@@ -4651,122 +4651,6 @@
       }
     },
     {
-      "id": "post-top-100-a1-english-january-february",
-      "slug": "top-100-a1-english-january-february",
-      "language": "en",
-      "desk": "Long Reads",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1–A2",
-      "issue": {
-        "number": "Vol. 2027.01",
-        "title": "Start Over",
-        "label": "Issue 01"
-      },
-      "date": "2027-02-01",
-      "title": "The English A1 Core List",
-      "kicker": "ENGLISH A1 MASTER LIST",
-      "dek": "The ultimate A1 English vocabulary blueprint: essential nouns, action verbs, descriptive adjectives, and survival phrase patterns for beginners.",
-      "tags": [
-        "English",
-        "Vocabulary",
-        "A1",
-        "January–February",
-        "Start Over"
-      ],
-      "readingTime": 10,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e293b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-100-a1-english-january-february",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 140,
-      "status": "published",
-      "workflow": {
-        "owner": "JY DM",
-        "featuresRealPerson": false,
-        "notes": "Ported from the August 2026 issue into the January–February 2027 issue to match the English print proof.",
-        "ledger": {
-          "quotesVerified": "done",
-          "claimsAttributed": "done",
-          "consentOnFile": "na",
-          "imageLicencesRecorded": "na",
-          "noProtectedLyrics": "na",
-          "proofread": "done"
-        }
-      }
-    },
-    {
-      "id": "post-top-100-a1-french-january-february",
-      "slug": "top-100-a1-french-january-february",
-      "language": "fr",
-      "desk": "Long Reads",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1–A2",
-      "issue": {
-        "number": "Vol. 2027.01",
-        "title": "Recommencer",
-        "label": "Numéro 01"
-      },
-      "date": "2027-02-01",
-      "title": "Les essentiels du français (A1)",
-      "kicker": "LISTE MAÎTRESSE A1 · FRANÇAIS",
-      "dek": "Le guide maître du vocabulaire A1 en français : noms essentiels, verbes d’action, adjectifs descriptifs, expressions et mots-outils pour les débutants.",
-      "tags": [
-        "Français",
-        "A1",
-        "Vocabulaire",
-        "Janvier–février",
-        "Recommencer"
-      ],
-      "readingTime": 18,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e293b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-100-a1-french-january-february",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 140,
-      "status": "published",
-      "workflow": {
-        "owner": "JY DM",
-        "featuresRealPerson": false,
-        "notes": "Adaptation française du cahier de mots de janvier–février 2027.",
-        "ledger": {
-          "quotesVerified": "done",
-          "claimsAttributed": "done",
-          "consentOnFile": "na",
-          "imageLicencesRecorded": "na",
-          "noProtectedLyrics": "na",
-          "proofread": "done"
-        }
-      }
-    },
-    {
       "id": "guide-top-100-a1-georgian",
       "slug": "top-100-a1-georgian",
       "language": "ka",
@@ -5211,62 +5095,6 @@
       },
       "draft": false,
       "printOrder": 120,
-      "workflow": {
-        "owner": "JY DM",
-        "featuresRealPerson": false,
-        "notes": "",
-        "ledger": {
-          "quotesVerified": "done",
-          "claimsAttributed": "done",
-          "consentOnFile": "na",
-          "imageLicencesRecorded": "na",
-          "noProtectedLyrics": "na",
-          "proofread": "done"
-        }
-      }
-    },
-    {
-      "id": "guide-top-100-a1-russian-january-february",
-      "slug": "top-100-a1-russian-january-february",
-      "language": "ru",
-      "desk": "Long Reads",
-      "section": "words_desk",
-      "format": "list",
-      "level": "A1–A2",
-      "issue": {
-        "number": "Vol. 2027.01",
-        "title": "Начать заново",
-        "label": "Номер 01"
-      },
-      "date": "2027-02-01",
-      "title": "Главные основы русского языка (A1)",
-      "kicker": "РУССКИЙ СПИСОК A1",
-      "dek": "Существительные, глаголы, прилагательные, выражения и служебные слова уровня A1 с примерами на русском.",
-      "tags": [
-        "Русский",
-        "Лексика",
-        "A1"
-      ],
-      "readingTime": 22,
-      "artDirection": {
-        "palette": [
-          "#0d9488",
-          "#faf7f2",
-          "#1e293b"
-        ],
-        "fonts": {
-          "display": "Fraunces",
-          "text": "Commissioner",
-          "accent": "Fraunces"
-        },
-        "layout": "magazine-spread",
-        "motif": "editorial-stars",
-        "seed": "top-100-a1-russian-january-february",
-        "coverOverride": null
-      },
-      "draft": false,
-      "printOrder": 140,
-      "status": "published",
       "workflow": {
         "owner": "JY DM",
         "featuresRealPerson": false,
