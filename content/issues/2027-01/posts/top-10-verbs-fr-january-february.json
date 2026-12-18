@@ -603,6 +603,41 @@
     {
       "type": "heading",
       "level": 4,
+      "text": "Dans les autres langues"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Langue",
+        "Forme de base",
+        "« Je » au présent"
+      ],
+      "rows": [
+        [
+          "Anglais",
+          "be",
+          "I am"
+        ],
+        [
+          "Russe",
+          "быть",
+          "— (omis)"
+        ],
+        [
+          "Italien",
+          "essere",
+          "io sono"
+        ],
+        [
+          "Grec",
+          "είμαι",
+          "είμαι"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 4,
       "text": "Mini-dialogue",
       "say": "Mini-dialogue"
     },
@@ -788,6 +823,41 @@
     {
       "type": "heading",
       "level": 4,
+      "text": "Dans les autres langues"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Langue",
+        "Forme de base",
+        "« Je » au présent"
+      ],
+      "rows": [
+        [
+          "Anglais",
+          "have",
+          "I have"
+        ],
+        [
+          "Russe",
+          "иметь",
+          "у меня есть"
+        ],
+        [
+          "Italien",
+          "avere",
+          "io ho"
+        ],
+        [
+          "Grec",
+          "έχω",
+          "έχω"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 4,
       "text": "Mini-dialogue",
       "say": "Mini-dialogue"
     },
@@ -943,6 +1013,41 @@
         "turn": "À vous de jouer"
       },
       "say": "Penser à ou penser de. Pas tout à fait : « Je pense de mes vacances. » Dites plutôt : « Je pense à mes vacances. » Les deux petits mots se ressemblent, et dans beaucoup de langues une seule préposition suffit. Penser à = avoir quelqu’un ou quelque chose en tête. Penser de = avoir une opinion, surtout dans la question « Qu’est-ce que tu penses de… ? »."
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Dans les autres langues"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Langue",
+        "Forme de base",
+        "« Je » au présent"
+      ],
+      "rows": [
+        [
+          "Anglais",
+          "think",
+          "I think"
+        ],
+        [
+          "Russe",
+          "думать",
+          "я думаю"
+        ],
+        [
+          "Italien",
+          "pensare",
+          "io penso"
+        ],
+        [
+          "Grec",
+          "σκέφτομαι",
+          "σκέφτομαι"
+        ]
+      ]
     },
     {
       "type": "quiz",
@@ -1118,6 +1223,41 @@
     {
       "type": "heading",
       "level": 4,
+      "text": "Dans les autres langues"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Langue",
+        "Forme de base",
+        "« Je » au présent"
+      ],
+      "rows": [
+        [
+          "Anglais",
+          "know",
+          "I know"
+        ],
+        [
+          "Russe",
+          "знать",
+          "я знаю"
+        ],
+        [
+          "Italien",
+          "sapere",
+          "io so"
+        ],
+        [
+          "Grec",
+          "ξέρω",
+          "ξέρω"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 4,
       "text": "Mini-dialogue",
       "say": "Mini-dialogue"
     },
@@ -1288,6 +1428,41 @@
     {
       "type": "heading",
       "level": 4,
+      "text": "Dans les autres langues"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Langue",
+        "Forme de base",
+        "« Je » au présent"
+      ],
+      "rows": [
+        [
+          "Anglais",
+          "love",
+          "I love"
+        ],
+        [
+          "Russe",
+          "любить",
+          "я люблю"
+        ],
+        [
+          "Italien",
+          "amare",
+          "io amo"
+        ],
+        [
+          "Grec",
+          "αγαπώ",
+          "αγαπώ"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 4,
       "text": "Mini-dialogue",
       "say": "Mini-dialogue"
     },
@@ -1443,6 +1618,41 @@
         "turn": "À vous de jouer"
       },
       "say": "Je veux ou je voudrais. Pas tout à fait : « Je veux un café. » Dites plutôt : « Je voudrais un café, s’il vous plaît. » La phrase n’est pas fausse, mais elle sonne comme un ordre. Beaucoup d’apprenants traduisent « I want » mot à mot. Pour demander poliment, dites je voudrais (ou j’aimerais) et ajoutez s’il vous plaît. Réservez je veux aux amis et aux envies fortes."
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Dans les autres langues"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Langue",
+        "Forme de base",
+        "« Je » au présent"
+      ],
+      "rows": [
+        [
+          "Anglais",
+          "want",
+          "I want"
+        ],
+        [
+          "Russe",
+          "хотеть",
+          "я хочу"
+        ],
+        [
+          "Italien",
+          "volere",
+          "io voglio"
+        ],
+        [
+          "Grec",
+          "θέλω",
+          "θέλω"
+        ]
+      ]
     },
     {
       "type": "quiz",
@@ -1626,6 +1836,41 @@
         "turn": "À vous de jouer"
       },
       "say": "Apprendre vs Étudier une compétence. Dites plutôt : J’apprends à conduire."
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Dans les autres langues"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Langue",
+        "Forme de base",
+        "« Je » au présent"
+      ],
+      "rows": [
+        [
+          "Anglais",
+          "work",
+          "I work"
+        ],
+        [
+          "Russe",
+          "работать",
+          "я работаю"
+        ],
+        [
+          "Italien",
+          "lavorare",
+          "io lavoro"
+        ],
+        [
+          "Grec",
+          "δουλεύω",
+          "δουλεύω"
+        ]
+      ]
     },
     {
       "type": "heading",
@@ -1820,6 +2065,41 @@
     {
       "type": "heading",
       "level": 4,
+      "text": "Dans les autres langues"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Langue",
+        "Forme de base",
+        "« Je » au présent"
+      ],
+      "rows": [
+        [
+          "Anglais",
+          "go",
+          "I go"
+        ],
+        [
+          "Russe",
+          "идти",
+          "я иду"
+        ],
+        [
+          "Italien",
+          "andare",
+          "io vado"
+        ],
+        [
+          "Grec",
+          "πηγαίνω",
+          "πηγαίνω"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 4,
       "text": "Mini-dialogue",
       "say": "Mini-dialogue"
     },
@@ -1979,6 +2259,41 @@
     {
       "type": "heading",
       "level": 4,
+      "text": "Dans les autres langues"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Langue",
+        "Forme de base",
+        "« Je » au présent"
+      ],
+      "rows": [
+        [
+          "Anglais",
+          "can",
+          "I can"
+        ],
+        [
+          "Russe",
+          "мочь",
+          "я могу"
+        ],
+        [
+          "Italien",
+          "potere",
+          "io posso"
+        ],
+        [
+          "Grec",
+          "μπορώ",
+          "μπορώ"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 4,
       "text": "Mini-dialogue",
       "say": "Mini-dialogue"
     },
@@ -2121,6 +2436,41 @@
         "turn": "À vous de jouer"
       },
       "say": "L’orthographe de manger et boire. Dites plutôt : Nous mangeons et nous buvons."
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Dans les autres langues"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Langue",
+        "Forme de base",
+        "« Je » au présent"
+      ],
+      "rows": [
+        [
+          "Anglais",
+          "eat",
+          "I eat"
+        ],
+        [
+          "Russe",
+          "есть",
+          "я ем"
+        ],
+        [
+          "Italien",
+          "mangiare",
+          "io mangio"
+        ],
+        [
+          "Grec",
+          "τρώω",
+          "τρώω"
+        ]
+      ]
     },
     {
       "type": "quiz",
