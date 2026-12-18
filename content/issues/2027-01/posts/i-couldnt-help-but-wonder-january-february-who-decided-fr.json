@@ -65,7 +65,7 @@
     {
       "type": "pullquote",
       "quote": "Qui a réellement décidé que vous étiez mauvais en langues ?",
-      "attribution": "La question de ce numéro",
+      "attribution": "La première question de ce numéro",
       "say": "Qui a réellement décidé que vous étiez mauvais en langues ?"
     },
     {
@@ -82,9 +82,24 @@
     },
     {
       "type": "heading",
-      "text": "La question de ce numéro",
+      "text": "Les questions de ce numéro",
       "level": 3,
-      "say": "La question de ce numéro"
+      "say": "Les questions de ce numéro"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le numéro pose trois questions, dans l’ordre de ses deux parties :",
+      "say": "Le numéro pose trois questions, dans l’ordre de ses deux parties :"
+    },
+    {
+      "type": "list-item",
+      "ordered": true,
+      "items": [
+        "**Qui a réellement décidé que vous étiez mauvais en langues ?** — la première partie, sur la peur et le regard des autres.",
+        "**Comment surmonter un bad trip ?** — ce qu’on fait d’une expérience après laquelle on s’est tu.",
+        "**Comment aimer une langue ?** — la deuxième partie, sur ce qui ramène au langage."
+      ],
+      "say": "Qui a réellement décidé que vous étiez mauvais en langues ? — la première partie, sur la peur et le regard des autres. Comment surmonter un bad trip ? — ce qu’on fait d’une expérience après laquelle on s’est tu. Comment aimer une langue ? — la deuxième partie, sur ce qui ramène au langage."
     },
     {
       "type": "paragraph",

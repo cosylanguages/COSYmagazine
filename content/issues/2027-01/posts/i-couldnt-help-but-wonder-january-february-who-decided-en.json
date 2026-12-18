@@ -65,7 +65,7 @@
     {
       "type": "pullquote",
       "quote": "Who actually decided that you are bad at languages?",
-      "attribution": "The question of this issue",
+      "attribution": "The first question of this issue",
       "say": "Who actually decided that you are bad at languages?"
     },
     {
@@ -82,9 +82,24 @@
     },
     {
       "type": "heading",
-      "text": "The question of this issue",
+      "text": "The questions of this issue",
       "level": 3,
-      "say": "The question of this issue"
+      "say": "The questions of this issue"
+    },
+    {
+      "type": "paragraph",
+      "text": "The issue asks three questions, in the same order as its two parts:",
+      "say": "The issue asks three questions, in the same order as its two parts:"
+    },
+    {
+      "type": "list-item",
+      "ordered": true,
+      "items": [
+        "**Who actually decided that you are bad at languages?** — part one, on fear and other people’s judgement.",
+        "**How do you get over a bad trip?** — on what to do with the experience that made you go quiet.",
+        "**How do you fall in love with a language?** — part two, on what brings you back."
+      ],
+      "say": "Who actually decided that you are bad at languages? — part one, on fear and other people’s judgement. How do you get over a bad trip? — on what to do with the experience that made you go quiet. How do you fall in love with a language? — part two, on what brings you back."
     },
     {
       "type": "paragraph",
