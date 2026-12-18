@@ -13,15 +13,22 @@ const CASES = [
   ['И ТУТ Я ЗАДУМАЛСЯ', 'И Тут Я Задумался'],
   ['ТЕМАТИЧЕСКИЙ КРОССВОРД', 'Тематический Кроссворд'],
   ['СЕМАНТИЧЕСКОЕ ДРЕВО', 'Семантическое Древо'],
-  ['CLUB DE CONVERSATION', 'Club De Conversation'],
+  ['CLUB DE CONVERSATION', 'Club de Conversation'],
+  ['СЛОВА О ЛЮБВИ', 'Слова о Любви'],
+  ['MOTS D’AMOUR', 'Mots d’Amour'],
   ['ET LÀ JE M’INTÉRESSE', 'Et Là Je M’intéresse'],
-  ['ENGLISH CORE GUIDE — PART 1 OF 2', 'English Core Guide — Part 1 Of 2'],
+  ['ENGLISH CORE GUIDE — PART 1 OF 2', 'English Core Guide — Part 1 of 2'],
 ];
 
 test('department names are set in title case', () => {
   for (const [input, expected] of CASES) {
     assert.equal(titleCase(input), expected, input);
   }
+});
+
+test('prepositions stay small after the first word', () => {
+  assert.equal(titleCase('ENGLISH CORE GUIDE — PART 1 OF 2'), 'English Core Guide — Part 1 of 2');
+  assert.equal(titleCase('СОМНИТЕЛЬНО, НО ПОСПОРИМ?'), 'Сомнительно, но Поспорим?');
 });
 
 test('title case keeps the brand casing', () => {
@@ -45,6 +52,9 @@ test('the kicker is underlined by hand, not by a text-decoration', () => {
   const css = fs.readFileSync(path.join(ROOT, 'css/magazine-templates.css'), 'utf8');
   const rule = css.slice(css.indexOf('.kicker-club {'), css.indexOf('}', css.indexOf('.kicker-club {')));
   assert.match(rule, /background-image: url\("data:image\/svg\+xml/, 'the pencil stroke is an SVG');
-  assert.match(rule, /text-transform: capitalize/);
   assert.doesNotMatch(rule, /text-decoration/);
+  // Casing comes from titleCase at build: capitalize would re-capitalise prepositions,
+  // and the parent's uppercase would flatten the name back to caps.
+  assert.match(rule, /text-transform: none/);
+  assert.doesNotMatch(rule, /text-transform: (capitalize|uppercase)/);
 });

@@ -72,16 +72,35 @@ function getMetaDescription(text, maxLength = 160) {
 
 const BRAND_CASING = { cosy: 'COSY', cosylanguages: 'COSYlanguages' };
 
+// Prepositions, articles and conjunctions stay small in a club name, in every
+// edition's language; the first word is always capital.
+const SMALL_WORDS = new Set([
+  'без', 'в', 'во', 'для', 'до', 'за', 'из', 'к', 'ко', 'между', 'на', 'над',
+  'о', 'об', 'от', 'по', 'под', 'при', 'про', 'с', 'со', 'у', 'через',
+  'а', 'бы', 'да', 'же', 'и', 'или', 'ли', 'либо', 'но',
+  'a', 'an', 'and', 'at', 'but', 'by', 'for', 'from', 'in', 'nor', 'of', 'on', 'or', 'the', 'to', 'with',
+  'à', 'au', 'aux', 'dans', 'de', 'des', 'du', 'en', 'et', 'mais', 'ni', 'ou', 'par', 'pour', 'sur', 'vers',
+]);
+
 // Department names are authored in caps; the kicker sets them as title case.
 function titleCase(value) {
+  let isFirstWord = true;
   return String(value)
     .split(/(\s+)/)
     .map((token) => {
       if (!/\p{L}/u.test(token)) return token;
       const bare = token.replace(/[^\p{L}\p{N}]/gu, '');
+      const lower = token.toLowerCase();
+      const first = isFirstWord;
+      isFirstWord = false;
       const brand = BRAND_CASING[bare.toLowerCase()];
       if (brand) return token.replace(bare, brand);
-      return token.toLowerCase().replace(/\p{L}/u, (letter) => letter.toUpperCase());
+      if (!first && SMALL_WORDS.has(lower)) return lower;
+      // French elision: "Mots d'Amour", not "Mots D'amour".
+      if (!first && /^[dl][’']\p{L}/u.test(lower)) {
+        return lower.replace(/^([dl][’'])(\p{L})/u, (_, prefix, letter) => prefix + letter.toUpperCase());
+      }
+      return lower.replace(/\p{L}/u, (letter) => letter.toUpperCase());
     })
     .join('');
 }

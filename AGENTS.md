@@ -146,12 +146,17 @@ changes; the JPEGs are committed and used by `og:image`.
 - Department ("club") names are set in **title case, underlined by hand**. Kickers are
   authored in caps; `titleCase()` in `scripts/build/lib/text.js` lowercases them and
   capitalises each word, keeping the brand tokens `COSY` / `COSYlanguages` intact.
+  Prepositions, articles and conjunctions (`о`, `и`, `но`, `de`, `du`, `of`, `the`) stay
+  small after the first word — `SMALL_WORDS` — so a name reads `Слова о Любви`, not
+  `Слова О Любви`.
   `.kicker-club` draws the pencil stroke as an SVG data URI and `.kicker-tail` holds the
   level and descriptor in small caps. `post-page.js` and `kickerHtml()` in
   `build-issue-pdf.js` split the same string, so the web page, the printed kicker, the
   contents, the dark opener and the cover teaser agree. Running heads and the footer desk
   stamp stay caps: they are page furniture, not the club name. Never reach for
-  `text-decoration` or `text-transform: uppercase` on `.kicker-club`;
+  `text-decoration` on `.kicker-club`, and keep `text-transform: none` there: the parents
+  (`.editorial-kicker`, `.toc-sec`, `.cover-kicker`) are uppercase, and a `capitalize`
+  would re-capitalise the small words the build just lowercased.
   `tests/test_kicker_treatment.mjs` guards the split, the casing and the stroke.
 - A post may set `presentation: "handwritten-letter"` to render as a clean handwritten
   page: Caveat, one column, cream paper and a signature/credit line. It is a presentation

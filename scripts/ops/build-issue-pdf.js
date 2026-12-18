@@ -629,7 +629,8 @@ body {
 /* The department name reads as the club it is: title case, underlined by hand
    on the pages that open a piece. Page furniture (the running-head mast) keeps
    its caps. */
-.kicker-club { text-transform: capitalize; }
+
+.kicker-club { text-transform: none; }
 .kicker .kicker-club, .dark-kicker .kicker-club {
   display: inline-block;
   padding: 0 .4mm 1.2mm;
@@ -1817,7 +1818,7 @@ html, body { margin: 0; padding: 0; background: #1F2333; }
   color: #C9A227; margin-bottom: 2.4mm;
 }
 .cover-kicker .kicker-club {
-  display: inline-block; padding: 0 .3mm 1.1mm; text-transform: capitalize;
+  display: inline-block; padding: 0 .3mm 1.1mm; text-transform: none;
   background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 8' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%23C9A227' stop-opacity='.1'/%3E%3Cstop offset='.1' stop-color='%23C9A227' stop-opacity='.75'/%3E%3Cstop offset='.62' stop-color='%23C9A227' stop-opacity='.8'/%3E%3Cstop offset='.93' stop-color='%23C9A227' stop-opacity='.55'/%3E%3Cstop offset='1' stop-color='%23C9A227' stop-opacity='.12'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M1.2 5.4C13 3.9 24 5.9 37 4.8 50 3.7 61 5.7 74 4.6 87 3.5 101 5.5 118.6 4.3' fill='none' stroke='url(%23g)' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: 0 calc(100% - .1mm);
