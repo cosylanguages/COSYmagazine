@@ -345,6 +345,9 @@ function illustrationFor(post) {
 }
 
 function articleDoodleHtml(post) {
+  // A text-heavy piece that already fills its page loses the closing doodle:
+  // the figure cannot split, so it pushes the last paragraph onto a blank sheet.
+  if (post.printDoodle === false) return '';
   const name = illustrationFor(post);
   if (!name) return '';
   const wide = name === 'wonder-reflecting' ? ' article-doodle--wonder' : '';

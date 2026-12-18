@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-12-18T16:38:56.567Z",
+  "generatedAt": "2026-12-18T16:52:44.485Z",
   "stats": {
     "totalPosts": 167,
     "totalDesks": 13,
@@ -804,7 +804,8 @@
           "proofread": "done"
         }
       },
-      "translationOf": "debatable-relatable-january-february-school-or-you"
+      "translationOf": "debatable-relatable-january-february-school-or-you",
+      "printDoodle": false
     },
     {
       "id": "post-debatable-relatable-january-february-school-or-you",
@@ -2726,7 +2727,7 @@
         "Январь–февраль",
         "Начать заново"
       ],
-      "readingTime": 3,
+      "readingTime": 4,
       "printOrder": 60,
       "artDirection": {
         "palette": [
@@ -2760,7 +2761,8 @@
           "proofread": "done"
         }
       },
-      "translationOf": "mind-matters-january-february-imposter-at-the-front"
+      "translationOf": "mind-matters-january-february-imposter-at-the-front",
+      "printDoodle": false
     },
     {
       "id": "post-mind-matters-january-february-imposter-at-the-front",

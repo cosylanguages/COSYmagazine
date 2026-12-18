@@ -534,9 +534,10 @@
             const total = this.pages.length;
             this.totalPages = total;
             const issue = document.body.dataset.issueLabel || 'COSYMAGAZINE';
+            const i18n = this.getI18n();
             this.pages.forEach((page, idx) => {
                 const n = idx + 1;
-                page.setAttribute('aria-label', 'Page ' + n + ' of ' + total);
+                page.setAttribute('aria-label', i18n.pageXofY.replace('{current}', n).replace('{total}', total));
                 const t = page.querySelector('.folio-total');
                 if (t) t.textContent = 'OF ' + total;
                 const d = page.querySelector('.folio-desk-stamp');
@@ -642,6 +643,9 @@
 
         renderControls: function () {
             const i18n = this.getI18n();
+            // "СТРАНИЦА {current} ИЗ {total}" already carries the local word for "page".
+            const rawPageWord = i18n.pageXofY.split('{current}')[0].trim();
+            const pageWord = rawPageWord ? rawPageWord.charAt(0) + rawPageWord.slice(1).toLocaleLowerCase() : 'Page';
             const wrapper = document.createElement('div');
             wrapper.className = 'flipbook-toolbar magazine-furniture-bar';
             wrapper.setAttribute('aria-label', 'Magazine Reading Furniture');
@@ -699,9 +703,9 @@
 
                             <select class="flipbook-select sr-only" aria-label="${i18n.tableOfContents}">
                                 ${this.pages.map((p, i) => {
-                                    const heading = p.querySelector('h2, h3, h4, .editorial-heading')?.textContent || `Page ${i + 1}`;
+                                    const heading = p.querySelector('h2, h3, h4, .editorial-heading')?.textContent || `${pageWord} ${i + 1}`;
                                     const shortTitle = heading.length > 30 ? heading.substring(0, 30) + '…' : heading;
-                                    return `<option value="${i + 1}">Page ${i + 1}: ${shortTitle}</option>`;
+                                    return `<option value="${i + 1}">${pageWord} ${i + 1}: ${shortTitle}</option>`;
                                 }).join('')}
                             </select>
 
@@ -1068,7 +1072,7 @@
                 const rule = this.progressBarEl.closest('.magazine-progress-rule');
                 if (rule) rule.setAttribute('aria-valuenow', String(pageIndex));
             }
-            if (this.liveAnnouncerEl) this.liveAnnouncerEl.textContent = 'Page ' + shown + ' of ' + this.totalPages;
+            if (this.liveAnnouncerEl) this.liveAnnouncerEl.textContent = i18n.pageXofY.replace('{current}', shown).replace('{total}', this.totalPages);
             if (updateHistory && window.location.hash !== '#page-' + pageIndex) {
                 history.replaceState(null, '', '#page-' + pageIndex);
             }
