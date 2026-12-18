@@ -83,7 +83,7 @@ changes; the JPEGs are committed and used by `og:image`.
   | `text.js` | `escapeHtml`, inline Markdown, `<title>` truncation |
   | `i18n.js` | dictionary loading and `tStrict` (no English fallback) |
   | `issues.js` | `ISSUE_META`, volume normalisation, notebook look |
-  | `blocks.js` | article blocks → HTML (headings, lists, tables, quiz, pronunciation, crossword) |
+  | `blocks.js` | article blocks → HTML (headings, lists, tables, quiz, pronunciation, crossword, `page-break`) |
   | `post-page.js` | the full `<slug>.html` document template |
   | `catalog.js` | `posts.json` and `index.json` |
   | `audio.js` | podcast embed resolution, `hasPlayer`, player box |
