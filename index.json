@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-12-18T17:20:31.271Z",
+  "generatedAt": "2026-12-18T17:25:07.001Z",
   "stats": {
     "totalPosts": 167,
     "totalDesks": 13,
@@ -710,7 +710,7 @@
         "Janvier–février",
         "Recommencer"
       ],
-      "readingTime": 5,
+      "readingTime": 4,
       "printOrder": 40,
       "artDirection": {
         "palette": [
@@ -3241,7 +3241,8 @@
           "proofread": "done"
         }
       },
-      "translationOf": "the-greatest-quotes-january-february-on-beginning"
+      "translationOf": "the-greatest-quotes-january-february-on-beginning",
+      "printDoodle": false
     },
     {
       "id": "post-the-greatest-quotes-january-february-on-beginning-ru",
@@ -3360,7 +3361,8 @@
           "noProtectedLyrics": "na",
           "proofread": "done"
         }
-      }
+      },
+      "printDoodle": false
     },
     {
       "id": "post-the-issues-list-january-february-en",
@@ -3963,7 +3965,7 @@
       },
       "date": "2027-02-01",
       "title": "Les 10 verbes essentiels en français pour débutants (A1–A2)",
-      "kicker": "GUIDE DU FRANÇAIS — PARTIE 1 SUR 2",
+      "kicker": "GUIDE DES VERBES — PARTIE 1 SUR 5",
       "dek": "Les dix verbes dont tout débutant a besoin en premier : être, avoir, penser, savoir, aimer, vouloir, travailler et étudier, aller, pouvoir, manger et boire. Dites chaque exemple à voix haute avant de continuer.",
       "tags": [
         "Verbes",
@@ -3972,7 +3974,7 @@
         "Janvier–février",
         "Recommencer"
       ],
-      "readingTime": 52,
+      "readingTime": 54,
       "artDirection": {
         "palette": [
           "#0d9488",
@@ -4139,8 +4141,8 @@
       },
       "date": "2027-02-01",
       "title": "Top 10 Essential Verbs for Absolute Beginners (A1) across All 14 Languages",
-      "kicker": "WORDS DESK · A1",
-      "dek": "The 10 essential verbs every beginner needs first: be, have, think, know, like, want/would like, work/study (learn), go/be going to, can, eat/drink, linked directly across all 14 target languages with rich usages and sentence frames.",
+      "kicker": "VERB GUIDE — PART 1 OF 5",
+      "dek": "Ten basic verbs in five languages — English, Russian, French, Italian and Greek: infinitives with their conjugation groups, phrases to say out loud, and the full tables on COSYtools.",
       "tags": [
         "ResourceList",
         "Verbs",
@@ -4149,7 +4151,7 @@
         "January–February",
         "Start Over"
       ],
-      "readingTime": 4,
+      "readingTime": 8,
       "podcast": {
         "episode": 2,
         "duration": 750,

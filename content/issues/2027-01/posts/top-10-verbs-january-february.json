@@ -13,8 +13,8 @@
   },
   "date": "2027-02-01",
   "title": "Top 10 Essential Verbs for Absolute Beginners (A1) across All 14 Languages",
-  "kicker": "WORDS DESK · A1",
-  "dek": "The 10 essential verbs every beginner needs first: be, have, think, know, like, want/would like, work/study (learn), go/be going to, can, eat/drink, linked directly across all 14 target languages with rich usages and sentence frames.",
+  "kicker": "VERB GUIDE — PART 1 OF 5",
+  "dek": "Ten basic verbs in five languages — English, Russian, French, Italian and Greek: infinitives with their conjugation groups, phrases to say out loud, and the full tables on COSYtools.",
   "tags": [
     "ResourceList",
     "Verbs",
@@ -49,6 +49,139 @@
     "coverOverride": null
   },
   "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Why these ten verbs",
+      "say": "Why these ten verbs"
+    },
+    {
+      "type": "paragraph",
+      "text": "Alongside them in this issue come **work, study and learn** — the seventh entry, kept together: without them you cannot talk about a job or a course.",
+      "say": "Alongside them in this issue come work, study and learn — the seventh entry, kept together: without them you cannot talk about a job or a course."
+    },
+    {
+      "type": "paragraph",
+      "text": "English verbs look easy until they are not. *Be* changes in every person, *do* turns up in questions and negatives, *can* takes neither *-s* nor *to*, and *like* wants *-ing* rather than a second verb. Learn those four surprises now and most beginner mistakes never happen. Each section carries a mistake card for exactly this: the right way, the wrong way, and why.",
+      "say": "English verbs look easy until they are not. Be changes in every person, do turns up in questions and negatives, can takes neither -s nor to, and like wants -ing rather than a second verb. Learn those four surprises now and most beginner mistakes never happen. Each section carries a mistake card for exactly this: the right way, the wrong way, and why."
+    },
+    {
+      "type": "paragraph",
+      "text": "Read the article as a phrasebook, not a textbook — out loud. Read the table first, close it, and say three sentences from “Say it out loud”. Then change them for yourself: another name, another time. Do not translate word by word; repeat whole sentences. Your mouth has to get used to the sounds of the language, and your ear to sounds rather than letters. So say them loudly, even if you are alone. What is there to be afraid of?",
+      "say": "Read the article as a phrasebook, not a textbook — out loud. Read the table first, close it, and say three sentences from “Say it out loud”. Then change them for yourself: another name, another time. Do not translate word by word; repeat whole sentences. Your mouth has to get used to the sounds of the language, and your ear to sounds rather than letters. So say them loudly, even if you are alone. What is there to be afraid of?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Welcome to part one of our five-part guide to the verbs of English, Russian, French, Italian and Greek at A1–A2. Here you get simple sentences and useful phrases. The full conjugation tables sit behind the QR code in the printed issue and on [COSYtools](https://cosylanguages.github.io/COSYtools/): point your camera or open the link.",
+      "say": "Welcome to part one of our five-part guide to the verbs of English, Russian, French, Italian and Greek at A1–A2. Here you get simple sentences and useful phrases. The full conjugation tables sit behind the QR code in the printed issue and on [COSYtools](https://cosylanguages.github.io/COSYtools/): point your camera or open the link."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Ten verbs in five languages",
+      "say": "Ten verbs in five languages"
+    },
+    {
+      "type": "paragraph",
+      "text": "The conjugation group is not an exam label but a hint: it tells you which endings you will hear in the present. English has no groups, only regular and irregular verbs (irr.); Russian has two conjugations (I, II conj.); French has three groups (gr. 1–3); Italian runs on -are, -ere, -ire (conj. 1–3); Greek on A and B. “Misc.” is a verb that mixes two patterns; an asterisk (*) marks a reflexive verb: σκέφτομαι, “to think to oneself”.",
+      "say": "The conjugation group is not an exam label but a hint: it tells you which endings you will hear in the present. English has no groups, only regular and irregular verbs (irr.); Russian has two conjugations (I, II conj.); French has three groups (gr. 1–3); Italian runs on -are, -ere, -ire (conj. 1–3); Greek on A and B. “Misc.” is a verb that mixes two patterns; an asterisk () marks a reflexive verb: σκέφτομαι, “to think to oneself”."
+    },
+    {
+      "type": "table",
+      "className": "verb-map-table",
+      "headers": [
+        "English",
+        "Rus.",
+        "French",
+        "Ital.",
+        "Greek"
+      ],
+      "rows": [
+        [
+          "**be** — irr.",
+          "быть — I conj.",
+          "être — gr. 3",
+          "essere — conj. 2, irr.",
+          "είμαι — irr."
+        ],
+        [
+          "**have** — irr.",
+          "иметь — I conj.",
+          "avoir — gr. 3",
+          "avere — conj. 2, irr.",
+          "έχω — A"
+        ],
+        [
+          "**think** — irr.",
+          "думать — I conj.",
+          "penser — gr. 1",
+          "pensare — conj. 1",
+          "σκέφτομαι — A*"
+        ],
+        [
+          "**know** — irr.",
+          "знать — I conj.",
+          "savoir — gr. 3",
+          "sapere — conj. 2, irr.",
+          "ξέρω — A"
+        ],
+        [
+          "**love / like** — reg.",
+          "любить — II conj.",
+          "aimer — gr. 1",
+          "amare — conj. 1",
+          "αγαπώ — B"
+        ],
+        [
+          "**want** — reg.",
+          "хотеть — misc.",
+          "vouloir — gr. 3",
+          "volere — conj. 2, irr.",
+          "θέλω — A"
+        ],
+        [
+          "**work / study / learn** — reg.",
+          "работать — I conj.",
+          "travailler — gr. 1",
+          "lavorare — conj. 1",
+          "δουλεύω — A"
+        ],
+        [
+          "**go** — irr.",
+          "идти — I conj.",
+          "aller — gr. 3",
+          "andare — conj. 1, irr.",
+          "πηγαίνω — A"
+        ],
+        [
+          "**can** — modal",
+          "мочь — I conj.",
+          "pouvoir — gr. 3",
+          "potere — conj. 2, irr.",
+          "μπορώ — B"
+        ],
+        [
+          "**eat / drink** — irr.",
+          "есть — special",
+          "manger — gr. 1",
+          "mangiare — conj. 1",
+          "τρώω — B"
+        ]
+      ],
+      "say": "Ten verbs in five languages"
+    },
+    {
+      "type": "pullquote",
+      "quote": "One sentence said out loud teaches more than three read silently.",
+      "attribution": "COSYmagazine editorial advice",
+      "say": "One sentence said out loud teaches more than three read silently."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "The same ten verbs in all 14 languages",
+      "say": "The same ten verbs in all 14 languages"
+    },
     {
       "type": "culture-bite",
       "title": "French Irregular Verbs Video Playlists",

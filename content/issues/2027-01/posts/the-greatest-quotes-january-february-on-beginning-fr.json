@@ -94,13 +94,8 @@
       "type": "culture-bite",
       "kind": "issue-answer",
       "title": "La réponse du numéro : comment aimer une langue",
-      "content": "On ne tombe pas amoureux d’une langue sur un planning — mais on peut arrêter de faire ce qu’on n’aime pas. Prenez ce que vous aimez déjà : un film, une chanson, une conversation sur votre propre travail, et faites-le dans la langue. La motivation arrive rarement avant de commencer ; elle arrive après la première demi-heure qui vous appartenait. La liste de quinze films, chansons et livres de ce numéro parle exactement de cela. Et si, après un essai honnête, la langue ne vous plaît toujours pas, alors peut-être ne faut-il pas l’étudier : c’est une réponse aussi, et elle ne vous rend pas moins bien.",
-      "say": "On ne tombe pas amoureux d’une langue sur un planning — mais on peut arrêter de faire ce qu’on n’aime pas. Prenez ce que vous aimez déjà : un film, une chanson, une conversation sur votre propre travail, et faites-le dans la langue. La motivation arrive rarement avant de commencer ; elle arrive après la première demi-heure qui vous appartenait. La liste de quinze films, chansons et livres de ce numéro parle exactement de cela. Et si, après un essai honnête, la langue ne vous plaît toujours pas, alors peut-être ne faut-il pas l’étudier : c’est une réponse aussi, et elle ne vous rend pas moins bien."
-    },
-    {
-      "type": "paragraph",
-      "text": "La discussion principale s’arrête ici. Ce qui suit, c’est la liste du mois, les recettes et le crossword — les parties du magazine que l’on utilise plutôt que l’on lit.",
-      "say": "La discussion principale s’arrête ici. Ce qui suit, c’est la liste du mois, les recettes et le crossword — les parties du magazine que l’on utilise plutôt que l’on lit."
+      "content": "On ne tombe pas amoureux d’une langue sur un planning — mais on peut arrêter de faire ce qu’on n’aime pas. Prenez ce que vous aimez déjà : un film, une chanson, une conversation sur votre propre travail, et faites-le dans la langue. La motivation arrive rarement avant de commencer ; elle arrive après la première demi-heure qui vous appartenait. La liste de quinze films, chansons et livres de ce numéro parle exactement de cela. Et si, après un essai honnête, la langue ne vous plaît toujours pas, alors peut-être ne faut-il pas l’étudier : c’est une réponse aussi, et elle ne vous rend pas moins bien. Ce qui suit, c’est la liste du mois, les recettes et le crossword — les parties du magazine que l’on utilise plutôt que l’on lit.",
+      "say": "On ne tombe pas amoureux d’une langue sur un planning — mais on peut arrêter de faire ce qu’on n’aime pas. Prenez ce que vous aimez déjà : un film, une chanson, une conversation sur votre propre travail, et faites-le dans la langue. La motivation arrive rarement avant de commencer ; elle arrive après la première demi-heure qui vous appartenait. La liste de quinze films, chansons et livres de ce numéro parle exactement de cela. Et si, après un essai honnête, la langue ne vous plaît toujours pas, alors peut-être ne faut-il pas l’étudier : c’est une réponse aussi, et elle ne vous rend pas moins bien. Ce qui suit, c’est la liste du mois, les recettes et le crossword — les parties du magazine que l’on utilise plutôt que l’on lit."
     }
   ],
   "draft": false,
@@ -118,5 +113,6 @@
       "proofread": "done"
     }
   },
-  "translationOf": "the-greatest-quotes-january-february-on-beginning"
+  "translationOf": "the-greatest-quotes-january-february-on-beginning",
+  "printDoodle": false
 }

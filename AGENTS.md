@@ -245,6 +245,14 @@ changes; the JPEGs are committed and used by `og:image`.
   discussion. Their position varies per issue — that is what `printOrder` is for.
 - A department must not print an orphan mast: the article mast lives inside `.article-head`,
   which is `break-inside: avoid`, so a head that does not fit moves to the next page whole.
+- An issue names its **three questions** in the opener and answers each one where its question is
+  asked, as an `issue-answer` marginalia (`culture-bite` with `kind: "issue-answer"`, teal border).
+  2027.01 answers "who decided this is not for you" in the school-or-you debate — taking over the
+  department's "our opinion" slot instead of sitting next to it — "how to get over a bad trip" at the
+  end of the founder conversation, and "how to fall in love with a language" at the end of the quotes
+  column, where it also carries the handover to the service pages. Keep an answer short enough for the
+  column it lands in: an aside is `break-inside: avoid`, so a long one at the end of an article buys a
+  whole extra page, and a doodle above it buys another.
 - Evergreen posts (`contentType: 'evergreen'`) belong to no volume, so they are absent
   from the issue catalog and carry no `issue_volume` in `posts.json`.
 - The `crossword` block is authored as `grid` (rows of letters, `#` blocked, `.` blank),

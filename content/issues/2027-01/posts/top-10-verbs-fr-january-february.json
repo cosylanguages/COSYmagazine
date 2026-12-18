@@ -13,7 +13,7 @@
   },
   "date": "2027-02-01",
   "title": "Les 10 verbes essentiels en français pour débutants (A1–A2)",
-  "kicker": "GUIDE DU FRANÇAIS — PARTIE 1 SUR 2",
+  "kicker": "GUIDE DES VERBES — PARTIE 1 SUR 5",
   "dek": "Les dix verbes dont tout débutant a besoin en premier : être, avoir, penser, savoir, aimer, vouloir, travailler et étudier, aller, pouvoir, manger et boire. Dites chaque exemple à voix haute avant de continuer.",
   "tags": [
     "Verbes",
@@ -57,8 +57,103 @@
     },
     {
       "type": "paragraph",
-      "text": "Bienvenue dans la Partie 1 de notre série en trois parties sur les verbes essentiels en français, pour les niveaux A1 et A2, dans ce numéro. (Consultez aussi la [Partie 2](top-10-verbs-part-2-fr.html) et la [Partie 3](top-10-verbs-part-3-fr.html).) Les tableaux complets de conjugaison sont consultables sur [COSYtools](https://cosylanguages.github.io/COSYtools/).",
-      "say": "Bienvenue dans la Partie 1 de notre série en trois parties sur les verbes essentiels en français, pour les niveaux A1 et A2, dans ce numéro. (Consultez aussi la Partie 2.) Les tableaux complets de conjugaison sont consultables sur COSYtools."
+      "text": "Bienvenue dans la Partie 1 de notre série en cinq parties sur les verbes essentiels en français, pour les niveaux A1 et A2, dans ce numéro. (Consultez aussi la [Partie 2](top-10-verbs-part-2-fr.html) et la [Partie 3](top-10-verbs-part-3-fr.html).) Les tableaux complets de conjugaison sont consultables sur [COSYtools](https://cosylanguages.github.io/COSYtools/).",
+      "say": "Bienvenue dans la Partie 1 de notre série en cinq parties sur les verbes essentiels en français, pour les niveaux A1 et A2, dans ce numéro. (Consultez aussi la [Partie 2](top-10-verbs-part-2-fr.html) et la [Partie 3](top-10-verbs-part-3-fr.html).) Les tableaux complets de conjugaison sont consultables sur [COSYtools](https://cosylanguages.github.io/COSYtools/)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Dix verbes dans cinq langues",
+      "say": "Dix verbes dans cinq langues"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le groupe n’est pas une étiquette d’examen mais un indice : il indique les terminaisons que vous entendrez au présent. Le français a trois groupes (1er, 2e, 3e gr.), le russe deux conjugaisons (1re, 2e conj.), l’italien -are, -ere, -ire (1re à 3e conj.), le grec A et B ; l’anglais n’a pas de groupes, seulement des verbes réguliers et irréguliers (irr.). « Mixte » signale un verbe qui mêle deux modèles ; l’astérisque (*) marque un verbe réfléchi : σκέφτομαι, « penser à soi ».",
+      "say": "Le groupe n’est pas une étiquette d’examen mais un indice : il indique les terminaisons que vous entendrez au présent. Le français a trois groupes (1er, 2e, 3e gr.), le russe deux conjugaisons (1re, 2e conj.), l’italien -are, -ere, -ire (1re à 3e conj.), le grec A et B ; l’anglais n’a pas de groupes, seulement des verbes réguliers et irréguliers (irr.). « Mixte » signale un verbe qui mêle deux modèles ; l’astérisque (*) marque un verbe réfléchi : σκέφτομαι, « penser à soi »."
+    },
+    {
+      "type": "table",
+      "className": "verb-map-table",
+      "headers": [
+        "Français",
+        "Rus.",
+        "Angl.",
+        "Ital.",
+        "Grec"
+      ],
+      "rows": [
+        [
+          "**être** — 3e gr.",
+          "быть — 1re conj.",
+          "be — irr.",
+          "essere — 2e conj., irr.",
+          "είμαι — irr."
+        ],
+        [
+          "**avoir** — 3e gr.",
+          "иметь — 1re conj.",
+          "have — irr.",
+          "avere — 2e conj., irr.",
+          "έχω — A"
+        ],
+        [
+          "**penser** — 1er gr.",
+          "думать — 1re conj.",
+          "think — irr.",
+          "pensare — 1re conj.",
+          "σκέφτομαι — A*"
+        ],
+        [
+          "**savoir** — 3e gr.",
+          "знать — 1re conj.",
+          "know — irr.",
+          "sapere — 2e conj., irr.",
+          "ξέρω — A"
+        ],
+        [
+          "**aimer** — 1er gr.",
+          "любить — 2e conj.",
+          "love / like — rég.",
+          "amare — 1re conj.",
+          "αγαπώ — B"
+        ],
+        [
+          "**vouloir** — 3e gr.",
+          "хотеть — mixte",
+          "want — rég.",
+          "volere — 2e conj., irr.",
+          "θέλω — A"
+        ],
+        [
+          "**travailler / étudier** — 1er gr.",
+          "работать — 1re conj.",
+          "work / study / learn — rég.",
+          "lavorare — 1re conj.",
+          "δουλεύω — A"
+        ],
+        [
+          "**aller** — 3e gr.",
+          "идти — 1re conj.",
+          "go — irr.",
+          "andare — 1re conj., irr.",
+          "πηγαίνω — A"
+        ],
+        [
+          "**pouvoir** — 3e gr.",
+          "мочь — 1re conj.",
+          "can — modal",
+          "potere — 2e conj., irr.",
+          "μπορώ — B"
+        ],
+        [
+          "**manger / boire** — 1er gr.",
+          "есть — spécial",
+          "eat / drink — irr.",
+          "mangiare — 1re conj.",
+          "τρώω — B"
+        ]
+      ],
+      "say": "Dix verbes dans cinq langues"
     },
     {
       "type": "pullquote",
