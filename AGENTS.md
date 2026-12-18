@@ -271,6 +271,11 @@ changes; the JPEGs are committed and used by `og:image`.
 
 - **Articles run on.** Only zone openers and the contents page take `break-before: page`. A forced break per article left sheets three-quarters blank when a
   piece ended mid-page, which is what made the sold PDFs feel like drafts.
+- The closing doodle is a `break-inside: avoid` figure inserted before the last
+  paragraph. When an article already fills its page, that figure is what pushes the
+  tail onto a near-empty sheet: set `printDoodle: false` on the post instead of
+  trimming copy you want to keep. Audit a build by measuring fill per page — anything
+  under ~45% that is not a zone opener, the letter page or back matter is a spill.
 - The article body is a `column-count: 2` flow, so page furniture inside it is fragile:
   - `column-span: all` only works on a *direct* child of `.article-body`. `cleanPrintDom()`
     unwraps the source's unclassed layout divs for exactly that reason — a table inside a
@@ -332,6 +337,9 @@ changes; the JPEGs are committed and used by `og:image`.
   listing pages), so the generated post text and the runtime navigation agree. The
   dictionary fetch runs over HTTP; `file://` previews intentionally fall back to the
   built English markup, which is why PDF assembly does not depend on the shell.
+- `js/flipbook.js` has no dictionary of its own for page wording: the toolbar, the
+  contents `<select>`, the page `aria-label` and the live announcer all derive "page"
+  from `pageXofY` in its inline dictionary, so a Russian page never says "Page 1:".
 - Top 100 variant `title`, `dek`, `kicker`, body category labels, section headings,
   item counts, cross-link banner and tags are localized. `scripts/content/localize_top100_body.py`
   holds the glossary and is idempotent; use it when adding a new Top 100 variant.
