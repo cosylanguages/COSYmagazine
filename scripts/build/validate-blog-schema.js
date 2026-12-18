@@ -70,7 +70,8 @@ const ALLOWED_BLOCK_TYPES = new Set([
   'quote-wall',
   'crossword',
   'recipe',
-  'links'
+  'links',
+  'page-break'
 ]);
 
 const ALLOWED_LANGUAGES = new Set([

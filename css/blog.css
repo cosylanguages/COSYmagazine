@@ -1084,6 +1084,17 @@ h1, h2, h3, h4, h5, h6 {
     }
 }
 
+/* Five-language verb map: five narrow columns have to fit one flipbook page. */
+.verb-map-table {
+    font-size: 0.78rem;
+}
+
+.verb-map-table th,
+.verb-map-table td {
+    padding: 0.45rem 0.4rem;
+    hyphens: none;
+}
+
 .post-full-content th {
     background: var(--warm-white, #fdfbf7);
     color: var(--ink, #2a2a2a);

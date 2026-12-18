@@ -261,9 +261,10 @@ ${tr}
         return `<tr>${cellsHtml}</tr>`;
       }).join('\n');
 
+      const tableClass = block.className ? `gazette-editorial-table ${escapeHtml(block.className)}` : 'gazette-editorial-table';
       return `
 <div class="table-responsive-container">
-  <table class="gazette-editorial-table">
+  <table class="${tableClass}">
     ${headers.length > 0 ? `<thead><tr>${headersHtml}</tr></thead>` : ''}
     <tbody>
       ${rowsHtml}
@@ -389,6 +390,8 @@ ${sides}
 ${footer}
 </section>`;
     }
+    case 'page-break':
+      return '<hr class="page-break-hint">';
     case 'links': {
       return `
 <div class="gazette-link-block">
