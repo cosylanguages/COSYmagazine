@@ -277,8 +277,17 @@ changes; the JPEGs are committed and used by `og:image`.
 
 ### Print pagination
 
-- **Articles run on.** Only zone openers and the contents page take `break-before: page`. A forced break per article left sheets three-quarters blank when a
-  piece ended mid-page, which is what made the sold PDFs feel like drafts.
+- **Articles run on.** Only zone openers, the contents page, `printPageBreak` pieces and the
+  crossword take `break-before: page`. A forced break per article left sheets three-quarters
+  blank when a piece ended mid-page, which is what made the sold PDFs feel like drafts.
+  `.page.article` must therefore stay `break-before: auto`; the crossword is the exception
+  because a puzzle split from its how-to copy is unsolvable.
+- The printed page starts its body at 16mm and the stamped running head sits at 9mm above a
+  hairline rule at 11.5mm. Those three numbers are one system: a body that starts at 12mm
+  collides with the head and every page reads as a Word document with a header in the text.
+- Source tables arrive with web paint (`border="1"`, tinted cells, fixed widths). `cleanPrintDom()`
+  strips it before pagination and the print sheet supplies the rules; `tr { break-inside: avoid }`
+  keeps a row whole while `thead` repeats on the continuation page.
 - The closing doodle is a `break-inside: avoid` figure inserted before the last
   paragraph. When an article already fills its page, that figure is what pushes the
   tail onto a near-empty sheet: set `printDoodle: false` on the post instead of
@@ -349,7 +358,9 @@ changes; the JPEGs are committed and used by `og:image`.
   contents `<select>`, the page `aria-label` and the live announcer all derive "page"
   from `pageXofY` in its inline dictionary, so a Russian page never says "Page 1:".
 - Top 100 variant `title`, `dek`, `kicker`, body category labels, section headings,
-  item counts, cross-link banner and tags are localized. `scripts/content/localize_top100_body.py`
+  item counts, cross-link banner and tags are localized. `scripts/content/localize_top100_chains.py`
+  localizes the 2027-01 RU and FR master lists (chain heads, domain goals, descriptions, milestones,
+  badge) and keeps the vocabulary pairs in English as the cross-language reference. `scripts/content/localize_top100_body.py`
   holds the glossary and is idempotent; use it when adding a new Top 100 variant.
 - `tests/blog_i18n_script_validation.spec.ts` renders every non-English page and
   asserts no untranslated English UI strings. Its brand allowlist is for legitimate

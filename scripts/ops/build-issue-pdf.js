@@ -866,7 +866,7 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
 
 /* ---- Lexicon cards (the A1 vocabulary chains) ---- */
 .lex-card {
-  border-left: 1.6pt solid #0F6E56; padding: 1.2mm 0 1.2mm 2.6mm; margin: 1.7mm 0;
+  border-left: 1.6pt solid #0F6E56; padding: 1mm 0 1mm 2.6mm; margin: 1.2mm 0;
   break-inside: avoid; text-align: left;
 }
 .lex-theme {
@@ -1088,7 +1088,12 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
 /* ---- Crossword: the grid is drawn from the letters, so it prints without JS ---- */
 /* The stamped running head sits 12 mm down, so the kicker starts below it instead of
    printing on top of it. */
-.page.article.crossword-page { padding-top: 17mm; }
+.page.article.crossword-page {
+  padding-top: 17mm;
+  /* A puzzle is a sheet, not a flow: run-on pagination dropped the title and the
+     how-to copy at the foot of the previous page and left the grid alone overleaf. */
+  page-break-before: always; break-before: page;
+}
 .crossword-page .cw-page-body { column-count: 1; }
 .crossword-page .cw-page-title {
   font-size: 21pt; line-height: 1.12; margin: 0 0 5mm; color: #1E1A17;
@@ -1198,8 +1203,11 @@ body {
 .page.article {
   min-height: 0; padding: 16mm 19mm 16mm;
   page-break-after: auto; break-after: auto;
-  page-break-before: always; break-before: page;
+  /* Articles run on. A forced break per article left the previous piece's last three
+     lines alone on a sheet; only openers and printPageBreak pieces start a page. */
+  page-break-before: auto; break-before: auto;
 }
+.page.article.print-new-page { page-break-before: always; break-before: page; }
 .page.article + .page.article { margin-top: 0; }
 .page:last-child { page-break-after: auto; break-after: auto; }
 .page > .mast { margin-bottom: 6mm; }
@@ -1288,7 +1296,10 @@ h4 { font-family: __PROOF_SANS__; font-size: 8.4pt; font-weight: 500; letter-spa
 /* Tracking plus auto-hyphenation splits words mid-syllable in the uppercase headings
    ("ХОРОШ ИЙ В ОП РОС"), which reads as a typo. Headings never hyphenate. */
 .article-body h1, .article-body h2, .article-body h3, .article-body h4,
-.article-body .kicker, .article-body .mc-title, .article-body .gazette-marginalia-title { hyphens: none; }
+.article-body .kicker, .article-body .mc-title, .article-body .gazette-marginalia-title,
+.article-body .chain-head, .article-body .chain-head span, .article-body .chain-badge,
+.article-body .domain-goal, .article-body .domain-title, .article-body .milestone-title,
+.article-body .toc-title { hyphens: none; }
 .article-body p { margin: 0 0 3.4mm; }
 .article-body > h2 { margin-top: 6mm; }
 .article-body > h2, .article-body > h3 { column-span: none; }
@@ -1353,10 +1364,10 @@ mark.study-mark {
 .study-definition .study-label { color: var(--proof-ink); margin-bottom: 2mm; }
 .study-definition p { margin: 0; font-style: italic; }
 
-.word-index { padding-top: 16mm; }
-.wi-title { font-family: __PROOF_DISPLAY__; font-size: 25pt; line-height: 1.05; letter-spacing: -.015em; text-transform: none; margin: 0 0 4mm; }
-.wi-intro { font-family: __PROOF_SERIF__; font-style: italic; font-size: 10pt; line-height: 1.4; color: var(--proof-muted); margin: 0 0 7mm; max-width: 130mm; }
-.wi-grid { column-count: 3; column-gap: 8mm; font-family: __PROOF_SANS__; font-size: 7pt; }
+.word-index { padding-top: 12mm; }
+.wi-title { font-family: __PROOF_DISPLAY__; font-size: 21pt; line-height: 1.05; letter-spacing: -.015em; text-transform: none; margin: 0 0 3mm; }
+.wi-intro { font-family: __PROOF_SERIF__; font-style: italic; font-size: 9.4pt; line-height: 1.35; color: var(--proof-muted); margin: 0 0 4mm; max-width: 130mm; }
+.wi-grid { column-count: 3; column-gap: 8mm; font-family: __PROOF_SANS__; font-size: 6.6pt; }
 .wi-item { display: flex; align-items: baseline; justify-content: space-between; gap: 3mm; break-inside: avoid; border-bottom: .4pt solid var(--proof-rule); padding: .8mm 0; }
 .wi-term { font-weight: 500; color: var(--proof-ink); }
 .wi-page { color: var(--proof-teal); font-size: 6.5pt; white-space: nowrap; }
