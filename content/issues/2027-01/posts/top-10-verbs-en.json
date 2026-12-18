@@ -14,7 +14,7 @@
   },
   "date": "2027-02-01",
   "title": "Top 10 Essential English Verbs for Absolute Beginners (A1–A2)",
-  "kicker": "ENGLISH CORE GUIDE — PART 1 OF 2",
+  "kicker": "ENGLISH CORE GUIDE — PART 1 OF 5",
   "dek": "A complete magazine spread for absolute beginners discovering English. Master the top 10 core verbs step-by-step (be, have, think, know, like, want/would like, work/study/learn, go/be going to, can, eat/drink) with full conjugations, usage patterns, and real-world sentence frames.",
   "tags": [
     "Verbs",
@@ -52,6 +52,106 @@
     {
       "type": "paragraph",
       "text": "Welcome to Part 1 of our verb guide for A1 and A2 English learners! When you start learning English, you don't need thousands of words to start speaking. A small set of high-frequency verbs does a disproportionate amount of the work in everyday speech. This guide gives every core verb its own spread, with clear grammar rules, practical sentence frames, real-world examples and common traps to avoid."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Ten verbs in five languages",
+      "say": "Ten verbs in five languages"
+    },
+    {
+      "type": "paragraph",
+      "text": "The conjugation group is not an exam label but a hint: it tells you which endings you will hear in the present. English has no groups, only regular and irregular verbs (irr.); Russian has two conjugations (I, II conj.); French has three groups (gr. 1–3); Italian runs on -are, -ere, -ire (conj. 1–3); Greek on A and B. “Misc.” is a verb that mixes two patterns; an asterisk (*) marks a reflexive verb: σκέφτομαι, “to think to oneself”.",
+      "say": "The conjugation group is not an exam label but a hint: it tells you which endings you will hear in the present. English has no groups, only regular and irregular verbs (irr.); Russian has two conjugations (I, II conj.); French has three groups (gr. 1–3); Italian runs on -are, -ere, -ire (conj. 1–3); Greek on A and B. “Misc.” is a verb that mixes two patterns; an asterisk () marks a reflexive verb: σκέφτομαι, “to think to oneself”."
+    },
+    {
+      "type": "paragraph",
+      "text": "**Work, study and learn** share the seventh row on purpose: without them you cannot talk about a job or a course, and English splits the three where many languages use one verb.",
+      "say": "Work, study and learn share the seventh row on purpose: without them you cannot talk about a job or a course, and English splits the three where many languages use one verb."
+    },
+    {
+      "type": "table",
+      "className": "verb-map-table",
+      "headers": [
+        "English",
+        "Rus.",
+        "French",
+        "Ital.",
+        "Greek"
+      ],
+      "rows": [
+        [
+          "**be** — irr.",
+          "быть — I conj.",
+          "être — gr. 3",
+          "essere — conj. 2, irr.",
+          "είμαι — irr."
+        ],
+        [
+          "**have** — irr.",
+          "иметь — I conj.",
+          "avoir — gr. 3",
+          "avere — conj. 2, irr.",
+          "έχω — A"
+        ],
+        [
+          "**think** — irr.",
+          "думать — I conj.",
+          "penser — gr. 1",
+          "pensare — conj. 1",
+          "σκέφτομαι — A*"
+        ],
+        [
+          "**know** — irr.",
+          "знать — I conj.",
+          "savoir — gr. 3",
+          "sapere — conj. 2, irr.",
+          "ξέρω — A"
+        ],
+        [
+          "**love / like** — reg.",
+          "любить — II conj.",
+          "aimer — gr. 1",
+          "amare — conj. 1",
+          "αγαπώ — B"
+        ],
+        [
+          "**want** — reg.",
+          "хотеть — misc.",
+          "vouloir — gr. 3",
+          "volere — conj. 2, irr.",
+          "θέλω — A"
+        ],
+        [
+          "**work / study / learn** — reg.",
+          "работать — I conj.",
+          "travailler — gr. 1",
+          "lavorare — conj. 1",
+          "δουλεύω — A"
+        ],
+        [
+          "**go** — irr.",
+          "идти — I conj.",
+          "aller — gr. 3",
+          "andare — conj. 1, irr.",
+          "πηγαίνω — A"
+        ],
+        [
+          "**can** — modal",
+          "мочь — I conj.",
+          "pouvoir — gr. 3",
+          "potere — conj. 2, irr.",
+          "μπορώ — B"
+        ],
+        [
+          "**eat / drink** — irr.",
+          "есть — special",
+          "manger — gr. 1",
+          "mangiare — conj. 1",
+          "τρώω — B"
+        ]
+      ],
+      "say": "Ten verbs in five languages"
     },
     {
       "type": "paragraph",
