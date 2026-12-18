@@ -670,6 +670,7 @@ mark { background: #F3E3CC; color: inherit; padding: 0 .08em; }
 table { width: 100%; border-collapse: collapse; font-size: 8pt; line-height: 1.34; }
 thead { display: table-header-group; }
 tr { break-inside: avoid; page-break-inside: avoid; }
+tr { break-inside: avoid; page-break-inside: avoid; }
 th, td { border: .5pt solid #D9CFC4; padding: 1.5mm 1.8mm; text-align: left; vertical-align: top; }
 th { background: #F4EFE8; font-family: __SANS__; font-size: 7.2pt; letter-spacing: .02em; }
 td { hyphens: auto; overflow-wrap: break-word; }
@@ -1195,7 +1196,7 @@ body {
   -webkit-box-decoration-break: clone; box-decoration-break: clone;
 }
 .page.article {
-  min-height: 0; padding: 12mm 19mm 18mm;
+  min-height: 0; padding: 16mm 19mm 16mm;
   page-break-after: auto; break-after: auto;
   page-break-before: always; break-before: page;
 }
@@ -1274,7 +1275,7 @@ h4 { font-family: __PROOF_SANS__; font-size: 8.4pt; font-weight: 500; letter-spa
   margin: 0; break-inside: avoid; page-break-inside: avoid;
 }
 .page.article.handwritten-facsimile .article-body .gazette-figure-img {
-  display: block; width: 100%; max-width: 176mm; max-height: none;
+  display: block; width: auto; max-width: 100%; max-height: 208mm;
   height: auto; margin: 0 auto; background: #fff;
 }
 .page.article.handwritten-facsimile .article-body .gazette-figure-caption {
@@ -1284,6 +1285,10 @@ h4 { font-family: __PROOF_SANS__; font-size: 8.4pt; font-weight: 500; letter-spa
 
 /* ---- Two-column body ---- */
 .article-body { column-gap: 7mm; text-align: justify; hyphens: auto; }
+/* Tracking plus auto-hyphenation splits words mid-syllable in the uppercase headings
+   ("ХОРОШ ИЙ В ОП РОС"), which reads as a typo. Headings never hyphenate. */
+.article-body h1, .article-body h2, .article-body h3, .article-body h4,
+.article-body .kicker, .article-body .mc-title, .article-body .gazette-marginalia-title { hyphens: none; }
 .article-body p { margin: 0 0 3.4mm; }
 .article-body > h2 { margin-top: 6mm; }
 .article-body > h2, .article-body > h3 { column-span: none; }
@@ -1352,9 +1357,26 @@ mark.study-mark {
 .wi-title { font-family: __PROOF_DISPLAY__; font-size: 25pt; line-height: 1.05; letter-spacing: -.015em; text-transform: none; margin: 0 0 4mm; }
 .wi-intro { font-family: __PROOF_SERIF__; font-style: italic; font-size: 10pt; line-height: 1.4; color: var(--proof-muted); margin: 0 0 7mm; max-width: 130mm; }
 .wi-grid { column-count: 3; column-gap: 8mm; font-family: __PROOF_SANS__; font-size: 7pt; }
-.wi-item { display: flex; align-items: baseline; justify-content: space-between; gap: 3mm; break-inside: avoid; border-bottom: .4pt solid var(--proof-rule); padding: 1.15mm 0; }
+.wi-item { display: flex; align-items: baseline; justify-content: space-between; gap: 3mm; break-inside: avoid; border-bottom: .4pt solid var(--proof-rule); padding: .8mm 0; }
 .wi-term { font-weight: 500; color: var(--proof-ink); }
 .wi-page { color: var(--proof-teal); font-size: 6.5pt; white-space: nowrap; }
+
+/* ---- Mistake cards: a panel, not a Word text box ---- */
+.article-body .mc {
+  border: 0 !important; border-radius: 0 !important; box-shadow: none !important;
+  background: transparent !important; padding: 3mm 0 2mm !important;
+  border-top: 1.2pt solid var(--proof-gold) !important;
+  break-inside: avoid;
+}
+.article-body .mc-head { margin-bottom: 2.4mm; }
+.article-body .mc-num { font-family: __PROOF_NUMERAL__; color: var(--proof-teal); }
+.article-body .mc-compare { gap: 6mm; }
+.article-body .mc-side { background: transparent !important; border: 0 !important; padding: 0 !important; }
+.article-body .mc-wrong .mc-sentence { color: #8a2b1d; }
+.article-body .mc-right .mc-sentence { color: var(--proof-ink); }
+.article-body .mc-label { font-family: __PROOF_SANS__; font-size: 6.2pt; letter-spacing: .12em; text-transform: uppercase; color: var(--proof-muted); }
+.article-body .mc-rule, .article-body .mc-why { font-size: 9pt; }
+.article-body .mc-turn { border-top: .5pt solid var(--proof-rule); padding-top: 2.4mm; }
 
 /* ---- Tables: thin rules, no grid boxes ---- */
 table { font-family: __PROOF_SERIF__; font-size: 9pt; line-height: 1.36; }
@@ -1398,7 +1420,7 @@ caption { font-family: __PROOF_SANS__; color: var(--proof-muted); }
 .toc-zone-head, .toc-zone-note { display: none; }
 .toc-item {
   display: grid; grid-template-columns: 14mm 1fr; column-gap: 3.5mm;
-  align-items: start; padding: 1.5mm 0; border-bottom: .5pt solid var(--proof-rule);
+  align-items: start; padding: 1.05mm 0; border-bottom: .5pt solid var(--proof-rule);
   break-inside: avoid;
 }
 .toc-pages {
@@ -1410,7 +1432,7 @@ caption { font-family: __PROOF_SANS__; color: var(--proof-muted); }
   font-weight: 500; letter-spacing: .13em; text-transform: uppercase;
   color: var(--proof-teal); margin: 0 0 .7mm;
 }
-.toc-title { display: block; font-family: __PROOF_DISPLAY__; font-size: 9.9pt; line-height: 1.14; color: var(--proof-ink); }
+.toc-title { display: block; font-family: __PROOF_DISPLAY__; font-size: 9.5pt; line-height: 1.12; color: var(--proof-ink); }
 .toc-backmatter { margin-top: 1mm; }
 
 /* ---- Full-bleed dark section cards ---- */
@@ -2204,6 +2226,28 @@ function cleanPrintDom() {
       el.replaceWith(...el.childNodes);
     }
   });
+  // Source tables and cells carry web paint: `border="1"`, tinted backgrounds, fixed
+  // widths. On paper that reads as a Word document, and a fixed width overflows the
+  // measure. Keep the structure, drop the paint; the print sheet supplies the rules.
+  const PAINT = /^(border|border-(top|right|bottom|left|radius|collapse|spacing)|background|background-color|width|min-width|max-width|box-shadow|float|display|padding)\s*:/i;
+  document.querySelectorAll('.article-body table, .article-body thead, .article-body tbody, .article-body tr, .article-body th, .article-body td, .article-body colgroup, .article-body col').forEach((el) => {
+    const style = el.getAttribute('style');
+    if (style) {
+      const kept = style.split(';').filter((d) => d.trim() && !PAINT.test(d.trim())).join(';');
+      if (kept) el.setAttribute('style', kept); else el.removeAttribute('style');
+    }
+    ['border', 'cellpadding', 'cellspacing', 'width', 'height', 'bgcolor', 'valign'].forEach((a) => el.removeAttribute(a));
+  });
+  // `break-inside: avoid` on a block taller than the space left on the page moves the
+  // whole block and leaves the page half empty. Tall blocks may break; short ones still
+  // stay whole, which is what the rule is for.
+  const PAGE_CONTENT_PX = 1000;
+  document.querySelectorAll('.article-body > *, .article-body .mc, .article-body table, .article-body .gazette-marginalia').forEach((el) => {
+    if (el.offsetHeight > PAGE_CONTENT_PX * 0.52) {
+      el.style.breakInside = 'auto';
+      el.style.pageBreakInside = 'auto';
+    }
+  });
   document.querySelectorAll('.article-body').forEach((body) => {
     [...body.children].forEach((child) => {
       if (child.querySelector && child.querySelector('table')) child.classList.add('print-wide');
@@ -2431,8 +2475,15 @@ async function drawFolios(pdfDoc, font, color, running) {
 
     if (!dark && !startPages.has(index + 1)
       && !(backmatterPage && index + 1 >= backmatterPage)) {
-      const top = height - 12 * (72 / 25.4);
+      const top = height - 9 * (72 / 25.4);
       const topText = desk ? desk.toLocaleUpperCase() : 'COSYmagazine';
+      page.drawLine({
+        start: { x: inset, y: height - 11.5 * (72 / 25.4) },
+        end: { x: width - inset, y: height - 11.5 * (72 / 25.4) },
+        thickness: 0.4,
+        color: ink,
+        opacity: dark ? 0.55 : 0.22
+      });
       page.drawText(topText, {
         x: inset,
         y: top,
