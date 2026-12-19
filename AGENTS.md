@@ -399,6 +399,14 @@ changes; the JPEGs are committed and used by `og:image`.
   and start the next one with a stray `»`. `tests/test_french_typography.mjs` scans every
   French post for an ASCII space in those positions; fix content, never the test.
 
+## Editorial voice
+
+- Prose keeps the em dash for work only a dash can do: a definitional break, an elliptical
+  pair (`у Смита — коридор`), a dialogue opener, a range. Where a comma, a colon or a
+  semicolon carries the sentence, it wins. Interview copy is the speaker's own words in
+  transcript form, so layout talk ("this line stands before the answer") never goes inside
+  a quotation; the department name is explained in the speaker's voice instead.
+
 ## Issue covers
 
 - `js/art/vogue-cover.js` draws the portrait 3:4 covers on `issues-catalog.html`.
