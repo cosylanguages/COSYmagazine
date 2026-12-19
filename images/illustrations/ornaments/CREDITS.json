@@ -1,8 +1,0 @@
-{
-  "ornaments": {
-    "license": "CC0 1.0",
-    "credit": "COSYmagazine studio",
-    "note": "Drawn in-house for the page-tail ornaments. Source SVGs in this folder; 1200 px PNGs in png/ are what build-issue-pdf.mjs stamps.",
-    "files": ["cat", "dog", "matryoshka", "baguette", "pizza", "column", "teacup"]
-  }
-}

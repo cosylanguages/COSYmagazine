@@ -44,13 +44,13 @@
   "blocks": [
     {
       "type": "paragraph",
-      "text": "A new language does not begin with the first word you learn. It begins with the first word you said wrong and did not stop for. Everything else — the timetable, the app, the promise to start on Monday — is scaffolding around that moment. Which is why a broken start always looks the same: the learner knows the word, recognises it in other people’s mouths, and never says it.",
-      "say": "A new language does not begin with the first word you learn. It begins with the first word you said wrong and did not stop for. Everything else — the timetable, the app, the promise to start on Monday — is scaffolding around that moment. Which is why a broken start always looks the same: the learner knows the word, recognises it in other people’s mouths, and never says it."
+      "text": "A new language does not begin with the first word you learn. It begins with the first word you said wrong and did not stop for. Everything else (the timetable, the app, the promise to start on Monday) is scaffolding around that moment. Which is why a broken start always looks the same: the learner knows the word, recognises it in other people’s mouths, and never says it.",
+      "say": "A new language does not begin with the first word you learn. It begins with the first word you said wrong and did not stop for. Everything else (the timetable, the app, the promise to start on Monday) is scaffolding around that moment. Which is why a broken start always looks the same: the learner knows the word, recognises it in other people’s mouths, and never says it."
     },
     {
       "type": "paragraph",
       "text": "Avoidance almost always comes from one episode. Somebody corrected you mid-sentence, you heard a tone in their voice and read it as a verdict, and the word went into the shade. Since then you say “the thing”, “you know”, “whatever”, and the word you needed stays in the passive, where it is perfectly safe and completely useless.",
-      "say": "Avoidance almost always comes from one episode. Somebody corrected you mid-sentence, you heard a tone in their voice and read it as a verdict, and the word went into the shade. Since then you say the thing, you know, whatever — and the word you needed stays in the passive, where it is perfectly safe and completely useless."
+      "say": "Avoidance almost always comes from one episode. Somebody corrected you mid-sentence, you heard a tone in their voice and read it as a verdict, and the word went into the shade. Since then you say the thing, you know, whatever, and the word you needed stays in the passive, where it is perfectly safe and completely useless."
     },
     {
       "type": "culture-bite",
@@ -59,13 +59,13 @@
     },
     {
       "type": "paragraph",
-      "text": "Avoidance also sounds good. Speech without hesitation sounds confident, and a short sentence sounds correct. The listener hears fluency; you feel the saving. But the active vocabulary does not grow — it narrows by exactly the words you walk around, so six months later you speak more easily than a year ago, and about less.",
-      "say": "Avoidance also sounds good. Speech without hesitation sounds confident, and a short sentence sounds correct. The listener hears fluency; you feel the saving. But the active vocabulary does not grow — it narrows by exactly the words you walk around, so six months later you speak more easily than a year ago, and about less."
+      "text": "Avoidance also sounds good. Speech without hesitation sounds confident, and a short sentence sounds correct. The listener hears fluency; you feel the saving. But the active vocabulary does not grow: it narrows by exactly the words you walk around, so six months later you speak more easily than a year ago, and about less.",
+      "say": "Avoidance also sounds good. Speech without hesitation sounds confident, and a short sentence sounds correct. The listener hears fluency; you feel the saving. But the active vocabulary does not grow: it narrows by exactly the words you walk around, so six months later you speak more easily than a year ago, and about less."
     },
     {
       "type": "culture-bite",
       "title": "Did you know?",
-      "content": "Recognition and production are not the same task. Recognition needs one match — you hear the word and it answers. Speaking needs a whole chain of decisions in a fraction of a second: which word, which form, which preposition, in what order. That is why something you “know” can take years to reach your mouth. The bottleneck is rarely memory. It is access."
+      "content": "Recognition and production are not the same task. Recognition needs one match: you hear the word and it answers. Speaking needs a whole chain of decisions in a fraction of a second: which word, which form, which preposition, in what order. That is why something you “know” can take years to reach your mouth. The bottleneck is rarely memory. It is access."
     },
     {
       "type": "heading",
@@ -82,7 +82,7 @@
       "type": "list-item",
       "ordered": true,
       "items": [
-        "A café. You want the bill and you have forgotten the word. Don’t mime it: say everything you do remember — “can I pay”, “how much is it”. Twenty seconds of awkwardness is cheaper than another year without the word.",
+        "A café. You want the bill and you have forgotten the word. Don’t mime it: say everything you do remember: “can I pay”, “how much is it”. Twenty seconds of awkwardness is cheaper than another year without the word.",
         "A doctor. You have to say where it hurts and for how long. Avoidance is dangerous here: “in there, sort of” helps nobody. Say the whole sentence even if it sounds childish: “it hurts here, two days, worse at night”.",
         "A conversation about work. Someone asks what you do. The temptation is “I work for a company” and stop. Add one word you usually walk around: the name of the department, or the verb you are afraid to conjugate."
       ]
@@ -103,7 +103,7 @@
         [
           "Doctor",
           "“It hurts here, two days, worse at night”",
-          "Three facts in a row. Even with mistakes you will be understood — and you will hear it."
+          "Three facts in a row. Even with mistakes you will be understood, and you will hear it."
         ],
         [
           "Work",
@@ -129,7 +129,7 @@
       "title": "Present perfect: “I live here since 2019”",
       "wrong": "“I live here since 2019.”",
       "right": "“I’ve lived here since 2019.”",
-      "why": "Many languages use the present for a state that started in the past and is still true. The perfect needs two decisions — have plus a participle — so under pressure the learner takes the tense that needs one. It is not carelessness; it is a detour around a decision English asks for every few seconds.",
+      "why": "Many languages use the present for a state that started in the past and is still true. The perfect needs two decisions (have plus a participle), so under pressure the learner takes the tense that needs one. It is not carelessness; it is a detour around a decision English asks for every few seconds.",
       "rule": "Still true now, started in the past: **have/has + participle**. **Since** takes a point in time; **for** takes a length of time.",
       "examples": [
         "I’ve lived here since 2019.",
@@ -152,7 +152,7 @@
       "title": "“get”: “I became tired”",
       "wrong": "“I became tired after the meeting.”",
       "right": "“I got tired after the meeting.”",
-      "why": "Become is the word the textbook teaches, and it is correct — but it is not what anyone says. Get looks like a small verb with too many meanings, so learners file it as unsafe and reach for the long word instead. The result is a sentence that is right and slightly foreign.",
+      "why": "Become is the word the textbook teaches, and it is correct, but it is not what anyone says. Get looks like a small verb with too many meanings, so learners file it as unsafe and reach for the long word instead. The result is a sentence that is right and slightly foreign.",
       "rule": "**Get + adjective** means become: get tired, get ready, get better, get dark. Keep become for written, formal prose.",
       "examples": [
         "I got tired after the meeting.",
@@ -235,8 +235,8 @@
     },
     {
       "type": "paragraph",
-      "text": "In a month you will not remember which word was the most uncomfortable. You will simply notice that a sentence has grown by one word — the one you used to walk around. That is what starting over looks like: not a new textbook, but one word said out loud that you used to leave in the shade.",
-      "say": "In a month you will not remember which word was the most uncomfortable. You will simply notice that a sentence has grown by one word — the one you used to walk around. That is what starting over looks like: not a new textbook, but one word said out loud that you used to leave in the shade."
+      "text": "In a month you will not remember which word was the most uncomfortable. You will simply notice that a sentence has grown by one word, the one you used to walk around. That is what starting over looks like: not a new textbook, but one word said out loud that you used to leave in the shade.",
+      "say": "In a month you will not remember which word was the most uncomfortable. You will simply notice that a sentence has grown by one word, the one you used to walk around. That is what starting over looks like: not a new textbook, but one word said out loud that you used to leave in the shade."
     }
   ],
   "draft": false,

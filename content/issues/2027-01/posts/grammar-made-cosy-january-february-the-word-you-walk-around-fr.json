@@ -44,7 +44,7 @@
   "blocks": [
     {
       "type": "paragraph",
-      "text": "Une langue ne commence pas au premier mot qu’on apprend. Elle commence au premier mot qu’on a dit de travers sans s’arrêter. Tout le reste — l’emploi du temps, l’application, la promesse de s’y mettre lundi — n’est qu’un échafaudage autour de ce moment. C’est pourquoi un faux départ se reconnaît toujours : on connaît le mot, on le reconnaît dans la bouche des autres, et on ne le dit jamais.",
+      "text": "Une langue ne commence pas au premier mot qu’on apprend. Elle commence au premier mot qu’on a dit de travers sans s’arrêter. Tout le reste (l’emploi du temps, l’application, la promesse de s’y mettre lundi) n’est qu’un échafaudage autour de ce moment. C’est pourquoi un faux départ se reconnaît toujours : on connaît le mot, on le reconnaît dans la bouche des autres, et on ne le dit jamais.",
       "say": "Une langue ne commence pas au premier mot qu’on apprend. Elle commence au premier mot qu’on a dit de travers sans s’arrêter. Tout le reste n’est qu’un échafaudage autour de ce moment. C’est pourquoi un faux départ se reconnaît toujours : on connaît le mot, on le reconnaît dans la bouche des autres, et on ne le dit jamais."
     },
     {
@@ -82,7 +82,7 @@
       "type": "list-item",
       "ordered": true,
       "items": [
-        "Un café. Vous voulez l’addition et le mot vous échappe. Ne mimez pas : dites tout ce dont vous vous souvenez — « je peux payer », « c’est combien ». Vingt secondes de gêne coûtent moins cher qu’une année de plus sans le mot.",
+        "Un café. Vous voulez l’addition et le mot vous échappe. Ne mimez pas : dites tout ce dont vous vous souvenez : « je peux payer », « c’est combien ». Vingt secondes de gêne coûtent moins cher qu’une année de plus sans le mot.",
         "Chez le médecin. Il faut dire où ça fait mal et depuis quand. Ici, l’évitement est dangereux : « là, à l’intérieur » n’aide personne. Dites la phrase entière, même si elle sonne enfantine : « ça fait mal ici, depuis deux jours, la nuit c’est pire ».",
         "Une conversation sur le travail. On vous demande ce que vous faites. La tentation, c’est « je travaille dans une entreprise » et puis stop. Ajoutez un mot que vous contournez d’habitude : le nom du service, ou le verbe que vous n’osez pas conjuguer."
       ]
@@ -103,7 +103,7 @@
         [
           "Médecin",
           "« Ça fait mal ici, depuis deux jours, la nuit c’est pire »",
-          "Trois faits d’affilée. Même avec des fautes, on vous comprend — et vous l’entendez."
+          "Trois faits d’affilée. Même avec des fautes, on vous comprend, et vous l’entendez."
         ],
         [
           "Travail",
@@ -235,8 +235,8 @@
     },
     {
       "type": "paragraph",
-      "text": "Dans un mois, vous ne vous souviendrez plus quel mot était le plus inconfortable. Vous remarquerez simplement qu’une phrase a grandi d’un mot — celui que vous contourniez. C’est à cela que ressemble le fait de recommencer : pas un nouveau manuel, mais un mot dit à voix haute que vous laissiez dans l’ombre.",
-      "say": "Dans un mois, vous ne vous souviendrez plus quel mot était le plus inconfortable. Vous remarquerez simplement qu’une phrase a grandi d’un mot — celui que vous contourniez. C’est à cela que ressemble le fait de recommencer : pas un nouveau manuel, mais un mot dit à voix haute que vous laissiez dans l’ombre."
+      "text": "Dans un mois, vous ne vous souviendrez plus quel mot était le plus inconfortable. Vous remarquerez simplement qu’une phrase a grandi d’un mot, celui que vous contourniez. C’est à cela que ressemble le fait de recommencer : pas un nouveau manuel, mais un mot dit à voix haute que vous laissiez dans l’ombre.",
+      "say": "Dans un mois, vous ne vous souviendrez plus quel mot était le plus inconfortable. Vous remarquerez simplement qu’une phrase a grandi d’un mot, celui que vous contourniez. C’est à cela que ressemble le fait de recommencer : pas un nouveau manuel, mais un mot dit à voix haute que vous laissiez dans l’ombre."
     }
   ],
   "draft": false,

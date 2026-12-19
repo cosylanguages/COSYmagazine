@@ -1982,17 +1982,17 @@ async function buildHtml(volume, lang) {
   const colophonCopy = {
     en: {
       editorial: 'COSYMAGAZINE · Published by COSYlanguages Group · Editor-in-Chief & Founder: James (JY DM) · Art direction & layout: Atelier COSY · Issue 01: January–February 2027 · Conversations: Alfinur M. with James (JY DM). All rights reserved.',
-      images: 'This proof contains no photographs. Doodles: Open Doodles by Pablo Stanley (CC0), opendoodles.com. Icons: Lucide (ISC), lucide.dev. Page ornaments: in-house line drawings by the COSYmagazine studio (CC0). Each image added later is listed here with its source, licence and author.',
+      images: 'This proof contains no photographs. Doodles: Open Doodles by Pablo Stanley (CC0), opendoodles.com. Icons: Lucide (ISC), lucide.dev. Each image added later is listed here with its source, licence and author.',
       rights: 'All rights reserved.'
     },
     fr: {
       editorial: 'COSYMAGAZINE · Publié par COSYlanguages Group · Rédacteur en chef et fondateur\u00a0: James (JY DM) · Direction artistique et mise en page\u00a0: Atelier COSY · Numéro 01\u00a0: janvier–février 2027 · Entretiens\u00a0: Alfinur M. avec James (JY DM). Tous droits réservés.',
-      images: 'Cette épreuve ne contient aucune photographie. Dessins\u00a0: Open Doodles de Pablo Stanley (CC0), opendoodles.com. Icônes\u00a0: Lucide (ISC), lucide.dev. Ornements de page\u00a0: dessins au trait de l’atelier COSYmagazine (CC0). Chaque image ajoutée ensuite est répertoriée ici avec sa source, sa licence et son auteur.',
+      images: 'Cette épreuve ne contient aucune photographie. Dessins\u00a0: Open Doodles de Pablo Stanley (CC0), opendoodles.com. Icônes\u00a0: Lucide (ISC), lucide.dev. Chaque image ajoutée ensuite est répertoriée ici avec sa source, sa licence et son auteur.',
       rights: 'Tous droits réservés.'
     },
     ru: {
       editorial: 'COSYMAGAZINE · Издатель: COSYlanguages Group · Главный редактор и основатель: Джеймс (JY DM) · Арт-дирекция и вёрстка: Atelier COSY · Номер 01: январь–февраль 2027 · Беседы: Алфинур М. с Джеймсом (JY DM). Все права защищены.',
-      images: 'В этом оттиске нет фотографий. Рисунки: Open Doodles Пабло Стэнли (CC0), opendoodles.com. Иконки: Lucide (ISC), lucide.dev. Орнаменты страниц: линейные рисунки студии COSYmagazine (CC0). Каждое добавленное позже изображение указано здесь с источником, лицензией и автором.',
+      images: 'В этом оттиске нет фотографий. Рисунки: Open Doodles Пабло Стэнли (CC0), opendoodles.com. Иконки: Lucide (ISC), lucide.dev. Каждое добавленное позже изображение указано здесь с источником, лицензией и автором.',
       rights: 'Все права защищены.'
     }
   }[lang] || null;
