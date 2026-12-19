@@ -408,24 +408,24 @@ function decorateArticleHtml(html) {
 const LEGEND_LABELS = {
   en: {
     title: 'How to read this issue',
-    say: 'Say it', listen: 'Listen', write: 'Write it',
+    say: 'Say it', listen: 'Listen (soon)', write: 'Write it',
     words: 'Words to take away', research: 'Research question',
     didYouKnow: 'Did you know', definition: 'Working definition',
-    note: 'Level badge: one dot = A (easy), two = B (medium), three = C (hard). Highlighted words are explained after each article and indexed at the back.'
+    note: 'Level badge: one dot = A (easy), two = B (medium), three = C (hard). Highlighted words are explained before each article and indexed at the back.'
   },
   fr: {
     title: 'Comment lire ce numéro',
-    say: 'Dites-le', listen: 'Écoutez', write: 'Écrivez',
+    say: 'Dites-le', listen: 'Écoutez (bientôt)', write: 'Écrivez',
     words: 'Mots à emporter', research: 'Question de recherche',
     didYouKnow: 'Le saviez-vous', definition: 'Définition de travail',
-    note: 'Niveau\u00A0: un point = A (facile), deux = B (moyen), trois = C (difficile). Les mots surlignés sont expliqués après chaque article et indexés à la fin.'
+    note: 'Niveau\u00A0: un point = A (facile), deux = B (moyen), trois = C (difficile). Les mots surlignés sont expliqués avant chaque article et indexés à la fin.'
   },
   ru: {
     title: 'Как читать этот номер',
-    say: 'Скажите', listen: 'Слушайте', write: 'Напишите',
+    say: 'Скажите', listen: 'Слушайте (скоро)', write: 'Напишите',
     words: 'Слова, которые стоит забрать', research: 'Вопрос для исследования',
     didYouKnow: 'А вы знали', definition: 'Рабочее определение',
-    note: 'Уровень: одна точка = A (просто), две = B (средне), три = C (сложно). Выделенные слова объяснены после каждой статьи и собраны в указателе в конце.'
+    note: 'Уровень: одна точка = A (просто), две = B (средне), три = C (сложно). Выделенные слова объяснены перед каждой статьёй и собраны в указателе в конце.'
   }
 };
 
@@ -1954,6 +1954,16 @@ async function buildHtml(volume, lang) {
     return forms.other || forms.one || '';
   };
   const wordsUnit = catalog.words_unit || 'words';
+  const wordsForms = {
+    en: { one: 'word', other: 'words' },
+    fr: { one: 'mot', other: 'mots' },
+    ru: { one: 'слово', few: 'слова', many: 'слов' },
+    it: { one: 'parola', other: 'parole' },
+    el: { one: 'λέξη', other: 'λέξεις' }
+  }[lang] || null;
+  const formatNumber = (n) => (lang === 'ru' || lang === 'fr' || lang === 'el')
+    ? String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0')
+    : n.toLocaleString('en-US');
   const countArticles = catalog.count_article || {};
   const contentsLabel = catalog.contents || 'Contents';
   const sectionDict = dict.section || {};
@@ -1969,6 +1979,23 @@ async function buildHtml(volume, lang) {
     ru: { title: 'Колофон', editorial: 'Редакция', images: 'Иллюстрации', rights: 'Права', editor: 'Главный редактор', translation: 'Перевод', review: 'Редактура', publisher: 'Издатель', typefaces: 'Шрифты' }
   })[lang] || { title: 'Colophon', editorial: 'Editorial', images: 'Image credits', rights: 'Rights', editor: 'Editor-in-Chief', translation: 'Translation', review: 'Review', publisher: 'Published by', typefaces: 'Typefaces' };
 
+  const colophonCopy = {
+    en: {
+      editorial: 'COSYMAGAZINE · Published by COSYlanguages Group · Editor-in-Chief & Founder: James (JY DM) · Art direction & layout: Atelier COSY · Issue 01: January–February 2027 · Conversations: Alfinur M. with James (JY DM). All rights reserved.',
+      images: 'This proof contains no photographs. Doodles: Open Doodles by Pablo Stanley (CC0), opendoodles.com. Icons: Lucide (ISC), lucide.dev. Each image added later is listed here with its source, licence and author.',
+      rights: 'All rights reserved.'
+    },
+    fr: {
+      editorial: 'COSYMAGAZINE · Publié par COSYlanguages Group · Rédacteur en chef et fondateur\u00a0: James (JY DM) · Direction artistique et mise en page\u00a0: Atelier COSY · Numéro 01\u00a0: janvier–février 2027 · Entretiens\u00a0: Alfinur M. avec James (JY DM). Tous droits réservés.',
+      images: 'Cette épreuve ne contient aucune photographie. Dessins\u00a0: Open Doodles de Pablo Stanley (CC0), opendoodles.com. Icônes\u00a0: Lucide (ISC), lucide.dev. Chaque image ajoutée ensuite est répertoriée ici avec sa source, sa licence et son auteur.',
+      rights: 'Tous droits réservés.'
+    },
+    ru: {
+      editorial: 'COSYMAGAZINE · Издатель: COSYlanguages Group · Главный редактор и основатель: Джеймс (JY DM) · Арт-дирекция и вёрстка: Atelier COSY · Номер 01: январь–февраль 2027 · Беседы: Алфинур М. с Джеймсом (JY DM). Все права защищены.',
+      images: 'В этом оттиске нет фотографий. Рисунки: Open Doodles Пабло Стэнли (CC0), opendoodles.com. Иконки: Lucide (ISC), lucide.dev. Каждое добавленное позже изображение указано здесь с источником, лицензией и автором.',
+      rights: 'Все права защищены.'
+    }
+  }[lang] || null;
   const contentsHeading = { en: 'In this issue', fr: 'Dans ce numéro', ru: 'В этом номере' }[lang] || 'In this issue';
   const issueMonths = {
     en: 'JANUARY–FEBRUARY 2027', fr: 'JANVIER–FÉVRIER 2027', ru: 'ЯНВАРЬ–ФЕВРАЛЬ 2027'
@@ -2053,7 +2080,7 @@ async function buildHtml(volume, lang) {
   <div class="zone-open-body">
     <h2 class="zone-open-name">${escapeHtml(zoneName(group.zone))}</h2>
     <p class="zone-open-note">${escapeHtml(zoneNote(group.zone))}</p>
-    <p class="zone-open-count">${group.articles.length} ${escapeHtml(countWord(group.articles.length, countArticles))} · ${group.words.toLocaleString('en-US')} ${escapeHtml(wordsUnit)}</p>
+    <p class="zone-open-count">${group.articles.length} ${escapeHtml(countWord(group.articles.length, countArticles))} · ${formatNumber(group.words)} ${escapeHtml(wordsForms ? countWord(group.words, wordsForms) : wordsUnit)}</p>
   </div>
 </section>`);
 
@@ -2163,7 +2190,7 @@ async function buildHtml(volume, lang) {
   <p class="colophon-lede">${escapeHtml(title)} · COSYmagazine · ${escapeHtml(label)}</p>
   <div class="colophon-section">
     <h3>${escapeHtml(credits.editorial)}</h3>
-    <p class="colophon-copy">COSYMAGAZINE · Published by COSYlanguages Group · Editor-in-Chief &amp; Founder: James (JY DM) · Art direction &amp; layout: Atelier COSY · Issue 01: January–February 2027 · Conversations: Alfinur M. with James (JY DM). All rights reserved.</p>
+    <p class="colophon-copy">${escapeHtml(colophonCopy.editorial)}</p>
   </div>
   <div class="colophon-section">
     <h3>${escapeHtml(credits.typefaces)}</h3>
@@ -2171,14 +2198,14 @@ async function buildHtml(volume, lang) {
   </div>
   <div class="colophon-section">
     <h3>${escapeHtml(credits.images)}</h3>
-    <p class="colophon-copy">This proof contains no photographs. Doodles: <em>Open Doodles</em> by Pablo Stanley (CC0), opendoodles.com. Icons: Lucide (ISC), lucide.dev. Each image added later is listed here with its source, licence and author.</p>
+    <p class="colophon-copy">${escapeHtml(colophonCopy.images)}</p>
   </div>
   <div class="colophon-section">
     <h3>${escapeHtml(credits.rights)}</h3>
-    <p class="colophon-copy">© 2020–2026 COSYlanguages. All rights reserved.</p>
+    <p class="colophon-copy">© 2020–${escapeHtml(volume.slice(0, 4))} COSYlanguages. ${escapeHtml(colophonCopy.rights)}</p>
   </div>
   <img class="colophon-logo" src="${iconUri('cosy-languages')}" alt="COSYlanguages">
-  <p class="colophon-foot">${articleCount} ${escapeHtml(countWord(articleCount, countArticles))} · ${totalWords.toLocaleString('en-US')} ${escapeHtml(wordsUnit)} · © ${escapeHtml(volume.slice(0, 4))} COSYlanguages</p>
+  <p class="colophon-foot">${articleCount} ${escapeHtml(countWord(articleCount, countArticles))} · ${formatNumber(totalWords)} ${escapeHtml(wordsForms ? countWord(totalWords, wordsForms) : wordsUnit)} · © ${escapeHtml(volume.slice(0, 4))} COSYlanguages</p>
 </section>`);
 
   pages.push(`<section class="page back-cover">
@@ -2303,7 +2330,11 @@ function cleanPrintDom() {
 
 /** Everything a title search must ignore: spacing is inserted by letter-spacing. */
 function normaliseForSearch(text) {
-  return String(text).toLowerCase().replace(/\s+/g, '').replace(/[\u2018\u2019]/g, "'");
+  return String(text)
+    .toLowerCase()
+    .replace(/[\u2018\u2019]/g, "'")
+    .replace(/(\p{L})-\s+(?=\p{L})/gu, '$1')
+    .replace(/\s+/g, '');
 }
 
 /**

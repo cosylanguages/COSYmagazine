@@ -10,6 +10,7 @@ Appends three blocks (heading, intro, table) to each edition and replaces them o
 second run.
 """
 import json
+import re
 from pathlib import Path
 
 ROWS = [
@@ -117,6 +118,7 @@ ROWS = [
 ]
 
 ORDER = {'ru': (3, 0, 1, 2, 4), 'fr': (1, 0, 3, 2, 4), 'en': (0, 1, 3, 2, 4)}
+ROW_INDEX = {'en': 0, 'fr': 1, 'it': 2, 'ru': 3, 'el': 4}
 
 COPY = {
     'ru': {
@@ -157,6 +159,48 @@ def blocks_for(lang):
     ]
 
 
+REL_CLASS = {'↔': 'rel-pair', '≠': 'rel-opp', '➔': 'rel-seq'}
+CARD_RE = re.compile(r'(<div class="chain-body">\s*)(.*?)(\s*</div>)', re.S)
+
+
+def localize_cards(html, cells):
+    """Rewrite the 100 chain cards in the edition's own words.
+
+    The cards were authored in English and never localized, so the Russian and French
+    editions printed "Hello ↔ Goodbye" under Russian heads. The five-language table
+    already carries every chain in every edition language; this reads the same row.
+    """
+    if len(cells) != 100:
+        raise SystemExit(f'expected 100 chains, got {len(cells)}')
+
+    index = {'i': 0}
+
+    def rebuild(match):
+        body = match.group(2)
+        cell = cells[index['i']]
+        index['i'] += 1
+        emojis = [e.group(1) if e else '' for e in
+                  (re.match(r'\s*([^\w\s]+)', re.sub(r'<[^>]+>', '', span))
+                   for span in re.findall(r'<span>(.*?)</span>', body))]
+        parts = [part.strip() for part in re.split(r'\s*([↔≠➔])\s*', cell)]
+        words = parts[0::2]
+        arrows = parts[1::2]
+        if len(words) != len(emojis):
+            raise SystemExit(f'chain {index["i"]}: {len(words)} words but {len(emojis)} tiles in {cell!r}')
+        out = []
+        for i, word in enumerate(words):
+            prefix = f'{emojis[i]} ' if emojis[i] else ''
+            out.append(f'<span>{prefix}{word}</span>')
+            if i < len(arrows):
+                out.append(f'<span class="chain-rel {REL_CLASS[arrows[i]]}">{arrows[i]}</span>')
+        return match.group(1) + ' '.join(out) + match.group(3)
+
+    result = CARD_RE.sub(rebuild, html)
+    if index['i'] != 100:
+        raise SystemExit(f'rewrote {index["i"]} cards, expected 100')
+    return result
+
+
 def main():
     assert len(ROWS) == 100, len(ROWS)
     for lang, path in PATHS.items():
@@ -165,6 +209,10 @@ def main():
         data['blocks'] = [b for b in data['blocks'] if not (b.get('type') == 'heading' and b.get('text') == heading)]
         data['blocks'] = [b for b in data['blocks'] if b.get('type') != 'table' or b.get('headers') != COPY[lang]['headers']]
         data['blocks'] = [b for b in data['blocks'] if b.get('type') != 'paragraph' or b.get('text') != COPY[lang]['intro']]
+        column = ROW_INDEX[lang]
+        for block in data['blocks']:
+            if isinstance(block.get('text'), str) and 'chain-body' in block['text']:
+                block['text'] = localize_cards(block['text'], [row[column] for row in ROWS])
         data['blocks'].extend(blocks_for(lang))
         Path(path).write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding='utf-8')
         print(f'{lang}: {len(data["blocks"])} blocks')
