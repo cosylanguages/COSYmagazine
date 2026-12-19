@@ -337,6 +337,17 @@ changes; the JPEGs are committed and used by `og:image`.
 - When checking a build, look for pages under ~45% fill. Zone openers are deliberately
   sparse; anything else is a pagination bug. Measure content only: blocks ending above
   y≈795 pt, or the footer reads as full text.
+- A sheet left empty where an article ended early carries a **page-tail ornament**:
+  `scripts/ops/ornament-issue-pdf.mjs`, chained after the PDF build in
+  `npm run build:issue:pdf`. It measures each page with pdfjs — text, images *and*
+  stroked/filled paths, so a ruled notes page or a tinted panel is not mistaken for
+  white space — and stamps one line drawing in the empty band above the folio when the
+  band is at least 140 pt tall and 300 pt wide. Display pages keep their white space:
+  fewer than 25 text items means cover, dark pull quote or zone divider. The set lives in
+  `images/illustrations/ornaments/` (cat, dog, matryoshka, baguette, pizza, column,
+  teacup) and cycles in page order, so a rebuild lands the same drawing on the same page.
+  A stamped file carries the `COSYOrnaments` keyword and is skipped on a second pass.
+  Ornament art is in-house (CC0) and credited in the colophon.
 
 ## i18n
 
