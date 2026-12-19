@@ -68,8 +68,8 @@
     },
     {
       "type": "paragraph",
-      "text": "Le groupe n’est pas une étiquette d’examen mais un indice : il indique les terminaisons que vous entendrez au présent. Le français a trois groupes (1er, 2e, 3e gr.), le russe deux conjugaisons (1re, 2e conj.), l’italien -are, -ere, -ire (1re à 3e conj.), le grec A et B ; l’anglais n’a pas de groupes, seulement des verbes réguliers et irréguliers (irr.). « Mixte » signale un verbe qui mêle deux modèles ; l’astérisque (*) marque un verbe réfléchi : σκέφτομαι, « penser à soi ».",
-      "say": "Le groupe n’est pas une étiquette d’examen mais un indice : il indique les terminaisons que vous entendrez au présent. Le français a trois groupes (1er, 2e, 3e gr.), le russe deux conjugaisons (1re, 2e conj.), l’italien -are, -ere, -ire (1re à 3e conj.), le grec A et B ; l’anglais n’a pas de groupes, seulement des verbes réguliers et irréguliers (irr.). « Mixte » signale un verbe qui mêle deux modèles ; l’astérisque (*) marque un verbe réfléchi : σκέφτομαι, « penser à soi »."
+      "text": "(!) signale un verbe irrégulier. Un verbe français porte son groupe entre parenthèses, (-er), (-ir) ou (-re) ; un verbe italien (-are), (-ere) ou (-ire) ; un verbe grec sa conjugaison, A ou B. Un verbe russe porte sa conjugaison : 1re, 2e, mixte ou spéciale. Un verbe anglais sans marque est régulier. La barre oblique réunit deux mots qui partagent un même rôle : быть et есть, идти et ехать, есть et пить.",
+      "say": "(!) signale un verbe irrégulier. Un verbe français porte son groupe entre parenthèses, (-er), (-ir) ou (-re) ; un verbe italien (-are), (-ere) ou (-ire) ; un verbe grec sa conjugaison, A ou B. Un verbe russe porte sa conjugaison : 1re, 2e, mixte ou spéciale. Un verbe anglais sans marque est régulier. La barre oblique réunit deux mots qui partagent un même rôle : быть et есть, идти et ехать, есть et пить."
     },
     {
       "type": "table",
@@ -83,74 +83,74 @@
       ],
       "rows": [
         [
-          "**être** — 3e gr.",
-          "быть — 1re conj.",
-          "be — irr.",
-          "essere — 2e conj., irr.",
-          "είμαι — irr."
+          "**1. être** (!)",
+          "быть / есть (1re conj.)",
+          "be (!)",
+          "essere (!)",
+          "είμαι (!)"
         ],
         [
-          "**avoir** — 3e gr.",
-          "иметь — 1re conj.",
-          "have — irr.",
-          "avere — 2e conj., irr.",
-          "έχω — A"
+          "**2. avoir** (!)",
+          "иметь / у меня есть (1re conj.)",
+          "have (!)",
+          "avere (!)",
+          "έχω (A)"
         ],
         [
-          "**penser** — 1er gr.",
-          "думать — 1re conj.",
-          "think — irr.",
-          "pensare — 1re conj.",
-          "σκέφτομαι — A*"
+          "**3. penser** (-er)",
+          "думать (1re conj.)",
+          "think (!)",
+          "pensare (-are)",
+          "σκέφτομαι (A)"
         ],
         [
-          "**savoir** — 3e gr.",
-          "знать — 1re conj.",
-          "know — irr.",
-          "sapere — 2e conj., irr.",
-          "ξέρω — A"
+          "**4. savoir** (!)",
+          "знать (1re conj.)",
+          "know (!)",
+          "sapere (!)",
+          "ξέρω (A)"
         ],
         [
-          "**aimer** — 1er gr.",
-          "любить — 2e conj.",
-          "love / like — rég.",
-          "amare — 1re conj.",
-          "αγαπώ — B"
+          "**5. aimer** (-er)",
+          "любить / нравиться (2e conj.)",
+          "love / like",
+          "amare (-are)",
+          "αγαπώ (B)"
         ],
         [
-          "**vouloir** — 3e gr.",
-          "хотеть — mixte",
-          "want — rég.",
-          "volere — 2e conj., irr.",
-          "θέλω — A"
+          "**6. vouloir** (!)",
+          "хотеть (mixte)",
+          "want",
+          "volere (!)",
+          "θέλω (A)"
         ],
         [
-          "**travailler / étudier** — 1er gr.",
-          "работать — 1re conj.",
-          "work / study / learn — rég.",
-          "lavorare — 1re conj.",
-          "δουλεύω — A"
+          "**7. travailler / étudier** (-er)",
+          "работать / учиться / изучать (1re et 2e conj.)",
+          "work / study / learn",
+          "lavorare (-are)",
+          "δουλεύω (A)"
         ],
         [
-          "**aller** — 3e gr.",
-          "идти — 1re conj.",
-          "go — irr.",
-          "andare — 1re conj., irr.",
-          "πηγαίνω — A"
+          "**8. aller** (!)",
+          "идти / ехать (1re conj.)",
+          "go (!)",
+          "andare (!)",
+          "πηγαίνω (A)"
         ],
         [
-          "**pouvoir** — 3e gr.",
-          "мочь — 1re conj.",
-          "can — modal",
-          "potere — 2e conj., irr.",
-          "μπορώ — B"
+          "**9. pouvoir** (!)",
+          "мочь (1re conj.)",
+          "can (!)",
+          "potere (!)",
+          "μπορώ (B)"
         ],
         [
-          "**manger / boire** — 1er gr.",
-          "есть — spécial",
-          "eat / drink — irr.",
-          "mangiare — 1re conj.",
-          "τρώω — B"
+          "**10. manger** (-er)",
+          "есть / пить (spéciale et 1re conj.)",
+          "eat / drink (!)",
+          "mangiare (-are)",
+          "τρώω (!)"
         ]
       ],
       "say": "Dix verbes dans cinq langues"

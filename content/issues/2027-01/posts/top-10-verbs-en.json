@@ -61,8 +61,8 @@
     },
     {
       "type": "paragraph",
-      "text": "The conjugation group is not an exam label but a hint: it tells you which endings you will hear in the present. English has no groups, only regular and irregular verbs (irr.); Russian has two conjugations (I, II conj.); French has three groups (gr. 1–3); Italian runs on -are, -ere, -ire (conj. 1–3); Greek on A and B. “Misc.” is a verb that mixes two patterns; an asterisk (*) marks a reflexive verb: σκέφτομαι, “to think to oneself”.",
-      "say": "The conjugation group is not an exam label but a hint: it tells you which endings you will hear in the present. English has no groups, only regular and irregular verbs (irr.); Russian has two conjugations (I, II conj.); French has three groups (gr. 1–3); Italian runs on -are, -ere, -ire (conj. 1–3); Greek on A and B. “Misc.” is a verb that mixes two patterns; an asterisk () marks a reflexive verb: σκέφτομαι, “to think to oneself”."
+      "text": "(!) marks an irregular verb. A French verb carries its group in brackets, (-er), (-ir) or (-re); an Italian verb (-are), (-ere) or (-ire); a Greek verb its conjugation, A or B. A Russian verb carries its conjugation: I, II, misc. (mixed) or special. An English verb with no mark is regular. A slash joins two words that share one job: быть and есть, идти and ехать, есть and пить.",
+      "say": "(!) marks an irregular verb. A French verb carries its group in brackets, (-er), (-ir) or (-re); an Italian verb (-are), (-ere) or (-ire); a Greek verb its conjugation, A or B. A Russian verb carries its conjugation: I, II, misc. (mixed) or special. An English verb with no mark is regular. A slash joins two words that share one job: быть and есть, идти and ехать, есть and пить."
     },
     {
       "type": "paragraph",
@@ -81,74 +81,74 @@
       ],
       "rows": [
         [
-          "**be** — irr.",
-          "быть — I conj.",
-          "être — gr. 3",
-          "essere — conj. 2, irr.",
-          "είμαι — irr."
+          "**1. be** (!)",
+          "быть / есть (I conj.)",
+          "être (!)",
+          "essere (!)",
+          "είμαι (!)"
         ],
         [
-          "**have** — irr.",
-          "иметь — I conj.",
-          "avoir — gr. 3",
-          "avere — conj. 2, irr.",
-          "έχω — A"
+          "**2. have** (!)",
+          "иметь / у меня есть (I conj.)",
+          "avoir (!)",
+          "avere (!)",
+          "έχω (A)"
         ],
         [
-          "**think** — irr.",
-          "думать — I conj.",
-          "penser — gr. 1",
-          "pensare — conj. 1",
-          "σκέφτομαι — A*"
+          "**3. think** (!)",
+          "думать (I conj.)",
+          "penser (-er)",
+          "pensare (-are)",
+          "σκέφτομαι (A)"
         ],
         [
-          "**know** — irr.",
-          "знать — I conj.",
-          "savoir — gr. 3",
-          "sapere — conj. 2, irr.",
-          "ξέρω — A"
+          "**4. know** (!)",
+          "знать (I conj.)",
+          "savoir (!)",
+          "sapere (!)",
+          "ξέρω (A)"
         ],
         [
-          "**love / like** — reg.",
-          "любить — II conj.",
-          "aimer — gr. 1",
-          "amare — conj. 1",
-          "αγαπώ — B"
+          "**5. love / like**",
+          "любить / нравиться (II conj.)",
+          "aimer (-er)",
+          "amare (-are)",
+          "αγαπώ (B)"
         ],
         [
-          "**want** — reg.",
-          "хотеть — misc.",
-          "vouloir — gr. 3",
-          "volere — conj. 2, irr.",
-          "θέλω — A"
+          "**6. want**",
+          "хотеть (misc.)",
+          "vouloir (!)",
+          "volere (!)",
+          "θέλω (A)"
         ],
         [
-          "**work / study / learn** — reg.",
-          "работать — I conj.",
-          "travailler — gr. 1",
-          "lavorare — conj. 1",
-          "δουλεύω — A"
+          "**7. work / study / learn**",
+          "работать / учиться / изучать (I & II conj.)",
+          "travailler (-er)",
+          "lavorare (-are)",
+          "δουλεύω (A)"
         ],
         [
-          "**go** — irr.",
-          "идти — I conj.",
-          "aller — gr. 3",
-          "andare — conj. 1, irr.",
-          "πηγαίνω — A"
+          "**8. go** (!)",
+          "идти / ехать (I conj.)",
+          "aller (!)",
+          "andare (!)",
+          "πηγαίνω (A)"
         ],
         [
-          "**can** — modal",
-          "мочь — I conj.",
-          "pouvoir — gr. 3",
-          "potere — conj. 2, irr.",
-          "μπορώ — B"
+          "**9. can** (!)",
+          "мочь (I conj.)",
+          "pouvoir (!)",
+          "potere (!)",
+          "μπορώ (B)"
         ],
         [
-          "**eat / drink** — irr.",
-          "есть — special",
-          "manger — gr. 1",
-          "mangiare — conj. 1",
-          "τρώω — B"
+          "**10. eat / drink** (!)",
+          "есть / пить (special, I conj.)",
+          "manger (-er)",
+          "mangiare (-are)",
+          "τρώω (!)"
         ]
       ],
       "say": "Ten verbs in five languages"
