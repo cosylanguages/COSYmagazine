@@ -1,6 +1,19 @@
 Copyright (c) 2020-2026 COSYlanguages. All rights reserved.
 
-This source code and accompanying material are proprietary and confidential.
-Unauthorized copying, distribution, modification, or public display of this
-file, via any medium, is strictly prohibited without prior written permission
-from COSYlanguages.
+This repository is public so that it can be read and used online. It is not
+open source. All of its source code, content, data and documentation are
+proprietary to COSYlanguages. No part of it may be copied, modified,
+distributed, sublicensed, published or used to create derivative works without
+the prior written permission of COSYlanguages.
+
+Viewing the repository and forking it on GitHub, as GitHub's Terms of Service
+allow, does not grant any other right.
+
+Third-party material
+--------------------
+Some files are not covered by the notice above. They remain under their own
+licences, which are listed in `THIRD_PARTY_NOTICES.md`.
+
+THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
