@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * scripts/build/validate-blog-schema.js
- * Validates post JSON objects against the COSYlanguages Blog Post Schema (docs/reference/SCHEMA.md).
+ * Validates post JSON objects against the COSYmagazine Article Schema (docs/reference/SCHEMA.md).
  *
  * Usage: node scripts/build/validate-blog-schema.js [filepath]
  */
@@ -451,7 +451,7 @@ function runCLI() {
     process.exit(0);
   }
 
-  console.log(`🔍 Validating ${jsonFiles.length} blog post JSON file(s)...`);
+  console.log(`🔍 Validating ${jsonFiles.length} article JSON file(s)...`);
   let totalErrors = 0;
 
   jsonFiles.forEach(file => {
@@ -472,7 +472,7 @@ function runCLI() {
     }
   });
 
-  // Strict i18n key completeness check for blog languages
+  // Strict i18n key completeness check for magazine languages
   const REQUIRED_BLOG_LANGS = ['en', 'fr', 'it', 'ru', 'el'];
   const REQUIRED_BLOG_KEYS = [
     'blog.back_to_hub',
@@ -545,7 +545,7 @@ function runCLI() {
     return typeof cur === 'string' ? cur : undefined;
   }
 
-  console.log('\n🔍 Validating blog i18n key completeness across supported languages...');
+  console.log('\n🔍 Validating magazine i18n key completeness across supported languages...');
   let i18nErrors = 0;
 
   REQUIRED_BLOG_LANGS.forEach(lang => {
@@ -571,7 +571,7 @@ function runCLI() {
         missing.forEach(k => console.error(`   - ${k}`));
         i18nErrors += missing.length;
       } else {
-        console.log(`  ✓ js/i18n/${lang}.json passed all ${REQUIRED_BLOG_KEYS.length} blog i18n key checks.`);
+        console.log(`  ✓ js/i18n/${lang}.json passed all ${REQUIRED_BLOG_KEYS.length} magazine i18n key checks.`);
       }
     } catch (e) {
       console.error(`❌ Failed to parse js/i18n/${lang}.json: ${e.message}`);
@@ -583,7 +583,7 @@ function runCLI() {
     console.error(`\n❌ Validation failed with ${totalErrors} schema error(s) and ${i18nErrors} i18n key error(s).`);
     process.exit(1);
   } else {
-    console.log('\n✅ All blog JSON post files and blog i18n translation dictionaries passed validation successfully.');
+    console.log('\n✅ All article JSON files and magazine i18n translation dictionaries passed validation successfully.');
     process.exit(0);
   }
 }

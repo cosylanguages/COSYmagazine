@@ -62,7 +62,7 @@ function determineDesk(category, tags, type) {
 }
 
 async function generateBlogArt() {
-  console.log('🎨 Generating blog artwork and updating post artDirection metadata...');
+  console.log('🎨 Generating article artwork and updating post artDirection metadata...');
 
   if (!fs.existsSync(OG_DIR)) {
     fs.mkdirSync(OG_DIR, { recursive: true });

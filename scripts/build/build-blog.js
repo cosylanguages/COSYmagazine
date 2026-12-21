@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * scripts/build/build-blog.js
- * Builds static blog post HTML pages as Vogue Gazette editorial spreads
+ * Builds static article HTML pages as Vogue Gazette editorial spreads
  * and generates posts.json & index.json directly from JSON source files.
  *
  * Usage: node scripts/build/build-blog.js
@@ -177,7 +177,7 @@ async function buildBlog() {
   });
 
   if (errors.length > 0) {
-    console.error('❌ Blog Schema & Post Validation Failed:');
+    console.error('❌ Article Schema & Validation Failed:');
     errors.forEach(err => console.error('  - ' + err));
     process.exit(1);
   }

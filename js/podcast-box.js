@@ -1,6 +1,6 @@
 /**
  * js/podcast-box.js
- * Podcast Box Component for COSYlanguages Blog Posts.
+ * Podcast Box Component for COSYmagazine articles.
  * Renders episode info, audio player, teleprompter script / stage presentation links,
  * and optional timestamp-synced "Listen while reading" read-along highlighting.
  */
