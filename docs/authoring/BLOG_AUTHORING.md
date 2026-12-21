@@ -1,12 +1,12 @@
 # COSYmagazine Post Authoring Guide
 
-This document is the definitive authoring specification and schema reference for creating, editing, and publishing blog posts on the COSYlanguages platform.
+This document is the definitive authoring specification and schema reference for creating, editing, and publishing articles in COSYmagazine.
 
 ---
 
 ## 1. Overview & Architecture
 
-Blog publishing in COSYlanguages follows a **zero-code, single-source-of-truth JSON pipeline**:
+Article publishing in COSYmagazine follows a **zero-code, single-source-of-truth JSON pipeline**:
 
 - **Source Location**: `content/**/posts/*.json` (issue articles under `content/issues/<YYYY-MM>/posts/`, site-only series under `content/website/<desk>/posts/`)
 - **Canonical Format**: Every article is written as a structured JSON object adhering to `docs/reference/SCHEMA.md`.
@@ -122,7 +122,7 @@ Every block MAY include optional stage direction properties for automated audio 
    node scripts/build/validate-blog-schema.js
    ```
 
-3. **Build Blog HTML & Assets**:
+3. **Build Article HTML & Assets**:
   Run the complete static-site build:
    ```bash
   npm run build
@@ -130,7 +130,7 @@ Every block MAY include optional stage direction properties for automated audio 
   This generates the HTML page in `{slug}.html`, updates `posts.json` and `index.json`, creates cover art in `og/{slug}.svg`, and updates `podcast.xml` and `sitemap.xml`.
 
 4. **Verify Tests**:
-   Run the automated blog test suite:
+   Run the automated magazine test suite:
    ```bash
    node --test tests/test_blog_schema.mjs tests/test_blog_index.mjs tests/test_blog_magazine.mjs
    ```
@@ -202,7 +202,7 @@ Below is a complete, minimal, valid example of a post JSON file (`content/issues
     },
     {
       "type": "quiz",
-      "question": "Which folder holds the canonical source JSON files for blog posts?",
+      "question": "Which folder holds the canonical source JSON files for articles?",
       "options": ["/content/", "/html/", "/src/"],
       "correctIndex": 0,
       "explanation": "All canonical post JSON files are located under content/.",
@@ -237,7 +237,7 @@ The home page shows cards in **English, French, Italian, Russian and Greek**, fo
 
 ## Studio workflow: standalone articles, status and the paper edition
 
-- **Standalone articles** (blog posts that are not part of an issue) have no `issue`
+- **Standalone articles** (articles that are not part of an issue) have no `issue`
   and `contentType: "evergreen"`. In the Studio, untick "Part of a magazine".
 - **Status** (Review step): idea, assigned, drafting, in-review, fact-checked,
   approved, published. Only `published` is live; every earlier status keeps

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * scripts/ops/validate-podcast-readiness.js
- * Writer's tool to validate blog posts for podcast readiness.
+ * Writer's tool to validate articles for podcast readiness.
  * Flags missing `say` and `beat` fields for each content block and reports
  * which posts are 100% podcast-ready.
  *
@@ -15,11 +15,11 @@ const BLOG_DIR = path.join(__dirname, '..', '..');
 const { listPostFiles } = require('../build/lib/content-paths.js');
 
 function validatePodcastReadiness() {
-  console.log('🎙️ Validating Blog Posts for Podcast Readiness...\n');
+  console.log('🎙️ Validating Articles for Podcast Readiness...\n');
 
   const jsonFiles = listPostFiles();
   if (jsonFiles.length === 0) {
-    console.error('❌ No blog post sources found under content/');
+    console.error('❌ No article sources found under content/');
     process.exit(1);
   }
   let totalPosts = 0;

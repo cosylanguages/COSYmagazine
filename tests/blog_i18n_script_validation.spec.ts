@@ -37,8 +37,8 @@ const ALLOWLIST = new Set([
 
 // English UI dictionary words for non-script languages (fr, it)
 const ENGLISH_UI_WORDS = [
-  'Written by', 'min read', 'Back to Blog',
-  'Expand Deck', 'Return to Blog Index'
+  'Written by', 'min read', 'Back to Magazine',
+  'Expand Deck', 'Return to Magazine Index'
 ];
 
 let server;

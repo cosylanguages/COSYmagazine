@@ -1,6 +1,6 @@
 # COSYmagazine Post Schema
 
-This document specifies the canonical JSON/Object schema for blog posts within the COSYlanguages static publishing platform.
+This document specifies the canonical JSON/Object schema for articles within the COSYmagazine static publishing platform.
 
 ---
 
