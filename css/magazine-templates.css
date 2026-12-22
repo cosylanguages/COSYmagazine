@@ -1665,6 +1665,223 @@ html[data-theme="cosy-dark-disabled"] .november-banner-content p {
 .cefr-b2 { background: #ea580c; }
 .cefr-c1 { background: #dc2626; }
 
+/* 7g. Verb Fan — a verb at the top right with a wire to each everyday job */
+
+.verb-fan {
+  margin: 2rem 0;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.verb-fan-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 0.4rem 1.2rem;
+  padding-bottom: 0.5rem;
+  margin-bottom: 0.35rem;
+  border-bottom: 1px dotted var(--blog-border-delicate, #e7e0d6);
+}
+
+.verb-fan-verb {
+  font-family: var(--post-font-display, 'Fraunces', serif);
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 1;
+  text-align: right;
+  color: var(--post-palette-accent, #0d9488);
+}
+
+.verb-fan-translations {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.9rem;
+  font-size: 0.86rem;
+  color: var(--post-palette-text, #1c1917);
+}
+
+.vf-tr {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.3rem;
+}
+
+.vf-code {
+  font-family: var(--post-font-text, 'Commissioner', sans-serif);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--blog-ink-secondary, #6b6b66);
+}
+
+.verb-fan-body {
+  position: relative;
+}
+
+.verb-fan-wires {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.verb-fan-wires path {
+  fill: none;
+  stroke: var(--post-palette-accent, #0d9488);
+  stroke-width: 2.1;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.verb-fan-wires .vf-wire-ghost {
+  stroke-width: 0.9;
+  opacity: 0.28;
+}
+
+.verb-fan-items {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vf-item {
+  height: var(--vf-row, 46px);
+  display: grid;
+  grid-template-columns: 7.2rem minmax(0, 1fr);
+  align-items: center;
+  column-gap: 0.6rem;
+  padding-right: 24%;
+}
+
+.vf-label {
+  font-family: var(--post-font-text, 'Commissioner', sans-serif);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--post-palette-accent, #0d9488);
+  white-space: nowrap;
+  text-align: right;
+}
+
+.vf-example {
+  font-size: 0.95rem;
+  line-height: 1.2;
+  color: var(--post-palette-text, #1c1917);
+  text-align: left;
+}
+
+@media (max-width: 640px) {
+  .vf-item { grid-template-columns: 6.4rem minmax(0, 1fr); }
+}
+
+/* 7h. Word Chain — one sequence of words in parallel languages */
+
+.word-chain {
+  margin: 1.6rem 0;
+  padding: 1rem 1.1rem 0.9rem;
+  border: 1px solid var(--blog-border-delicate, #e7e0d6);
+  border-radius: 12px;
+  background: #fffdf8;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.word-chain-title {
+  margin: 0 0 0.7rem;
+  font-family: var(--post-font-display, 'Fraunces', serif);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--post-palette-accent, #0d9488);
+}
+
+.word-chain-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.wc-row {
+  display: grid;
+  grid-template-columns: 3.2rem minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.6rem;
+}
+
+.wc-lang {
+  font-family: var(--post-font-text, 'Commissioner', sans-serif);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--post-palette-accent, #0d9488);
+  white-space: nowrap;
+}
+
+.wc-lang-code { display: none; }
+
+.wc-line {
+  display: flex;
+  align-items: baseline;
+  min-width: 0;
+}
+
+.wc-word {
+  flex: 1 1 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-size: 0.92rem;
+  line-height: 1.35;
+  color: var(--post-palette-text, #1c1917);
+}
+
+.wc-row--head .wc-word {
+  font-weight: 700;
+}
+
+.wc-arrow {
+  flex: 0 0 1.3rem;
+  text-align: center;
+  font-weight: 600;
+  color: var(--post-palette-accent, #0d9488);
+}
+
+.word-chain-caption {
+  margin: 0.7rem 0 0;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: var(--post-palette-muted, #6b6560);
+}
+
+/* The 100-chain master list is a reference, not 100 boxed cards. */
+.word-chain--inline {
+  margin: 0 0 1.1rem;
+  padding: 0 0 0.9rem;
+  border: 0;
+  border-bottom: 1px solid var(--blog-border-delicate, #e7e0d6);
+  border-radius: 0;
+  background: transparent;
+}
+
+.word-chain--inline .wc-row { grid-template-columns: 4.5rem minmax(0, 1fr); }
+
+@media (max-width: 640px) {
+  .word-chain { padding: 0.85rem 0.8rem 0.75rem; }
+  .wc-row { grid-template-columns: 2rem minmax(0, 1fr); gap: 0.35rem; align-items: start; }
+  .wc-lang-full { display: none; }
+  .wc-lang-code { display: inline; }
+  .wc-line { flex-wrap: wrap; row-gap: 0.1rem; }
+  .wc-word { flex: 0 1 auto; font-size: 0.82rem; }
+  .wc-arrow { flex: 0 0 1rem; }
+  .word-chain--inline .wc-row { grid-template-columns: 2.4rem minmax(0, 1fr); }
+}
+
 /* 8. Mobile Responsiveness (390px Viewports) */
 
 /* 7f. Saturday Mistakes — PowerPoint Presentation Slide Deck Component */

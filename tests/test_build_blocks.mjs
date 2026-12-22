@@ -141,3 +141,65 @@ test('every Culinary Salon recipe carries an origin language and both sides', ()
     }
   }
 });
+
+test('word-chain renders one aligned row per language with an arrow per gap', () => {
+  const html = renderBlockToHtml({
+    type: 'word-chain',
+    title: 'Time of day',
+    relations: ['→', '→', '→'],
+    languages: [
+      { code: 'EN', label: 'English', words: ['Morning', 'Afternoon', 'Evening', 'Night'] },
+      { code: 'FR', label: 'French', words: ['Matin', 'Après-midi', 'Soir', 'Nuit'] },
+      { code: 'RU', label: 'Russian', words: ['Утро', 'День', 'Вечер', 'Ночь'] }
+    ],
+    caption: 'Chain 22'
+  }, { isFirstParagraph: true, slug: 's', lang: 'en' });
+
+  assert.match(html, /class="word-chain"/);
+  assert.equal((html.match(/class="wc-row/g) || []).length, 3);
+  assert.equal((html.match(/class="wc-arrow"/g) || []).length, 9, 'three gaps per row');
+  assert.match(html, /Morning/);
+  assert.match(html, /Après-midi/);
+  assert.match(html, /Ночь/);
+});
+
+test('word-chain refuses rows of different lengths instead of misaligning them', () => {
+  const html = renderBlockToHtml({
+    type: 'word-chain',
+    languages: [
+      { label: 'English', words: ['Morning', 'Afternoon'] },
+      { label: 'French', words: ['Matin'] }
+    ]
+  });
+  assert.equal(html, '');
+});
+
+test('heading and paragraph accept an optional className for print furniture', () => {
+  const heading = renderBlockToHtml({
+    type: 'heading',
+    text: 'The 100 chains in five languages',
+    className: 'chain-section-heading'
+  });
+  assert.match(heading, /class="editorial-heading chain-section-heading"/);
+
+  const paragraph = renderBlockToHtml({
+    type: 'paragraph',
+    text: 'The same map as the cards above.',
+    className: 'chain-section-lede'
+  }, { isFirstParagraph: true });
+  assert.match(paragraph, /class="gazette-drop-cap chain-section-lede"/);
+});
+
+test('word-chain inline adds the flow class for the 100-chain list', () => {
+  const html = renderBlockToHtml({
+    type: 'word-chain',
+    inline: true,
+    languages: [
+      { code: 'EN', label: 'English', words: ['Morning', 'Night'] },
+      { code: 'FR', label: 'French', words: ['Matin', 'Nuit'] }
+    ],
+    relations: ['→']
+  });
+  assert.match(html, /class="word-chain word-chain--inline"/);
+  assert.equal((html.match(/class="wc-row/g) || []).length, 2);
+});

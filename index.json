@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-12-19T16:56:23.035Z",
+  "generatedAt": "2026-12-22T12:26:10.176Z",
   "stats": {
     "totalPosts": 164,
     "totalDesks": 13,
@@ -1780,9 +1780,9 @@
         "label": "Numéro 01"
       },
       "date": "2027-02-01",
-      "title": "Si vous étiez le professeur d’une salle d’adultes effrayés",
+      "title": "Si vous étiez le professeur d’une classe d’adultes effrayés",
       "kicker": "CLUB DE CONVERSATION · B1–C2 · OUVRE LA CONVERSATION ENSEIGNANTE",
-      "dek": "Une hypothèse qui mord : quatre-vingt-dix minutes, douze adultes, et une salle qui a déjà décidé de ne pas parler.",
+      "dek": "Une hypothèse qui mord : quatre-vingt-dix minutes, douze adultes, et une classe qui a déjà décidé de ne pas parler.",
       "tags": [
         "Enseignement",
         "Hypothèse",
@@ -1961,7 +1961,7 @@
         "label": "Numéro 01"
       },
       "date": "2027-02-01",
-      "title": "Entretien : la salle du professeur — les dix premières minutes",
+      "title": "Entretien : la salle des profs — les dix premières minutes",
       "kicker": "ENTRETIEN · A2–C1 · LE CAHIER DE L’ENSEIGNANT",
       "dek": "L’entretien avec le fondateur demandait pourquoi les adultes se figent devant la porte de la classe. Celui-ci demande ce que fait un professeur une fois la porte fermée : lire une salle, que faire quand un groupe se raidit, quand corriger et quand ne rien dire, et pourquoi la méthode doit changer de forme pour un adolescent de seize ans, un parent fatigué et une personne de soixante-dix ans. Entretien par Alfinur M.",
       "tags": [
@@ -2002,7 +2002,8 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 90
+      "printOrder": 90,
+      "printPageBreak": true
     },
     {
       "id": "post-in-conversation-founder-first-lesson-ru",
@@ -2019,9 +2020,9 @@
         "label": "Номер 01"
       },
       "date": "2027-02-01",
-      "title": "Беседа: учительская комната — первые десять минут",
+      "title": "Беседа: Учительская — первые десять минут",
       "kicker": "БЕСЕДА · A2–C1 · УЧИТЕЛЬСКИЙ СТОЛ",
-      "dek": "Беседа с основателем спрашивала, почему взрослые замирают у двери класса. Эта беседа спрашивает, что делает учитель, когда дверь уже закрыта: как читать класс, что делать, когда группа зажимается, когда исправлять и когда молчать, и как метод меняется с возрастом, хотя смешанных групп, где сидят подросток, родитель и семидесятилетний, он не делает. Беседу вела Алфинур М.",
+      "dek": "Беседа с основателем спрашивала, почему взрослые замирают у двери класса. Эта беседа спрашивает, что делает учитель, когда дверь уже закрыта: как чувствовать класс, что делать, когда группа зажимается, когда исправлять и когда молчать, и как метод меняется с возрастом, хотя смешанных групп, где сидят подросток, родитель и семидесятилетний, он не делает. Беседу вела Алфинур М.",
       "tags": [
         "Основатель",
         "Преподавание",
@@ -2060,7 +2061,8 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 90
+      "printOrder": 90,
+      "printPageBreak": true
     },
     {
       "id": "post-in-conversation-founder-first-lesson",
@@ -2117,7 +2119,8 @@
         "coverOverride": null
       },
       "draft": false,
-      "printOrder": 90
+      "printOrder": 90,
+      "printPageBreak": true
     },
     {
       "id": "post-in-conversation-founder-january-february-fr",
@@ -2309,7 +2312,7 @@
       "date": "2027-02-01",
       "title": "Entretien : les années d’école — James sur la classe d’où il vient",
       "kicker": "ENTRETIEN · A2–C1 · SOUVENIRS D’ÉCOLE",
-      "dek": "Avant d’enseigner à quiconque, il était un adolescent qui aimait l’anglais, séchait les matières qui l’ennuyaient et apprenait surtout ce qu’il voulait apprendre. Le récit du fondateur sur la langue qu’on lui a fait étudier, la pression qui arrivait avec chaque bulletin, les professeurs qui ont changé la température de la pièce, et les années passées loin des langues avant son retour. Entretien par Alfinur M.",
+      "dek": "Avant d’enseigner à quiconque, il était un adolescent qui aimait l’anglais, séchait les cours qui l’ennuyaient et apprenait surtout ce qu’il voulait apprendre. Le récit du fondateur sur la langue qu’on lui a fait étudier, la pression qui arrivait avec chaque bulletin, les professeurs qui ont changé la température de la pièce, et les années passées loin des langues avant son retour. Entretien par Alfinur M.",
       "tags": [
         "Fondateur",
         "École",
@@ -2367,7 +2370,7 @@
       "date": "2027-02-01",
       "title": "Беседа: школьные годы — Джеймс о классе, из которого он вышел",
       "kicker": "БЕСЕДА · A2–C1 · ШКОЛЬНЫЕ ВОСПОМИНАНИЯ",
-      "dek": "До того как он кого-то учил, он был подростком, который любил английский, прогуливал скучные предметы и учил в основном то, что хотел. Рассказ основателя о языке, который ему пришлось учить, о давлении, приходившем с каждым табелем, об учителе, который изменил температуру в комнате, и о годах, когда он перестал учить язык намеренно. Беседу вела Алфинур М.",
+      "dek": "До того как он кого-то учил, он был подростком, который любил английский, прогуливал скучные уроки и учил в основном то, что хотел. Рассказ основателя о языке, который ему пришлось учить, о давлении, приходившем с каждым табелем, об учителе, который изменил температуру в классе, и о годах, когда он перестал учить язык намеренно. Беседу вела Алфинур М.",
       "tags": [
         "Основатель",
         "Школа",
@@ -3859,7 +3862,7 @@
         "A1",
         "14Languages"
       ],
-      "readingTime": 46,
+      "readingTime": 49,
       "artDirection": {
         "palette": [
           "#0d9488",
@@ -4332,7 +4335,7 @@
         "A1",
         "14Languages"
       ],
-      "readingTime": 27,
+      "readingTime": 28,
       "artDirection": {
         "palette": [
           "#0d9488",
@@ -4899,7 +4902,7 @@
         "Janvier–février",
         "Recommencer"
       ],
-      "readingTime": 15,
+      "readingTime": 20,
       "artDirection": {
         "palette": [
           "#0d9488",
@@ -4959,7 +4962,7 @@
         "Январь–февраль",
         "Начать заново"
       ],
-      "readingTime": 14,
+      "readingTime": 19,
       "artDirection": {
         "palette": [
           "#0d9488",
@@ -5019,7 +5022,7 @@
         "January–February",
         "Start Over"
       ],
-      "readingTime": 14,
+      "readingTime": 19,
       "artDirection": {
         "palette": [
           "#0d9488",

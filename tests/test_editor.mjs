@@ -11,7 +11,7 @@ const Blocks = require('../js/editor-blocks.js');
 const Auth = require('../js/cms-auth.js');
 const { validatePostSchema } = require('../scripts/build/validate-blog-schema.js');
 
-test('CosyEditorBlocks - All 13 canonical block definitions exist and instantiate valid payloads', () => {
+test('CosyEditorBlocks - All 14 canonical block definitions exist and instantiate valid payloads', () => {
   const expectedTypes = [
     'heading',
     'paragraph',
@@ -24,11 +24,13 @@ test('CosyEditorBlocks - All 13 canonical block definitions exist and instantiat
     'pullquote',
     'quote-wall',
     'list-item',
+    'verb-fan',
+    'word-chain',
     'image',
     'links'
   ];
 
-  assert.equal(Blocks.BLOCK_DEFINITIONS.length, 13);
+  assert.equal(Blocks.BLOCK_DEFINITIONS.length, 15);
 
   expectedTypes.forEach(type => {
     const block = Blocks.createBlock(type);

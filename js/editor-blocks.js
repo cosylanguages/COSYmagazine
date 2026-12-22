@@ -199,6 +199,50 @@
       })
     },
     {
+      type: 'verb-fan',
+      label: 'Verb Function Fan',
+      icon: '🪢',
+      description: 'A verb with its translations and a fan of everyday jobs',
+      create: () => ({
+        type: 'verb-fan',
+        verb: 'Be',
+        translations: [
+          { code: 'FR', word: 'être' },
+          { code: 'IT', word: 'essere' },
+          { code: 'EL', word: 'είμαι' },
+          { code: 'RU', word: 'быть' }
+        ],
+        items: [
+          { label: 'name', example: 'I’m Maya.' },
+          { label: 'age', example: 'I’m 20.' },
+          { label: 'job', example: 'I’m a teacher.' },
+          { label: 'nationality', example: 'I’m French.' },
+          { label: 'place', example: 'I’m at home.' },
+          { label: 'feelings', example: 'I’m hungry.' }
+        ],
+        say: 'Be: être, essere, είμαι, быть. It gives a name, an age, a job, a nationality, a place and a feeling.'
+      })
+    },
+    {
+      type: 'word-chain',
+      label: 'Word Chain',
+      icon: '⛓️',
+      description: 'One sequence of words in parallel languages',
+      create: () => ({
+        type: 'word-chain',
+        title: 'Time of day',
+        languages: [
+          { code: 'EN', label: 'English', words: ['Morning', 'Afternoon', 'Evening', 'Night'] },
+          { code: 'FR', label: 'French', words: ['Matin', 'Après-midi', 'Soir', 'Nuit'] },
+          { code: 'RU', label: 'Russian', words: ['Утро', 'День', 'Вечер', 'Ночь'] },
+          { code: 'IT', label: 'Italian', words: ['Mattina', 'Pomeriggio', 'Sera', 'Notte'] },
+          { code: 'EL', label: 'Greek', words: ['Πρωί', 'Απόγευμα', 'Βράδυ', 'Νύχτα'] }
+        ],
+        relations: ['→', '→', '→'],
+        say: 'Morning, afternoon, evening, night: the same time-of-day chain in five languages.'
+      })
+    },
+    {
       type: 'image',
       label: 'Editorial Figure & Photo',
       icon: '🖼️',
