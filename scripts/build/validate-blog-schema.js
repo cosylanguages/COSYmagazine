@@ -70,6 +70,8 @@ const ALLOWED_BLOCK_TYPES = new Set([
   'quote-wall',
   'crossword',
   'recipe',
+  'verb-fan',
+  'word-chain',
   'links',
   'page-break'
 ]);
@@ -411,6 +413,60 @@ function validatePostSchema(postObj, sourceName = 'object') {
                 errors.push(`[${blockRef}] recipe.${side}[${i}] has unsupported nested type "${inner && inner.type}".`);
               }
             });
+          }
+          break;
+        }
+        case 'verb-fan': {
+          if (typeof block.verb !== 'string' || !block.verb.trim()) {
+            errors.push(`[${blockRef}] Block "verb-fan" requires a non-empty "verb".`);
+          }
+          if (!Array.isArray(block.translations) || block.translations.length === 0) {
+            errors.push(`[${blockRef}] Block "verb-fan" requires a non-empty "translations" array.`);
+          } else {
+            block.translations.forEach((entry, i) => {
+              if (!entry || typeof entry.code !== 'string' || typeof entry.word !== 'string' || !entry.word.trim()) {
+                errors.push(`[${blockRef}] verb-fan.translations[${i}] requires string "code" and non-empty "word".`);
+              }
+            });
+          }
+          if (!Array.isArray(block.items) || block.items.length === 0) {
+            errors.push(`[${blockRef}] Block "verb-fan" requires a non-empty "items" array.`);
+          } else {
+            block.items.forEach((item, i) => {
+              if (!item || typeof item.label !== 'string' || !item.label.trim() || typeof item.example !== 'string' || !item.example.trim()) {
+                errors.push(`[${blockRef}] verb-fan.items[${i}] requires non-empty string "label" and "example".`);
+              }
+            });
+          }
+          break;
+        }
+        case 'word-chain': {
+          const rows = Array.isArray(block.languages) ? block.languages : [];
+          if (!rows.length) {
+            errors.push(`[${blockRef}] Block "word-chain" requires a non-empty "languages" array.`);
+            break;
+          }
+          const widths = new Set();
+          rows.forEach((row, i) => {
+            if (!row || typeof row.label !== 'string' || !row.label.trim()) {
+              errors.push(`[${blockRef}] word-chain.languages[${i}] requires a non-empty "label".`);
+            }
+            if (!Array.isArray(row.words) || row.words.length === 0 || row.words.some((w) => typeof w !== 'string' || !w.trim())) {
+              errors.push(`[${blockRef}] word-chain.languages[${i}] requires a non-empty "words" array of strings.`);
+            } else {
+              widths.add(row.words.length);
+            }
+          });
+          if (widths.size > 1) {
+            errors.push(`[${blockRef}] word-chain rows must all have the same number of words.`);
+          }
+          if (block.relations != null) {
+            const width = rows[0] && Array.isArray(rows[0].words) ? rows[0].words.length : 0;
+            if (!Array.isArray(block.relations) || block.relations.length !== Math.max(0, width - 1)) {
+              errors.push(`[${blockRef}] word-chain "relations" must hold one arrow per gap (${Math.max(0, width - 1)}).`);
+            } else if (block.relations.some((rel) => !['→', '↔', '≠', '➔'].includes(rel))) {
+              errors.push(`[${blockRef}] word-chain "relations" may only contain →, ↔, ≠ or ➔.`);
+            }
           }
           break;
         }

@@ -57,722 +57,5116 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "100 цепочек в пяти языках"
+      "text": "100 цепочек в пяти языках",
+      "className": "chain-section-heading"
     },
     {
       "type": "paragraph",
-      "text": "Та же карта, что на карточках выше, но словами пяти языков. Стрелки те же: ↔ пара, ≠ противоположность, ➔ последовательность. Русский столбец первый — с него начинается любой другой."
+      "text": "Та же карта, что на карточках выше, но словами пяти языков. Стрелки те же: ↔ пара, ≠ противоположность, ➔ последовательность. Русский столбец первый — с него начинается любой другой.",
+      "className": "chain-section-lede"
     },
     {
-      "type": "table",
-      "headers": [
-        "Русский",
-        "Англ.",
-        "Франц.",
-        "Итал.",
-        "Греч."
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "↔"
       ],
-      "rows": [
-        [
-          "Привет ↔ До свидания",
-          "Hello ↔ Goodbye",
-          "Bonjour ↔ Au revoir",
-          "Ciao ↔ Arrivederci",
-          "Γεια ↔ Αντίο"
-        ],
-        [
-          "Пожалуйста ↔ Спасибо",
-          "Please ↔ Thank you",
-          "S’il vous plaît ↔ Merci",
-          "Per favore ↔ Grazie",
-          "Παρακαλώ ↔ Ευχαριστώ"
-        ],
-        [
-          "Да ≠ Нет",
-          "Yes ≠ No",
-          "Oui ≠ Non",
-          "Sì ≠ No",
-          "Ναι ≠ Όχι"
-        ],
-        [
-          "Спросить ↔ Ответить",
-          "Ask ↔ Answer",
-          "Demander ↔ Répondre",
-          "Chiedere ↔ Rispondere",
-          "Ρωτώ ↔ Απαντώ"
-        ],
-        [
-          "Слушать ↔ Говорить",
-          "Listen ↔ Speak",
-          "Écouter ↔ Parler",
-          "Ascoltare ↔ Parlare",
-          "Ακούω ↔ Μιλώ"
-        ],
-        [
-          "Читать ↔ Писать",
-          "Read ↔ Write",
-          "Lire ↔ Écrire",
-          "Leggere ↔ Scrivere",
-          "Διαβάζω ↔ Γράφω"
-        ],
-        [
-          "Звонить ➔ Говорить ➔ Положить трубку",
-          "Call ➔ Talk ➔ Hang up",
-          "Appeler ➔ Parler ➔ Raccrocher",
-          "Chiamare ➔ Parlare ➔ Riagganciare",
-          "Καλώ ➔ Μιλώ ➔ Κλείνω"
-        ],
-        [
-          "Открыть ➔ Набрать ➔ Отправить",
-          "Open ➔ Type ➔ Send",
-          "Ouvrir ➔ Écrire ➔ Envoyer",
-          "Aprire ➔ Scrivere ➔ Inviare",
-          "Ανοίγω ➔ Γράφω ➔ Στέλνω"
-        ],
-        [
-          "Включить ≠ Выключить",
-          "Turn on ≠ Turn off",
-          "Allumer ≠ Éteindre",
-          "Accendere ≠ Spegnere",
-          "Ανάβω ≠ Σβήνω"
-        ],
-        [
-          "Кто ➔ Что ➔ Где ➔ Когда ➔ Почему",
-          "Who ➔ What ➔ Where ➔ When ➔ Why",
-          "Qui ➔ Quoi ➔ Où ➔ Quand ➔ Pourquoi",
-          "Chi ➔ Cosa ➔ Dove ➔ Quando ➔ Perché",
-          "Ποιος ➔ Τι ➔ Πού ➔ Πότε ➔ Γιατί"
-        ],
-        [
-          "Я ➔ Ты ➔ Мы",
-          "Me ➔ You ➔ Us",
-          "Moi ➔ Toi ➔ Nous",
-          "Io ➔ Tu ➔ Noi",
-          "Εγώ ➔ Εσύ ➔ Εμείς"
-        ],
-        [
-          "Мальчик ➔ Мужчина",
-          "Boy ➔ Man",
-          "Garçon ➔ Homme",
-          "Ragazzo ➔ Uomo",
-          "Αγόρι ➔ Άντρας"
-        ],
-        [
-          "Девочка ➔ Женщина",
-          "Girl ➔ Woman",
-          "Fille ➔ Femme",
-          "Ragazza ➔ Donna",
-          "Κορίτσι ➔ Γυναίκα"
-        ],
-        [
-          "Мужчина ↔ Женщина",
-          "Man ↔ Woman",
-          "Homme ↔ Femme",
-          "Uomo ↔ Donna",
-          "Άντρας ↔ Γυναίκα"
-        ],
-        [
-          "Младенец ➔ Ребёнок ➔ Взрослый",
-          "Baby ➔ Child ➔ Adult",
-          "Bébé ➔ Enfant ➔ Adulte",
-          "Neonato ➔ Bambino ➔ Adulto",
-          "Μωρό ➔ Παιδί ➔ Ενήλικας"
-        ],
-        [
-          "Молодой ≠ Старый",
-          "Young ≠ Old",
-          "Jeune ≠ Vieux",
-          "Giovane ≠ Vecchio",
-          "Νέος ≠ Γέρος"
-        ],
-        [
-          "Муж ↔ Жена",
-          "Husband ↔ Wife",
-          "Mari ↔ Femme",
-          "Marito ↔ Moglie",
-          "Ο σύζυγος ↔ Η σύζυγος"
-        ],
-        [
-          "Брат ↔ Сестра",
-          "Brother ↔ Sister",
-          "Frère ↔ Sœur",
-          "Fratello ↔ Sorella",
-          "Αδερφός ↔ Αδερφή"
-        ],
-        [
-          "Бабушка и дедушка ➔ Родители ➔ Дети",
-          "Grandparents ➔ Parents ➔ Children",
-          "Grands-parents ➔ Parents ➔ Enfants",
-          "Nonni ➔ Genitori ➔ Figli",
-          "Παππούδες ➔ Γονείς ➔ Παιδιά"
-        ],
-        [
-          "Друг ≠ Незнакомец",
-          "Friend ≠ Stranger",
-          "Ami ≠ Inconnu",
-          "Amico ≠ Sconosciuto",
-          "Φίλος ≠ Άγνωστος"
-        ],
-        [
-          "До ➔ Сейчас ➔ После",
-          "Before ➔ Now ➔ After",
-          "Avant ➔ Maintenant ➔ Après",
-          "Prima ➔ Adesso ➔ Dopo",
-          "Πριν ➔ Τώρα ➔ Μετά"
-        ],
-        [
-          "Утро ➔ День ➔ Вечер ➔ Ночь",
-          "Morning ➔ Afternoon ➔ Evening ➔ Night",
-          "Matin ➔ Après-midi ➔ Soir ➔ Nuit",
-          "Mattina ➔ Pomeriggio ➔ Sera ➔ Notte",
-          "Πρωί ➔ Απόγευμα ➔ Βράδυ ➔ Νύχτα"
-        ],
-        [
-          "Вчера ➔ Сегодня ➔ Завтра",
-          "Yesterday ➔ Today ➔ Tomorrow",
-          "Hier ➔ Aujourd’hui ➔ Demain",
-          "Ieri ➔ Oggi ➔ Domani",
-          "Χθες ➔ Σήμερα ➔ Αύριο"
-        ],
-        [
-          "Минута ➔ Час ➔ День",
-          "Minute ➔ Hour ➔ Day",
-          "Minute ➔ Heure ➔ Jour",
-          "Minuto ➔ Ora ➔ Giorno",
-          "Λεπτό ➔ Ώρα ➔ Μέρα"
-        ],
-        [
-          "Будни ➔ Выходные",
-          "Weekday ➔ Weekend",
-          "Jour de semaine ➔ Week-end",
-          "Giorno feriale ➔ Fine settimana",
-          "Καθημερινή ➔ Σαββατοκύριακο"
-        ],
-        [
-          "Весна ➔ Лето ➔ Осень ➔ Зима",
-          "Spring ➔ Summer ➔ Autumn ➔ Winter",
-          "Printemps ➔ Été ➔ Automne ➔ Hiver",
-          "Primavera ➔ Estate ➔ Autunno ➔ Inverno",
-          "Άνοιξη ➔ Καλοκαίρι ➔ Φθινόπωρο ➔ Χειμώνας"
-        ],
-        [
-          "Прошлое ➔ Настоящее ➔ Будущее",
-          "Past ➔ Present ➔ Future",
-          "Passé ➔ Présent ➔ Futur",
-          "Passato ➔ Presente ➔ Futuro",
-          "Παρελθόν ➔ Παρόν ➔ Μέλλον"
-        ],
-        [
-          "Первый ➔ Потом ➔ Последний",
-          "First ➔ Next ➔ Last",
-          "Premier ➔ Ensuite ➔ Dernier",
-          "Primo ➔ Poi ➔ Ultimo",
-          "Πρώτος ➔ Έπειτα ➔ Τελευταίος"
-        ],
-        [
-          "Медленно ➔ Обычно ➔ Быстро",
-          "Slow ➔ Normal ➔ Fast",
-          "Lent ➔ Normal ➔ Rapide",
-          "Lento ➔ Normale ➔ Veloce",
-          "Αργά ➔ Κανονικά ➔ Γρήγορα"
-        ],
-        [
-          "Всегда ➔ Иногда ➔ Никогда",
-          "Always ➔ Sometimes ➔ Never",
-          "Toujours ➔ Parfois ➔ Jamais",
-          "Sempre ➔ A volte ➔ Mai",
-          "Πάντα ➔ Μερικές φορές ➔ Ποτέ"
-        ],
-        [
-          "Проснуться ➔ Встать",
-          "Wake up ➔ Get up",
-          "Se réveiller ➔ Se lever",
-          "Svegliarsi ➔ Alzarsi",
-          "Ξυπνώ ➔ Σηκώνομαι"
-        ],
-        [
-          "Мыться ➔ Чистить зубы",
-          "Wash ➔ Brush teeth",
-          "Se laver ➔ Se brosser les dents",
-          "Lavarsi ➔ Lavarsi i denti",
-          "Πλένομαι ➔ Βουρτσίζω τα δόντια"
-        ],
-        [
-          "Надеть ≠ Снять",
-          "Put on ≠ Take off",
-          "Mettre ≠ Enlever",
-          "Indossare ≠ Togliere",
-          "Φοράω ≠ Βγάζω"
-        ],
-        [
-          "Начать работу ➔ Перерыв ➔ Закончить",
-          "Start work ➔ Break ➔ Finish work",
-          "Commencer ➔ Pause ➔ Finir",
-          "Iniziare ➔ Pausa ➔ Finire",
-          "Ξεκινώ ➔ Διάλειμμα ➔ Τελειώνω"
-        ],
-        [
-          "Пойти домой ➔ Отдохнуть",
-          "Go home ➔ Relax",
-          "Rentrer ➔ Se détendre",
-          "Tornare a casa ➔ Rilassarsi",
-          "Πάω σπίτι ➔ Χαλαρώνω"
-        ],
-        [
-          "Спать ≠ Проснуться",
-          "Sleep ≠ Wake up",
-          "Dormir ≠ Se réveiller",
-          "Dormire ≠ Svegliarsi",
-          "Κοιμάμαι ≠ Ξυπνώ"
-        ],
-        [
-          "Начать ≠ Остановить",
-          "Start ≠ Stop",
-          "Commencer ≠ Arrêter",
-          "Iniziare ≠ Fermare",
-          "Ξεκινώ ≠ Σταματώ"
-        ],
-        [
-          "Открыть ≠ Закрыть",
-          "Open ≠ Close",
-          "Ouvrir ≠ Fermer",
-          "Aprire ≠ Chiudere",
-          "Ανοίγω ≠ Κλείνω"
-        ],
-        [
-          "Чисто ≠ Грязно",
-          "Clean ≠ Dirty",
-          "Propre ≠ Sale",
-          "Pulito ≠ Sporco",
-          "Καθαρό ≠ Βρόμικο"
-        ],
-        [
-          "Сухо ≠ Мокро",
-          "Dry ≠ Wet",
-          "Sec ≠ Mouillé",
-          "Asciutto ≠ Bagnato",
-          "Στεγνό ≠ Βρεγμένο"
-        ],
-        [
-          "Дом ↔ Квартира",
-          "House ↔ Apartment",
-          "Maison ↔ Appartement",
-          "Casa ↔ Appartamento",
-          "Σπίτι ↔ Διαμέρισμα"
-        ],
-        [
-          "Дверь ➔ Гостиная ➔ Спальня",
-          "Door ➔ Living room ➔ Bedroom",
-          "Porte ➔ Salon ➔ Chambre",
-          "Porta ➔ Soggiorno ➔ Camera",
-          "Πόρτα ➔ Σαλόνι ➔ Κρεβατοκάμαρα"
-        ],
-        [
-          "Кухня ➔ Столовая",
-          "Kitchen ➔ Dining room",
-          "Cuisine ➔ Salle à manger",
-          "Cucina ➔ Sala da pranzo",
-          "Κουζίνα ➔ Τραπεζαρία"
-        ],
-        [
-          "Внутри ≠ Снаружи",
-          "Inside ≠ Outside",
-          "Dedans ≠ Dehors",
-          "Dentro ≠ Fuori",
-          "Μέσα ≠ Έξω"
-        ],
-        [
-          "Стол ↔ Стул",
-          "Table ↔ Chair",
-          "Table ↔ Chaise",
-          "Tavolo ↔ Sedia",
-          "Τραπέζι ↔ Καρέκλα"
-        ],
-        [
-          "Кровать ➔ Спать",
-          "Bed ➔ Sleep",
-          "Lit ➔ Dormir",
-          "Letto ➔ Dormire",
-          "Κρεβάτι ➔ Κοιμάμαι"
-        ],
-        [
-          "Ключ ➔ Замок",
-          "Key ➔ Lock",
-          "Clé ➔ Serrure",
-          "Chiave ➔ Serratura",
-          "Κλειδί ➔ Κλειδαριά"
-        ],
-        [
-          "Окно ↔ Дверь",
-          "Window ↔ Door",
-          "Fenêtre ↔ Porte",
-          "Finestra ↔ Porta",
-          "Παράθυρο ↔ Πόρτα"
-        ],
-        [
-          "Пол ≠ Потолок",
-          "Floor ≠ Ceiling",
-          "Sol ≠ Plafond",
-          "Pavimento ≠ Soffitto",
-          "Πάτωμα ≠ Ταβάνι"
-        ],
-        [
-          "Свет ≠ Темнота",
-          "Light ≠ Dark",
-          "Lumière ≠ Obscurité",
-          "Luce ≠ Buio",
-          "Φως ≠ Σκοτάδι"
-        ],
-        [
-          "Голодный ➔ Есть ➔ Сытый",
-          "Hungry ➔ Eat ➔ Full",
-          "Faim ➔ Manger ➔ Rassasié",
-          "Fame ➔ Mangiare ➔ Sazio",
-          "Πεινασμένος ➔ Τρώω ➔ Χορτάτος"
-        ],
-        [
-          "Завтрак ➔ Обед ➔ Ужин",
-          "Breakfast ➔ Lunch ➔ Dinner",
-          "Petit-déjeuner ➔ Déjeuner ➔ Dîner",
-          "Colazione ➔ Pranzo ➔ Cena",
-          "Πρωινό ➔ Μεσημεριανό ➔ Βραδινό"
-        ],
-        [
-          "Готовить ➔ Есть ➔ Мыть посуду",
-          "Cook ➔ Eat ➔ Wash dishes",
-          "Cuisiner ➔ Manger ➔ Faire la vaisselle",
-          "Cucinare ➔ Mangiare ➔ Lavare i piatti",
-          "Μαγειρεύω ➔ Τρώω ➔ Πλένω τα πιάτα"
-        ],
-        [
-          "Фрукт ↔ Овощ",
-          "Fruit ↔ Vegetable",
-          "Fruit ↔ Légume",
-          "Frutta ↔ Verdura",
-          "Φρούτο ↔ Λαχανικό"
-        ],
-        [
-          "Мясо ↔ Рыба",
-          "Meat ↔ Fish",
-          "Viande ↔ Poisson",
-          "Carne ↔ Pesce",
-          "Κρέας ↔ Ψάρι"
-        ],
-        [
-          "Горячий ≠ Холодный",
-          "Hot ≠ Cold",
-          "Chaud ≠ Froid",
-          "Caldo ≠ Freddo",
-          "Ζεστό ≠ Κρύο"
-        ],
-        [
-          "Соль ↔ Сахар",
-          "Salt ↔ Sugar",
-          "Sel ↔ Sucre",
-          "Sale ↔ Zucchero",
-          "Αλάτι ↔ Ζάχαρη"
-        ],
-        [
-          "Сладкий ≠ Кислый",
-          "Sweet ≠ Sour",
-          "Sucré ≠ Acide",
-          "Dolce ≠ Acido",
-          "Γλυκό ≠ Ξινό"
-        ],
-        [
-          "Кофе ↔ Чай",
-          "Coffee ↔ Tea",
-          "Café ↔ Thé",
-          "Caffè ↔ Tè",
-          "Καφές ↔ Τσάι"
-        ],
-        [
-          "Вино ↔ Пиво",
-          "Wine ↔ Beer",
-          "Vin ↔ Bière",
-          "Vino ↔ Birra",
-          "Κρασί ↔ Μπίρα"
-        ],
-        [
-          "Нужно ➔ Выбрать ➔ Купить",
-          "Need ➔ Choose ➔ Buy",
-          "Besoin ➔ Choisir ➔ Acheter",
-          "Bisogno ➔ Scegliere ➔ Comprare",
-          "Χρειάζομαι ➔ Διαλέγω ➔ Αγοράζω"
-        ],
-        [
-          "Супермаркет ➔ Рынок",
-          "Supermarket ➔ Market",
-          "Supermarché ➔ Marché",
-          "Supermercato ➔ Mercato",
-          "Σούπερ μάρκετ ➔ Αγορά"
-        ],
-        [
-          "Открыто ≠ Закрыто",
-          "Open ≠ Closed",
-          "Ouvert ≠ Fermé",
-          "Aperto ≠ Chiuso",
-          "Ανοιχτό ≠ Κλειστό"
-        ],
-        [
-          "Покупатель ↔ Продавец",
-          "Customer ↔ Seller",
-          "Client ↔ Vendeur",
-          "Cliente ↔ Venditore",
-          "Πελάτης ↔ Πωλητής"
-        ],
-        [
-          "Цена ↔ Скидка",
-          "Price ↔ Discount",
-          "Prix ↔ Remise",
-          "Prezzo ↔ Sconto",
-          "Τιμή ↔ Έκπτωση"
-        ],
-        [
-          "Дёшево ≠ Дорого",
-          "Cheap ≠ Expensive",
-          "Bon marché ≠ Cher",
-          "Economico ≠ Caro",
-          "Φθηνό ≠ Ακριβό"
-        ],
-        [
-          "Маленький ≠ Большой",
-          "Small ≠ Large",
-          "Petit ≠ Grand",
-          "Piccolo ≠ Grande",
-          "Μικρό ≠ Μεγάλο"
-        ],
-        [
-          "Карта ↔ Наличные",
-          "Card ↔ Cash",
-          "Carte ↔ Espèces",
-          "Carta ↔ Contanti",
-          "Κάρτα ↔ Μετρητά"
-        ],
-        [
-          "Купить ➔ Оплатить ➔ Забрать",
-          "Buy ➔ Pay ➔ Take home",
-          "Acheter ➔ Payer ➔ Emporter",
-          "Comprare ➔ Pagare ➔ Portare a casa",
-          "Αγοράζω ➔ Πληρώνω ➔ Παίρνω"
-        ],
-        [
-          "Заработать ➔ Накопить ➔ Потратить",
-          "Earn ➔ Save ➔ Spend",
-          "Gagner ➔ Économiser ➔ Dépenser",
-          "Guadagnare ➔ Risparmiare ➔ Spendere",
-          "Κερδίζω ➔ Αποταμιεύω ➔ Ξοδεύω"
-        ],
-        [
-          "Здесь ≠ Там",
-          "Here ≠ There",
-          "Ici ≠ Là",
-          "Qui ≠ Là",
-          "Εδώ ≠ Εκεί"
-        ],
-        [
-          "Близко ≠ Далеко",
-          "Near ≠ Far",
-          "Près ≠ Loin",
-          "Vicino ≠ Lontano",
-          "Κοντά ≠ Μακριά"
-        ],
-        [
-          "Налево ➔ Прямо ➔ Направо",
-          "Left ➔ Straight ➔ Right",
-          "Gauche ➔ Tout droit ➔ Droite",
-          "Sinistra ➔ Dritto ➔ Destra",
-          "Αριστερά ➔ Ευθεία ➔ Δεξιά"
-        ],
-        [
-          "Карта ➔ Место",
-          "Map ➔ Location",
-          "Carte ➔ Lieu",
-          "Mappa ➔ Luogo",
-          "Χάρτης ➔ Τοποθεσία"
-        ],
-        [
-          "Автобус ➔ Поезд ➔ Самолёт",
-          "Bus ➔ Train ➔ Plane",
-          "Bus ➔ Train ➔ Avion",
-          "Autobus ➔ Treno ➔ Aereo",
-          "Λεωφορείο ➔ Τρένο ➔ Αεροπλάνο"
-        ],
-        [
-          "Станция ➔ Платформа",
-          "Station ➔ Platform",
-          "Gare ➔ Quai",
-          "Stazione ➔ Binario",
-          "Σταθμός ➔ Αποβάθρα"
-        ],
-        [
-          "Билет ➔ Поездка",
-          "Ticket ➔ Journey",
-          "Billet ➔ Voyage",
-          "Biglietto ➔ Viaggio",
-          "Εισιτήριο ➔ Ταξίδι"
-        ],
-        [
-          "Приехать ≠ Уехать",
-          "Arrive ≠ Leave",
-          "Arriver ≠ Partir",
-          "Arrivare ≠ Partire",
-          "Φτάνω ≠ Φεύγω"
-        ],
-        [
-          "Город ≠ Деревня",
-          "City ≠ Village",
-          "Ville ≠ Village",
-          "Città ≠ Villaggio",
-          "Πόλη ≠ Χωριό"
-        ],
-        [
-          "Отель ↔ Хостел",
-          "Hotel ↔ Hostel",
-          "Hôtel ↔ Auberge",
-          "Hotel ↔ Ostello",
-          "Ξενοδοχείο ↔ Χόστελ"
-        ],
-        [
-          "Лицо ➔ Глаза ➔ Нос ➔ Рот",
-          "Face ➔ Eyes ➔ Nose ➔ Mouth",
-          "Visage ➔ Yeux ➔ Nez ➔ Bouche",
-          "Viso ➔ Occhi ➔ Naso ➔ Bocca",
-          "Πρόσωπο ➔ Μάτια ➔ Μύτη ➔ Στόμα"
-        ],
-        [
-          "Рука ➔ Пальцы",
-          "Hand ➔ Fingers",
-          "Main ➔ Doigts",
-          "Mano ➔ Dita",
-          "Χέρι ➔ Δάχτυλα"
-        ],
-        [
-          "Нога ➔ Пальцы ног",
-          "Foot ➔ Toes",
-          "Pied ➔ Orteils",
-          "Piede ➔ Dita dei piedi",
-          "Πόδι ➔ Δάχτυλα ποδιών"
-        ],
-        [
-          "Рука ↔ Нога",
-          "Arm ↔ Leg",
-          "Bras ↔ Jambe",
-          "Braccio ↔ Gamba",
-          "Χέρι ↔ Πόδι"
-        ],
-        [
-          "Здоровый ≠ Больной",
-          "Healthy ≠ Sick",
-          "Sain ≠ Malade",
-          "Sano ≠ Malato",
-          "Υγιής ≠ Άρρωστος"
-        ],
-        [
-          "Боль ➔ Лекарство",
-          "Pain ➔ Medicine",
-          "Douleur ➔ Médicament",
-          "Dolore ➔ Medicina",
-          "Πόνος ➔ Φάρμακο"
-        ],
-        [
-          "Жар ➔ Отдых ➔ Выздороветь",
-          "Fever ➔ Rest ➔ Recover",
-          "Fièvre ➔ Repos ➔ Guérir",
-          "Febbre ➔ Riposo ➔ Guarire",
-          "Πυρετός ➔ Ξεκούραση ➔ Γιατρεύομαι"
-        ],
-        [
-          "Врач ➔ Больница ➔ Аптека",
-          "Doctor ➔ Hospital ➔ Pharmacy",
-          "Médecin ➔ Hôpital ➔ Pharmacie",
-          "Medico ➔ Ospedale ➔ Farmacia",
-          "Γιατρός ➔ Νοσοκομείο ➔ Φαρμακείο"
-        ],
-        [
-          "Больной ➔ Врач ➔ Лекарство",
-          "Sick ➔ Doctor ➔ Medicine",
-          "Malade ➔ Médecin ➔ Médicament",
-          "Malato ➔ Medico ➔ Medicina",
-          "Άρρωστος ➔ Γιατρός ➔ Φάρμακο"
-        ],
-        [
-          "Мыть руки ➔ Вытирать руки",
-          "Wash hands ➔ Dry hands",
-          "Se laver les mains ➔ S’essuyer les mains",
-          "Lavarsi le mani ➔ Asciugarsi le mani",
-          "Πλένω τα χέρια ➔ Σκουπίζω τα χέρια"
-        ],
-        [
-          "Радостный ≠ Грустный",
-          "Happy ≠ Sad",
-          "Heureux ≠ Triste",
-          "Felice ≠ Triste",
-          "Χαρούμενος ≠ Λυπημένος"
-        ],
-        [
-          "Спокойный ≠ Злой",
-          "Calm ≠ Angry",
-          "Calme ≠ En colère",
-          "Calmo ≠ Arrabbiato",
-          "Ήρεμος ≠ Θυμωμένος"
-        ],
-        [
-          "Бодрствующий ≠ Спящий",
-          "Awake ≠ Asleep",
-          "Éveillé ≠ Endormi",
-          "Sveglio ≠ Addormentato",
-          "Ξύπνιος ≠ Κοιμισμένος"
-        ],
-        [
-          "Хорошо ≠ Плохо",
-          "Good ≠ Bad",
-          "Bien ≠ Mal",
-          "Bene ≠ Male",
-          "Καλά ≠ Άσχημα"
-        ],
-        [
-          "Легко ≠ Трудно",
-          "Easy ≠ Difficult",
-          "Facile ≠ Difficile",
-          "Facile ≠ Difficile",
-          "Εύκολο ≠ Δύσκολο"
-        ],
-        [
-          "Большой ≠ Маленький",
-          "Big ≠ Small",
-          "Grand ≠ Petit",
-          "Grande ≠ Piccolo",
-          "Μεγάλο ≠ Μικρό"
-        ],
-        [
-          "Низкий ≠ Высокий",
-          "Short ≠ Tall",
-          "Petit ≠ Grand",
-          "Basso ≠ Alto",
-          "Κοντός ≠ Ψηλός"
-        ],
-        [
-          "Полный ≠ Пустой",
-          "Full ≠ Empty",
-          "Plein ≠ Vide",
-          "Pieno ≠ Vuoto",
-          "Γεμάτο ≠ Άδειο"
-        ],
-        [
-          "Безопасно ≠ Опасно",
-          "Safe ≠ Dangerous",
-          "Sûr ≠ Dangereux",
-          "Sicuro ≠ Pericoloso",
-          "Ασφαλές ≠ Επικίνδυνο"
-        ],
-        [
-          "100 цепочек ➔ уровень A1",
-          "100 chains ➔ A1",
-          "100 chaînes ➔ niveau A1",
-          "100 catene ➔ livello A1",
-          "100 αλυσίδες ➔ επίπεδο A1"
-        ]
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Привет",
+            "До свидания"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Hello",
+            "Goodbye"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Bonjour",
+            "Au revoir"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Ciao",
+            "Arrivederci"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Γεια",
+            "Αντίο"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "↔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Пожалуйста",
+            "Спасибо"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Please",
+            "Thank you"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "S’il vous plaît",
+            "Merci"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Per favore",
+            "Grazie"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Παρακαλώ",
+            "Ευχαριστώ"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Да",
+            "Нет"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Oui",
+            "Non"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Sì",
+            "No"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Ναι",
+            "Όχι"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "↔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Спросить",
+            "Ответить"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Ask",
+            "Answer"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Demander",
+            "Répondre"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Chiedere",
+            "Rispondere"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Ρωτώ",
+            "Απαντώ"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "↔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Слушать",
+            "Говорить"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Listen",
+            "Speak"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Écouter",
+            "Parler"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Ascoltare",
+            "Parlare"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Ακούω",
+            "Μιλώ"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "↔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Читать",
+            "Писать"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Read",
+            "Write"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Lire",
+            "Écrire"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Leggere",
+            "Scrivere"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Διαβάζω",
+            "Γράφω"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Звонить",
+            "Говорить",
+            "Положить трубку"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Call",
+            "Talk",
+            "Hang up"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Appeler",
+            "Parler",
+            "Raccrocher"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Chiamare",
+            "Parlare",
+            "Riagganciare"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Καλώ",
+            "Μιλώ",
+            "Κλείνω"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Открыть",
+            "Набрать",
+            "Отправить"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Open",
+            "Type",
+            "Send"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Ouvrir",
+            "Écrire",
+            "Envoyer"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Aprire",
+            "Scrivere",
+            "Inviare"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Ανοίγω",
+            "Γράφω",
+            "Στέλνω"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Включить",
+            "Выключить"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Turn on",
+            "Turn off"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Allumer",
+            "Éteindre"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Accendere",
+            "Spegnere"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Ανάβω",
+            "Σβήνω"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔",
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Кто",
+            "Что",
+            "Где",
+            "Когда",
+            "Почему"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Who",
+            "What",
+            "Where",
+            "When",
+            "Why"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Qui",
+            "Quoi",
+            "Où",
+            "Quand",
+            "Pourquoi"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Chi",
+            "Cosa",
+            "Dove",
+            "Quando",
+            "Perché"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Ποιος",
+            "Τι",
+            "Πού",
+            "Πότε",
+            "Γιατί"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Я",
+            "Ты",
+            "Мы"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Me",
+            "You",
+            "Us"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Moi",
+            "Toi",
+            "Nous"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Io",
+            "Tu",
+            "Noi"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Εγώ",
+            "Εσύ",
+            "Εμείς"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Мальчик",
+            "Мужчина"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Boy",
+            "Man"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Garçon",
+            "Homme"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Ragazzo",
+            "Uomo"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Αγόρι",
+            "Άντρας"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Девочка",
+            "Женщина"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Girl",
+            "Woman"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Fille",
+            "Femme"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Ragazza",
+            "Donna"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Κορίτσι",
+            "Γυναίκα"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "↔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Мужчина",
+            "Женщина"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Man",
+            "Woman"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Homme",
+            "Femme"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Uomo",
+            "Donna"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Άντρας",
+            "Γυναίκα"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Младенец",
+            "Ребёнок",
+            "Взрослый"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Baby",
+            "Child",
+            "Adult"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Bébé",
+            "Enfant",
+            "Adulte"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Neonato",
+            "Bambino",
+            "Adulto"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Μωρό",
+            "Παιδί",
+            "Ενήλικας"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Молодой",
+            "Старый"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Young",
+            "Old"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Jeune",
+            "Vieux"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Giovane",
+            "Vecchio"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Νέος",
+            "Γέρος"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "↔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Муж",
+            "Жена"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Husband",
+            "Wife"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Mari",
+            "Femme"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Marito",
+            "Moglie"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Ο σύζυγος",
+            "Η σύζυγος"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "↔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Брат",
+            "Сестра"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Brother",
+            "Sister"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Frère",
+            "Sœur"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Fratello",
+            "Sorella"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Αδερφός",
+            "Αδερφή"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Бабушка и дедушка",
+            "Родители",
+            "Дети"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Grandparents",
+            "Parents",
+            "Children"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Grands-parents",
+            "Parents",
+            "Enfants"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Nonni",
+            "Genitori",
+            "Figli"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Παππούδες",
+            "Γονείς",
+            "Παιδιά"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Друг",
+            "Незнакомец"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Friend",
+            "Stranger"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Ami",
+            "Inconnu"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Amico",
+            "Sconosciuto"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Φίλος",
+            "Άγνωστος"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "До",
+            "Сейчас",
+            "После"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Before",
+            "Now",
+            "After"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Avant",
+            "Maintenant",
+            "Après"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Prima",
+            "Adesso",
+            "Dopo"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Πριν",
+            "Τώρα",
+            "Μετά"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Утро",
+            "День",
+            "Вечер",
+            "Ночь"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Morning",
+            "Afternoon",
+            "Evening",
+            "Night"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Matin",
+            "Après-midi",
+            "Soir",
+            "Nuit"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Mattina",
+            "Pomeriggio",
+            "Sera",
+            "Notte"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Πρωί",
+            "Απόγευμα",
+            "Βράδυ",
+            "Νύχτα"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Вчера",
+            "Сегодня",
+            "Завтра"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Yesterday",
+            "Today",
+            "Tomorrow"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Hier",
+            "Aujourd’hui",
+            "Demain"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Ieri",
+            "Oggi",
+            "Domani"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Χθες",
+            "Σήμερα",
+            "Αύριο"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Минута",
+            "Час",
+            "День"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Minute",
+            "Hour",
+            "Day"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Minute",
+            "Heure",
+            "Jour"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Minuto",
+            "Ora",
+            "Giorno"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Λεπτό",
+            "Ώρα",
+            "Μέρα"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Будни",
+            "Выходные"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Weekday",
+            "Weekend"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Jour de semaine",
+            "Week-end"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Giorno feriale",
+            "Fine settimana"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Καθημερινή",
+            "Σαββατοκύριακο"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Весна",
+            "Лето",
+            "Осень",
+            "Зима"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Spring",
+            "Summer",
+            "Autumn",
+            "Winter"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Printemps",
+            "Été",
+            "Automne",
+            "Hiver"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Primavera",
+            "Estate",
+            "Autunno",
+            "Inverno"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Άνοιξη",
+            "Καλοκαίρι",
+            "Φθινόπωρο",
+            "Χειμώνας"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Прошлое",
+            "Настоящее",
+            "Будущее"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Past",
+            "Present",
+            "Future"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Passé",
+            "Présent",
+            "Futur"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Passato",
+            "Presente",
+            "Futuro"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Παρελθόν",
+            "Παρόν",
+            "Μέλλον"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Первый",
+            "Потом",
+            "Последний"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "First",
+            "Next",
+            "Last"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Premier",
+            "Ensuite",
+            "Dernier"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Primo",
+            "Poi",
+            "Ultimo"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Πρώτος",
+            "Έπειτα",
+            "Τελευταίος"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Медленно",
+            "Обычно",
+            "Быстро"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Slow",
+            "Normal",
+            "Fast"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Lent",
+            "Normal",
+            "Rapide"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Lento",
+            "Normale",
+            "Veloce"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Αργά",
+            "Κανονικά",
+            "Γρήγορα"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Всегда",
+            "Иногда",
+            "Никогда"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Always",
+            "Sometimes",
+            "Never"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Toujours",
+            "Parfois",
+            "Jamais"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Sempre",
+            "A volte",
+            "Mai"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Πάντα",
+            "Μερικές φορές",
+            "Ποτέ"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Проснуться",
+            "Встать"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Wake up",
+            "Get up"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Se réveiller",
+            "Se lever"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Svegliarsi",
+            "Alzarsi"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Ξυπνώ",
+            "Σηκώνομαι"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Мыться",
+            "Чистить зубы"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Wash",
+            "Brush teeth"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Se laver",
+            "Se brosser les dents"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Lavarsi",
+            "Lavarsi i denti"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Πλένομαι",
+            "Βουρτσίζω τα δόντια"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Надеть",
+            "Снять"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Put on",
+            "Take off"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Mettre",
+            "Enlever"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Indossare",
+            "Togliere"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Φοράω",
+            "Βγάζω"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Начать работу",
+            "Перерыв",
+            "Закончить"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Start work",
+            "Break",
+            "Finish work"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Commencer",
+            "Pause",
+            "Finir"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Iniziare",
+            "Pausa",
+            "Finire"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Ξεκινώ",
+            "Διάλειμμα",
+            "Τελειώνω"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Пойти домой",
+            "Отдохнуть"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Go home",
+            "Relax"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Rentrer",
+            "Se détendre"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Tornare a casa",
+            "Rilassarsi"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Πάω σπίτι",
+            "Χαλαρώνω"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Спать",
+            "Проснуться"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Sleep",
+            "Wake up"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Dormir",
+            "Se réveiller"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Dormire",
+            "Svegliarsi"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Κοιμάμαι",
+            "Ξυπνώ"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Начать",
+            "Остановить"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Start",
+            "Stop"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Commencer",
+            "Arrêter"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Iniziare",
+            "Fermare"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Ξεκινώ",
+            "Σταματώ"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Открыть",
+            "Закрыть"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Open",
+            "Close"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Ouvrir",
+            "Fermer"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Aprire",
+            "Chiudere"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Ανοίγω",
+            "Κλείνω"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Чисто",
+            "Грязно"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Clean",
+            "Dirty"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Propre",
+            "Sale"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Pulito",
+            "Sporco"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Καθαρό",
+            "Βρόμικο"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Сухо",
+            "Мокро"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Dry",
+            "Wet"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Sec",
+            "Mouillé"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Asciutto",
+            "Bagnato"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Στεγνό",
+            "Βρεγμένο"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "↔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Дом",
+            "Квартира"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "House",
+            "Apartment"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Maison",
+            "Appartement"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Casa",
+            "Appartamento"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Σπίτι",
+            "Διαμέρισμα"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Дверь",
+            "Гостиная",
+            "Спальня"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Door",
+            "Living room",
+            "Bedroom"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Porte",
+            "Salon",
+            "Chambre"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Porta",
+            "Soggiorno",
+            "Camera"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Πόρτα",
+            "Σαλόνι",
+            "Κρεβατοκάμαρα"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Кухня",
+            "Столовая"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Kitchen",
+            "Dining room"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Cuisine",
+            "Salle à manger"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Cucina",
+            "Sala da pranzo"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Κουζίνα",
+            "Τραπεζαρία"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Внутри",
+            "Снаружи"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Inside",
+            "Outside"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Dedans",
+            "Dehors"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Dentro",
+            "Fuori"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Μέσα",
+            "Έξω"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "↔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Стол",
+            "Стул"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Table",
+            "Chair"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Table",
+            "Chaise"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Tavolo",
+            "Sedia"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Τραπέζι",
+            "Καρέκλα"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Кровать",
+            "Спать"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Bed",
+            "Sleep"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Lit",
+            "Dormir"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Letto",
+            "Dormire"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Κρεβάτι",
+            "Κοιμάμαι"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Ключ",
+            "Замок"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Key",
+            "Lock"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Clé",
+            "Serrure"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Chiave",
+            "Serratura"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Κλειδί",
+            "Κλειδαριά"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "↔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Окно",
+            "Дверь"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Window",
+            "Door"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Fenêtre",
+            "Porte"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Finestra",
+            "Porta"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Παράθυρο",
+            "Πόρτα"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Пол",
+            "Потолок"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Floor",
+            "Ceiling"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Sol",
+            "Plafond"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Pavimento",
+            "Soffitto"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Πάτωμα",
+            "Ταβάνι"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Свет",
+            "Темнота"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Light",
+            "Dark"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Lumière",
+            "Obscurité"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Luce",
+            "Buio"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Φως",
+            "Σκοτάδι"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Голодный",
+            "Есть",
+            "Сытый"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Hungry",
+            "Eat",
+            "Full"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Faim",
+            "Manger",
+            "Rassasié"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Fame",
+            "Mangiare",
+            "Sazio"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Πεινασμένος",
+            "Τρώω",
+            "Χορτάτος"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Завтрак",
+            "Обед",
+            "Ужин"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Breakfast",
+            "Lunch",
+            "Dinner"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Petit-déjeuner",
+            "Déjeuner",
+            "Dîner"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Colazione",
+            "Pranzo",
+            "Cena"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Πρωινό",
+            "Μεσημεριανό",
+            "Βραδινό"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Готовить",
+            "Есть",
+            "Мыть посуду"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Cook",
+            "Eat",
+            "Wash dishes"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Cuisiner",
+            "Manger",
+            "Faire la vaisselle"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Cucinare",
+            "Mangiare",
+            "Lavare i piatti"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Μαγειρεύω",
+            "Τρώω",
+            "Πλένω τα πιάτα"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "↔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Фрукт",
+            "Овощ"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Fruit",
+            "Vegetable"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Fruit",
+            "Légume"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Frutta",
+            "Verdura"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Φρούτο",
+            "Λαχανικό"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "↔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Мясо",
+            "Рыба"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Meat",
+            "Fish"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Viande",
+            "Poisson"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Carne",
+            "Pesce"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Κρέας",
+            "Ψάρι"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Горячий",
+            "Холодный"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Hot",
+            "Cold"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Chaud",
+            "Froid"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Caldo",
+            "Freddo"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Ζεστό",
+            "Κρύο"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "↔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Соль",
+            "Сахар"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Salt",
+            "Sugar"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Sel",
+            "Sucre"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Sale",
+            "Zucchero"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Αλάτι",
+            "Ζάχαρη"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Сладкий",
+            "Кислый"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Sweet",
+            "Sour"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Sucré",
+            "Acide"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Dolce",
+            "Acido"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Γλυκό",
+            "Ξινό"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "↔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Кофе",
+            "Чай"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Coffee",
+            "Tea"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Café",
+            "Thé"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Caffè",
+            "Tè"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Καφές",
+            "Τσάι"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "↔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Вино",
+            "Пиво"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Wine",
+            "Beer"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Vin",
+            "Bière"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Vino",
+            "Birra"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Κρασί",
+            "Μπίρα"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Нужно",
+            "Выбрать",
+            "Купить"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Need",
+            "Choose",
+            "Buy"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Besoin",
+            "Choisir",
+            "Acheter"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Bisogno",
+            "Scegliere",
+            "Comprare"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Χρειάζομαι",
+            "Διαλέγω",
+            "Αγοράζω"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Супермаркет",
+            "Рынок"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Supermarket",
+            "Market"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Supermarché",
+            "Marché"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Supermercato",
+            "Mercato"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Σούπερ μάρκετ",
+            "Αγορά"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Открыто",
+            "Закрыто"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Open",
+            "Closed"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Ouvert",
+            "Fermé"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Aperto",
+            "Chiuso"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Ανοιχτό",
+            "Κλειστό"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "↔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Покупатель",
+            "Продавец"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Customer",
+            "Seller"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Client",
+            "Vendeur"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Cliente",
+            "Venditore"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Πελάτης",
+            "Πωλητής"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "↔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Цена",
+            "Скидка"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Price",
+            "Discount"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Prix",
+            "Remise"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Prezzo",
+            "Sconto"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Τιμή",
+            "Έκπτωση"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Дёшево",
+            "Дорого"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Cheap",
+            "Expensive"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Bon marché",
+            "Cher"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Economico",
+            "Caro"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Φθηνό",
+            "Ακριβό"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Маленький",
+            "Большой"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Small",
+            "Large"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Petit",
+            "Grand"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Piccolo",
+            "Grande"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Μικρό",
+            "Μεγάλο"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "↔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Карта",
+            "Наличные"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Card",
+            "Cash"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Carte",
+            "Espèces"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Carta",
+            "Contanti"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Κάρτα",
+            "Μετρητά"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Купить",
+            "Оплатить",
+            "Забрать"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Buy",
+            "Pay",
+            "Take home"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Acheter",
+            "Payer",
+            "Emporter"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Comprare",
+            "Pagare",
+            "Portare a casa"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Αγοράζω",
+            "Πληρώνω",
+            "Παίρνω"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Заработать",
+            "Накопить",
+            "Потратить"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Earn",
+            "Save",
+            "Spend"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Gagner",
+            "Économiser",
+            "Dépenser"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Guadagnare",
+            "Risparmiare",
+            "Spendere"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Κερδίζω",
+            "Αποταμιεύω",
+            "Ξοδεύω"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Здесь",
+            "Там"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Here",
+            "There"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Ici",
+            "Là"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Qui",
+            "Là"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Εδώ",
+            "Εκεί"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Близко",
+            "Далеко"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Near",
+            "Far"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Près",
+            "Loin"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Vicino",
+            "Lontano"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Κοντά",
+            "Μακριά"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Налево",
+            "Прямо",
+            "Направо"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Left",
+            "Straight",
+            "Right"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Gauche",
+            "Tout droit",
+            "Droite"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Sinistra",
+            "Dritto",
+            "Destra"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Αριστερά",
+            "Ευθεία",
+            "Δεξιά"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Карта",
+            "Место"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Map",
+            "Location"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Carte",
+            "Lieu"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Mappa",
+            "Luogo"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Χάρτης",
+            "Τοποθεσία"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Автобус",
+            "Поезд",
+            "Самолёт"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Bus",
+            "Train",
+            "Plane"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Bus",
+            "Train",
+            "Avion"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Autobus",
+            "Treno",
+            "Aereo"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Λεωφορείο",
+            "Τρένο",
+            "Αεροπλάνο"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Станция",
+            "Платформа"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Station",
+            "Platform"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Gare",
+            "Quai"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Stazione",
+            "Binario"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Σταθμός",
+            "Αποβάθρα"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Билет",
+            "Поездка"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Ticket",
+            "Journey"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Billet",
+            "Voyage"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Biglietto",
+            "Viaggio"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Εισιτήριο",
+            "Ταξίδι"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Приехать",
+            "Уехать"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Arrive",
+            "Leave"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Arriver",
+            "Partir"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Arrivare",
+            "Partire"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Φτάνω",
+            "Φεύγω"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Город",
+            "Деревня"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "City",
+            "Village"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Ville",
+            "Village"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Città",
+            "Villaggio"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Πόλη",
+            "Χωριό"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "↔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Отель",
+            "Хостел"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Hotel",
+            "Hostel"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Hôtel",
+            "Auberge"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Hotel",
+            "Ostello"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Ξενοδοχείο",
+            "Χόστελ"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Лицо",
+            "Глаза",
+            "Нос",
+            "Рот"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Face",
+            "Eyes",
+            "Nose",
+            "Mouth"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Visage",
+            "Yeux",
+            "Nez",
+            "Bouche"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Viso",
+            "Occhi",
+            "Naso",
+            "Bocca"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Πρόσωπο",
+            "Μάτια",
+            "Μύτη",
+            "Στόμα"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Рука",
+            "Пальцы"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Hand",
+            "Fingers"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Main",
+            "Doigts"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Mano",
+            "Dita"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Χέρι",
+            "Δάχτυλα"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Нога",
+            "Пальцы ног"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Foot",
+            "Toes"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Pied",
+            "Orteils"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Piede",
+            "Dita dei piedi"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Πόδι",
+            "Δάχτυλα ποδιών"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "↔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Рука",
+            "Нога"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Arm",
+            "Leg"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Bras",
+            "Jambe"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Braccio",
+            "Gamba"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Χέρι",
+            "Πόδι"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Здоровый",
+            "Больной"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Healthy",
+            "Sick"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Sain",
+            "Malade"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Sano",
+            "Malato"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Υγιής",
+            "Άρρωστος"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Боль",
+            "Лекарство"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Pain",
+            "Medicine"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Douleur",
+            "Médicament"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Dolore",
+            "Medicina"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Πόνος",
+            "Φάρμακο"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Жар",
+            "Отдых",
+            "Выздороветь"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Fever",
+            "Rest",
+            "Recover"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Fièvre",
+            "Repos",
+            "Guérir"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Febbre",
+            "Riposo",
+            "Guarire"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Πυρετός",
+            "Ξεκούραση",
+            "Γιατρεύομαι"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Врач",
+            "Больница",
+            "Аптека"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Doctor",
+            "Hospital",
+            "Pharmacy"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Médecin",
+            "Hôpital",
+            "Pharmacie"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Medico",
+            "Ospedale",
+            "Farmacia"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Γιατρός",
+            "Νοσοκομείο",
+            "Φαρμακείο"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔",
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Больной",
+            "Врач",
+            "Лекарство"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Sick",
+            "Doctor",
+            "Medicine"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Malade",
+            "Médecin",
+            "Médicament"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Malato",
+            "Medico",
+            "Medicina"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Άρρωστος",
+            "Γιατρός",
+            "Φάρμακο"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Мыть руки",
+            "Вытирать руки"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Wash hands",
+            "Dry hands"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Se laver les mains",
+            "S’essuyer les mains"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Lavarsi le mani",
+            "Asciugarsi le mani"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Πλένω τα χέρια",
+            "Σκουπίζω τα χέρια"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Радостный",
+            "Грустный"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Happy",
+            "Sad"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Heureux",
+            "Triste"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Felice",
+            "Triste"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Χαρούμενος",
+            "Λυπημένος"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Спокойный",
+            "Злой"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Calm",
+            "Angry"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Calme",
+            "En colère"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Calmo",
+            "Arrabbiato"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Ήρεμος",
+            "Θυμωμένος"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Бодрствующий",
+            "Спящий"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Awake",
+            "Asleep"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Éveillé",
+            "Endormi"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Sveglio",
+            "Addormentato"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Ξύπνιος",
+            "Κοιμισμένος"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Хорошо",
+            "Плохо"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Good",
+            "Bad"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Bien",
+            "Mal"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Bene",
+            "Male"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Καλά",
+            "Άσχημα"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Легко",
+            "Трудно"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Easy",
+            "Difficult"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Facile",
+            "Difficile"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Facile",
+            "Difficile"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Εύκολο",
+            "Δύσκολο"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Большой",
+            "Маленький"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Big",
+            "Small"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Grand",
+            "Petit"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Grande",
+            "Piccolo"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Μεγάλο",
+            "Μικρό"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Низкий",
+            "Высокий"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Short",
+            "Tall"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Petit",
+            "Grand"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Basso",
+            "Alto"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Κοντός",
+            "Ψηλός"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Полный",
+            "Пустой"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Full",
+            "Empty"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Plein",
+            "Vide"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Pieno",
+            "Vuoto"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Γεμάτο",
+            "Άδειο"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "≠"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "Безопасно",
+            "Опасно"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "Safe",
+            "Dangerous"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "Sûr",
+            "Dangereux"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "Sicuro",
+            "Pericoloso"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "Ασφαλές",
+            "Επικίνδυνο"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word-chain",
+      "inline": true,
+      "relations": [
+        "➔"
+      ],
+      "languages": [
+        {
+          "code": "RU",
+          "label": "Русский",
+          "words": [
+            "100 цепочек",
+            "уровень A1"
+          ]
+        },
+        {
+          "code": "EN",
+          "label": "Англ.",
+          "words": [
+            "100 chains",
+            "A1"
+          ]
+        },
+        {
+          "code": "FR",
+          "label": "Франц.",
+          "words": [
+            "100 chaînes",
+            "niveau A1"
+          ]
+        },
+        {
+          "code": "IT",
+          "label": "Итал.",
+          "words": [
+            "100 catene",
+            "livello A1"
+          ]
+        },
+        {
+          "code": "EL",
+          "label": "Греч.",
+          "words": [
+            "100 αλυσίδες",
+            "επίπεδο A1"
+          ]
+        }
       ]
     }
   ],

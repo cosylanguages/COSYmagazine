@@ -383,7 +383,12 @@
                        // A recipe is one page with two sides; splitting it would put the
                        // origin column and its translation on different sheets. It is
                        // scaled to fit instead (fitToPage).
-                       !node.classList.contains('recipe')) {
+                       !node.classList.contains('recipe') &&
+                       // A verb fan is one diagram: its header and its wires must stay on
+                       // the same sheet, so it is scaled to fit rather than split.
+                       !node.classList.contains('verb-fan') &&
+                       // A word chain is one five-language unit: keep its rows together.
+                       !node.classList.contains('word-chain')) {
                 // A wrapper (card, section, callout): flow its children over the pages
                 const kids = Array.from(node.children).filter(k => k.tagName.toLowerCase() !== 'script' && k.tagName.toLowerCase() !== 'style');
                 const INLINE = ['span', 'a', 'strong', 'em', 'b', 'i', 'mark', 'code', 'small', 'sup', 'sub', 'br', 'img', 'svg', 'label', 'button', 'input', 'audio', 'select', 'u', 's', 'abbr', 'cite', 'time'];

@@ -166,6 +166,67 @@
       "text": "<section id=\"page-2\" class=\"gazette-page-spread\" aria-labelledby=\"page-2-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-2-heading\" class=\"editorial-heading\">BE — The little verb that does almost everything </h2>"
     },
     {
+      "type": "verb-fan",
+      "verb": "Be",
+      "translations": [
+        {
+          "code": "FR",
+          "word": "être"
+        },
+        {
+          "code": "IT",
+          "word": "essere"
+        },
+        {
+          "code": "EL",
+          "word": "είμαι"
+        },
+        {
+          "code": "RU",
+          "word": "быть"
+        }
+      ],
+      "items": [
+        {
+          "label": "name",
+          "example": "I’m Maya."
+        },
+        {
+          "label": "age",
+          "example": "I’m 20 years old."
+        },
+        {
+          "label": "job",
+          "example": "I’m a teacher."
+        },
+        {
+          "label": "nationality",
+          "example": "I’m French."
+        },
+        {
+          "label": "character",
+          "example": "She’s kind and funny."
+        },
+        {
+          "label": "feelings",
+          "example": "We’re hungry."
+        },
+        {
+          "label": "place",
+          "example": "I’m at home."
+        },
+        {
+          "label": "time",
+          "example": "It’s 11 o’clock."
+        },
+        {
+          "label": "fixed phrases",
+          "example": "You’re right."
+        }
+      ],
+      "say": "Be: être, essere, είμαι, быть. It gives a name, an age, a job, a nationality, a character, a feeling, a place, a time and a fixed phrase."
+    },
+    {
       "type": "paragraph",
       "text": "🗺 <strong>Your learning route</strong> &nbsp; <span aria-label=\"Level A1 Beginner\">🟢</span> <strong>A1 · Start here:</strong> identity, age, feelings, descriptions, place, time. &nbsp; <span aria-label=\"Level A1-A2 Intermediate\">🔵</span> <strong>A1–A2 · Build confidence:</strong> negatives, questions, possession, <em>there is/are</em>, everyday expressions. &nbsp; <span aria-label=\"Level A2+ Advanced\">🟣</span> <strong>A2+ · One step further:</strong> <em>be</em> as a helping verb. Keep this page as a reference—you do not need to memorise everything at once."
     },
@@ -488,6 +549,59 @@
       "text": "<section id=\"page-3\" class=\"gazette-page-spread\" aria-labelledby=\"page-3-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-3-heading\" class=\"editorial-heading\">Verb 2 — \"To Have\" (have / has)</h2>"
     },
     {
+      "type": "verb-fan",
+      "verb": "Have",
+      "translations": [
+        {
+          "code": "FR",
+          "word": "avoir"
+        },
+        {
+          "code": "IT",
+          "word": "avere"
+        },
+        {
+          "code": "EL",
+          "word": "έχω"
+        },
+        {
+          "code": "RU",
+          "word": "иметь"
+        }
+      ],
+      "items": [
+        {
+          "label": "possessions",
+          "example": "I have a car."
+        },
+        {
+          "label": "family",
+          "example": "She has a sister."
+        },
+        {
+          "label": "features",
+          "example": "He has blue eyes."
+        },
+        {
+          "label": "problems",
+          "example": "I have a headache."
+        },
+        {
+          "label": "time",
+          "example": "We have a meeting."
+        },
+        {
+          "label": "meals",
+          "example": "I have breakfast."
+        },
+        {
+          "label": "routines",
+          "example": "She has a shower."
+        }
+      ],
+      "say": "Have: avoir, avere, έχω, иметь. It gives possessions, family, features, problems, time, meals and routines."
+    },
+    {
       "type": "paragraph",
       "text": "The verb <strong>to have</strong> is one of the most essential verbs in English. At A1 level, you use it to talk about possessions, family, physical characteristics, food and drink, daily activities, and health conditions."
     },
@@ -655,6 +769,51 @@
       "text": "<section id=\"page-4\" class=\"gazette-page-spread\" aria-labelledby=\"page-4-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-4-heading\" class=\"editorial-heading\">Verb 3 — \"To Think\"</h2>"
     },
     {
+      "type": "verb-fan",
+      "verb": "Think",
+      "translations": [
+        {
+          "code": "FR",
+          "word": "penser"
+        },
+        {
+          "code": "IT",
+          "word": "pensare"
+        },
+        {
+          "code": "EL",
+          "word": "σκέφτομαι"
+        },
+        {
+          "code": "RU",
+          "word": "думать"
+        }
+      ],
+      "items": [
+        {
+          "label": "opinion",
+          "example": "I think it’s good."
+        },
+        {
+          "label": "about",
+          "example": "I’m thinking about it."
+        },
+        {
+          "label": "of",
+          "example": "What do you think of it?"
+        },
+        {
+          "label": "that",
+          "example": "I think that she’s right."
+        },
+        {
+          "label": "so",
+          "example": "I think so."
+        }
+      ],
+      "say": "Think: penser, pensare, σκέφτομαι, думать. It gives an opinion, a thought about something, an opinion of something, a that-clause and a short answer."
+    },
+    {
       "type": "paragraph",
       "text": "<strong>To Think</strong> allows you to express your opinion, share your thoughts, and ask others for their view."
     },
@@ -743,6 +902,55 @@
     {
       "type": "paragraph",
       "text": "<section id=\"page-5\" class=\"gazette-page-spread\" aria-labelledby=\"page-5-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-5-heading\" class=\"editorial-heading\">Verb 4 — \"To Know\"</h2>"
+    },
+    {
+      "type": "verb-fan",
+      "verb": "Know",
+      "translations": [
+        {
+          "code": "FR",
+          "word": "savoir"
+        },
+        {
+          "code": "IT",
+          "word": "sapere"
+        },
+        {
+          "code": "EL",
+          "word": "ξέρω"
+        },
+        {
+          "code": "RU",
+          "word": "знать"
+        }
+      ],
+      "items": [
+        {
+          "label": "facts",
+          "example": "I know the answer."
+        },
+        {
+          "label": "people",
+          "example": "I know Anna."
+        },
+        {
+          "label": "places",
+          "example": "I know this city."
+        },
+        {
+          "label": "how to",
+          "example": "I know how to swim."
+        },
+        {
+          "label": "that",
+          "example": "I know that you’re tired."
+        },
+        {
+          "label": "phrases",
+          "example": "Let me know."
+        }
+      ],
+      "say": "Know: savoir, sapere, ξέρω, знать. It gives facts, people, places, skills, a that-clause and everyday phrases."
     },
     {
       "type": "paragraph",
@@ -906,6 +1114,51 @@
       "text": "<section id=\"page-6\" class=\"gazette-page-spread\" aria-labelledby=\"page-6-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-6-heading\" class=\"editorial-heading\">Verb 5 — \"To Like\" <span aria-label=\"Love Emoji\">❤</span></h2>"
     },
     {
+      "type": "verb-fan",
+      "verb": "Like",
+      "translations": [
+        {
+          "code": "FR",
+          "word": "aimer"
+        },
+        {
+          "code": "IT",
+          "word": "amare"
+        },
+        {
+          "code": "EL",
+          "word": "αγαπώ"
+        },
+        {
+          "code": "RU",
+          "word": "любить"
+        }
+      ],
+      "items": [
+        {
+          "label": "things",
+          "example": "I like coffee."
+        },
+        {
+          "label": "activities",
+          "example": "I like swimming."
+        },
+        {
+          "label": "habits",
+          "example": "I like to read."
+        },
+        {
+          "label": "love",
+          "example": "I love my family."
+        },
+        {
+          "label": "dislike",
+          "example": "I don’t like noise."
+        }
+      ],
+      "say": "Like: aimer, amare, αγαπώ, любить. It gives things, activities, habits, love and dislike."
+    },
+    {
       "type": "paragraph",
       "text": "After learning <em>to be</em>, <em>to have</em>, <em>to think</em>, and <em>to know</em>, let's master <strong>to like</strong>! This is a very useful verb for talking about things you enjoy, your hobbies, food, music, people, and preferences."
     },
@@ -1023,6 +1276,51 @@
       "text": "<section id=\"page-7\" class=\"gazette-page-spread\" aria-labelledby=\"page-7-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-7-heading\" class=\"editorial-heading\">Verb 6 — \"To Want / Would Like\"</h2>"
     },
     {
+      "type": "verb-fan",
+      "verb": "Want / Would like",
+      "translations": [
+        {
+          "code": "FR",
+          "word": "vouloir"
+        },
+        {
+          "code": "IT",
+          "word": "volere"
+        },
+        {
+          "code": "EL",
+          "word": "θέλω"
+        },
+        {
+          "code": "RU",
+          "word": "хотеть"
+        }
+      ],
+      "items": [
+        {
+          "label": "things",
+          "example": "I want water."
+        },
+        {
+          "label": "actions",
+          "example": "I want to go."
+        },
+        {
+          "label": "people",
+          "example": "I want you to come."
+        },
+        {
+          "label": "polite",
+          "example": "I’d like a coffee."
+        },
+        {
+          "label": "offers",
+          "example": "Would you like tea?"
+        }
+      ],
+      "say": "Want and would like: vouloir, volere, θέλω, хотеть. They give things, actions, people, polite requests and offers."
+    },
+    {
       "type": "paragraph",
       "text": "<strong>To Want</strong> and <strong>Would Like</strong> express desires, intentions, and polite requests."
     },
@@ -1118,6 +1416,55 @@
       "text": "<section id=\"page-8\" class=\"gazette-page-spread\" aria-labelledby=\"page-8-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-8-heading\" class=\"editorial-heading\">Verb 7 — \"To Work / Study / Learn\"</h2>"
     },
     {
+      "type": "verb-fan",
+      "verb": "Work / Study / Learn",
+      "translations": [
+        {
+          "code": "FR",
+          "word": "travailler"
+        },
+        {
+          "code": "IT",
+          "word": "lavorare"
+        },
+        {
+          "code": "EL",
+          "word": "δουλεύω"
+        },
+        {
+          "code": "RU",
+          "word": "работать"
+        }
+      ],
+      "items": [
+        {
+          "label": "work",
+          "example": "I work in an office."
+        },
+        {
+          "label": "place",
+          "example": "He works at a bank."
+        },
+        {
+          "label": "study",
+          "example": "She studies medicine."
+        },
+        {
+          "label": "learn",
+          "example": "I learn English."
+        },
+        {
+          "label": "purpose",
+          "example": "I study to be a doctor."
+        },
+        {
+          "label": "skills",
+          "example": "Children learn to swim."
+        }
+      ],
+      "say": "Work, study, learn: travailler, lavorare, δουλεύω, работать. They give a job, a place of work, study, learning, a purpose and a skill."
+    },
+    {
       "type": "paragraph",
       "text": "<strong>To Work</strong>, <strong>To Study</strong>, and <strong>To Learn</strong> are your core verbs for everyday occupations, education, and acquiring new skills."
     },
@@ -1211,6 +1558,55 @@
     {
       "type": "paragraph",
       "text": "<section id=\"page-9\" class=\"gazette-page-spread\" aria-labelledby=\"page-9-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-9-heading\" class=\"editorial-heading\">Verb 8 — \"To Go / Be Going To\"</h2>"
+    },
+    {
+      "type": "verb-fan",
+      "verb": "Go",
+      "translations": [
+        {
+          "code": "FR",
+          "word": "aller"
+        },
+        {
+          "code": "IT",
+          "word": "andare"
+        },
+        {
+          "code": "EL",
+          "word": "πηγαίνω"
+        },
+        {
+          "code": "RU",
+          "word": "идти"
+        }
+      ],
+      "items": [
+        {
+          "label": "places",
+          "example": "I go to school."
+        },
+        {
+          "label": "home",
+          "example": "I go home at six."
+        },
+        {
+          "label": "transport",
+          "example": "I go by bus."
+        },
+        {
+          "label": "activities",
+          "example": "We go shopping."
+        },
+        {
+          "label": "plans",
+          "example": "I’m going to eat."
+        },
+        {
+          "label": "invitations",
+          "example": "Let’s go out."
+        }
+      ],
+      "say": "Go: aller, andare, πηγαίνω, идти. It gives places, home, transport, activities, plans and invitations."
     },
     {
       "type": "paragraph",
@@ -1320,6 +1716,51 @@
       "text": "<section id=\"page-10\" class=\"gazette-page-spread\" aria-labelledby=\"page-10-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-10-heading\" class=\"editorial-heading\">Verb 9 — \"To Can\" (Modal Verb)</h2>"
     },
     {
+      "type": "verb-fan",
+      "verb": "Can",
+      "translations": [
+        {
+          "code": "FR",
+          "word": "pouvoir"
+        },
+        {
+          "code": "IT",
+          "word": "potere"
+        },
+        {
+          "code": "EL",
+          "word": "μπορώ"
+        },
+        {
+          "code": "RU",
+          "word": "мочь"
+        }
+      ],
+      "items": [
+        {
+          "label": "ability",
+          "example": "I can swim."
+        },
+        {
+          "label": "permission",
+          "example": "Can I sit here?"
+        },
+        {
+          "label": "requests",
+          "example": "Can you help me?"
+        },
+        {
+          "label": "senses",
+          "example": "I can see the sea."
+        },
+        {
+          "label": "polite",
+          "example": "Could you help me?"
+        }
+      ],
+      "say": "Can: pouvoir, potere, μπορώ, мочь. It gives ability, permission, requests, senses and a polite request."
+    },
+    {
       "type": "paragraph",
       "text": "<strong>Can</strong> is a modal verb expressing ability, permission, and polite requests."
     },
@@ -1411,6 +1852,55 @@
     {
       "type": "paragraph",
       "text": "<section id=\"page-11\" class=\"gazette-page-spread\" aria-labelledby=\"page-11-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-11-heading\" class=\"editorial-heading\">Verb 10 — \"To Eat / Drink\"</h2>"
+    },
+    {
+      "type": "verb-fan",
+      "verb": "Eat / Drink",
+      "translations": [
+        {
+          "code": "FR",
+          "word": "manger"
+        },
+        {
+          "code": "IT",
+          "word": "mangiare"
+        },
+        {
+          "code": "EL",
+          "word": "τρώω"
+        },
+        {
+          "code": "RU",
+          "word": "есть"
+        }
+      ],
+      "items": [
+        {
+          "label": "food",
+          "example": "I eat fruit."
+        },
+        {
+          "label": "drinks",
+          "example": "I drink water."
+        },
+        {
+          "label": "meals",
+          "example": "We eat at eight."
+        },
+        {
+          "label": "out",
+          "example": "Let’s eat out."
+        },
+        {
+          "label": "offers",
+          "example": "Would you like a drink?"
+        },
+        {
+          "label": "toasts",
+          "example": "Enjoy your meal!"
+        }
+      ],
+      "say": "Eat and drink: manger, mangiare, τρώω, есть. They give food, drinks, meals, eating out, offers and a toast."
     },
     {
       "type": "paragraph",

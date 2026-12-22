@@ -170,6 +170,107 @@ const MARGINALIA_KINDS = [
   ['issue-answer', /issue answer|answer of the issue|réponse du numéro|ответ номера|respuesta del número|risposta del numero|antwort des heftes/i]
 ];
 
+// The verb fan is the hand-drawn mind map from the printed guide: the verb sits at
+// the top right, and one curved wire fans out to each of its everyday jobs. The wires
+// are drawn in SVG, but the labels and examples stay real HTML list items so they can
+// be read, selected and searched like the rest of the article. Geometry is fixed in
+// pixels so the SVG viewBox and the row heights map one-to-one; examples are kept
+// short enough for two lines.
+const VERB_FAN_ROW = 46;
+const VERB_FAN_WIDTH = 1000;
+const VERB_FAN_TEXT_WIDTH = 760;
+
+function renderVerbFanHtml(block) {
+  const verb = String(block.verb || '').trim();
+  const items = Array.isArray(block.items) ? block.items : [];
+  if (!verb || !items.length) return '';
+
+  const translations = (Array.isArray(block.translations) ? block.translations : [])
+    .filter((entry) => entry && entry.word)
+    .map((entry) => `<span class="vf-tr"><span class="vf-code">${escapeHtml(entry.code || '')}</span><span class="vf-word">${parseFormattedText(entry.word)}</span></span>`)
+    .join('');
+
+  const height = items.length * VERB_FAN_ROW;
+  const wires = items.map((item, index) => {
+    const y = index * VERB_FAN_ROW + VERB_FAN_ROW / 2;
+    // Origins spread along the foot of the verb so the wires fan instead of knotting
+    // at one point; the top job leaves from the right, the bottom job from the left.
+    const ox = VERB_FAN_WIDTH - 8 - index * 12;
+    const drop = y - 4;
+    const d = `M${ox} 4 C${ox - 34} ${4 + drop * 0.28}, ${VERB_FAN_TEXT_WIDTH + 130} ${y - drop * 0.16}, ${VERB_FAN_TEXT_WIDTH} ${y}`;
+    return `<path fill="none" d="${d}"/><path fill="none" class="vf-wire-ghost" d="${d}"/>`;
+  }).join('');
+
+  const list = items.map((item) => `
+    <li class="vf-item">
+      <span class="vf-label">${parseFormattedText(item.label || '')}</span>
+      <span class="vf-example">${parseFormattedText(item.example || '')}</span>
+    </li>`).join('');
+
+  const aria = `${verb}: ${items.map((item) => `${item.label} — ${item.example}`).join('; ')}`;
+
+  return `
+<figure class="verb-fan" role="group" aria-label="${escapeHtml(aria)}">
+  <header class="verb-fan-head">
+    ${translations ? `<span class="verb-fan-translations">${translations}</span>` : ''}
+    <span class="verb-fan-verb">${parseFormattedText(verb)}</span>
+  </header>
+  <div class="verb-fan-body" style="--vf-row:${VERB_FAN_ROW}px">
+    <svg class="verb-fan-wires" viewBox="0 0 ${VERB_FAN_WIDTH} ${height}" preserveAspectRatio="none" aria-hidden="true" focusable="false">${wires}</svg>
+    <ul class="verb-fan-items">${list}
+    </ul>
+  </div>
+</figure>`;
+}
+
+function renderWordChainHtml(block) {
+  const rows = (Array.isArray(block.languages) ? block.languages : [])
+    .filter((row) => row && Array.isArray(row.words) && row.words.length);
+  if (!rows.length) return '';
+
+  const width = rows[0].words.length;
+  if (rows.some((row) => row.words.length !== width)) return '';
+
+  const relations = Array.isArray(block.relations) && block.relations.length === width - 1
+    ? block.relations
+    : Array(Math.max(0, width - 1)).fill('→');
+
+  const rowsHtml = rows.map((row, rowIndex) => {
+    const cells = row.words.map((word, wordIndex) => {
+      const arrow = wordIndex < width - 1
+        ? `<span class="wc-arrow" aria-hidden="true">${escapeHtml(relations[wordIndex])}</span>`
+        : '';
+      return `<span class="wc-word">${parseFormattedText(word)}</span>${arrow}`;
+    }).join('');
+    const head = rowIndex === 0 ? ' wc-row--head' : '';
+    const label = row.label || row.code || '';
+    const code = row.code || label;
+    return `
+    <div class="wc-row${head}">
+      <span class="wc-lang"><span class="wc-lang-full">${escapeHtml(label)}</span><span class="wc-lang-code" aria-hidden="true">${escapeHtml(code)}</span></span>
+      <span class="wc-line">${cells}</span>
+    </div>`;
+  }).join('');
+
+  const title = block.title
+    ? `<figcaption class="word-chain-title">${parseFormattedText(block.title)}</figcaption>`
+    : '';
+  const caption = block.caption
+    ? `<p class="word-chain-caption">${parseFormattedText(block.caption)}</p>`
+    : '';
+  const aria = rows.map((row) => `${row.label || row.code || ''}: ${row.words.join(' ')}`).join('; ');
+
+  const inline = block.inline ? ' word-chain--inline' : '';
+
+  return `
+<figure class="word-chain${inline}" role="group" aria-label="${escapeHtml(aria)}">${title ? `
+  ${title}` : ''}
+  <div class="word-chain-rows">${rowsHtml}
+  </div>${caption ? `
+  ${caption}` : ''}
+</figure>`;
+}
+
 function marginaliaKind(block) {
   if (block.kind) return String(block.kind);
   const title = String(block.title || '');
@@ -188,7 +289,8 @@ function renderBlockToHtml(block, state = { isFirstParagraph: true, slug: '', la
   switch (block.type) {
     case 'heading': {
       const lvl = Math.min(6, Math.max(1, block.level || 2));
-      return `<h${lvl} class="editorial-heading">${parseFormattedText(block.text)}</h${lvl}>`;
+      const cls = block.className ? ` ${escapeHtml(block.className)}` : '';
+      return `<h${lvl} class="editorial-heading${cls}">${parseFormattedText(block.text)}</h${lvl}>`;
     }
     case 'paragraph': {
       const parsedText = parseFormattedText(block.text);
@@ -198,9 +300,11 @@ function renderBlockToHtml(block, state = { isFirstParagraph: true, slug: '', la
       }
       if (state.isFirstParagraph) {
         state.isFirstParagraph = false;
-        return `<p class="gazette-drop-cap">${parsedText}</p>`;
+        const cls = block.className ? ` ${escapeHtml(block.className)}` : '';
+        return `<p class="gazette-drop-cap${cls}">${parsedText}</p>`;
       }
-      return `<p>${parsedText}</p>`;
+      const cls = block.className ? ` class="${escapeHtml(block.className)}"` : '';
+      return `<p${cls}>${parsedText}</p>`;
     }
     case 'list-item': {
       const tag = block.ordered ? 'ol' : 'ul';
@@ -350,6 +454,12 @@ ${tr}
     case 'crossword': {
       return renderCrosswordHtml(block, state.lang || 'en');
     }
+    case 'verb-fan': {
+      return renderVerbFanHtml(block);
+    }
+    case 'word-chain': {
+      return renderWordChainHtml(block);
+    }
     case 'recipe': {
       // A recipe is one page with two sides: the language it came from on the left, the
       // edition's language on the right. `footer` carries the study extras (the phrase
@@ -403,4 +513,4 @@ ${footer}
       return '';
   }
 }
-module.exports = { renderBlockToHtml, renderQuizCardHtml, FULLLIST_LABELS, CROSSWORD_LABELS, crosswordNumbering };
+module.exports = { renderBlockToHtml, renderQuizCardHtml, renderVerbFanHtml, renderWordChainHtml, FULLLIST_LABELS, CROSSWORD_LABELS, crosswordNumbering };

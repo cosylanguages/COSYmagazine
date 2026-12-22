@@ -265,6 +265,23 @@ changes; the JPEGs are committed and used by `og:image`.
   has to open at the top of one.
   `CROSSWORD_LABELS` covers eight languages; add labels before publishing a crossword in
   one of the others, or the chrome falls back to English.
+- The `verb-fan` block is the hand-drawn mind map used by the January 2027 top-10 verbs
+  guides in EN, FR and RU. It is authored as `verb`, `translations` (`{ code, word }`) and
+  `items` (`{ label, example }`); the build draws one curved wire per item and keeps the
+  labels and examples as real list items, so the fan stays searchable and selectable.
+  The header is a two-column grid so the verb keeps the right edge when the translations
+  wrap. `js/flipbook.js` treats the fan as atomic (like a recipe) and scales it to fit;
+  the printed fan uses `column-span: all` and `break-inside: avoid`.
+- The `word-chain` block is the parallel-language chain used by the January 2027 top-100
+  list. It is authored as `languages` (`{ code, label, words }`, every row the same length),
+  optional `relations` (`→`, `↔`, `≠`, `➔`), optional `title`/`caption`, and `inline`
+  when the chain should flow inside the article's two-column body instead of spanning it.
+  Rows share one flex template, so a stage lines up across languages. The top-100 articles
+  render all 100 chains as `inline` blocks — two columns of compact five-language cards
+  per printed page — so every chain keeps the edition language first and the other four
+  underneath it.
+  The standalone chain spans the gutter, prints the full language name, and hides the code
+  on mobile while a long chain wraps.
 - The **Culinary Salon** is a recipe book: `presentation: "recipe-book"` plus one `recipe`
   block per dish, and every recipe prints on its own page with the language it came from on
   the left and the edition's language on the right. `build-issue-pdf.js` emits the masthead
@@ -387,6 +404,10 @@ changes; the JPEGs are committed and used by `og:image`.
   Without them the flipbook and the printed PDF break `« préparation »` across a line
   and start the next one with a stray `»`. `tests/test_french_typography.mjs` scans every
   French post for an ASCII space in those positions; fix content, never the test.
+- Russian school vocabulary follows the school, not the English source: `класс` is the
+  room/group, `парта` a pupil's desk, `кабинет` a subject room and `аудитория` an
+  adult-course room; `учительская` is the staffroom/teacher section. French uses
+  `la rentrée` for the start of the school year, not `le début de l'école`.
 
 ## Editorial voice
 

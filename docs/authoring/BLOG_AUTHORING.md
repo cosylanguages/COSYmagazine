@@ -108,6 +108,12 @@ Every block MAY include optional stage direction properties for automated audio 
     - `quotes` (array of `{ "quote": string, "author": string }`).
 12. **`links`**: Ecosystem navigation callouts.
     - `destination` ("cosydata" | "cosytools" | "events" | "practice"), `url` (string), `label` (string).
+13. **`verb-fan`**: A verb at the top right with one curved wire per everyday job (Words Desk verb guides).
+    - `verb` (string), `translations` (array of `{ code, word }`), `items` (array of `{ label, example }`).
+14. **`word-chain`**: One sequence of words in parallel languages, one row per language.
+    - `languages` (array of `{ code, label, words }`; every row has the same number of words), `relations` (optional array of `→`, `↔`, `≠` or `➔`), `title` / `caption` (optional strings), `inline` (optional boolean; flow inside the article body instead of spanning the gutter).
+
+The schema also accepts the print-only `crossword`, `recipe` and `page-break` blocks; see `docs/reference/SCHEMA.md` for their payloads.
 
 ---
 

@@ -423,6 +423,59 @@
       "say": "1. Être"
     },
     {
+      "type": "verb-fan",
+      "verb": "Être",
+      "translations": [
+        {
+          "code": "EN",
+          "word": "be"
+        },
+        {
+          "code": "IT",
+          "word": "essere"
+        },
+        {
+          "code": "EL",
+          "word": "είμαι"
+        },
+        {
+          "code": "RU",
+          "word": "быть"
+        }
+      ],
+      "items": [
+        {
+          "label": "identité",
+          "example": "Je suis Marie."
+        },
+        {
+          "label": "profession",
+          "example": "Elle est médecin."
+        },
+        {
+          "label": "nationalité",
+          "example": "Il est français."
+        },
+        {
+          "label": "état",
+          "example": "Tu es fatigué."
+        },
+        {
+          "label": "lieu",
+          "example": "Nous sommes à Paris."
+        },
+        {
+          "label": "heure",
+          "example": "Il est huit heures."
+        },
+        {
+          "label": "expressions",
+          "example": "être d’accord"
+        }
+      ],
+      "say": "Être : be, essere, είμαι, быть. Il donne l’identité, la profession, la nationalité, l’état, le lieu, l’heure et les expressions courantes."
+    },
+    {
       "type": "paragraph",
       "text": "Le verbe **être** sert à indiquer l’identité, la nationalité, la profession, l’état physique ou psychologique et la localisation.",
       "say": "Le verbe être sert à indiquer l’identité, la nationalité, la profession, l’état physique ou psychologique et la localisation."
@@ -466,16 +519,6 @@
           "Ils sont très sympathiques."
         ]
       ]
-    },
-    {
-      "type": "list-item",
-      "ordered": false,
-      "items": [
-        "**Identité & Profession:** 'Je suis Marie', 'Elle est médecin'.",
-        "**Localisation & État:** 'Nous sommes à Paris', 'Tu es fatigué'.",
-        "**Expressions courantes:** 'être à l’heure', 'être d’accord', 'être en train de'."
-      ],
-      "say": "Identité & Profession: 'Je suis Marie', 'Elle est médecin'. Localisation & État: 'Nous sommes à Paris', 'Tu es fatigué'. Expressions courantes: 'être à l’heure', 'être d’accord', 'être en train de'."
     },
     {
       "type": "heading",
@@ -680,6 +723,55 @@
       "say": "2. Avoir"
     },
     {
+      "type": "verb-fan",
+      "verb": "Avoir",
+      "translations": [
+        {
+          "code": "EN",
+          "word": "have"
+        },
+        {
+          "code": "IT",
+          "word": "avere"
+        },
+        {
+          "code": "EL",
+          "word": "έχω"
+        },
+        {
+          "code": "RU",
+          "word": "иметь"
+        }
+      ],
+      "items": [
+        {
+          "label": "possession",
+          "example": "J’ai un livre."
+        },
+        {
+          "label": "âge",
+          "example": "J’ai 25 ans."
+        },
+        {
+          "label": "famille",
+          "example": "Elle a une sœur."
+        },
+        {
+          "label": "sensations",
+          "example": "J’ai faim."
+        },
+        {
+          "label": "besoin",
+          "example": "J’ai besoin d’aide."
+        },
+        {
+          "label": "expressions",
+          "example": "avoir peur"
+        }
+      ],
+      "say": "Avoir : have, avere, έχω, иметь. Il donne la possession, l’âge, la famille, les sensations, le besoin et les expressions courantes."
+    },
+    {
       "type": "paragraph",
       "text": "Le verbe **avoir** exprime la possession, l’âge, la famille et les sensations physiques.",
       "say": "Le verbe avoir exprime la possession, l’âge, la famille et les sensations physiques."
@@ -723,16 +815,6 @@
           "Ils ont un chien."
         ]
       ]
-    },
-    {
-      "type": "list-item",
-      "ordered": false,
-      "items": [
-        "**Possession & Âge:** 'J’ai un livre', 'J’ai 25 ans'.",
-        "**Sensations:** 'J’ai faim', 'J’ai soif', 'J’ai chaud', 'J’ai froid'.",
-        "**Expressions courantes:** 'avoir besoin de', 'avoir envie de', 'avoir peur'."
-      ],
-      "say": "Possession & Âge: 'J’ai un livre', 'J’ai 25 ans'. Sensations: 'J’ai faim', 'J’ai soif', 'J’ai chaud', 'J’ai froid'. Expressions courantes: 'avoir besoin de', 'avoir envie de', 'avoir peur'."
     },
     {
       "type": "heading",
@@ -899,6 +981,51 @@
       "say": "3. Penser"
     },
     {
+      "type": "verb-fan",
+      "verb": "Penser",
+      "translations": [
+        {
+          "code": "EN",
+          "word": "think"
+        },
+        {
+          "code": "IT",
+          "word": "pensare"
+        },
+        {
+          "code": "EL",
+          "word": "σκέφτομαι"
+        },
+        {
+          "code": "RU",
+          "word": "думать"
+        }
+      ],
+      "items": [
+        {
+          "label": "opinion",
+          "example": "Je pense que c’est bien."
+        },
+        {
+          "label": "à",
+          "example": "Je pense à mes vacances."
+        },
+        {
+          "label": "de",
+          "example": "Que penses-tu de ce film ?"
+        },
+        {
+          "label": "infinitif",
+          "example": "Je pense être prêt."
+        },
+        {
+          "label": "expressions",
+          "example": "penser à"
+        }
+      ],
+      "say": "Penser : think, pensare, σκέφτομαι, думать. Il donne une opinion, une pensée pour quelqu’un, un avis sur quelque chose, un jugement et les expressions courantes."
+    },
+    {
       "type": "paragraph",
       "text": "Le verbe **penser** permet d’exprimer une opinion, une réflexion ou une idée.",
       "say": "Le verbe penser permet d’exprimer une opinion, une réflexion ou une idée."
@@ -942,16 +1069,6 @@
           "Elles pensent la même chose."
         ]
       ]
-    },
-    {
-      "type": "list-item",
-      "ordered": false,
-      "items": [
-        "**Opinion:** 'Je pense que c’est une excellente idée'.",
-        "**Réflexion:** 'Je pense à mes vacances'.",
-        "**Expressions courantes:** 'penser à', 'penser de', 'bien penser'."
-      ],
-      "say": "Opinion: 'Je pense que c’est une excellente idée'. Réflexion: 'Je pense à mes vacances'. Expressions courantes: 'penser à', 'penser de', 'bien penser'."
     },
     {
       "type": "heading",
@@ -1105,6 +1222,51 @@
       "say": "4. Savoir / Connaître"
     },
     {
+      "type": "verb-fan",
+      "verb": "Savoir / Connaître",
+      "translations": [
+        {
+          "code": "EN",
+          "word": "know"
+        },
+        {
+          "code": "IT",
+          "word": "sapere"
+        },
+        {
+          "code": "EL",
+          "word": "ξέρω"
+        },
+        {
+          "code": "RU",
+          "word": "знать"
+        }
+      ],
+      "items": [
+        {
+          "label": "savoir + inf.",
+          "example": "Je sais nager."
+        },
+        {
+          "label": "savoir que",
+          "example": "Je sais qu’il vient."
+        },
+        {
+          "label": "connaître qqn",
+          "example": "Je connais Marc."
+        },
+        {
+          "label": "connaître un lieu",
+          "example": "Je connais Paris."
+        },
+        {
+          "label": "expressions",
+          "example": "faire savoir"
+        }
+      ],
+      "say": "Savoir et connaître : know, sapere, ξέρω, знать. Ils donnent une compétence, une information, une personne, un lieu et les expressions courantes."
+    },
+    {
       "type": "paragraph",
       "text": "**Savoir** s’utilise pour les faits et compétences (savoir + infinitif). **Connaître** s’utilise pour les lieux et personnes.",
       "say": "Savoir s’utilise pour les faits et compétences (savoir + infinitif). Connaître s’utilise pour les lieux et personnes."
@@ -1148,16 +1310,6 @@
           "connaissent"
         ]
       ]
-    },
-    {
-      "type": "list-item",
-      "ordered": false,
-      "items": [
-        "**Savoir (Compétences):** 'Je sais parler français', 'Je sais conduire'.",
-        "**Connaître (Lieux/Personnes):** 'Je connais cette ville', 'Tu connais Marc ?'.",
-        "**Expressions courantes:** 'savoir faire', 'faire savoir', 'en savoir plus'."
-      ],
-      "say": "Savoir (Compétences): 'Je sais parler français', 'Je sais conduire'. Connaître (Lieux/Personnes): 'Je connais cette ville', 'Tu connais Marc ?'. Expressions courantes: 'savoir faire', 'faire savoir', 'en savoir plus'."
     },
     {
       "type": "heading",
@@ -1299,6 +1451,51 @@
       "say": "5. Aimer"
     },
     {
+      "type": "verb-fan",
+      "verb": "Aimer",
+      "translations": [
+        {
+          "code": "EN",
+          "word": "love"
+        },
+        {
+          "code": "IT",
+          "word": "amare"
+        },
+        {
+          "code": "EL",
+          "word": "αγαπώ"
+        },
+        {
+          "code": "RU",
+          "word": "любить"
+        }
+      ],
+      "items": [
+        {
+          "label": "goûts",
+          "example": "J’aime le café."
+        },
+        {
+          "label": "activités",
+          "example": "J’aime lire."
+        },
+        {
+          "label": "personnes",
+          "example": "J’aime ma famille."
+        },
+        {
+          "label": "nuance",
+          "example": "J’aime bien ce film."
+        },
+        {
+          "label": "politesse",
+          "example": "J’aimerais un café."
+        }
+      ],
+      "say": "Aimer : love, amare, αγαπώ, любить. Il donne les goûts, les activités, les personnes, la nuance et la politesse."
+    },
+    {
       "type": "paragraph",
       "text": "Le verbe **aimer** exprime les goûts, les préférences, les loisirs et les sentiments.",
       "say": "Le verbe aimer exprime les goûts, les préférences, les loisirs et les sentiments."
@@ -1342,16 +1539,6 @@
           "Elles aiment lire."
         ]
       ]
-    },
-    {
-      "type": "list-item",
-      "ordered": false,
-      "items": [
-        "**Goûts & Préférences:** 'J’aime le café', 'Il aime écouter de la musique'.",
-        "**Nuance:** 'aimer bien' (apprécier) vs 'aimer' (aimer d’amour).",
-        "**Expressions courantes:** 'j’aimerais' (souhait poli), 'aimer beaucoup'."
-      ],
-      "say": "Goûts & Préférences: 'J’aime le café', 'Il aime écouter de la musique'. Nuance: 'aimer bien' (apprécier) vs 'aimer' (aimer d’amour). Expressions courantes: 'j’aimerais' (souhait poli), 'aimer beaucoup'."
     },
     {
       "type": "heading",
@@ -1504,6 +1691,51 @@
       "say": "6. Vouloir / Voudrais"
     },
     {
+      "type": "verb-fan",
+      "verb": "Vouloir / Voudrais",
+      "translations": [
+        {
+          "code": "EN",
+          "word": "want"
+        },
+        {
+          "code": "IT",
+          "word": "volere"
+        },
+        {
+          "code": "EL",
+          "word": "θέλω"
+        },
+        {
+          "code": "RU",
+          "word": "хотеть"
+        }
+      ],
+      "items": [
+        {
+          "label": "volonté",
+          "example": "Je veux de l’eau."
+        },
+        {
+          "label": "rêve",
+          "example": "Je veux être médecin."
+        },
+        {
+          "label": "politesse",
+          "example": "Je voudrais un café."
+        },
+        {
+          "label": "sens",
+          "example": "Que veut dire ce mot ?"
+        },
+        {
+          "label": "permission",
+          "example": "Tu veux venir ?"
+        }
+      ],
+      "say": "Vouloir : want, volere, θέλω, хотеть. Il donne la volonté, le rêve, la politesse, le sens et la permission."
+    },
+    {
       "type": "paragraph",
       "text": "Le verbe **vouloir** exprime la volonté. La forme **voudrais** exprime un souhait avec politesse.",
       "say": "Le verbe vouloir exprime la volonté. La forme voudrais exprime un souhait avec politesse."
@@ -1547,16 +1779,6 @@
           "voudraient"
         ]
       ]
-    },
-    {
-      "type": "list-item",
-      "ordered": false,
-      "items": [
-        "**Volonté:** 'Je veux de l’eau', 'Que veux-tu faire ?'.",
-        "**Demande polie:** 'Je voudrais une réservation, s’il vous plaît'.",
-        "**Expressions courantes:** 'vouloir dire' (signifier), 'si tu veux'."
-      ],
-      "say": "Volonté: 'Je veux de l’eau', 'Que veux-tu faire ?'. Demande polie: 'Je voudrais une réservation, s’il vous plaît'. Expressions courantes: 'vouloir dire' (signifier), 'si tu veux'."
     },
     {
       "type": "heading",
@@ -1716,6 +1938,55 @@
       "say": "Septième groupe clé : travailler, étudier et apprendre. Trois verbes fondamentaux pour parler de son métier, de ses études et de ses progrès."
     },
     {
+      "type": "verb-fan",
+      "verb": "Travailler / Étudier / Apprendre",
+      "translations": [
+        {
+          "code": "EN",
+          "word": "work"
+        },
+        {
+          "code": "IT",
+          "word": "lavorare"
+        },
+        {
+          "code": "EL",
+          "word": "δουλεύω"
+        },
+        {
+          "code": "RU",
+          "word": "работать"
+        }
+      ],
+      "items": [
+        {
+          "label": "travailler",
+          "example": "Je travaille dans un bureau."
+        },
+        {
+          "label": "lieu",
+          "example": "Elle travaille à Paris."
+        },
+        {
+          "label": "étudier",
+          "example": "J’étudie à l’université."
+        },
+        {
+          "label": "apprendre",
+          "example": "J’apprends le français."
+        },
+        {
+          "label": "but",
+          "example": "Je travaille pour vivre."
+        },
+        {
+          "label": "expressions",
+          "example": "apprendre par cœur"
+        }
+      ],
+      "say": "Travailler, étudier, apprendre : work, lavorare, δουλεύω, работать. Ils donnent le travail, le lieu, les études, l’apprentissage, le but et les expressions."
+    },
+    {
       "type": "paragraph",
       "text": "Le trio **travailler**, **étudier** et **apprendre** permet d’exprimer votre profession, vos études et l’acquisition de nouvelles compétences. On distingue le travail professionnel (*travailler*), l’étude académique (*étudier*) et la maîtrise concrète d’un savoir (*apprendre*).",
       "say": "Travailler concerne votre activité professionnelle. Étudier désigne le fait de réviser ou suivre un cursus, et apprendre exprime l’acquisition durable d’une compétence."
@@ -1765,16 +2036,6 @@
           "étudient",
           "apprennent"
         ]
-      ]
-    },
-    {
-      "type": "list-item",
-      "ordered": false,
-      "items": [
-        "**Travailler (Emploi & Effort) :** 'Je travaille dans un bureau', 'Elle travaille beaucoup'.",
-        "**Étudier (Cursus & Révisions) :** 'J’étudie à l’université', 'Nous étudions pour l’examen'.",
-        "**Apprendre (Acquisition de savoir) :** 'J’apprends le français', 'Il apprend vite'.",
-        "**Expressions utiles :** 'travailler dur', 'apprendre par cœur', 'étudier le français'."
       ]
     },
     {
@@ -1916,6 +2177,55 @@
       "say": "Huitième verbe : aller. Indispensable pour se déplacer et annoncer ce que l’on va faire immédiatement."
     },
     {
+      "type": "verb-fan",
+      "verb": "Aller",
+      "translations": [
+        {
+          "code": "EN",
+          "word": "go"
+        },
+        {
+          "code": "IT",
+          "word": "andare"
+        },
+        {
+          "code": "EL",
+          "word": "πηγαίνω"
+        },
+        {
+          "code": "RU",
+          "word": "идти"
+        }
+      ],
+      "items": [
+        {
+          "label": "lieu",
+          "example": "Je vais à l’école."
+        },
+        {
+          "label": "pays",
+          "example": "Nous allons en France."
+        },
+        {
+          "label": "futur",
+          "example": "Je vais étudier."
+        },
+        {
+          "label": "santé",
+          "example": "Comment ça va ?"
+        },
+        {
+          "label": "transport",
+          "example": "J’y vais à pied."
+        },
+        {
+          "label": "invitation",
+          "example": "On y va ?"
+        }
+      ],
+      "say": "Aller : go, andare, πηγαίνω, идти. Il donne le lieu, le pays, le futur, la santé, le transport et l’invitation."
+    },
+    {
       "type": "paragraph",
       "text": "Le verbe **aller** sert pour les déplacements et permet de former le futur proche (*aller + infinitif*).",
       "say": "Le verbe aller sert pour les déplacements et permet de former le futur proche (aller + infinitif)."
@@ -1959,16 +2269,6 @@
           "Elles vont réussir."
         ]
       ]
-    },
-    {
-      "type": "list-item",
-      "ordered": false,
-      "items": [
-        "**Déplacement:** 'Je vais à l’école', 'Nous allons en France'.",
-        "**Futur proche:** 'Je vais étudier', 'Elle va téléphoner'.",
-        "**Expressions courantes:** 'comment ça va ?', 'y aller', 'aller à pied'."
-      ],
-      "say": "Déplacement: 'Je vais à l’école', 'Nous allons en France'. Futur proche: 'Je vais étudier', 'Elle va téléphoner'. Expressions courantes: 'comment ça va ?', 'y aller', 'aller à pied'."
     },
     {
       "type": "heading",
@@ -2141,6 +2441,51 @@
       "say": "Neuvième verbe : pouvoir. Le modal par excellence pour exprimer la capacité, la possibilité et demander poliment."
     },
     {
+      "type": "verb-fan",
+      "verb": "Pouvoir",
+      "translations": [
+        {
+          "code": "EN",
+          "word": "can"
+        },
+        {
+          "code": "IT",
+          "word": "potere"
+        },
+        {
+          "code": "EL",
+          "word": "μπορώ"
+        },
+        {
+          "code": "RU",
+          "word": "мочь"
+        }
+      ],
+      "items": [
+        {
+          "label": "capacité",
+          "example": "Je peux nager."
+        },
+        {
+          "label": "possibilité",
+          "example": "Il peut venir."
+        },
+        {
+          "label": "permission",
+          "example": "Tu peux t’asseoir."
+        },
+        {
+          "label": "politesse",
+          "example": "Puis-je entrer ?"
+        },
+        {
+          "label": "expressions",
+          "example": "si possible"
+        }
+      ],
+      "say": "Pouvoir : can, potere, μπορώ, мочь. Il donne la capacité, la possibilité, la permission, la politesse et les expressions."
+    },
+    {
       "type": "paragraph",
       "text": "Le verbe modal **pouvoir** exprime la capacité, la possibilité ou la demande de permission.",
       "say": "Le verbe modal pouvoir exprime la capacité, la possibilité ou la demande de permission."
@@ -2184,16 +2529,6 @@
           "Ils peuvent entrer."
         ]
       ]
-    },
-    {
-      "type": "list-item",
-      "ordered": false,
-      "items": [
-        "**Capacité & Possibilité:** 'Je peux parler trois langues', 'Il peut venir'.",
-        "**Permission & Politesse:** 'Puis-je vous poser une question ?', 'Tu peux t’asseoir'.",
-        "**Expressions courantes:** 'pouvoir faire', 'si possible', 'comme vous pouvez'."
-      ],
-      "say": "Capacité & Possibilité: 'Je peux parler trois langues', 'Il peut venir'. Permission & Politesse: 'Puis-je vous poser une question ?', 'Tu peux t’asseoir'. Expressions courantes: 'pouvoir faire', 'si possible', 'comme vous pouvez'."
     },
     {
       "type": "heading",
@@ -2335,6 +2670,55 @@
       "say": "Dixième pilier : manger et boire. Deux verbes indissociables de la vie quotidienne, des repas et de l’art de vivre."
     },
     {
+      "type": "verb-fan",
+      "verb": "Manger / Boire",
+      "translations": [
+        {
+          "code": "EN",
+          "word": "eat"
+        },
+        {
+          "code": "IT",
+          "word": "mangiare"
+        },
+        {
+          "code": "EL",
+          "word": "τρώω"
+        },
+        {
+          "code": "RU",
+          "word": "есть"
+        }
+      ],
+      "items": [
+        {
+          "label": "manger",
+          "example": "Je mange une pomme."
+        },
+        {
+          "label": "boire",
+          "example": "Je bois de l’eau."
+        },
+        {
+          "label": "repas",
+          "example": "On mange à huit heures."
+        },
+        {
+          "label": "envie",
+          "example": "Je voudrais manger."
+        },
+        {
+          "label": "convivialité",
+          "example": "Bon appétit !"
+        },
+        {
+          "label": "verre",
+          "example": "On prend un verre ?"
+        }
+      ],
+      "say": "Manger et boire : eat, mangiare, τρώω, есть. Ils donnent la nourriture, les boissons, les repas, l’envie, la convivialité et le verre partagé."
+    },
+    {
       "type": "paragraph",
       "text": "Les verbes **manger** et **boire** couvrent les repas, l’alimentation, les boissons et la convivialité. Attention aux particularités de conjugaison : le 'e' intercalé pour *manger* (*nous mangeons*) et l’alternance de radical pour *boire* (*nous buvons, ils boivent*).",
       "say": "Manger et boire sont vos meilleurs alliés au restaurant ou entre amis. Notez bien : nous mangeons avec un e, et nous buvons avec un v."
@@ -2377,15 +2761,6 @@
           "mangent",
           "boivent"
         ]
-      ]
-    },
-    {
-      "type": "list-item",
-      "ordered": false,
-      "items": [
-        "**Manger :** 'Je mange une pomme', 'Qu’est-ce qu’on mange ?', 'manger équilibré'.",
-        "**Boire :** 'Je bois de l’eau fraîche', 'Voulez-vous boire quelque chose ?', 'boire un café'.",
-        "**Convivialité :** 'bon appétit !', 'prendre un verre', 'déjeuner ensemble'."
       ]
     },
     {

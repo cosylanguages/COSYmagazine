@@ -770,7 +770,82 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
 .article-body > .flow3,
 .article-body > .cards-grid,
 .article-body > .chains-grid,
-.article-body > .warning-callout { column-span: all; }
+.article-body > .warning-callout,
+.article-body > .verb-fan,
+.article-body > .word-chain:not(.word-chain--inline),
+.article-body > .chain-section-heading,
+.article-body > .chain-section-lede { column-span: all; }
+
+/* ---- Verb fan: a verb at the top right with one wire to each everyday job ---- */
+.verb-fan { margin: 2mm 0; break-inside: avoid; page-break-inside: avoid; }
+.verb-fan-head {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
+  gap: 1mm 4mm; padding-bottom: 1.6mm; margin-bottom: 1.4mm;
+  border-bottom: .5pt dotted #D9CFC4;
+}
+.verb-fan-verb {
+  order: 2; font-family: __PROOF_DISPLAY__; font-size: 17pt; font-weight: 700;
+  line-height: 1; color: #0F6E56;
+}
+.verb-fan-translations { order: 1; display: flex; flex-wrap: wrap; gap: .6mm 3.2mm; font-size: 8.4pt; }
+.vf-tr { display: inline-flex; align-items: baseline; gap: 1mm; }
+.vf-code {
+  font-family: __SANS__; font-size: 6pt; font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: #8A7A6D;
+}
+.verb-fan-body { position: relative; }
+.verb-fan-wires { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.verb-fan-wires path {
+  fill: none; stroke: #0F6E56; stroke-width: 1.4; stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+.verb-fan-wires .vf-wire-ghost { stroke-width: .6; opacity: .28; }
+.verb-fan-items { position: relative; z-index: 1; margin: 0; padding: 0; list-style: none; }
+.vf-item {
+  height: 10.4mm; display: grid; grid-template-columns: 27mm minmax(0, 1fr);
+  align-items: center; column-gap: 1.6mm; padding-right: 24%;
+}
+.vf-label {
+  font-family: __SANS__; font-size: 6.2pt; font-weight: 700; letter-spacing: .08em;
+  text-transform: uppercase; color: #0F6E56; white-space: nowrap; text-align: right;
+}
+.vf-example { font-size: 9pt; line-height: 1.2; color: #1E1A17; text-align: left; }
+
+/* ---- Word chain: one sequence of words in parallel languages ---- */
+.word-chain {
+  margin: 2.5mm 0; padding: 2.2mm 2.6mm 2mm;
+  border: .5pt solid #D9CFC4; border-radius: 1.6mm; background: #FFFDF8;
+  break-inside: avoid; page-break-inside: avoid;
+}
+.word-chain-title {
+  margin: 0 0 1.8mm; font-family: __PROOF_DISPLAY__; font-size: 10pt; font-weight: 700;
+  line-height: 1.2; color: #0F6E56;
+}
+.word-chain-rows { display: flex; flex-direction: column; gap: 1mm; }
+.wc-row {
+  display: grid; grid-template-columns: 24mm minmax(0, 1fr);
+  align-items: baseline; gap: 2mm;
+}
+.wc-lang {
+  font-family: __SANS__; font-size: 5.6pt; font-weight: 700; letter-spacing: .05em;
+  text-transform: uppercase; color: #0F6E56; white-space: nowrap;
+}
+.wc-lang-code { display: none; }
+.wc-line { display: flex; align-items: baseline; min-width: 0; }
+.wc-word { flex: 1 1 0; min-width: 0; font-size: 8.6pt; line-height: 1.3; color: #1E1A17; }
+.wc-row--head .wc-word { font-weight: 700; }
+.wc-arrow { flex: 0 0 4mm; text-align: center; font-size: 8pt; font-weight: 600; color: #0F6E56; }
+.word-chain-caption { margin: 1.6mm 0 0; font-size: 7pt; line-height: 1.35; color: #6B6560; }
+/* Inline chains are the 100-row master list: two cards per page column, no box. */
+.word-chain--inline {
+  margin: 0 0 2.6mm; padding: 0 0 2.2mm; border: 0; border-bottom: .4pt solid #E4DCD2;
+  border-radius: 0; background: transparent;
+}
+.word-chain--inline .wc-row { grid-template-columns: 15mm minmax(0, 1fr); gap: 1.2mm; }
+.word-chain--inline .wc-lang { font-size: 5pt; letter-spacing: .04em; }
+.word-chain--inline .wc-line { flex-wrap: wrap; row-gap: .4mm; }
+.word-chain--inline .wc-word { flex: 0 1 auto; font-size: 7.4pt; line-height: 1.28; }
+.word-chain--inline .wc-arrow { flex: 0 0 2.6mm; font-size: 7pt; }
 
 /* ---- Culinary Salon: one recipe per page, origin language | edition language ---- */
 /* Each recipe is emitted on its own .page, so the sheet break is structural, not a

@@ -36,7 +36,7 @@ This document specifies the canonical JSON/Object schema for articles within the
 
 ## 2. Block Types (`blocks[]`)
 
-Every block object MUST contain a `type` field matching one of the 13 valid block types listed below, plus type-specific payload properties.
+Every block object MUST contain a `type` field matching one of the 18 valid block types listed below, plus type-specific payload properties.
 
 In addition, **every block MAY include optional stage direction fields**:
 - `say` (`string`): Spoken script text for audio narration/podcast read-aloud.
@@ -49,6 +49,7 @@ In addition, **every block MAY include optional stage direction fields**:
     "target": "#block-1"
   }
   ```
+- `className` (`string`, optional): Extra CSS class on a `heading` or `paragraph`, used for a block that needs its own print furniture (for example a section lede that spans the gutter).
 
 ### Allowed Block Types & Payloads
 
@@ -112,6 +113,23 @@ In addition, **every block MAY include optional stage direction fields**:
     - `original` (`object[]`): Left side — ingredients and method in `originLang`.
     - `issue` (`object[]`): Right side — the same recipe in the edition's language.
     - `footer` (`object[]`, optional): Blocks printed full width under both sides (the "Say it in …" table, the speaking prompt).
+15. **`crossword`** (Thematic Crossword)
+    - `grid` (`string[]`): Rows of letters, `#` for blocked cells and `.` for open space; every row has the same length.
+    - `across` / `down` (`object[]`): `{ number, clue, answer }` entries. The build derives the clue numbers from the grid, so never hand-number them.
+    - `title`, `caption` (`string`, optional): Puzzle heading and the line under the board.
+16. **`page-break`**
+    - A marker block with no payload. The website and the printed edition start a new page at this point.
+17. **`verb-fan`** (Words Desk verb guide)
+    - `verb` (`string`): The verb drawn at the top right, e.g. `"Be"`.
+    - `translations` (`object[]`): `{ code, word }` pairs shown above the fan, e.g. `{ "code": "FR", "word": "être" }`.
+    - `items` (`object[]`): One row per everyday job, `{ label, example }`, e.g. `{ "label": "NAME", "example": "I'm Maya." }`.
+    - The build draws a curved wire from the verb to each row. Labels and examples stay real HTML list items, so the fan remains searchable and selectable; print keeps the whole fan on one sheet.
+18. **`word-chain`** (parallel-language chain)
+    - `languages` (`object[]`): One row per language, `{ code, label, words }`, e.g. `{ "code": "FR", "label": "French", "words": ["Matin", "Après-midi", "Soir", "Nuit"] }`. Every row must hold the same number of words.
+    - `relations` (`string[]`, optional): One arrow per gap, `→`, `↔`, `≠` or `➔`; defaults to `→`.
+    - `title` / `caption` (`string`, optional): Heading and the line under the chain.
+    - `inline` (`boolean`, optional): Let the chain flow inside the article body instead of spanning the gutter. The 100-chain master list uses this to flow two columns of compact chains through the printed page.
+    - Rows share one column template, so the same stage lines up across languages. Print spans the gutter and stays on one sheet; the mobile view shows the language code and lets long chains wrap.
 
 ---
 
