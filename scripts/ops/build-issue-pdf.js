@@ -772,6 +772,8 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
 .article-body > .chains-grid,
 .article-body > .warning-callout,
 .article-body > .verb-fan,
+.article-body > .level-up,
+.article-body > .exam-method,
 .article-body > .word-chain:not(.word-chain--inline),
 .article-body > .chain-section-heading,
 .article-body > .chain-section-lede { column-span: all; }
@@ -779,20 +781,27 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
 /* ---- Verb fan: a verb at the top right with one wire to each everyday job ---- */
 .verb-fan { margin: 2mm 0; break-inside: avoid; page-break-inside: avoid; }
 .verb-fan-head {
-  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
-  gap: 1mm 4mm; padding-bottom: 1.6mm; margin-bottom: 1.4mm;
+  display: flex; flex-wrap: wrap; align-items: baseline;
+  gap: .2mm 1.2mm; padding-bottom: 1.6mm; margin-bottom: 1.4mm;
   border-bottom: .5pt dotted #D9CFC4;
 }
 .verb-fan-verb {
-  order: 2; font-family: __PROOF_DISPLAY__; font-size: 17pt; font-weight: 700;
+  font-family: __PROOF_DISPLAY__; font-size: 17pt; font-weight: 700;
   line-height: 1; color: #0F6E56;
 }
-.verb-fan-translations { order: 1; display: flex; flex-wrap: wrap; gap: .6mm 3.2mm; font-size: 8.4pt; }
-.vf-tr { display: inline-flex; align-items: baseline; gap: 1mm; }
-.vf-code {
-  font-family: __SANS__; font-size: 6pt; font-weight: 700; letter-spacing: .1em;
-  text-transform: uppercase; color: #8A7A6D;
+.verb-fan-sep {
+  font-family: __PROOF_DISPLAY__; font-size: 17pt; font-weight: 700;
+  line-height: 1; color: #0F6E56;
 }
+.verb-fan-translations { font-size: 9.4pt; line-height: 1.35; color: #1E1A17; }
+.verb-fan-anchor {
+  position: absolute; top: -.4mm; right: 1mm; z-index: 2;
+  padding: 0 1mm 1mm 2mm;
+  font-family: __PROOF_DISPLAY__; font-size: 13pt; font-weight: 700; line-height: 1;
+  color: #0F6E56; background: #FFFDF8;
+}
+.vf-word { font-style: italic; }
+.vf-comma { font-style: normal; }
 .verb-fan-body { position: relative; }
 .verb-fan-wires { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
 .verb-fan-wires path {
@@ -810,6 +819,65 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
   text-transform: uppercase; color: #0F6E56; white-space: nowrap; text-align: right;
 }
 .vf-example { font-size: 9pt; line-height: 1.2; color: #1E1A17; text-align: left; }
+
+/* ---- Level up: optional B1–C1 precision, kept out of the A1–A2 core ---- */
+.level-up {
+  margin: 4mm 0; padding: 3mm 3.2mm 2.6mm;
+  border: .5pt solid #D5E6DF; border-left: 2.5pt solid #0F6E56;
+  border-radius: 1.4mm; background: #F5FBF8;
+  break-inside: avoid; page-break-inside: avoid;
+}
+.level-up-head {
+  display: flex; align-items: baseline; justify-content: space-between;
+  gap: 1mm 4mm; padding-bottom: 1.4mm; margin-bottom: 1.8mm;
+  border-bottom: .5pt dotted #CFE4DC;
+}
+.level-up-kicker {
+  font-family: __SANS__; font-size: 6pt; font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: #5F7A70;
+}
+.level-up-title {
+  margin: 0; font-family: __PROOF_DISPLAY__; font-size: 12pt; font-weight: 700;
+  line-height: 1; color: #0F6E56;
+}
+.level-up-intro { margin: 0 0 1.6mm; font-size: 7.6pt; line-height: 1.35; color: #4B5C55; }
+.level-up-rows { display: flex; flex-direction: column; }
+.lu-row {
+  display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: .8mm 3mm; padding: 1.8mm 0; border-top: .4pt dotted #D5E6DF;
+}
+.lu-row:first-child { border-top: 0; }
+.lu-swap { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5mm 1.2mm; }
+.lu-source { font-size: 7.4pt; color: #5F6B66; }
+.lu-arrow { color: #0F6E56; font-weight: 700; }
+.lu-move { font-size: 8.2pt; font-weight: 700; color: #1E1A17; }
+.lu-level {
+  display: inline-block; margin-left: 1mm; padding: 0 .8mm;
+  border: .45pt solid #9CC9BA; border-radius: .6mm;
+  font-family: __SANS__; font-size: 5.6pt; font-weight: 700; letter-spacing: .06em;
+  vertical-align: .1em; color: #0F6E56;
+}
+.lu-detail { display: flex; flex-direction: column; gap: .5mm; }
+.lu-note {
+  font-size: 6.1pt; font-weight: 700; letter-spacing: .06em;
+  text-transform: uppercase; color: #7B8B84;
+}
+.lu-example { font-size: 7.4pt; line-height: 1.25; color: #3D4A44; font-style: italic; }
+.lu-exam {
+  margin: 2mm 0 0; padding-top: 1.6mm; border-top: .45pt solid #CFE4DC;
+  font-size: 7pt; line-height: 1.35; color: #3D4A44;
+}
+.lu-exam-label {
+  margin-right: .8mm; font-weight: 700; text-transform: uppercase; letter-spacing: .06em;
+  font-size: 5.8pt; color: #8A6410;
+}
+
+.exam-method {
+  margin: 3mm 0 4mm; padding: 2.2mm 2.6mm;
+  border-left: 2pt solid #B9AE9F; background: #FBF8F2;
+  font-size: 8pt; line-height: 1.4; color: #4B4238;
+}
+.exam-method strong { color: #1E1A17; }
 
 /* ---- Word chain: one sequence of words in parallel languages ---- */
 .word-chain {

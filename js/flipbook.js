@@ -387,6 +387,9 @@
                        // A verb fan is one diagram: its header and its wires must stay on
                        // the same sheet, so it is scaled to fit rather than split.
                        !node.classList.contains('verb-fan') &&
+                       // A level-up box is one compact exam move, not a section: scale it
+                       // rather than leave a titleless continuation on the next page.
+                       !node.classList.contains('level-up') &&
                        // A word chain is one five-language unit: keep its rows together.
                        !node.classList.contains('word-chain')) {
                 // A wrapper (card, section, callout): flow its children over the pages

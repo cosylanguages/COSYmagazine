@@ -387,9 +387,16 @@ test('article-track pages have localized chrome keys and issue labels', () => {
   }
 });
 
-test('handwritten facsimile pages embed the scan and keep a transcript', () => {
+test('handwritten letters render as clean pages; any facsimile keeps its scan and transcript', () => {
+  const letterPosts = [...sourcePosts.values()].filter((post) => post.presentation === 'handwritten-letter');
+  for (const post of letterPosts) {
+    const html = fs.readFileSync(path.join(ROOT, `${post.slug}.html`), 'utf-8');
+    assert.ok(html.includes('handwritten-letter'), `${post.slug} must carry the handwritten-letter page class`);
+    assert.ok(!html.includes('facsimile-transcript'), `${post.slug} must not keep a facsimile transcript`);
+  }
+
   const facsimilePosts = [...sourcePosts.values()].filter((post) => post.presentation === 'handwritten-facsimile');
-  assert.ok(facsimilePosts.length > 0, 'the January–February issue should use the handwritten facsimile');
+  assert.ok(facsimilePosts.length > 0, 'the January–February issue should use the handwritten facsimile layout');
   for (const post of facsimilePosts) {
     assert.ok(post.facsimile?.url, `${post.slug} needs facsimile.url`);
     assert.ok(post.facsimile?.alt, `${post.slug} needs facsimile.alt`);

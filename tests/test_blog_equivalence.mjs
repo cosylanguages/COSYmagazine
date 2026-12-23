@@ -50,6 +50,8 @@ test('Every JSON post builds to HTML and retains text content', () => {
     // Extract text from blocks
     const blockTexts = [];
     (postData.blocks || []).forEach(block => {
+      // `medium: "print"` blocks belong to the sold PDF, not the web article.
+      if (block.medium === 'print') return;
       if (block.text) blockTexts.push(cleanText(block.text));
       if (block.targetText) blockTexts.push(cleanText(block.targetText));
       if (block.gloss) blockTexts.push(cleanText(block.gloss));

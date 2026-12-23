@@ -41,6 +41,14 @@ const QUIZ_LABELS = {
   cv: { wrong: 'Тӗрӗс мар', right: 'Ҫапла кала', why: 'Мӗншӗн пулать', rule: 'COSYlanguages правили', examples: 'Ытларах тӗслӗхсем', turn: 'Сирӗн черет' }
 };
 
+// Level-up boxes are optional B1–C1 enrichment on the full editions. The labels are
+// chrome; the boxes themselves are authored in the edition language.
+const LEVEL_UP_LABELS = {
+  en: { kicker: 'Level up', exam: 'Exam note' },
+  fr: { kicker: 'Niveau supérieur', exam: 'Note d’examen' },
+  ru: { kicker: 'Выше уровня', exam: 'На экзамене' }
+};
+
 // Crossword chrome. The puzzle itself is authored in the post; only these three words
 // are interface copy, so they follow the edition language like the rest of the page.
 const CROSSWORD_LABELS = {
@@ -185,10 +193,11 @@ function renderVerbFanHtml(block) {
   const items = Array.isArray(block.items) ? block.items : [];
   if (!verb || !items.length) return '';
 
-  const translations = (Array.isArray(block.translations) ? block.translations : [])
-    .filter((entry) => entry && entry.word)
-    .map((entry) => `<span class="vf-tr"><span class="vf-code">${escapeHtml(entry.code || '')}</span><span class="vf-word">${parseFormattedText(entry.word)}</span></span>`)
-    .join('');
+  const translationList = (Array.isArray(block.translations) ? block.translations : [])
+    .filter((entry) => entry && entry.word);
+  const translations = translationList
+    .map((entry) => `<span class="vf-word" lang="${escapeHtml((entry.code || '').toLowerCase())}">${parseFormattedText(entry.word)}</span>`)
+    .join('<span class="vf-comma">, </span>');
 
   const height = items.length * VERB_FAN_ROW;
   const wires = items.map((item, index) => {
@@ -207,20 +216,60 @@ function renderVerbFanHtml(block) {
       <span class="vf-example">${parseFormattedText(item.example || '')}</span>
     </li>`).join('');
 
-  const aria = `${verb}: ${items.map((item) => `${item.label} — ${item.example}`).join('; ')}`;
+  const trWords = translationList.map((entry) => entry.word).join(', ');
+  const aria = `${verb}${trWords ? `: ${trWords}` : ''}. ${items.map((item) => `${item.label} — ${item.example}`).join('; ')}`;
 
   return `
 <figure class="verb-fan" role="group" aria-label="${escapeHtml(aria)}">
   <header class="verb-fan-head">
-    ${translations ? `<span class="verb-fan-translations">${translations}</span>` : ''}
-    <span class="verb-fan-verb">${parseFormattedText(verb)}</span>
+    <span class="verb-fan-verb">${parseFormattedText(verb)}</span>${translations ? `<span class="verb-fan-sep">:</span><span class="verb-fan-translations">${translations}.</span>` : ''}
   </header>
   <div class="verb-fan-body" style="--vf-row:${VERB_FAN_ROW}px">
+    <span class="verb-fan-anchor" aria-hidden="true">${parseFormattedText(verb)}</span>
     <svg class="verb-fan-wires" viewBox="0 0 ${VERB_FAN_WIDTH} ${height}" preserveAspectRatio="none" aria-hidden="true" focusable="false">${wires}</svg>
     <ul class="verb-fan-items">${list}
     </ul>
   </div>
 </figure>`;
+}
+
+function renderLevelUpHtml(block, lang) {
+  const rows = (Array.isArray(block.moves) ? block.moves : [])
+    .filter((row) => row && typeof row.source === 'string' && row.source.trim()
+      && typeof row.move === 'string' && row.move.trim());
+  if (!rows.length) return '';
+
+  const t = LEVEL_UP_LABELS[lang] || LEVEL_UP_LABELS.en;
+  const kicker = block.kicker || t.kicker;
+  const level = block.level || 'B1–C1';
+  const title = parseFormattedText(block.title || '');
+  const intro = block.intro ? `<p class="level-up-intro">${parseFormattedText(block.intro)}</p>` : '';
+  const rowsHtml = rows.map((row) => {
+    const tag = row.level ? `<span class="lu-level">${escapeHtml(row.level)}</span>` : '';
+    return `<div class="lu-row">
+  <div class="lu-swap">
+    <span class="lu-source">${parseFormattedText(row.source)}</span>
+    <span class="lu-arrow" aria-hidden="true">→</span>
+    <span class="lu-move">${parseFormattedText(row.move)} ${tag}</span>
+  </div>
+  <div class="lu-detail">
+    <span class="lu-note">${parseFormattedText(row.note || '')}</span>
+    <span class="lu-example">${parseFormattedText(row.example || '')}</span>
+  </div>
+</div>`;
+  }).join('');
+  const exam = block.exam
+    ? `<p class="lu-exam"><span class="lu-exam-label">${escapeHtml(block.examLabel || t.exam)}</span> ${parseFormattedText(block.exam)}</p>`
+    : '';
+
+  return `<aside class="level-up" aria-label="${escapeHtml(title)} — ${escapeHtml(level)}">
+  <header class="level-up-head">
+    <span class="level-up-kicker">${escapeHtml(kicker)} · ${escapeHtml(level)}</span>
+    <h3 class="level-up-title">${title}</h3>
+  </header>
+${intro ? `  ${intro}\n` : ''}  <div class="level-up-rows">${rowsHtml}</div>
+  ${exam}
+</aside>`;
 }
 
 function renderWordChainHtml(block) {
@@ -456,6 +505,9 @@ ${tr}
     }
     case 'verb-fan': {
       return renderVerbFanHtml(block);
+    }
+    case 'level-up': {
+      return renderLevelUpHtml(block, state.lang || 'en');
     }
     case 'word-chain': {
       return renderWordChainHtml(block);

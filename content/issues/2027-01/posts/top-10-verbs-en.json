@@ -54,6 +54,13 @@
       "text": "Welcome to Part 1 of our verb guide for A1 and A2 English learners! When you start learning English, you don't need thousands of words to start speaking. A small set of high-frequency verbs does a disproportionate amount of the work in everyday speech. This guide gives every core verb its own spread, with clear grammar rules, practical sentence frames, real-world examples and common traps to avoid."
     },
     {
+      "type": "paragraph",
+      "className": "exam-method",
+      "text": "**Why this matters at B1–C1.** Exams at these levels rarely ask for a list of synonyms. They ask you to paraphrase without changing the meaning, register or grammar. The arrow in the Level up boxes means “this replacement works in this frame”, not “these words are interchangeable everywhere”. At B2, choose a common alternative; at C1, choose the precise one and be able to explain why.",
+      "say": "Why this matters at B1–C1. Exams at these levels rarely ask for a list of synonyms. They ask you to paraphrase without changing the meaning, register or grammar. The arrow in the Level up boxes means this replacement works in this frame, not that these words are interchangeable everywhere. At B2, choose a common alternative; at C1, choose the precise one and be able to explain why.",
+      "medium": "print"
+    },
+    {
       "type": "heading",
       "level": 3,
       "text": "Ten verbs in five languages",
@@ -220,11 +227,19 @@
           "example": "It’s 11 o’clock."
         },
         {
+          "label": "weather",
+          "example": "It’s cold today."
+        },
+        {
+          "label": "there is/are",
+          "example": "There’s a café near here."
+        },
+        {
           "label": "fixed phrases",
           "example": "You’re right."
         }
       ],
-      "say": "Be: être, essere, είμαι, быть. It gives a name, an age, a job, a nationality, a character, a feeling, a place, a time and a fixed phrase."
+      "say": "Be: être, essere, είμαι, быть. It gives a name, an age, a job, a nationality, a character, a feeling, a place, a time, the weather, existence and a fixed phrase."
     },
     {
       "type": "paragraph",
@@ -545,6 +560,37 @@
       "text": "<div class=\"cosy-journey-link\"><p><strong>Your COSY journey</strong></p><p>You can now say who you are. Next, discover how to talk about the people and things that are part of your life.</p><p><a href=\"#page-3\">Next: HAVE 🎒 — My life, my family, my things →</a></p></div></section>"
     },
     {
+      "type": "level-up",
+      "level": "B1–C1",
+      "title": "Be",
+      "exam": "occur needs an event as subject; constitute cannot describe a person’s job. attend takes an event, not a place: attend a lecture, not attend home.",
+      "say": "Level up. Be. Be present becomes attend. There is or there are becomes there exist in academic writing. Happen becomes occur or take place. Exam note: occur needs an event as subject; constitute cannot describe a person’s job; attend takes an event, not a place.",
+      "moves": [
+        {
+          "source": "be present / absent",
+          "move": "attend / be absent from",
+          "level": "B2",
+          "note": "formal; meetings, registers",
+          "example": "All students attended the lecture."
+        },
+        {
+          "source": "there is / are",
+          "move": "there exist(s)",
+          "level": "C1",
+          "note": "academic; evidence, options",
+          "example": "There exist several explanations."
+        },
+        {
+          "source": "happen",
+          "move": "occur / take place",
+          "level": "B2",
+          "note": "events, not people",
+          "example": "The accident occurred at noon."
+        }
+      ],
+      "medium": "print"
+    },
+    {
       "type": "paragraph",
       "text": "<section id=\"page-3\" class=\"gazette-page-spread\" aria-labelledby=\"page-3-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-3-heading\" class=\"editorial-heading\">Verb 2 — \"To Have\" (have / has)</h2>"
     },
@@ -765,6 +811,37 @@
       "text": "<div class=\"cosy-journey-link\"><p><strong>Your COSY journey</strong></p><p>From who you are to what you have — little by little, your world gets bigger.</p><p><a href=\"#page-2\">← Back to BE 🪞</a> &nbsp; <a href=\"#page-4\">Next: THINK 💭 — What I think →</a></p></div></section>"
     },
     {
+      "type": "level-up",
+      "level": "B1–C1",
+      "title": "Have",
+      "moves": [
+        {
+          "source": "have + object",
+          "move": "own / possess",
+          "level": "B2",
+          "note": "own is everyday; possess is formal or legal",
+          "example": "They own a flat in Leeds."
+        },
+        {
+          "source": "have + feature",
+          "move": "feature / be equipped with",
+          "level": "B2",
+          "note": "places and products, not people",
+          "example": "The room features a balcony."
+        },
+        {
+          "source": "have + event",
+          "move": "hold",
+          "level": "B2",
+          "note": "meetings, events",
+          "example": "We will hold a meeting on Friday."
+        }
+      ],
+      "exam": "have is the general verb; own is legal ownership; possess is formal and rare in speech; feature is for places and products, not people. have breakfast stays have or becomes eat breakfast, not own.",
+      "say": "Level up. Have. Have an object becomes own or possess. Have a feature becomes feature or be equipped with. Have an event becomes hold. Exam note: own is legal ownership; possess is formal and rare in speech; feature is for places and products, not people.",
+      "medium": "print"
+    },
+    {
       "type": "paragraph",
       "text": "<section id=\"page-4\" class=\"gazette-page-spread\" aria-labelledby=\"page-4-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-4-heading\" class=\"editorial-heading\">Verb 3 — \"To Think\"</h2>"
     },
@@ -803,6 +880,14 @@
           "example": "What do you think of it?"
         },
         {
+          "label": "how/when",
+          "example": "I’m thinking about how and when to tell her."
+        },
+        {
+          "label": "what/who",
+          "example": "I’m thinking about what to say and who to ask."
+        },
+        {
           "label": "that",
           "example": "I think that she’s right."
         },
@@ -811,7 +896,7 @@
           "example": "I think so."
         }
       ],
-      "say": "Think: penser, pensare, σκέφτομαι, думать. It gives an opinion, a thought about something, an opinion of something, a that-clause and a short answer."
+      "say": "Think: penser, pensare, σκέφτομαι, думать. It gives an opinion, a thought about something, an opinion of something, a question with how, when, what or who, a that-clause and a short answer."
     },
     {
       "type": "paragraph",
@@ -898,6 +983,37 @@
     {
       "type": "paragraph",
       "text": "<div class=\"cosy-journey-link\"><p><strong>Your COSY journey</strong></p><p>You can say who you are, what you have, and what you think. Ready to talk about what you know?</p><p><a href=\"#page-3\">← Back to HAVE 🎒</a> &nbsp; <a href=\"#page-5\">Next: KNOW 🤝 — The people and things I know →</a></p></div></section>"
+    },
+    {
+      "type": "level-up",
+      "level": "B1–C1",
+      "title": "Think",
+      "moves": [
+        {
+          "source": "think (that)",
+          "move": "believe",
+          "level": "B2",
+          "note": "opinion, slightly more formal",
+          "example": "I believe she is right."
+        },
+        {
+          "source": "think about",
+          "move": "consider",
+          "level": "B2",
+          "note": "decision, possibility",
+          "example": "We are considering moving abroad."
+        },
+        {
+          "source": "think of",
+          "move": "regard as",
+          "level": "C1",
+          "note": "evaluation; object + as",
+          "example": "Many regard him as a leader."
+        }
+      ],
+      "exam": "think about = consider; think of = have an opinion or an idea; regard as needs an object + as; believe can take a that-clause.",
+      "say": "Level up. Think. Think becomes believe. Think about becomes consider. Think of becomes regard as. Exam note: think about means consider; think of means have an opinion or an idea; regard as needs an object and as; believe can take a that-clause.",
+      "medium": "print"
     },
     {
       "type": "paragraph",
@@ -1110,6 +1226,37 @@
       "text": "<div class=\"cosy-journey-link\"><p><strong>Your COSY journey</strong></p><p>Now you can talk about what you know. Ready to share what you enjoy and love?</p><p><a href=\"#page-4\">← Back to THINK 💭</a> &nbsp; <a href=\"#page-6\">Next: LIKE 💗 — The things I love →</a></p></div></section>"
     },
     {
+      "type": "level-up",
+      "level": "B1–C1",
+      "title": "Know",
+      "moves": [
+        {
+          "source": "know a fact",
+          "move": "be aware of",
+          "level": "B2",
+          "note": "formal; information",
+          "example": "I am aware of the problem."
+        },
+        {
+          "source": "know a person / place",
+          "move": "be familiar with",
+          "level": "B2",
+          "note": "previous contact, not expertise",
+          "example": "I am familiar with this city."
+        },
+        {
+          "source": "know how to",
+          "move": "be skilled at + -ing / be proficient in",
+          "level": "C1",
+          "note": "skill level",
+          "example": "She is skilled at negotiating."
+        }
+      ],
+      "exam": "know + noun; know that + clause; know how to + infinitive. be aware of takes a noun; be familiar with means previous contact, not expertise.",
+      "say": "Level up. Know. Know a fact becomes be aware of. Know a person or place becomes be familiar with. Know how to becomes be skilled at or be proficient in. Exam note: be aware of takes a noun; be familiar with means previous contact, not expertise; know how to takes an infinitive.",
+      "medium": "print"
+    },
+    {
       "type": "paragraph",
       "text": "<section id=\"page-6\" class=\"gazette-page-spread\" aria-labelledby=\"page-6-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-6-heading\" class=\"editorial-heading\">Verb 5 — \"To Like\" <span aria-label=\"Love Emoji\">❤</span></h2>"
     },
@@ -1272,6 +1419,37 @@
       "text": "<div class=\"cosy-journey-link\"><p><strong>Your COSY journey</strong></p><p>You’ve moved from <em>me</em>, to <em>my life</em>, to <em>my people</em>, and now to <em>what I love</em>. That’s already a little more English for your real life. </p><p><a href=\"#page-5\">← Revisit KNOW 🤝</a> &nbsp; <a href=\"#page-2\">Start again with BE 🪞</a></p></div></section>"
     },
     {
+      "type": "level-up",
+      "level": "B1–C1",
+      "title": "Like",
+      "moves": [
+        {
+          "source": "like + activity",
+          "move": "enjoy",
+          "level": "B2",
+          "note": "takes -ing",
+          "example": "I enjoy swimming."
+        },
+        {
+          "source": "like + thing",
+          "move": "be fond of",
+          "level": "B2",
+          "note": "warmer and more personal",
+          "example": "She is fond of coffee."
+        },
+        {
+          "source": "like (preference)",
+          "move": "prefer",
+          "level": "B2",
+          "note": "comparison; A to B",
+          "example": "I prefer tea to coffee."
+        }
+      ],
+      "exam": "enjoy takes -ing, not a to-infinitive; be fond of takes a noun or -ing; prefer A to B, not prefer A than B.",
+      "say": "Level up. Like. Like an activity becomes enjoy. Like a thing becomes be fond of. Like as a preference becomes prefer. Exam note: enjoy takes an -ing form, not a to-infinitive; be fond of takes a noun or an -ing form; prefer A to B, not prefer A than B.",
+      "medium": "print"
+    },
+    {
       "type": "paragraph",
       "text": "<section id=\"page-7\" class=\"gazette-page-spread\" aria-labelledby=\"page-7-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-7-heading\" class=\"editorial-heading\">Verb 6 — \"To Want / Would Like\"</h2>"
     },
@@ -1412,6 +1590,37 @@
       "text": "<div class=\"cosy-journey-link\"><p><strong>Your COSY journey</strong></p><p>You can now say what you want, directly and politely. Next: your days at work and in class.</p><p><a href=\"#page-6\">← Back to LIKE 💗</a> &nbsp; <a href=\"#page-8\">Next: WORK — My days, my studies →</a></p></div></section>"
     },
     {
+      "type": "level-up",
+      "level": "B1–C1",
+      "title": "Want / Would like",
+      "moves": [
+        {
+          "source": "want + noun",
+          "move": "would like + noun",
+          "level": "B2",
+          "note": "polite; not past",
+          "example": "I would like a coffee."
+        },
+        {
+          "source": "want to do",
+          "move": "intend to / plan to",
+          "level": "B2",
+          "note": "intention, more formal",
+          "example": "We intend to leave early."
+        },
+        {
+          "source": "want someone to do",
+          "move": "would like someone to do",
+          "level": "B2",
+          "note": "polite request",
+          "example": "We would like you to attend."
+        }
+      ],
+      "exam": "would like is polite, not past; want is direct. intend to is more formal than plan to; would like someone to is the polite version of want someone to.",
+      "say": "Level up. Want and would like. Want a thing becomes would like a thing. Want to do becomes intend to or plan to. Want someone to do becomes would like someone to do. Exam note: would like is polite, not past; intend to is more formal than plan to; would like someone to is the polite version of want someone to.",
+      "medium": "print"
+    },
+    {
       "type": "paragraph",
       "text": "<section id=\"page-8\" class=\"gazette-page-spread\" aria-labelledby=\"page-8-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-8-heading\" class=\"editorial-heading\">Verb 7 — \"To Work / Study / Learn\"</h2>"
     },
@@ -1439,11 +1648,23 @@
       "items": [
         {
           "label": "work",
-          "example": "I work in an office."
+          "example": "I work every day."
         },
         {
           "label": "place",
           "example": "He works at a bank."
+        },
+        {
+          "label": "work as",
+          "example": "I work as a teacher."
+        },
+        {
+          "label": "work for",
+          "example": "I work for a small company."
+        },
+        {
+          "label": "work in",
+          "example": "I work in marketing."
         },
         {
           "label": "study",
@@ -1462,7 +1683,7 @@
           "example": "Children learn to swim."
         }
       ],
-      "say": "Work, study, learn: travailler, lavorare, δουλεύω, работать. They give a job, a place of work, study, learning, a purpose and a skill."
+      "say": "Work, study, learn: travailler, lavorare, δουλεύω, работать. They give a job, a place of work, a role, an employer, a field, study, learning, a purpose and a skill."
     },
     {
       "type": "paragraph",
@@ -1554,6 +1775,37 @@
     {
       "type": "paragraph",
       "text": "<div class=\"cosy-journey-link\"><p><strong>Your COSY journey</strong></p><p>You can talk about your work, your studies and what you learn. Now let's move: places, plans and journeys.</p><p><a href=\"#page-7\">← Back to WANT </a> &nbsp; <a href=\"#page-9\">Next: GO 🚶 — Places, plans and journeys →</a></p></div></section>"
+    },
+    {
+      "type": "level-up",
+      "level": "B1–C1",
+      "title": "Work / study / learn",
+      "exam": "work is uncountable as activity; a work is a piece of art. job is countable. research is uncountable. commit to = dedicate, not a synonym of work.",
+      "say": "Level up. Work, study and learn. Work as becomes be employed as. Work for becomes be employed by. Work in becomes specialize in or be based in. Exam note: work is uncountable as activity; a work is a piece of art; job is countable; commit to means dedicate, not work.",
+      "moves": [
+        {
+          "source": "work as",
+          "move": "be employed as",
+          "level": "B2",
+          "note": "formal; job title",
+          "example": "She is employed as a teacher."
+        },
+        {
+          "source": "work for",
+          "move": "be employed by",
+          "level": "B2",
+          "note": "formal; employer",
+          "example": "He is employed by a small company."
+        },
+        {
+          "source": "work in",
+          "move": "specialize in / be based in",
+          "level": "C1",
+          "note": "field vs place",
+          "example": "She specializes in marketing."
+        }
+      ],
+      "medium": "print"
     },
     {
       "type": "paragraph",
@@ -1712,6 +1964,37 @@
       "text": "<div class=\"cosy-journey-link\"><p><strong>Your COSY journey</strong></p><p>You can say where you go and what you are going to do. Next: what you can do.</p><p><a href=\"#page-8\">← Back to WORK </a> &nbsp; <a href=\"#page-10\">Next: CAN 💪 — What I can do →</a></p></div></section>"
     },
     {
+      "type": "level-up",
+      "level": "B1–C1",
+      "title": "Go",
+      "moves": [
+        {
+          "source": "go to a place",
+          "move": "travel to",
+          "level": "B2",
+          "note": "longer journey, more formal",
+          "example": "We travelled to Paris by train."
+        },
+        {
+          "source": "go by transport",
+          "move": "take + transport",
+          "level": "B2",
+          "note": "names the vehicle",
+          "example": "I take the bus to work."
+        },
+        {
+          "source": "go + activity",
+          "move": "attend / take part in",
+          "level": "B2",
+          "note": "events and organised activities",
+          "example": "We attended a concert."
+        }
+      ],
+      "exam": "go home has no to; travel is for longer distances; take the bus names the vehicle; attend takes an event, not a place.",
+      "say": "Level up. Go. Go to a place becomes travel to. Go by transport becomes take the bus or take the train. Go to an activity becomes attend or take part in. Exam note: go home has no to; travel is for longer distances; take the bus names the vehicle; attend takes an event, not a place.",
+      "medium": "print"
+    },
+    {
       "type": "paragraph",
       "text": "<section id=\"page-10\" class=\"gazette-page-spread\" aria-labelledby=\"page-10-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-10-heading\" class=\"editorial-heading\">Verb 9 — \"To Can\" (Modal Verb)</h2>"
     },
@@ -1848,6 +2131,37 @@
     {
       "type": "paragraph",
       "text": "<div class=\"cosy-journey-link\"><p><strong>Your COSY journey</strong></p><p>You can say what you can do and ask for things politely. One verb left: eating and drinking.</p><p><a href=\"#page-9\">← Back to GO 🚶</a> &nbsp; <a href=\"#page-11\">Next: EAT & DRINK 🍽 — Meals and daily life →</a></p></div></section>"
+    },
+    {
+      "type": "level-up",
+      "level": "B1–C1",
+      "title": "Can",
+      "exam": "will can is wrong; use will be able to. manage to is one success, not general ability; be capable of takes -ing.",
+      "say": "Level up. Can. Can becomes be able to. Can becomes manage to when someone succeeds despite difficulty. At C1, can becomes be capable of plus an -ing form. Exam note: will can is wrong; use will be able to; manage to is one success, not general ability; be capable of takes an -ing form.",
+      "moves": [
+        {
+          "source": "can",
+          "move": "be able to",
+          "level": "B2",
+          "note": "all tenses; after will and must",
+          "example": "I will be able to come."
+        },
+        {
+          "source": "can",
+          "move": "manage to",
+          "level": "B2",
+          "note": "succeed despite difficulty",
+          "example": "She managed to finish on time."
+        },
+        {
+          "source": "can",
+          "move": "be capable of + -ing",
+          "level": "C1",
+          "note": "capacity or quality",
+          "example": "The system is capable of learning."
+        }
+      ],
+      "medium": "print"
     },
     {
       "type": "paragraph",
@@ -2013,6 +2327,37 @@
     {
       "type": "paragraph",
       "text": "<aside class=\"gazette-marginalia warning-callout\"><div class=\"gazette-marginalia-title\">Be careful: one English verb, several words</div><p class=\"marginalia-body\">English uses one verb where other languages need two or three. <strong>Be</strong> becomes <em>ser</em> or <em>estar</em>; <strong>know</strong> becomes <em>savoir</em> or <em>connaître</em>; <strong>like</strong> can be turned around (<em>mi piace</em>, <em>gefällt mir</em>, <em>μου αρέσει</em>). Learn each verb with its example sentence from your own language guide, not as a word-for-word swap. Forms for Breton, Armenian, Georgian, Bashkir, Chuvash and Tatar follow the guides of those languages.</p></aside>"
+    },
+    {
+      "type": "level-up",
+      "level": "B1–C1",
+      "title": "Eat / Drink",
+      "moves": [
+        {
+          "source": "eat a meal",
+          "move": "dine",
+          "level": "C1",
+          "note": "formal; a meal, not a snack",
+          "example": "We dined at a small restaurant."
+        },
+        {
+          "source": "eat out",
+          "move": "dine out",
+          "level": "C1",
+          "note": "formal",
+          "example": "They dine out once a month."
+        },
+        {
+          "source": "drink",
+          "move": "consume",
+          "level": "C1",
+          "note": "academic or technical; quantities",
+          "example": "The average adult consumes two litres of water a day."
+        }
+      ],
+      "exam": "eat and drink are general; dine is formal and means a meal, not a snack; consume is academic or technical and sounds odd for a person at dinner. have is the natural neutral verb for meals.",
+      "say": "Level up. Eat and drink. Eat a meal becomes dine. Eat out becomes dine out. Drink becomes consume in academic or technical writing. Exam note: dine is formal and means a meal, not a snack; consume is academic or technical and sounds odd for a person at dinner; have is the natural neutral verb for meals.",
+      "medium": "print"
     },
     {
       "type": "heading",

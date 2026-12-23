@@ -71,6 +71,7 @@ const ALLOWED_BLOCK_TYPES = new Set([
   'crossword',
   'recipe',
   'verb-fan',
+  'level-up',
   'word-chain',
   'links',
   'page-break'
@@ -437,6 +438,29 @@ function validatePostSchema(postObj, sourceName = 'object') {
                 errors.push(`[${blockRef}] verb-fan.items[${i}] requires non-empty string "label" and "example".`);
               }
             });
+          }
+          break;
+        }
+        case 'level-up': {
+          if (typeof block.title !== 'string' || !block.title.trim()) {
+            errors.push(`[${blockRef}] Block "level-up" requires a non-empty "title".`);
+          }
+          const rows = Array.isArray(block.moves) ? block.moves : [];
+          if (!rows.length) {
+            errors.push(`[${blockRef}] Block "level-up" requires a non-empty "moves" array.`);
+          } else {
+            rows.forEach((row, i) => {
+              if (!row || typeof row.source !== 'string' || !row.source.trim()
+                || typeof row.move !== 'string' || !row.move.trim()) {
+                errors.push(`[${blockRef}] level-up.moves[${i}] requires non-empty "source" and "move" strings.`);
+              }
+              if (row && row.level !== undefined && !['B1', 'B2', 'C1', 'C2'].includes(row.level)) {
+                errors.push(`[${blockRef}] level-up.moves[${i}].level must be B1, B2, C1 or C2.`);
+              }
+            });
+          }
+          if (block.exam !== undefined && (typeof block.exam !== 'string' || !block.exam.trim())) {
+            errors.push(`[${blockRef}] level-up "exam" must be a non-empty string when present.`);
           }
           break;
         }

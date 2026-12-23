@@ -44,33 +44,28 @@
   "blocks": [
     {
       "type": "paragraph",
-      "text": "Bienvenue dans le premier numéro officiel de COSYmagazine. Il est né d’une simple idée de blog et est devenu un vrai magazine. Nous, les professeurs et les hôtes du projet COSYlanguages, avons décidé que nous avions beaucoup de choses à partager et beaucoup de choses à garder dans la mémoire de notre projet.",
-      "say": "Bienvenue dans le premier numéro officiel de COSYmagazine. Il est né d’une simple idée de blog et est devenu un vrai magazine. Nous, les professeurs et les hôtes du projet COSYlanguages, avons décidé que nous avions beaucoup de choses à partager et beaucoup de choses à garder dans la mémoire de notre projet."
+      "text": "Bienvenue dans le premier numéro officiel de notre magazine COSYmagazine, qui est destiné aux amoureux.euses de langues, aux apprenants.es et aux professeur.es",
+      "say": "Bienvenue dans le premier numéro officiel de notre magazine COSYmagazine, qui est destiné aux amoureux.euses de langues, aux apprenants.es et aux professeur.es"
     },
     {
       "type": "paragraph",
-      "text": "Ce premier numéro était initialement prévu en août 2026. Depuis, nous l’avons retravaillé et amélioré pour en faire quelque chose de vraiment unique, chaleureux, accueillant et utile.",
-      "say": "Ce premier numéro était initialement prévu en août 2026. Depuis, nous l’avons retravaillé et amélioré pour en faire quelque chose de vraiment unique, chaleureux, accueillant et utile."
+      "text": "Ce magazine a commencé par une simple idée de blog, mais nous, les enseignant.es de COSYlanguages, avons réalisé que nous avions bien trop d’idées à partager – ainsi que tant de choses que nous voulons garder dans la mémoire du projet. Ce numéro était initialement prévu pour août 2026. Depuis, nous l’avons retravaillé et affiné pour qu’il soit vraiment spécial : chaleureux, utile et, bien sûr, COSY",
+      "say": "Ce magazine a commencé par une simple idée de blog, mais nous, les enseignant.es de COSYlanguages, avons réalisé que nous avions bien trop d’idées à partager – ainsi que tant de choses que nous voulons garder dans la mémoire du projet. Ce numéro était initialement prévu pour août 2026. Depuis, nous l’avons retravaillé et affiné pour qu’il soit vraiment spécial : chaleureux, utile et, bien sûr, COSY"
     },
     {
       "type": "paragraph",
-      "text": "C’est pourquoi il commence avec une nouvelle année, 2027, et avec quelque chose de spécial : les commencements. La rentrée. Le début de l’apprentissage d’une langue. Le début d’une nouvelle année. Il parle aussi de surmonter les traumatismes et les peurs passés, de se remettre sur les rails et d’apprendre à rendre l’apprentissage des langues vraiment amusant, parce qu’apprendre une langue est, avant tout, un voyage fascinant.",
-      "say": "C’est pourquoi il commence avec une nouvelle année, 2027, et avec quelque chose de spécial : les commencements. La rentrée. Le début de l’apprentissage d’une langue. Le début d’une nouvelle année. Il parle aussi de surmonter les traumatismes et les peurs passés, de se remettre sur les rails et d’apprendre à rendre l’apprentissage des langues vraiment amusant, parce qu’apprendre une langue est, avant tout, un voyage fascinant."
+      "text": "Il réunit ainsi deux grands thèmes : Les nouveaux départs (2027, une nouvelle année, une nouvelle langue) et l’amour (comment tomber amoureux.euse d’une langue ? hmmm). Il parle aussi de la façon de surmonter les blocages et les peurs du passé, de revenir ou de trouver son propre chemin, et d’apprendre à aimer une langue",
+      "say": "Il réunit ainsi deux grands thèmes : Les nouveaux départs (2027, une nouvelle année, une nouvelle langue) et l’amour (comment tomber amoureux.euse d’une langue ? hmmm). Il parle aussi de la façon de surmonter les blocages et les peurs du passé, de revenir ou de trouver son propre chemin, et d’apprendre à aimer une langue"
     },
     {
       "type": "paragraph",
-      "text": "Ce numéro couvre janvier et février, et il a deux pôles : les commencements et les retours en janvier, l’amour en février, dont nous parlons dans les cinq langues du numéro, de la déclaration à l’amour de la langue qui nous semblait étrangère.",
-      "say": "Ce numéro couvre janvier et février, et il a deux pôles : les commencements et les retours en janvier, l’amour en février, dont nous parlons dans les cinq langues du numéro, de la déclaration à l’amour de la langue qui nous semblait étrangère."
-    },
-    {
-      "type": "pullquote",
-      "quote": "Apprendre une langue est, avant tout, un voyage fascinant.",
-      "say": "Apprendre une langue est, avant tout, un voyage fascinant."
+      "text": "Après tout, apprendre une langue est avant tout un voyage passionnant, n’est-ce pas ?",
+      "say": "Après tout, apprendre une langue est avant tout un voyage passionnant, n’est-ce pas ?"
     },
     {
       "type": "paragraph",
       "text": "**James (JY DM)** *Rédacteur en chef et fondateur, COSYlanguages · Traduction : Damir Moskov · Révision : Edelia Faizova, Diana Khamzina*",
-      "say": "James (JY DM) — Rédacteur en chef et fondateur, COSYlanguages"
+      "say": "**James (JY DM)** *Rédacteur en chef et fondateur, COSYlanguages · Traduction : Damir Moskov · Révision : Edelia Faizova, Diana Khamzina*"
     }
   ],
   "draft": false,
@@ -89,5 +84,10 @@
     }
   },
   "translationOf": "editors-letter-january-february",
-  "presentation": "handwritten-letter"
+  "presentation": "handwritten-facsimile",
+  "facsimile": {
+    "url": "images/editorial/2027-01/editor-letter-fr-facsimile.png",
+    "alt": "Fac-similé de la lettre manuscrite de la rédaction",
+    "caption": "Fac-similé manuscrit · JY DM, 2026"
+  }
 }

@@ -161,13 +161,13 @@ changes; the JPEGs are committed and used by `og:image`.
 - A post may set `presentation: "handwritten-letter"` to render as a clean handwritten
   page: Caveat, one column, cream paper and a signature/credit line. It is a presentation
   flag, not a block type. `post-page.js` adds the class and `build-issue-pdf.js` embeds
-  Caveat for the printed edition. Used by the EN and FR editor's letters.
+  Caveat for the printed edition.
 - `presentation: "handwritten-facsimile"` renders the author's own scan instead of typeset
   prose. The scan lives in `facsimile.url`/`alt`/`caption`; `build-blog.js` renders it as
   the article body and puts the authored blocks in a collapsed `.facsimile-transcript`
   below the spread, so the letter stays searchable and selectable. The PDF path renders
-  the image only and inlines it as a data URI. Used by the RU editor's letter; the scan is
-  Russian-only, so EN and FR keep `handwritten-letter`.
+  the image only and inlines it as a data URI. Used by the EN, FR and RU editor's letters;
+  each scan is cropped and given line/paragraph breathing room before it is committed.
 - Issue identity (tag, anchor, vibe) lives in `ISSUE_META` in `scripts/build/build-blog.js`,
   keyed by `YYYY.MM`, and is emitted into `index.json`. The newsstand, the catalog and
   `issues-catalog.html` all read that one map — do not reintroduce per-page copies.

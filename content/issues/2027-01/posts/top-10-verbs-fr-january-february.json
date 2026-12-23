@@ -61,6 +61,13 @@
       "say": "Bienvenue dans la Partie 1 de notre série en cinq parties sur les verbes essentiels en français, pour les niveaux A1 et A2, dans ce numéro. (Consultez aussi la [Partie 2](top-10-verbs-part-2-fr.html) et la [Partie 3](top-10-verbs-part-3-fr.html).) Les tableaux complets de conjugaison sont consultables sur [COSYtools](https://cosylanguages.github.io/COSYtools/)."
     },
     {
+      "type": "paragraph",
+      "className": "exam-method",
+      "text": "**Pourquoi ce bloc existe.** Aux niveaux B1–C1, un examen demande rarement une liste de synonymes. Il demande de reformuler sans changer le sens, le registre ni la construction. La flèche des encadrés « Niveau supérieur » signifie « ce remplacement fonctionne dans ce cadre », pas « ces mots sont interchangeables partout ». En B2, choisissez une alternative courante ; en C1, choisissez le mot précis et sachez justifier votre choix.",
+      "say": "Pourquoi ce bloc existe. Aux niveaux B1–C1, un examen demande rarement une liste de synonymes. Il demande de reformuler sans changer le sens, le registre ni la construction. La flèche signifie : ce remplacement fonctionne dans ce cadre, pas : ces mots sont interchangeables partout. En B2, choisissez une alternative courante ; en C1, choisissez le mot précis et sachez justifier votre choix.",
+      "medium": "print"
+    },
+    {
       "type": "heading",
       "level": 2,
       "text": "Dix verbes dans cinq langues",
@@ -717,6 +724,37 @@
       ]
     },
     {
+      "type": "level-up",
+      "level": "B1–C1",
+      "title": "Être",
+      "exam": "il fait froid, pas il est froid ; assister à prend un événement, pas un lieu ; se trouver est formel.",
+      "say": "Niveau supérieur. Être. Être présent devient assister à. Être à un lieu devient se trouver à. Être devient constituer ou représenter. Note d’examen : il fait froid, pas il est froid ; assister à prend un événement, pas un lieu ; se trouver est formel.",
+      "moves": [
+        {
+          "source": "être présent / absent",
+          "move": "assister à / être absent de",
+          "level": "B2",
+          "note": "formel ; événements",
+          "example": "Tous les étudiants ont assisté au cours."
+        },
+        {
+          "source": "être à + lieu",
+          "move": "se trouver à",
+          "level": "B2",
+          "note": "formel ; administratif",
+          "example": "Le bureau se trouve à Paris."
+        },
+        {
+          "source": "être (définition)",
+          "move": "constituer / représenter",
+          "level": "C1",
+          "note": "définition ou proportion ; registre soutenu",
+          "example": "Les femmes constituent 60 % du groupe."
+        }
+      ],
+      "medium": "print"
+    },
+    {
       "type": "heading",
       "level": 3,
       "text": "2. Avoir",
@@ -757,6 +795,10 @@
           "example": "Elle a une sœur."
         },
         {
+          "label": "il y a",
+          "example": "Il y a un café ici."
+        },
+        {
           "label": "sensations",
           "example": "J’ai faim."
         },
@@ -769,7 +811,7 @@
           "example": "avoir peur"
         }
       ],
-      "say": "Avoir : have, avere, έχω, иметь. Il donne la possession, l’âge, la famille, les sensations, le besoin et les expressions courantes."
+      "say": "Avoir : have, avere, έχω, иметь. Il donne la possession, l’âge, la famille, l’existence avec « il y a », les sensations, le besoin et les expressions courantes."
     },
     {
       "type": "paragraph",
@@ -975,6 +1017,37 @@
       ]
     },
     {
+      "type": "level-up",
+      "level": "B1–C1",
+      "title": "Avoir",
+      "moves": [
+        {
+          "source": "avoir + objet",
+          "move": "posséder",
+          "level": "B2",
+          "note": "formel ou juridique",
+          "example": "Ils possèdent un appartement à Lyon."
+        },
+        {
+          "source": "avoir + trait",
+          "move": "présenter",
+          "level": "B2",
+          "note": "lieu, produit, dossier",
+          "example": "Le logement présente de grands avantages."
+        },
+        {
+          "source": "avoir + événement",
+          "move": "tenir / organiser",
+          "level": "B2",
+          "note": "réunion, événement",
+          "example": "Nous tenons une réunion vendredi."
+        }
+      ],
+      "exam": "avoir est le verbe général ; posséder est formel ou juridique ; présenter décrit un lieu ou un produit, pas une personne ; tenir une réunion est la collocation juste.",
+      "say": "Niveau supérieur. Avoir. Avoir un objet devient posséder. Avoir un trait devient présenter. Avoir un événement devient tenir ou organiser. Note d’examen : avoir est le verbe général ; posséder est formel ou juridique ; présenter décrit un lieu ou un produit, pas une personne ; tenir une réunion est la collocation juste.",
+      "medium": "print"
+    },
+    {
       "type": "heading",
       "level": 3,
       "text": "3. Penser",
@@ -1015,6 +1088,18 @@
           "example": "Que penses-tu de ce film ?"
         },
         {
+          "label": "comment",
+          "example": "Je pense à comment faire."
+        },
+        {
+          "label": "quand",
+          "example": "Je pense à quand je vais partir."
+        },
+        {
+          "label": "quoi/qui",
+          "example": "Je pense à quoi dire et à qui parler."
+        },
+        {
           "label": "infinitif",
           "example": "Je pense être prêt."
         },
@@ -1023,7 +1108,7 @@
           "example": "penser à"
         }
       ],
-      "say": "Penser : think, pensare, σκέφτομαι, думать. Il donne une opinion, une pensée pour quelqu’un, un avis sur quelque chose, un jugement et les expressions courantes."
+      "say": "Penser : think, pensare, σκέφτομαι, думать. Il donne une opinion, une pensée pour quelqu’un, un avis sur quelque chose, une question avec comment, quand, quoi ou qui, un jugement et les expressions courantes."
     },
     {
       "type": "paragraph",
@@ -1214,6 +1299,37 @@
         "**Nous** (vous et vos amis) : Nous pensons que ___ .",
         "**Ils / Elles** (la famille, les amis) : Mes parents pensent à ___ ."
       ]
+    },
+    {
+      "type": "level-up",
+      "level": "B1–C1",
+      "title": "Penser",
+      "moves": [
+        {
+          "source": "penser que",
+          "move": "croire que",
+          "level": "B2",
+          "note": "opinion ; + indicatif",
+          "example": "Je crois qu’il a raison."
+        },
+        {
+          "source": "penser à",
+          "move": "songer à",
+          "level": "C1",
+          "note": "projet, souvenir ; soutenu",
+          "example": "Je songe à changer de travail."
+        },
+        {
+          "source": "penser de",
+          "move": "considérer que",
+          "level": "C1",
+          "note": "jugement ; + indicatif",
+          "example": "Je considère que ce projet est risqué."
+        }
+      ],
+      "exam": "penser à = réfléchir à ; penser de = demander un avis ; croire que et considérer que prennent l’indicatif ; songer à est plus soutenu.",
+      "say": "Niveau supérieur. Penser. Penser que devient croire que. Penser à devient songer à. Penser de devient considérer que. Note d’examen : penser à signifie réfléchir à ; penser de demande un avis ; croire que et considérer que prennent l’indicatif ; songer à est plus soutenu.",
+      "medium": "print"
     },
     {
       "type": "heading",
@@ -1443,6 +1559,37 @@
         "**Nous** (vous et vos amis) : Nous savons ___ . Nous connaissons ___ .",
         "**Ils / Elles** (la famille, les amis) : Mes parents savent ___ . Mes amis connaissent ___ ."
       ]
+    },
+    {
+      "type": "level-up",
+      "level": "B1–C1",
+      "title": "Savoir / Connaître",
+      "moves": [
+        {
+          "source": "savoir + infinitif",
+          "move": "être capable de",
+          "level": "B2",
+          "note": "capacité ; + infinitif",
+          "example": "Elle est capable de nager."
+        },
+        {
+          "source": "savoir que",
+          "move": "être informé de",
+          "level": "B2",
+          "note": "information ; + nom",
+          "example": "Je suis informé de son départ."
+        },
+        {
+          "source": "connaître un lieu / une personne",
+          "move": "être familier avec",
+          "level": "C1",
+          "note": "contact préalable ; formel",
+          "example": "Je suis familier avec ce quartier."
+        }
+      ],
+      "exam": "savoir + fait ou infinitif ; connaître + personne ou lieu. être informé de prend un nom ; être familier avec est plus formel que connaître.",
+      "say": "Niveau supérieur. Savoir et connaître. Savoir plus un infinitif devient être capable de. Savoir que devient être informé de. Connaître un lieu ou une personne devient être familier avec. Note d’examen : savoir prend un fait ou un infinitif ; connaître prend une personne ou un lieu ; être informé de prend un nom ; être familier avec est plus formel.",
+      "medium": "print"
     },
     {
       "type": "heading",
@@ -1683,6 +1830,37 @@
         "**Nous** (vous et vos amis) : Nous aimons ___ . (le cinéma, la plage)",
         "**Ils / Elles** (la famille, les amis) : Mes parents aiment ___ . Mes amis détestent ___ ."
       ]
+    },
+    {
+      "type": "level-up",
+      "level": "B1–C1",
+      "title": "Aimer",
+      "moves": [
+        {
+          "source": "aimer + nom",
+          "move": "apprécier",
+          "level": "B2",
+          "note": "formel et poli",
+          "example": "J’apprécie beaucoup ce film."
+        },
+        {
+          "source": "aimer + infinitif",
+          "move": "prendre plaisir à",
+          "level": "C1",
+          "note": "soutenu ; + infinitif",
+          "example": "Elle prend plaisir à lire."
+        },
+        {
+          "source": "aimer + personne",
+          "move": "tenir à",
+          "level": "B2",
+          "note": "attachement ; + nom",
+          "example": "Je tiens beaucoup à ma famille."
+        }
+      ],
+      "exam": "apprécier est plus formel que aimer ; prendre plaisir à prend un infinitif ; tenir à exprime l’attachement, pas le goût pour un objet.",
+      "say": "Niveau supérieur. Aimer. Aimer un nom devient apprécier. Aimer plus un infinitif devient prendre plaisir à. Aimer une personne devient tenir à. Note d’examen : apprécier est plus formel que aimer ; prendre plaisir à prend un infinitif ; tenir à exprime l’attachement, pas le goût pour un objet.",
+      "medium": "print"
     },
     {
       "type": "heading",
@@ -1932,6 +2110,37 @@
       ]
     },
     {
+      "type": "level-up",
+      "level": "B1–C1",
+      "title": "Vouloir / Voudrais",
+      "moves": [
+        {
+          "source": "vouloir + infinitif",
+          "move": "souhaiter + infinitif",
+          "level": "B2",
+          "note": "formel et poli",
+          "example": "Je souhaite partir tôt."
+        },
+        {
+          "source": "vouloir que",
+          "move": "souhaiter que",
+          "level": "B2",
+          "note": "formel ; + subjonctif",
+          "example": "Je souhaite que vous veniez."
+        },
+        {
+          "source": "demander poliment",
+          "move": "prier de + infinitif",
+          "level": "C1",
+          "note": "très soutenu",
+          "example": "Je vous prie de patienter."
+        }
+      ],
+      "exam": "voudrais est un conditionnel, pas un passé ; souhaiter que prend le subjonctif ; prier de prend un infinitif et reste très formel.",
+      "say": "Niveau supérieur. Vouloir et voudrais. Vouloir plus un infinitif devient souhaiter plus un infinitif. Vouloir que devient souhaiter que. Demander poliment devient prier de plus un infinitif. Note d’examen : voudrais est un conditionnel, pas un passé ; souhaiter que prend le subjonctif ; prier de prend un infinitif et reste très formel.",
+      "medium": "print"
+    },
+    {
       "type": "heading",
       "level": 3,
       "text": "7. Travailler / Étudier / Apprendre",
@@ -1961,11 +2170,23 @@
       "items": [
         {
           "label": "travailler",
-          "example": "Je travaille dans un bureau."
+          "example": "Je travaille tous les jours."
         },
         {
           "label": "lieu",
           "example": "Elle travaille à Paris."
+        },
+        {
+          "label": "comme",
+          "example": "Je travaille comme professeur."
+        },
+        {
+          "label": "pour",
+          "example": "Je travaille pour une petite entreprise."
+        },
+        {
+          "label": "dans",
+          "example": "Je travaille dans le marketing."
         },
         {
           "label": "étudier",
@@ -1984,7 +2205,7 @@
           "example": "apprendre par cœur"
         }
       ],
-      "say": "Travailler, étudier, apprendre : work, lavorare, δουλεύω, работать. Ils donnent le travail, le lieu, les études, l’apprentissage, le but et les expressions."
+      "say": "Travailler, étudier, apprendre : work, lavorare, δουλεύω, работать. Ils donnent le travail, le lieu, le rôle, l’employeur, le domaine, les études, l’apprentissage, le but et les expressions."
     },
     {
       "type": "paragraph",
@@ -2169,6 +2390,37 @@
         "**Nous** (vous et vos amis) : Nous travaillons ___ . Nous étudions ___ .",
         "**Ils / Elles** (la famille, les amis) : Mes parents travaillent ___ . Mes amis étudient ___ ."
       ]
+    },
+    {
+      "type": "level-up",
+      "level": "B1–C1",
+      "title": "Travailler",
+      "exam": "travail est comptable (un travail), emploi est un poste ; recherche est féminin et souvent au pluriel (des recherches) ; exercer est formel.",
+      "say": "Niveau supérieur. Travailler. Travailler comme devient être employé comme. Travailler pour devient être employé par. Travailler dans devient se spécialiser dans ou exercer dans. Note d’examen : travail est comptable, emploi est un poste ; recherche est féminin et souvent au pluriel ; exercer est formel.",
+      "moves": [
+        {
+          "source": "travailler comme",
+          "move": "être employé comme",
+          "level": "B2",
+          "note": "formel ; titre du poste",
+          "example": "Elle est employée comme professeure."
+        },
+        {
+          "source": "travailler pour",
+          "move": "être employé par",
+          "level": "B2",
+          "note": "formel ; employeur",
+          "example": "Il est employé par une petite entreprise."
+        },
+        {
+          "source": "travailler dans",
+          "move": "se spécialiser dans / exercer dans",
+          "level": "C1",
+          "note": "domaine vs lieu",
+          "example": "Elle se spécialise dans le marketing."
+        }
+      ],
+      "medium": "print"
     },
     {
       "type": "heading",
@@ -2435,6 +2687,37 @@
       ]
     },
     {
+      "type": "level-up",
+      "level": "B1–C1",
+      "title": "Aller",
+      "moves": [
+        {
+          "source": "aller à",
+          "move": "se rendre à",
+          "level": "C1",
+          "note": "formel ; destination",
+          "example": "Elle se rend à Lyon chaque semaine."
+        },
+        {
+          "source": "aller + infinitif",
+          "move": "avoir l’intention de",
+          "level": "B2",
+          "note": "intention ; formel",
+          "example": "Nous avons l’intention de partir."
+        },
+        {
+          "source": "aller bien",
+          "move": "se porter bien",
+          "level": "C1",
+          "note": "santé ; formel",
+          "example": "Elle se porte bien."
+        }
+      ],
+      "exam": "se rendre est formel et prend à ou en ; avoir l’intention de remplace aller plus infinitif dans un registre soutenu ; se porter bien est formel.",
+      "say": "Niveau supérieur. Aller. Aller à devient se rendre à. Aller plus un infinitif devient avoir l’intention de. Aller bien devient se porter bien. Note d’examen : se rendre est formel et prend à ou en ; avoir l’intention de remplace aller plus un infinitif dans un registre soutenu ; se porter bien est formel.",
+      "medium": "print"
+    },
+    {
       "type": "heading",
       "level": 3,
       "text": "9. Pouvoir",
@@ -2662,6 +2945,37 @@
         "**Nous** (vous et vos amis) : Nous pouvons ___ . (travailler, aller)",
         "**Ils / Elles** (la famille, les amis) : Mes amis peuvent ___ ."
       ]
+    },
+    {
+      "type": "level-up",
+      "level": "B1–C1",
+      "title": "Pouvoir",
+      "exam": "être capable de et parvenir à se construisent avec un infinitif ; être en mesure de est formel ; puis-je est très soutenu.",
+      "say": "Niveau supérieur. Pouvoir. Pouvoir devient être capable de. Pouvoir devient parvenir à quand on réussit. Pouvoir devient être en mesure de à un niveau formel. Note d’examen : être capable de et parvenir à se construisent avec un infinitif ; être en mesure de est formel ; puis-je est très soutenu.",
+      "moves": [
+        {
+          "source": "pouvoir",
+          "move": "être capable de",
+          "level": "B2",
+          "note": "capacité ; + infinitif",
+          "example": "Elle est capable de résoudre ce problème."
+        },
+        {
+          "source": "pouvoir",
+          "move": "parvenir à",
+          "level": "B2",
+          "note": "réussir ; + infinitif",
+          "example": "Il est parvenu à finir à temps."
+        },
+        {
+          "source": "pouvoir",
+          "move": "être en mesure de",
+          "level": "C1",
+          "note": "formel ; institutions",
+          "example": "Le service est en mesure de répondre."
+        }
+      ],
+      "medium": "print"
     },
     {
       "type": "heading",
@@ -2895,6 +3209,37 @@
         "**Nous** (vous et vos amis) : Nous mangeons ___ . Nous buvons ___ .",
         "**Ils / Elles** (la famille, les amis) : Mes parents mangent ___ . Mes amis boivent ___ ."
       ]
+    },
+    {
+      "type": "level-up",
+      "level": "B1–C1",
+      "title": "Manger / Boire",
+      "moves": [
+        {
+          "source": "manger",
+          "move": "prendre un repas",
+          "level": "B2",
+          "note": "neutre ; repas",
+          "example": "Nous prenons un repas à midi."
+        },
+        {
+          "source": "manger au restaurant",
+          "move": "se restaurer",
+          "level": "C1",
+          "note": "formel ; repas rapide",
+          "example": "Nous nous sommes restaurés avant le train."
+        },
+        {
+          "source": "boire",
+          "move": "consommer",
+          "level": "C1",
+          "note": "statistique ou médical ; quantités",
+          "example": "Les Français consomment moins de vin."
+        }
+      ],
+      "exam": "prendre un repas est neutre ; dîner et déjeuner nomment le repas ; consommer est statistique ou médical ; se restaurer est formel.",
+      "say": "Niveau supérieur. Manger et boire. Manger devient prendre un repas. Manger au restaurant devient se restaurer. Boire devient consommer. Note d’examen : prendre un repas est neutre ; dîner et déjeuner nomment le repas ; consommer est statistique ou médical ; se restaurer est formel.",
+      "medium": "print"
     },
     {
       "type": "heading",

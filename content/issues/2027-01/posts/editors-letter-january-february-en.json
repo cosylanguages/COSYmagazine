@@ -45,33 +45,28 @@
   "blocks": [
     {
       "type": "paragraph",
-      "text": "Welcome to the first official issue of COSYmagazine. It began as a simple idea for a blog and has grown into a whole magazine. We, the teachers and hosts of the COSYlanguages project, decided that we had many things to share, and many things we wanted to keep in the memory of our project.",
-      "say": "Welcome to the first official issue of COSYmagazine. It began as a simple idea for a blog and has grown into a whole magazine. We, the teachers and hosts of the COSYlanguages project, decided that we had many things to share, and many things we wanted to keep in the memory of our project."
+      "text": "Welcome to the first official issue of COSYmagazine — a magazine for language lovers, language learners, and language teachers.",
+      "say": "Welcome to the first official issue of COSYmagazine — a magazine for language lovers, language learners, and language teachers."
     },
     {
       "type": "paragraph",
-      "text": "This first issue was originally planned in August 2026. Since then we have reworked and improved it, to make it something truly unique, warm, inviting and useful.",
-      "say": "This first issue was originally planned in August 2026. Since then we have reworked and improved it, to make it something truly unique, warm, inviting and useful."
+      "text": "This magazine started with a simple blog idea, but then we, teachers of COSYlanguages, realised we had far too many thoughts to share — as well as so much we want to preserve in the project’s memory. The issue was originally planned for August 2026. But since then, we have reworked and refined it to make it truly special: warm, useful and, of course, COSY.",
+      "say": "This magazine started with a simple blog idea, but then we, teachers of COSYlanguages, realised we had far too many thoughts to share — as well as so much we want to preserve in the project’s memory. The issue was originally planned for August 2026. But since then, we have reworked and refined it to make it truly special: warm, useful and, of course, COSY."
     },
     {
       "type": "paragraph",
-      "text": "That is why it begins with a new year, 2027, and with something special: beginnings. The beginning of school. The beginning of language learning. The beginning of a new year. It is also about overcoming past traumas and past fears, getting back on track, and learning how to make language learning genuinely fun, because language learning is, above all, a fascinating journey.",
-      "say": "That is why it begins with a new year, 2027, and with something special: beginnings. The beginning of school. The beginning of language learning. The beginning of a new year. It is also about overcoming past traumas and past fears, getting back on track, and learning how to make language learning genuinely fun, because language learning is, above all, a fascinating journey."
+      "text": "So it brings together two key themes: beginnings (2027, a new year, a new language) and love (how to truly fall in love with a language? Hmmm). It’s also about how to overcome past setbacks and fears, return or find your own path, and learn to enjoy a language.",
+      "say": "So it brings together two key themes: beginnings (2027, a new year, a new language) and love (how to truly fall in love with a language? Hmmm). It’s also about how to overcome past setbacks and fears, return or find your own path, and learn to enjoy a language."
     },
     {
       "type": "paragraph",
-      "text": "This issue runs through January and February, and it has two poles: beginnings and returns in January, and love in February, when we talk about it in all five languages of the issue, from saying I love you to loving the language that once felt foreign.",
-      "say": "This issue runs through January and February, and it has two poles: beginnings and returns in January, and love in February, when we talk about it in all five languages of the issue, from saying I love you to loving the language that once felt foreign."
-    },
-    {
-      "type": "pullquote",
-      "quote": "Language learning is, above all, a fascinating journey.",
-      "say": "Language learning is, above all, a fascinating journey."
+      "text": "After all, learning a language is first and foremost a fascinating journey, isn’t it?",
+      "say": "After all, learning a language is first and foremost a fascinating journey, isn’t it?"
     },
     {
       "type": "paragraph",
       "text": "**James (JY DM)** *Editor-in-Chief & Founder, COSYlanguages · Translation: Damir Moskov · Review: Edelia Faizova, Diana Khamzina*",
-      "say": "James (JY DM) — Editor-in-Chief & Founder, COSYlanguages"
+      "say": "**James (JY DM)** *Editor-in-Chief & Founder, COSYlanguages · Translation: Damir Moskov · Review: Edelia Faizova, Diana Khamzina*"
     }
   ],
   "draft": false,
@@ -90,5 +85,10 @@
     }
   },
   "translationOf": "editors-letter-january-february",
-  "presentation": "handwritten-letter"
+  "presentation": "handwritten-facsimile",
+  "facsimile": {
+    "url": "images/editorial/2027-01/editor-letter-en-facsimile.png",
+    "alt": "Facsimile of the editor’s handwritten letter",
+    "caption": "Handwritten facsimile · JY DM, 2026"
+  }
 }
