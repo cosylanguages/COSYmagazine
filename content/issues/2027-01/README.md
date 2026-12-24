@@ -22,8 +22,11 @@ node scripts/ops/build-issue-pdf.js --volume 2027.01 --all-langs
 
 `study.js` holds the per-article glossary for the printed editions: a `term` (shown in the
 Words to take away box), the `match` form when the article uses an inflected spelling, and
-a short `def`. The PDF builder highlights the first printed occurrence, prints the box above
-each article, and closes the edition with the alphabetical word index. Keep `study.js` as a
+a short `def`. Terms are citation forms: English verbs are bare infinitives and English
+nouns carry no gender; French verbs print their group ending (`(-er)`, `(-ir)`, `(-re)`) or
+`(!)` when irregular, and French nouns print `(m.)` or `(f.)`; Russian verbs are
+infinitives and Russian nouns print `(м.)`, `(ж.)` or `(ср.)`. Keep `match` pointing at the
+printed spelling so the first occurrence still gets highlighted. Keep `study.js` as a
 CommonJS module, not JSON: the content validator walks every `.json` file under `content/`
 and would reject this non-article file.
 

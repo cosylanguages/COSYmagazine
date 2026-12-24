@@ -61,8 +61,12 @@ changes; the JPEGs are committed and used by `og:image`.
   post source is only a fallback; do not trust it on long list articles.
 - `content/issues/<YYYY-MM>/study.js` is the printed edition's glossary. The PDF builder
   highlights the first occurrence of each `term`, prints the Words to take away box and
-  builds the closing word index. Keep it CommonJS, not `.json`: the content validator
-  walks every JSON file under `content/` as an article source.
+  builds the closing word index. Keep terms in citation form: English verbs as bare
+  infinitives and English nouns unmarked; French verbs with their group ending or `(!)`,
+  French nouns with `(m.)`/`(f.)`; Russian verbs as infinitives and Russian nouns with
+  `(м.)`/`(ж.)`/`(ср.)`. Set `match` to the printed spelling so the highlight survives the
+  lemma change. Keep it CommonJS, not `.json`: the content validator walks every JSON file
+  under `content/` as an article source.
 - `artDirection.fonts` are normalized to faces the site actually loads
   (`Fraunces`, `Commissioner`, `Caveat`, `Literata`) by `scripts/build/lib/fonts.js`.
   Legacy names (`DM Sans`, `Fraunces Italic`) are aliases, not separate faces.
@@ -269,17 +273,24 @@ changes; the JPEGs are committed and used by `og:image`.
   guides in EN, FR and RU. It is authored as `verb`, `translations` (`{ code, word }`) and
   `items` (`{ label, example }`); the build draws one curved wire per item and keeps the
   labels and examples as real list items, so the fan stays searchable and selectable.
-  The header is a two-column grid so the verb keeps the right edge when the translations
-  wrap. `js/flipbook.js` treats the fan as atomic (like a recipe) and scales it to fit;
-  the printed fan uses `column-span: all` and `break-inside: avoid`.
-- The `word-chain` block is the parallel-language chain used by the January 2027 top-100
-  list. It is authored as `languages` (`{ code, label, words }`, every row the same length),
-  optional `relations` (`→`, `↔`, `≠`, `➔`), optional `title`/`caption`, and `inline`
-  when the chain should flow inside the article's two-column body instead of spanning it.
-  Rows share one flex template, so a stage lines up across languages. The top-100 articles
-  render all 100 chains as `inline` blocks — two columns of compact five-language cards
-  per printed page — so every chain keeps the edition language first and the other four
-  underneath it.
+  `verb-head` renders the same translation line on its own, before the conjugation table;
+  the fan then carries it with `head: false`, so the reading order is verb + translations,
+  table, diagram, usage notes, then the print-only level-up box. The header is a two-column
+  grid so the verb keeps the right edge when the translations wrap. `js/flipbook.js` treats
+  the fan as atomic (like a recipe) and scales it to fit; the printed fan uses
+  `column-span: all` and `break-inside: avoid`. In the printed guide every `verb-head`
+  starts a fresh sheet (`.page.article.verb-guide`), including the first one after the
+  introduction, so one verb never begins below the tail of the previous one. When a
+  language needs two lexical verbs for one head (`savoir / connaître`, `aimer / plaire`,
+  `work / study / learn`), list both in the translation line rather than keeping the
+  shorter one only.
+- The `word-chain` block is a standalone parallel-language chain: `languages`
+  (`{ code, label, words }`, every row the same length), optional `relations`
+  (`→`, `↔`, `≠`, `➔`), optional `title`/`caption`, and `inline` when the chain should
+  flow inside the article's two-column body instead of spanning it. Rows share one flex
+  template, so a stage lines up across languages. The January 2027 Top 100 does not use
+  it: each chain card owns the edition's chain and carries the other four languages as
+  compact `wc-row` translations underneath, so the five-language map is not printed twice.
   The standalone chain spans the gutter, prints the full language name, and hides the code
   on mobile while a long chain wraps.
 - The **Culinary Salon** is a recipe book: `presentation: "recipe-book"` plus one `recipe`
@@ -378,9 +389,11 @@ changes; the JPEGs are committed and used by `og:image`.
   item counts, cross-link banner and tags are localized. `scripts/content/localize_top100_chains.py`
   localizes the 2027-01 RU and FR master lists (chain heads, domain goals, descriptions, milestones,
   badge) and keeps the vocabulary pairs in English as the cross-language reference.
-  `scripts/content/top100_five_languages.py` adds the appendix the verb guide has: one row per chain
-  in Russian, English, French, Italian and Greek, same arrows (↔ ≠ ➔). It owns the 100 rows, so
-  edit the words there and re-run instead of touching the three JSONs.
+  `scripts/content/top100_five_languages.py` owns the 100 rows in Russian, English, French,
+  Italian and Greek, with the same arrows (↔ ≠ ➔). It regenerates the chain cards, splits
+  the intro from the chain list so the PDF does not wrap 100 cards in a paragraph, and
+  embeds the four companion-language rows inside each card. It calls the frame localizer,
+  so edit the words, titles or emojis there and re-run instead of touching the three JSONs.
   `scripts/content/top10_verbs_multilingual.py` closes each verb page (RU, FR, IT, EL) with the
   same verb in the other four languages: dictionary form plus the «I» of the present. It keys off
   the ten mistake cards, so a section without one gets no strip. `scripts/content/localize_top100_body.py`

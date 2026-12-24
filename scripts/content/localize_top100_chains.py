@@ -182,8 +182,8 @@ MILESTONE_BODIES = {
 }
 
 DEK = {
-    'ru': 'Сто цепочек A1 в десяти доменах: подписи, цели и вехи по-русски, а сами слова — на английском как общий ориентир для любого языка.',
-    'fr': 'Cent chaînes A1 en dix domaines\u00a0: les titres, les objectifs et les jalons sont en français, les mots restent en anglais comme repère commun à toutes les langues.',
+    'ru': 'Сто цепочек A1 в десяти доменах: подписи, цели и вехи по-русски, а в каждой карточке — та же цепочка на английском, французском, итальянском и греческом.',
+    'fr': 'Cent chaînes A1 en dix domaines\u00a0: les titres, les objectifs et les jalons sont en français ; chaque carte porte aussi la chaîne en anglais, en russe, en italien et en grec.',
 }
 
 

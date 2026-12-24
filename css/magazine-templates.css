@@ -1673,6 +1673,14 @@ html[data-theme="cosy-dark-disabled"] .november-banner-content p {
   page-break-inside: avoid;
 }
 
+.verb-head {
+  margin: 2rem 0 0.15rem;
+}
+
+.verb-fan--no-head {
+  margin-top: 0.8rem;
+}
+
 .verb-fan-head {
   display: flex;
   flex-wrap: wrap;

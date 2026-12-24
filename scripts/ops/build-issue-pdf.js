@@ -772,6 +772,7 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
 .article-body > .chains-grid,
 .article-body > .warning-callout,
 .article-body > .verb-fan,
+.article-body > .verb-head,
 .article-body > .level-up,
 .article-body > .exam-method,
 .article-body > .word-chain:not(.word-chain--inline),
@@ -780,6 +781,8 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
 
 /* ---- Verb fan: a verb at the top right with one wire to each everyday job ---- */
 .verb-fan { margin: 2mm 0; break-inside: avoid; page-break-inside: avoid; }
+.verb-head { margin: 2.4mm 0 .2mm; }
+.verb-fan--no-head { margin-top: .8mm; }
 .verb-fan-head {
   display: flex; flex-wrap: wrap; align-items: baseline;
   gap: .2mm 1.2mm; padding-bottom: 1.6mm; margin-bottom: 1.4mm;
@@ -1133,6 +1136,7 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
 .chains-grid {
   display: grid; grid-template-columns: repeat(2, 1fr); gap: 2.4mm 5mm; margin: 4mm 0;
 }
+.article-body > .domain-section { column-span: all; }
 .cards-grid {
   display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.6mm 5mm; margin: 4mm 0;
 }
@@ -1149,6 +1153,20 @@ caption { caption-side: top; text-align: left; font-family: __SANS__; font-size:
 .chain-badge { color: #8A7A6D; }
 .chain-body { font-size: 9pt; margin-top: 1mm; }
 .chain-rel { color: #A2532F; }
+.chain-translations {
+  margin-top: 1.4mm;
+  padding-top: 1mm;
+  border-top: .4pt dashed #D9CFC4;
+}
+.chain-translations .wc-row {
+  grid-template-columns: 12mm minmax(0, 1fr);
+  gap: 1mm;
+  align-items: baseline;
+}
+.chain-translations .wc-lang { font-size: 5.4pt; letter-spacing: .05em; }
+.chain-translations .wc-line { flex-wrap: wrap; row-gap: .2mm; }
+.chain-translations .wc-word { flex: 0 1 auto; font-size: 7.1pt; line-height: 1.25; }
+.chain-translations .wc-arrow { flex: 0 0 2.2mm; font-size: 6.8pt; }
 
 .lex-arrow { color: #A2532F; margin: 0 1mm; }
 
@@ -1351,6 +1369,11 @@ body {
   page-break-before: auto; break-before: auto;
 }
 .page.article.print-new-page { page-break-before: always; break-before: page; }
+/* Each verb in the Top 10 guide gets a fresh sheet, so a reader can study one
+   verb without a fragment of the previous one above it. */
+.page.article.verb-guide .article-body > .verb-head {
+  page-break-before: always; break-before: page;
+}
 .page.article + .page.article { margin-top: 0; }
 .page:last-child { page-break-after: auto; break-after: auto; }
 .page > .mast { margin-bottom: 6mm; }
@@ -1782,13 +1805,17 @@ function markStudyTerms(html, entries, marked) {
   });
 }
 
+function studyTermHtml(term) {
+  return escapeHtml(term).replace(/ \(([^()]+)\)$/, '&nbsp;($1)');
+}
+
 function studyBoxHtml(entries, lang) {
   if (!entries.length) return '';
   const L = STUDY_LABELS[lang] || STUDY_LABELS.en;
   return `<aside class="study-takeaway" aria-label="${escapeHtml(L.box)}">
   <p class="study-label">${escapeHtml(L.box)}</p>
   <dl class="study-list">
-    ${entries.map((entry) => `<div class="study-entry"><dt>${escapeHtml(entry.term)}</dt><dd>${escapeHtml(entry.def)}</dd></div>`).join('\n    ')}
+    ${entries.map((entry) => `<div class="study-entry"><dt>${studyTermHtml(entry.term)}</dt><dd>${escapeHtml(entry.def)}</dd></div>`).join('\n    ')}
   </dl>
 </aside>`;
 }
@@ -1828,7 +1855,7 @@ function wordIndexHtml(entries, lang, label) {
   <h2 class="wi-title">${escapeHtml(L.indexTitle)}</h2>
   <p class="wi-intro">${escapeHtml(L.indexIntro)}</p>
   <div class="wi-grid">
-    ${entries.map((entry) => `<div class="wi-item"><span class="wi-term">${escapeHtml(entry.term)}</span><span class="wi-page" data-wi-term="${escapeHtml(entry.term)}">—</span></div>`).join('\n    ')}
+    ${entries.map((entry) => `<div class="wi-item"><span class="wi-term">${studyTermHtml(entry.term)}</span><span class="wi-page" data-wi-term="${escapeHtml(entry.term)}">—</span></div>`).join('\n    ')}
   </div>
 </section>`;
 }
@@ -2247,7 +2274,7 @@ async function buildHtml(volume, lang) {
     ${post.dek ? `<p class="dek">${escapeHtml(post.dek)}</p>` : ''}
     ${levelBadgeHtml(post, lang)}
   </header>`;
-      const articleClasses = `page article${item.longRead ? ' long-read' : ''}${post.printPageBreak ? ' print-new-page' : ''}${post.presentation === 'handwritten-letter' ? ' handwritten-letter' : ''}${post.presentation === 'handwritten-facsimile' ? ' handwritten-facsimile' : ''}`;
+      const articleClasses = `page article${item.longRead ? ' long-read' : ''}${post.printPageBreak ? ' print-new-page' : ''}${/^top-10-verbs/.test(post.slug) ? ' verb-guide' : ''}${post.presentation === 'handwritten-letter' ? ' handwritten-letter' : ''}${post.presentation === 'handwritten-facsimile' ? ' handwritten-facsimile' : ''}`;
 
       // A recipe book prints one recipe per sheet: the masthead and the menu open the
       // piece, then every recipe gets its own page with the origin language on the left

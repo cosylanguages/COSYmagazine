@@ -188,16 +188,38 @@ const VERB_FAN_ROW = 46;
 const VERB_FAN_WIDTH = 1000;
 const VERB_FAN_TEXT_WIDTH = 760;
 
+function verbTranslationList(block) {
+  return (Array.isArray(block.translations) ? block.translations : [])
+    .filter((entry) => entry && entry.word);
+}
+
+function renderVerbLabelHtml(block, className) {
+  const verb = String(block.verb || '').trim();
+  if (!verb) return '';
+
+  const translationList = verbTranslationList(block);
+  const translations = translationList
+    .map((entry) => `<span class="vf-word" lang="${escapeHtml((entry.code || '').toLowerCase())}">${parseFormattedText(entry.word)}</span>`)
+    .join('<span class="vf-comma">, </span>');
+  const words = translationList.map((entry) => entry.word).join(', ');
+  const aria = `${verb}${words ? `: ${words}` : ''}`;
+
+  return `<header class="${escapeHtml(className)}" role="group" aria-label="${escapeHtml(aria)}">
+    <span class="verb-fan-verb">${parseFormattedText(verb)}</span>${translations ? `<span class="verb-fan-sep">:</span><span class="verb-fan-translations">${translations}</span>` : ''}
+  </header>`;
+}
+
+function renderVerbHeadHtml(block) {
+  return renderVerbLabelHtml(block, 'verb-fan-head verb-head');
+}
+
 function renderVerbFanHtml(block) {
   const verb = String(block.verb || '').trim();
   const items = Array.isArray(block.items) ? block.items : [];
   if (!verb || !items.length) return '';
 
-  const translationList = (Array.isArray(block.translations) ? block.translations : [])
-    .filter((entry) => entry && entry.word);
-  const translations = translationList
-    .map((entry) => `<span class="vf-word" lang="${escapeHtml((entry.code || '').toLowerCase())}">${parseFormattedText(entry.word)}</span>`)
-    .join('<span class="vf-comma">, </span>');
+  const translationList = verbTranslationList(block);
+  const head = block.head === false ? '' : renderVerbLabelHtml(block, 'verb-fan-head');
 
   const height = items.length * VERB_FAN_ROW;
   const wires = items.map((item, index) => {
@@ -220,10 +242,8 @@ function renderVerbFanHtml(block) {
   const aria = `${verb}${trWords ? `: ${trWords}` : ''}. ${items.map((item) => `${item.label} — ${item.example}`).join('; ')}`;
 
   return `
-<figure class="verb-fan" role="group" aria-label="${escapeHtml(aria)}">
-  <header class="verb-fan-head">
-    <span class="verb-fan-verb">${parseFormattedText(verb)}</span>${translations ? `<span class="verb-fan-sep">:</span><span class="verb-fan-translations">${translations}.</span>` : ''}
-  </header>
+<figure class="verb-fan${block.head === false ? ' verb-fan--no-head' : ''}" role="group" aria-label="${escapeHtml(aria)}">
+  ${head}
   <div class="verb-fan-body" style="--vf-row:${VERB_FAN_ROW}px">
     <span class="verb-fan-anchor" aria-hidden="true">${parseFormattedText(verb)}</span>
     <svg class="verb-fan-wires" viewBox="0 0 ${VERB_FAN_WIDTH} ${height}" preserveAspectRatio="none" aria-hidden="true" focusable="false">${wires}</svg>
@@ -505,6 +525,9 @@ ${tr}
     }
     case 'verb-fan': {
       return renderVerbFanHtml(block);
+    }
+    case 'verb-head': {
+      return renderVerbHeadHtml(block);
     }
     case 'level-up': {
       return renderLevelUpHtml(block, state.lang || 'en');

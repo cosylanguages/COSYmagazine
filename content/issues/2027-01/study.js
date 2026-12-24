@@ -6,12 +6,14 @@ module.exports = {
         "def": "a fast ride with big ups and downs"
       },
       {
-        "term": "clicks",
-        "def": "becomes suddenly clear"
+        "term": "click",
+        "def": "to become suddenly clear",
+        "match": "clicks"
       },
       {
-        "term": "judging",
-        "def": "forming an opinion about how good someone is"
+        "term": "judge",
+        "def": "to form an opinion about how good someone is",
+        "match": "judging"
       },
       {
         "term": "bad trip",
@@ -22,8 +24,9 @@ module.exports = {
         "def": "facts that show whether something is true"
       },
       {
-        "term": "measuring",
-        "def": "finding out the size or level of something"
+        "term": "measure",
+        "def": "to find out the size or level of something",
+        "match": "measuring"
       },
       {
         "term": "willingness",
@@ -32,63 +35,75 @@ module.exports = {
     ],
     "fr": [
       {
-        "term": "montagnes russes",
-        "def": "un manège qui monte et descend fort"
+        "term": "montagne russe (f.)",
+        "def": "un manège qui monte et descend fort",
+        "match": "montagnes russes"
       },
       {
-        "term": "faire tilt",
-        "def": "devenir soudain clair"
+        "term": "faire tilt (!)",
+        "def": "devenir soudain clair",
+        "match": "faire tilt"
       },
       {
-        "term": "juge",
-        "def": "se faire une opinion sur la valeur de quelqu’un"
+        "term": "juger (-er)",
+        "def": "se faire une opinion sur la valeur de quelqu’un",
+        "match": "juge"
       },
       {
-        "term": "bad trip",
-        "def": "une expérience linguistique que l’on a ensuite évitée"
+        "term": "bad trip (m.)",
+        "def": "une expérience linguistique que l’on a ensuite évitée",
+        "match": "bad trip"
       },
       {
-        "term": "preuves",
-        "def": "faits qui montrent si quelque chose est vrai"
+        "term": "preuve (f.)",
+        "def": "faits qui montrent si quelque chose est vrai",
+        "match": "preuves"
       },
       {
         "term": "mesuré",
         "def": "évalué, calculé"
       },
       {
-        "term": "courage de parler",
-        "def": "la volonté de prendre la parole"
+        "term": "courage de parler (m.)",
+        "def": "la volonté de prendre la parole",
+        "match": "courage de parler"
       }
     ],
     "ru": [
       {
-        "term": "американские горки",
+        "term": "американские горки (ж.)",
         "match": "американских горках",
         "def": "быстрая поездка с большими взлётами и падениями"
       },
       {
-        "term": "становится понятным",
-        "def": "внезапно проясняется"
+        "term": "становиться понятным",
+        "def": "проясняться внезапно",
+        "match": "становится понятным"
       },
       {
-        "term": "судит",
-        "def": "составляет мнение о том, насколько человек хорош"
+        "term": "судить",
+        "def": "составлять мнение о том, насколько человек хорош",
+        "match": "судит"
       },
       {
-        "term": "bad trip",
-        "def": "языковой опыт, которого вы потом избегали"
+        "term": "bad trip (м.)",
+        "def": "языковой опыт, которого вы потом избегали",
+        "match": "bad trip"
       },
       {
-        "term": "доказательства",
-        "def": "факты, показывающие, правда ли что-то"
+        "term": "доказательство (ср.)",
+        "def": "факты, показывающие, правда ли что-то",
+        "match": "доказательства"
       },
       {
-        "term": "оценивали",
-        "def": "определяли размер или уровень чего-то"
+        "term": "оценивать",
+        "def": "определять размер или уровень чего-то",
+        "match": "оценивали"
       },
       {
-        "term": "смелость говорить",
-        "def": "готовность и желание что-то сделать"
+        "term": "смелость говорить (ж.)",
+        "def": "готовность и желание что-то сделать",
+        "match": "смелость говорить"
       }
     ]
   },
@@ -111,8 +126,9 @@ module.exports = {
         "def": "to succeed in dealing with a problem"
       },
       {
-        "term": "past traumas",
-        "def": "painful memories from the past"
+        "term": "past trauma",
+        "def": "painful memories from the past",
+        "match": "past traumas"
       },
       {
         "term": "proof",
@@ -125,48 +141,56 @@ module.exports = {
     ],
     "fr": [
       {
-        "term": "bad trip",
-        "def": "une expérience linguistique que l’on a ensuite évitée"
+        "term": "bad trip (m.)",
+        "def": "une expérience linguistique que l’on a ensuite évitée",
+        "match": "bad trip"
       },
       {
-        "term": "mauvaise expérience",
-        "def": "une expérience avec la langue qui fait reculer"
+        "term": "mauvaise expérience (f.)",
+        "def": "une expérience avec la langue qui fait reculer",
+        "match": "mauvaise expérience"
       },
       {
-        "term": "peur",
-        "def": "l’émotion qui fait reculer avant de parler"
+        "term": "peur (f.)",
+        "def": "l’émotion qui fait reculer avant de parler",
+        "match": "peur"
       },
       {
-        "term": "s’éloigner",
+        "term": "s’éloigner (-er)",
         "match": "s’éloigne",
         "def": "prendre ses distances avec la langue"
       },
       {
-        "term": "surmonter",
-        "def": "réussir à affronter un problème"
+        "term": "surmonter (-er)",
+        "def": "réussir à affronter un problème",
+        "match": "surmonter"
       },
       {
-        "term": "preuve",
-        "def": "fait qui montre que quelque chose est vrai"
+        "term": "preuve (f.)",
+        "def": "fait qui montre que quelque chose est vrai",
+        "match": "preuve"
       },
       {
-        "term": "rassembler",
-        "def": "réunir des choses au même endroit"
+        "term": "rassembler (-er)",
+        "def": "réunir des choses au même endroit",
+        "match": "rassembler"
       }
     ],
     "ru": [
       {
-        "term": "bad trip",
-        "def": "опыт с языком, после которого вы его избегали"
+        "term": "bad trip (м.)",
+        "def": "опыт с языком, после которого вы его избегали",
+        "match": "bad trip"
       },
       {
-        "term": "плохой опыт",
+        "term": "плохой опыт (м.)",
         "match": "плохим опытом",
         "def": "опыт с языком, после которого хочется отступить"
       },
       {
-        "term": "страшно",
-        "def": "чувство страха, которое мешает говорить"
+        "term": "страх (м.)",
+        "def": "чувство страха, которое мешает говорить",
+        "match": "страшно"
       },
       {
         "term": "отдаляться",
@@ -178,8 +202,9 @@ module.exports = {
         "def": "справиться с проблемой"
       },
       {
-        "term": "доказательств",
-        "def": "факты, подтверждающие истинность чего-то"
+        "term": "доказательство (ср.)",
+        "def": "факты, подтверждающие истинность чего-то",
+        "match": "доказательств"
       },
       {
         "term": "собрать",
@@ -220,8 +245,9 @@ module.exports = {
         "def": "tout à fait sûr de quelque chose"
       },
       {
-        "term": "performance",
-        "def": "la façon dont on agit devant les autres"
+        "term": "performance (f.)",
+        "def": "la façon dont on agit devant les autres",
+        "match": "performance"
       },
       {
         "term": "confortable",
@@ -232,39 +258,44 @@ module.exports = {
         "def": "avoir une opinion différente"
       },
       {
-        "term": "préférence",
-        "def": "aimer une chose plus qu’une autre"
+        "term": "préférence (f.)",
+        "def": "aimer une chose plus qu’une autre",
+        "match": "préférence"
       },
       {
-        "term": "public",
-        "def": "les personnes qui regardent ou écoutent"
+        "term": "public (m.)",
+        "def": "les personnes qui regardent ou écoutent",
+        "match": "public"
       }
     ],
     "ru": [
       {
-        "term": "убеждение",
+        "term": "убеждение (ср.)",
         "match": "убеждением",
         "def": "твёрдое мнение о чём-то"
       },
       {
-        "term": "выступление",
-        "def": "то, как вы говорите или действуете перед другими"
+        "term": "выступление (ср.)",
+        "def": "то, как вы говорите или действуете перед другими",
+        "match": "выступление"
       },
       {
-        "term": "удобная",
+        "term": "удобный",
         "match": "удобная",
         "def": "спокойная и не требующая усилий"
       },
       {
-        "term": "не согласны",
-        "def": "иметь другое мнение"
+        "term": "не соглашаться",
+        "def": "иметь другое мнение",
+        "match": "не согласны"
       },
       {
-        "term": "предпочтение",
-        "def": "любить одно больше другого"
+        "term": "предпочтение (ср.)",
+        "def": "любить одно больше другого",
+        "match": "предпочтение"
       },
       {
-        "term": "публика",
+        "term": "публика (ж.)",
         "match": "публичного",
         "def": "люди, которые смотрят или слушают"
       }
@@ -281,8 +312,9 @@ module.exports = {
         "def": "having the skills or papers needed for something"
       },
       {
-        "term": "pretending",
-        "def": "acting as if something is true when it is not"
+        "term": "pretend",
+        "def": "to act as if something is true when it is not",
+        "match": "pretending"
       },
       {
         "term": "consequence",
@@ -299,54 +331,63 @@ module.exports = {
     ],
     "fr": [
       {
-        "term": "syndrome de l’imposteur",
-        "def": "sentiment d’être un imposteur malgré ses capacités"
+        "term": "syndrome de l’imposteur (m.)",
+        "def": "sentiment d’être un imposteur malgré ses capacités",
+        "match": "syndrome de l’imposteur"
       },
       {
         "term": "qualifié",
         "def": "qui a les compétences ou les diplômes requis"
       },
       {
-        "term": "faites semblant",
-        "def": "agir comme si quelque chose était vrai"
+        "term": "faire semblant (!)",
+        "def": "agir comme si quelque chose était vrai",
+        "match": "faites semblant"
       },
       {
-        "term": "conséquence",
-        "def": "le résultat d’une action"
+        "term": "conséquence (f.)",
+        "def": "le résultat d’une action",
+        "match": "conséquence"
       },
       {
         "term": "mesurable",
         "def": "que l’on peut mesurer"
       },
       {
-        "term": "pratiquer",
-        "def": "faire encore et encore pour progresser"
+        "term": "pratiquer (-er)",
+        "def": "faire encore et encore pour progresser",
+        "match": "pratiquer"
       }
     ],
     "ru": [
       {
-        "term": "синдром самозванца",
-        "def": "ощущение обмана, хотя вы способны"
+        "term": "синдром самозванца (м.)",
+        "def": "ощущение обмана, хотя вы способны",
+        "match": "синдром самозванца"
       },
       {
-        "term": "квалифицированным",
-        "def": "имеющим нужные навыки или документы"
+        "term": "квалифицированный",
+        "def": "имеющим нужные навыки или документы",
+        "match": "квалифицированным"
       },
       {
-        "term": "притворяетесь",
-        "def": "ведёте себя так, будто что-то правда"
+        "term": "притворяться",
+        "def": "вести себя так, будто что-то правда",
+        "match": "притворяетесь"
       },
       {
-        "term": "последствия",
-        "def": "результаты действия"
+        "term": "последствие (ср.)",
+        "def": "результаты действия",
+        "match": "последствия"
       },
       {
         "term": "измерить",
         "def": "определить размер или уровень"
       },
       {
-        "term": "тревога",
-        "def": "беспокойство или страх"
+        "term": "тревога (ж.)",
+        "def": "беспокойство или страх",
+        "match": "тревога"
       }
     ]
   },
@@ -357,8 +398,9 @@ module.exports = {
         "def": "later, after something has happened"
       },
       {
-        "term": "interviewed",
-        "def": "asked questions in a formal conversation"
+        "term": "interview",
+        "def": "to ask questions in a formal conversation",
+        "match": "interviewed"
       },
       {
         "term": "specific",
@@ -373,8 +415,9 @@ module.exports = {
         "def": "to fall down or fail suddenly"
       },
       {
-        "term": "rewritten",
-        "def": "written again in a different way"
+        "term": "rewrite",
+        "def": "to write again in a different way",
+        "match": "rewritten"
       }
     ],
     "fr": [
@@ -391,16 +434,19 @@ module.exports = {
         "def": "clair et exact, pas général"
       },
       {
-        "term": "étayer",
-        "def": "soutenir une phrase en construction"
+        "term": "étayer (-er)",
+        "def": "soutenir une phrase en construction",
+        "match": "étayer"
       },
       {
-        "term": "s’effondrer",
-        "def": "tomber ou échouer soudainement"
+        "term": "s’effondrer (-er)",
+        "def": "tomber ou échouer soudainement",
+        "match": "s’effondrer"
       },
       {
-        "term": "réécrit",
-        "def": "écrit à nouveau d’une autre façon"
+        "term": "réécrire (!)",
+        "def": "écrire à nouveau d’une autre façon",
+        "match": "réécrit"
       }
     ],
     "ru": [
@@ -409,24 +455,28 @@ module.exports = {
         "def": "позже, после какого-то события"
       },
       {
-        "term": "разговор",
-        "def": "беседа с вопросами и ответами"
+        "term": "разговор (м.)",
+        "def": "беседа с вопросами и ответами",
+        "match": "разговор"
       },
       {
         "term": "конкретнее",
         "def": "яснее и точнее, не общими словами"
       },
       {
-        "term": "рамка",
-        "def": "временная поддержка для освоения навыка"
+        "term": "рамка (ж.)",
+        "def": "временная поддержка для освоения навыка",
+        "match": "рамка"
       },
       {
-        "term": "рассыплется",
-        "def": "развалится или внезапно не получится"
+        "term": "рассыпаться",
+        "def": "развалиться или внезапно не получиться",
+        "match": "рассыплется"
       },
       {
-        "term": "переписан",
-        "def": "написан заново по-другому"
+        "term": "переписать",
+        "def": "написать заново по-другому",
+        "match": "переписан"
       }
     ]
   },
@@ -449,18 +499,21 @@ module.exports = {
         "def": "basic calculation with numbers"
       },
       {
-        "term": "survives",
-        "def": "continues to exist after a difficult time"
+        "term": "survive",
+        "def": "to continue to exist after a difficult time",
+        "match": "survives"
       },
       {
-        "term": "definitions",
-        "def": "explanations of what words mean"
+        "term": "definition",
+        "def": "explanations of what words mean",
+        "match": "definitions"
       }
     ],
     "fr": [
       {
-        "term": "fréquence",
-        "def": "à quelle fréquence quelque chose arrive"
+        "term": "fréquence (f.)",
+        "def": "à quelle fréquence quelque chose arrive",
+        "match": "fréquence"
       },
       {
         "term": "brutalement",
@@ -471,43 +524,50 @@ module.exports = {
         "def": "extrêmement grand"
       },
       {
-        "term": "arithmétique",
-        "def": "calcul de base avec des nombres"
+        "term": "arithmétique (f.)",
+        "def": "calcul de base avec des nombres",
+        "match": "arithmétique"
       },
       {
-        "term": "survit",
-        "def": "continue d’exister après une épreuve"
+        "term": "survivre (!)",
+        "def": "continuer d’exister après une épreuve",
+        "match": "survit"
       },
       {
-        "term": "définitions",
-        "def": "explications du sens des mots"
+        "term": "définition (f.)",
+        "def": "explications du sens des mots",
+        "match": "définitions"
       }
     ],
     "ru": [
       {
-        "term": "частотность",
-        "def": "как часто что-то происходит"
+        "term": "частотность (ж.)",
+        "def": "как часто что-то происходит",
+        "match": "частотность"
       },
       {
         "term": "брутально",
         "def": "очень резко или прямо"
       },
       {
-        "term": "огромен",
-        "def": "чрезвычайно большой"
+        "term": "огромный",
+        "def": "чрезвычайно большой",
+        "match": "огромен"
       },
       {
-        "term": "арифметика",
+        "term": "арифметика (ж.)",
         "match": "арифметику",
         "def": "базовые вычисления с числами"
       },
       {
-        "term": "выживает",
-        "def": "продолжает существовать после трудного времени"
+        "term": "выживать",
+        "def": "продолжать существовать после трудного времени",
+        "match": "выживает"
       },
       {
-        "term": "определения",
-        "def": "объяснения значений слов"
+        "term": "определение (ср.)",
+        "def": "объяснения значений слов",
+        "match": "определения"
       }
     ]
   },
@@ -518,8 +578,9 @@ module.exports = {
         "def": "saying that something is true, often reluctantly"
       },
       {
-        "term": "inherited",
-        "def": "received from parents or earlier generations"
+        "term": "inherit",
+        "def": "to receive from parents or earlier generations",
+        "match": "inherited"
       },
       {
         "term": "apologise",
@@ -540,16 +601,18 @@ module.exports = {
     ],
     "fr": [
       {
-        "term": "aveu",
-        "def": "dire que quelque chose est vrai, souvent à contrecœur"
+        "term": "aveu (m.)",
+        "def": "dire que quelque chose est vrai, souvent à contrecœur",
+        "match": "aveu"
       },
       {
         "term": "hérité",
         "def": "reçu des parents ou des générations précédentes"
       },
       {
-        "term": "excuser",
-        "def": "dire que l’on est désolé"
+        "term": "excuser (-er)",
+        "def": "dire que l’on est désolé",
+        "match": "excuser"
       },
       {
         "term": "équivalent",
@@ -560,14 +623,16 @@ module.exports = {
         "def": "capable de faire son travail"
       },
       {
-        "term": "gentillesse",
-        "def": "être aimable et généreux"
+        "term": "gentillesse (f.)",
+        "def": "être aimable et généreux",
+        "match": "gentillesse"
       }
     ],
     "ru": [
       {
-        "term": "признание",
-        "def": "согласие с тем, что что-то правда, часто неохотно"
+        "term": "признание (ср.)",
+        "def": "согласие с тем, что что-то правда, часто неохотно",
+        "match": "признание"
       },
       {
         "term": "унаследовать",
@@ -578,16 +643,19 @@ module.exports = {
         "def": "говорить, что вам жаль"
       },
       {
-        "term": "эквивалент",
-        "def": "равный по ценности или смыслу"
+        "term": "эквивалент (м.)",
+        "def": "равный по ценности или смыслу",
+        "match": "эквивалент"
       },
       {
-        "term": "функциональна",
-        "def": "способна выполнять свою работу"
+        "term": "функциональный",
+        "def": "способна выполнять свою работу",
+        "match": "функциональна"
       },
       {
-        "term": "доброта",
-        "def": "дружелюбие и щедрость"
+        "term": "доброта (ж.)",
+        "def": "дружелюбие и щедрость",
+        "match": "доброта"
       }
     ]
   },
@@ -610,8 +678,9 @@ module.exports = {
         "def": "to change words into another language"
       },
       {
-        "term": "believes",
-        "def": "thinks that something is true"
+        "term": "believe",
+        "def": "to think that something is true",
+        "match": "believes"
       },
       {
         "term": "actually",
@@ -620,52 +689,61 @@ module.exports = {
     ],
     "fr": [
       {
-        "term": "répétition",
-        "def": "faire ou dire la même chose encore"
+        "term": "répétition (f.)",
+        "def": "faire ou dire la même chose encore",
+        "match": "répétition"
       },
       {
-        "term": "possession",
-        "def": "quelque chose que l’on possède"
+        "term": "possession (f.)",
+        "def": "quelque chose que l’on possède",
+        "match": "possession"
       },
       {
-        "term": "humiliation",
-        "def": "être rendu ridicule ou honteux"
+        "term": "humiliation (f.)",
+        "def": "être rendu ridicule ou honteux",
+        "match": "humiliation"
       },
       {
-        "term": "traduction",
-        "def": "passage des mots dans une autre langue"
+        "term": "traduction (f.)",
+        "def": "passage des mots dans une autre langue",
+        "match": "traduction"
       },
       {
-        "term": "croit",
-        "def": "pense que quelque chose est vrai"
+        "term": "croire (!)",
+        "def": "penser que quelque chose est vrai",
+        "match": "croit"
       },
       {
-        "term": "image",
-        "def": "ce que la phrase fait voir quand on la dessine"
+        "term": "image (f.)",
+        "def": "ce que la phrase fait voir quand on la dessine",
+        "match": "image"
       }
     ],
     "ru": [
       {
-        "term": "повтор",
+        "term": "повтор (м.)",
         "match": "повтором",
         "def": "то, что делают или говорят снова"
       },
       {
-        "term": "владение",
-        "def": "то, что вам принадлежит"
+        "term": "владение (ср.)",
+        "def": "то, что вам принадлежит",
+        "match": "владение"
       },
       {
-        "term": "унижение",
-        "def": "когда вас выставляют смешным или жалким"
+        "term": "унижение (ср.)",
+        "def": "когда вас выставляют смешным или жалким",
+        "match": "унижение"
       },
       {
-        "term": "перевод",
+        "term": "перевод (м.)",
         "match": "переводу",
         "def": "передача слов на другой язык"
       },
       {
-        "term": "верит",
-        "def": "думает, что что-то правда"
+        "term": "верить",
+        "def": "думать, что что-то правда",
+        "match": "верит"
       },
       {
         "term": "на самом деле",
@@ -676,20 +754,24 @@ module.exports = {
   "cosy-sightings-january-february-new-year": {
     "en": [
       {
-        "term": "greetings",
-        "def": "words you say or write to mark an occasion"
+        "term": "greeting",
+        "def": "words you say or write to mark an occasion",
+        "match": "greetings"
       },
       {
-        "term": "discounts",
-        "def": "reductions in price"
+        "term": "discount",
+        "def": "reductions in price",
+        "match": "discounts"
       },
       {
-        "term": "promises",
-        "def": "statements that you will definitely do something"
+        "term": "promise",
+        "def": "statements that you will definitely do something",
+        "match": "promises"
       },
       {
-        "term": "winter sales",
-        "def": "low prices in shops after the holidays"
+        "term": "winter sale",
+        "def": "low prices in shops after the holidays",
+        "match": "winter sales"
       },
       {
         "term": "recognise",
@@ -706,62 +788,75 @@ module.exports = {
     ],
     "fr": [
       {
-        "term": "salutations",
-        "def": "mots que l’on dit ou écrit pour marquer une occasion"
+        "term": "salutation (f.)",
+        "def": "mots que l’on dit ou écrit pour marquer une occasion",
+        "match": "salutations"
       },
       {
-        "term": "réductions",
-        "def": "baisses de prix"
+        "term": "réduction (f.)",
+        "def": "baisses de prix",
+        "match": "réductions"
       },
       {
-        "term": "promesses",
-        "def": "engagements à faire quelque chose"
+        "term": "promesse (f.)",
+        "def": "engagements à faire quelque chose",
+        "match": "promesses"
       },
       {
-        "term": "soldes",
-        "def": "prix bas dans les magasins après les fêtes"
+        "term": "solde (m.)",
+        "def": "prix bas dans les magasins après les fêtes",
+        "match": "soldes"
       },
       {
-        "term": "reconnaître",
-        "def": "identifier quelque chose que l’on a déjà vu"
+        "term": "reconnaître (!)",
+        "def": "identifier quelque chose que l’on a déjà vu",
+        "match": "reconnaître"
       },
       {
-        "term": "slogan",
-        "def": "courte phrase mémorable qui vend une idée"
+        "term": "slogan (m.)",
+        "def": "courte phrase mémorable qui vend une idée",
+        "match": "slogan"
       },
       {
-        "term": "nouveau départ",
-        "def": "occasion de recommencer mieux"
+        "term": "nouveau départ (m.)",
+        "def": "occasion de recommencer mieux",
+        "match": "nouveau départ"
       }
     ],
     "ru": [
       {
-        "term": "поздравления",
-        "def": "слова, которые говорят или пишут по случаю"
+        "term": "поздравление (ср.)",
+        "def": "слова, которые говорят или пишут по случаю",
+        "match": "поздравления"
       },
       {
-        "term": "скидки",
-        "def": "снижение цен"
+        "term": "скидка (ж.)",
+        "def": "снижение цен",
+        "match": "скидки"
       },
       {
-        "term": "обещания",
-        "def": "заявления о том, что вы точно что-то сделаете"
+        "term": "обещание (ср.)",
+        "def": "заявления о том, что вы точно что-то сделаете",
+        "match": "обещания"
       },
       {
-        "term": "зимние распродажи",
-        "def": "низкие цены в магазинах после праздников"
+        "term": "зимняя распродажа (ж.)",
+        "def": "низкие цены в магазинах после праздников",
+        "match": "зимние распродажи"
       },
       {
         "term": "узнавать",
         "def": "понимать, что вы это уже видели"
       },
       {
-        "term": "слоган",
-        "def": "короткая запоминающаяся фраза, продающая идею"
+        "term": "слоган (м.)",
+        "def": "короткая запоминающаяся фраза, продающая идею",
+        "match": "слоган"
       },
       {
-        "term": "новое начало",
-        "def": "шанс начать снова, лучше"
+        "term": "новое начало (ср.)",
+        "def": "шанс начать снова, лучше",
+        "match": "новое начало"
       }
     ]
   },
@@ -776,8 +871,9 @@ module.exports = {
         "def": "a line that marks a limit"
       },
       {
-        "term": "understands",
-        "def": "knows what words mean"
+        "term": "understand",
+        "def": "to know what words mean",
+        "match": "understands"
       },
       {
         "term": "territory",
@@ -794,54 +890,65 @@ module.exports = {
     ],
     "fr": [
       {
-        "term": "frontière",
-        "def": "ligne qui marque une limite"
+        "term": "frontière (f.)",
+        "def": "ligne qui marque une limite",
+        "match": "frontière"
       },
       {
-        "term": "couloir",
-        "def": "passage long et étroit"
+        "term": "couloir (m.)",
+        "def": "passage long et étroit",
+        "match": "couloir"
       },
       {
-        "term": "territoire",
-        "def": "domaine de connaissance"
+        "term": "territoire (m.)",
+        "def": "domaine de connaissance",
+        "match": "territoire"
       },
       {
         "term": "héritée",
         "def": "reçue des générations précédentes"
       },
       {
-        "term": "récompense",
-        "def": "ce que l’on reçoit après un effort"
+        "term": "récompense (f.)",
+        "def": "ce que l’on reçoit après un effort",
+        "match": "récompense"
       },
       {
-        "term": "apprenants",
-        "def": "personnes qui apprennent"
+        "term": "apprenant (m.)",
+        "def": "personnes qui apprennent",
+        "match": "apprenants"
       }
     ],
     "ru": [
       {
-        "term": "коридор",
-        "def": "длинный узкий проход"
+        "term": "коридор (м.)",
+        "def": "длинный узкий проход",
+        "match": "коридор"
       },
       {
-        "term": "граница",
-        "def": "линия, обозначающая предел"
+        "term": "граница (ж.)",
+        "def": "линия, обозначающая предел",
+        "match": "граница"
       },
       {
-        "term": "решает",
-        "def": "принимает решение"
+        "term": "решать",
+        "def": "принимать решение",
+        "match": "решает"
       },
       {
-        "term": "территория",
-        "def": "участок земли или область знаний"
+        "term": "территория (ж.)",
+        "def": "участок земли или область знаний",
+        "match": "территория"
       },
       {
-        "term": "дискуссия",
-        "def": "разговор на тему"
+        "term": "дискуссия (ж.)",
+        "def": "разговор на тему",
+        "match": "дискуссия"
       },
       {
-        "term": "решение",
-        "def": "выбор, сделанный после размышления"
+        "term": "решение (ср.)",
+        "def": "выбор, сделанный после размышления",
+        "match": "решение"
       }
     ]
   },
@@ -852,16 +959,18 @@ module.exports = {
         "def": "a man who presents the TV weather forecast"
       },
       {
-        "term": "consequences",
-        "def": "the results of what you do"
+        "term": "consequence",
+        "def": "the results of what you do",
+        "match": "consequences"
       },
       {
         "term": "embarrassment",
         "def": "shame or awkwardness in front of others"
       },
       {
-        "term": "reshaped",
-        "def": "changed the form of something"
+        "term": "reshape",
+        "def": "to change the form of something",
+        "match": "reshaped"
       },
       {
         "term": "memoir",
@@ -878,65 +987,74 @@ module.exports = {
     ],
     "fr": [
       {
-        "term": "présentateur météo",
-        "def": "homme qui présente la météo à la télévision"
+        "term": "présentateur météo (m.)",
+        "def": "homme qui présente la météo à la télévision",
+        "match": "présentateur météo"
       },
       {
-        "term": "conséquences",
-        "def": "les résultats de ce que l’on fait"
+        "term": "conséquence (f.)",
+        "def": "les résultats de ce que l’on fait",
+        "match": "conséquences"
       },
       {
-        "term": "honte",
-        "def": "gêne ou embarras devant les autres"
+        "term": "honte (f.)",
+        "def": "gêne ou embarras devant les autres",
+        "match": "honte"
       },
       {
-        "term": "remodelé",
-        "def": "changé la forme de quelque chose"
+        "term": "remodeler (-er)",
+        "def": "changer la forme de quelque chose",
+        "match": "remodelé"
       },
       {
-        "term": "mémoire",
-        "def": "livre sur la vie de l’auteur"
+        "term": "mémoire (m.)",
+        "def": "livre sur la vie de l’auteur",
+        "match": "mémoire"
       },
       {
-        "term": "multilinguisme",
-        "def": "usage de plusieurs langues"
+        "term": "multilinguisme (m.)",
+        "def": "usage de plusieurs langues",
+        "match": "multilinguisme"
       },
       {
-        "term": "diversité",
-        "def": "variété de personnes différentes"
+        "term": "diversité (f.)",
+        "def": "variété de personnes différentes",
+        "match": "diversité"
       }
     ],
     "ru": [
       {
-        "term": "телеведущий прогноза погоды",
+        "term": "телеведущий прогноза погоды (м.)",
         "match": "телеведущем прогноза погоды",
         "def": "мужчина, который ведёт прогноз погоды на ТВ"
       },
       {
-        "term": "последствия",
-        "match": "последствий",
+        "term": "последствие (ср.)",
+        "match": "последствия",
         "def": "результаты того, что вы делаете"
       },
       {
-        "term": "неловкость",
+        "term": "неловкость (ж.)",
         "match": "неловкости",
         "def": "стыд или неудобство перед другими"
       },
       {
-        "term": "переработал",
-        "def": "изменил форму чего-то"
+        "term": "переработать",
+        "def": "изменить форму чего-то",
+        "match": "переработал"
       },
       {
-        "term": "мемуары",
-        "def": "книга о жизни автора"
+        "term": "мемуары (м.)",
+        "def": "книга о жизни автора",
+        "match": "мемуары"
       },
       {
-        "term": "многоязычие",
+        "term": "многоязычие (ср.)",
         "match": "многоязычию",
         "def": "использование нескольких языков"
       },
       {
-        "term": "разнообразие",
+        "term": "разнообразие (ср.)",
         "match": "разнообразию",
         "def": "множество разных людей"
       }
@@ -971,54 +1089,66 @@ module.exports = {
     ],
     "fr": [
       {
-        "term": "incorporez",
-        "def": "mélangez doucement pour garder l’air"
+        "term": "incorporer (-er)",
+        "def": "mélanger doucement pour garder l’air",
+        "match": "incorporez"
       },
       {
-        "term": "dorez",
-        "def": "couvrez d’une couche brillante"
+        "term": "dorer (-er)",
+        "def": "couvrir d’une couche brillante",
+        "match": "dorez"
       },
       {
-        "term": "mijoter",
-        "def": "cuire doucement, juste sous l’ébullition"
+        "term": "mijoter (-er)",
+        "def": "cuire doucement, juste sous l’ébullition",
+        "match": "mijoter"
       },
       {
-        "term": "tremper",
-        "def": "laisser longtemps dans l’eau"
+        "term": "tremper (-er)",
+        "def": "laisser longtemps dans l’eau",
+        "match": "tremper"
       },
       {
-        "term": "fouetter",
-        "def": "battre jusqu’à obtenir une texture légère"
+        "term": "fouetter (-er)",
+        "def": "battre jusqu’à obtenir une texture légère",
+        "match": "fouetter"
       },
       {
-        "term": "refroidir",
-        "def": "rendre froid au réfrigérateur"
+        "term": "refroidir (-ir)",
+        "def": "rendre froid au réfrigérateur",
+        "match": "refroidir"
       }
     ],
     "ru": [
       {
-        "term": "вмешайте",
-        "def": "осторожно смешайте, чтобы сохранить воздух"
+        "term": "вмешать",
+        "def": "смешать осторожно, чтобы сохранить воздух",
+        "match": "вмешайте"
       },
       {
-        "term": "смажьте",
-        "def": "покройте блестящим слоем"
+        "term": "смазать",
+        "def": "покрыть блестящим слоем",
+        "match": "смажьте"
       },
       {
-        "term": "на слабом огне",
-        "def": "готовить на медленном огне, чуть ниже кипения"
+        "term": "готовить на слабом огне",
+        "def": "готовить на медленном огне, чуть ниже кипения",
+        "match": "на слабом огне"
       },
       {
-        "term": "замочите",
-        "def": "оставьте в воде надолго"
+        "term": "замочить",
+        "def": "оставить в воде надолго",
+        "match": "замочите"
       },
       {
-        "term": "взбейте",
-        "def": "взбивать до лёгкой и густой массы"
+        "term": "взбить",
+        "def": "взбить до лёгкой и густой массы",
+        "match": "взбейте"
       },
       {
-        "term": "остудите",
-        "def": "сделайте холодным"
+        "term": "остудить",
+        "def": "сделать холодным",
+        "match": "остудите"
       }
     ]
   }

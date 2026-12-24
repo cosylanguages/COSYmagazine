@@ -71,6 +71,7 @@ const ALLOWED_BLOCK_TYPES = new Set([
   'crossword',
   'recipe',
   'verb-fan',
+  'verb-head',
   'level-up',
   'word-chain',
   'links',
@@ -412,6 +413,21 @@ function validatePostSchema(postObj, sourceName = 'object') {
                 errors.push(`[${blockRef}] recipe.${side}[${i}] must be a block object.`);
               } else if (!ALLOWED_BLOCK_TYPES.has(inner.type) || inner.type === 'recipe') {
                 errors.push(`[${blockRef}] recipe.${side}[${i}] has unsupported nested type "${inner && inner.type}".`);
+              }
+            });
+          }
+          break;
+        }
+        case 'verb-head': {
+          if (typeof block.verb !== 'string' || !block.verb.trim()) {
+            errors.push(`[${blockRef}] Block "verb-head" requires a non-empty "verb".`);
+          }
+          if (!Array.isArray(block.translations) || block.translations.length === 0) {
+            errors.push(`[${blockRef}] Block "verb-head" requires a non-empty "translations" array.`);
+          } else {
+            block.translations.forEach((entry, i) => {
+              if (!entry || typeof entry.code !== 'string' || typeof entry.word !== 'string' || !entry.word.trim()) {
+                errors.push(`[${blockRef}] verb-head.translations[${i}] requires string "code" and non-empty "word".`);
               }
             });
           }

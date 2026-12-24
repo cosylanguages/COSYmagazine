@@ -173,6 +173,28 @@
       "text": "<section id=\"page-2\" class=\"gazette-page-spread\" aria-labelledby=\"page-2-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-2-heading\" class=\"editorial-heading\">BE — The little verb that does almost everything </h2>"
     },
     {
+      "type": "verb-head",
+      "verb": "Be",
+      "translations": [
+        {
+          "code": "FR",
+          "word": "être"
+        },
+        {
+          "code": "IT",
+          "word": "essere"
+        },
+        {
+          "code": "EL",
+          "word": "είμαι"
+        },
+        {
+          "code": "RU",
+          "word": "быть"
+        }
+      ]
+    },
+    {
       "type": "verb-fan",
       "verb": "Be",
       "translations": [
@@ -239,7 +261,8 @@
           "example": "You’re right."
         }
       ],
-      "say": "Be: être, essere, είμαι, быть. It gives a name, an age, a job, a nationality, a character, a feeling, a place, a time, the weather, existence and a fixed phrase."
+      "say": "Be: être, essere, είμαι, быть. It gives a name, an age, a job, a nationality, a character, a feeling, a place, a time, the weather, existence and a fixed phrase.",
+      "head": false
     },
     {
       "type": "paragraph",
@@ -595,6 +618,28 @@
       "text": "<section id=\"page-3\" class=\"gazette-page-spread\" aria-labelledby=\"page-3-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-3-heading\" class=\"editorial-heading\">Verb 2 — \"To Have\" (have / has)</h2>"
     },
     {
+      "type": "verb-head",
+      "verb": "Have",
+      "translations": [
+        {
+          "code": "FR",
+          "word": "avoir"
+        },
+        {
+          "code": "IT",
+          "word": "avere"
+        },
+        {
+          "code": "EL",
+          "word": "έχω"
+        },
+        {
+          "code": "RU",
+          "word": "иметь"
+        }
+      ]
+    },
+    {
       "type": "verb-fan",
       "verb": "Have",
       "translations": [
@@ -645,7 +690,8 @@
           "example": "She has a shower."
         }
       ],
-      "say": "Have: avoir, avere, έχω, иметь. It gives possessions, family, features, problems, time, meals and routines."
+      "say": "Have: avoir, avere, έχω, иметь. It gives possessions, family, features, problems, time, meals and routines.",
+      "head": false
     },
     {
       "type": "paragraph",
@@ -846,6 +892,28 @@
       "text": "<section id=\"page-4\" class=\"gazette-page-spread\" aria-labelledby=\"page-4-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-4-heading\" class=\"editorial-heading\">Verb 3 — \"To Think\"</h2>"
     },
     {
+      "type": "verb-head",
+      "verb": "Think",
+      "translations": [
+        {
+          "code": "FR",
+          "word": "penser"
+        },
+        {
+          "code": "IT",
+          "word": "pensare"
+        },
+        {
+          "code": "EL",
+          "word": "σκέφτομαι"
+        },
+        {
+          "code": "RU",
+          "word": "думать"
+        }
+      ]
+    },
+    {
       "type": "verb-fan",
       "verb": "Think",
       "translations": [
@@ -896,7 +964,8 @@
           "example": "I think so."
         }
       ],
-      "say": "Think: penser, pensare, σκέφτομαι, думать. It gives an opinion, a thought about something, an opinion of something, a question with how, when, what or who, a that-clause and a short answer."
+      "say": "Think: penser, pensare, σκέφτομαι, думать. It gives an opinion, a thought about something, an opinion of something, a question with how, when, what or who, a that-clause and a short answer.",
+      "head": false
     },
     {
       "type": "paragraph",
@@ -1020,20 +1089,42 @@
       "text": "<section id=\"page-5\" class=\"gazette-page-spread\" aria-labelledby=\"page-5-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-5-heading\" class=\"editorial-heading\">Verb 4 — \"To Know\"</h2>"
     },
     {
+      "type": "verb-head",
+      "verb": "Know",
+      "translations": [
+        {
+          "code": "FR",
+          "word": "savoir / connaître"
+        },
+        {
+          "code": "IT",
+          "word": "sapere / conoscere"
+        },
+        {
+          "code": "EL",
+          "word": "ξέρω / γνωρίζω"
+        },
+        {
+          "code": "RU",
+          "word": "знать"
+        }
+      ]
+    },
+    {
       "type": "verb-fan",
       "verb": "Know",
       "translations": [
         {
           "code": "FR",
-          "word": "savoir"
+          "word": "savoir / connaître"
         },
         {
           "code": "IT",
-          "word": "sapere"
+          "word": "sapere / conoscere"
         },
         {
           "code": "EL",
-          "word": "ξέρω"
+          "word": "ξέρω / γνωρίζω"
         },
         {
           "code": "RU",
@@ -1066,7 +1157,8 @@
           "example": "Let me know."
         }
       ],
-      "say": "Know: savoir, sapere, ξέρω, знать. It gives facts, people, places, skills, a that-clause and everyday phrases."
+      "say": "Know: savoir, sapere, ξέρω, знать. It gives facts, people, places, skills, a that-clause and everyday phrases.",
+      "head": false
     },
     {
       "type": "paragraph",
@@ -1261,24 +1353,46 @@
       "text": "<section id=\"page-6\" class=\"gazette-page-spread\" aria-labelledby=\"page-6-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-6-heading\" class=\"editorial-heading\">Verb 5 — \"To Like\" <span aria-label=\"Love Emoji\">❤</span></h2>"
     },
     {
+      "type": "verb-head",
+      "verb": "Like",
+      "translations": [
+        {
+          "code": "FR",
+          "word": "aimer / plaire"
+        },
+        {
+          "code": "IT",
+          "word": "amare / piacere"
+        },
+        {
+          "code": "EL",
+          "word": "αγαπώ / αρέσω"
+        },
+        {
+          "code": "RU",
+          "word": "любить / нравиться"
+        }
+      ]
+    },
+    {
       "type": "verb-fan",
       "verb": "Like",
       "translations": [
         {
           "code": "FR",
-          "word": "aimer"
+          "word": "aimer / plaire"
         },
         {
           "code": "IT",
-          "word": "amare"
+          "word": "amare / piacere"
         },
         {
           "code": "EL",
-          "word": "αγαπώ"
+          "word": "αγαπώ / αρέσω"
         },
         {
           "code": "RU",
-          "word": "любить"
+          "word": "любить / нравиться"
         }
       ],
       "items": [
@@ -1303,7 +1417,8 @@
           "example": "I don’t like noise."
         }
       ],
-      "say": "Like: aimer, amare, αγαπώ, любить. It gives things, activities, habits, love and dislike."
+      "say": "Like: aimer, amare, αγαπώ, любить. It gives things, activities, habits, love and dislike.",
+      "head": false
     },
     {
       "type": "paragraph",
@@ -1454,6 +1569,28 @@
       "text": "<section id=\"page-7\" class=\"gazette-page-spread\" aria-labelledby=\"page-7-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-7-heading\" class=\"editorial-heading\">Verb 6 — \"To Want / Would Like\"</h2>"
     },
     {
+      "type": "verb-head",
+      "verb": "Want / Would like",
+      "translations": [
+        {
+          "code": "FR",
+          "word": "vouloir"
+        },
+        {
+          "code": "IT",
+          "word": "volere"
+        },
+        {
+          "code": "EL",
+          "word": "θέλω"
+        },
+        {
+          "code": "RU",
+          "word": "хотеть"
+        }
+      ]
+    },
+    {
       "type": "verb-fan",
       "verb": "Want / Would like",
       "translations": [
@@ -1496,7 +1633,8 @@
           "example": "Would you like tea?"
         }
       ],
-      "say": "Want and would like: vouloir, volere, θέλω, хотеть. They give things, actions, people, polite requests and offers."
+      "say": "Want and would like: vouloir, volere, θέλω, хотеть. They give things, actions, people, polite requests and offers.",
+      "head": false
     },
     {
       "type": "paragraph",
@@ -1625,24 +1763,46 @@
       "text": "<section id=\"page-8\" class=\"gazette-page-spread\" aria-labelledby=\"page-8-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-8-heading\" class=\"editorial-heading\">Verb 7 — \"To Work / Study / Learn\"</h2>"
     },
     {
+      "type": "verb-head",
+      "verb": "Work / Study / Learn",
+      "translations": [
+        {
+          "code": "FR",
+          "word": "travailler / étudier / apprendre"
+        },
+        {
+          "code": "IT",
+          "word": "lavorare / studiare / imparare"
+        },
+        {
+          "code": "EL",
+          "word": "δουλεύω / σπουδάζω / μαθαίνω"
+        },
+        {
+          "code": "RU",
+          "word": "работать / учиться / изучать"
+        }
+      ]
+    },
+    {
       "type": "verb-fan",
       "verb": "Work / Study / Learn",
       "translations": [
         {
           "code": "FR",
-          "word": "travailler"
+          "word": "travailler / étudier / apprendre"
         },
         {
           "code": "IT",
-          "word": "lavorare"
+          "word": "lavorare / studiare / imparare"
         },
         {
           "code": "EL",
-          "word": "δουλεύω"
+          "word": "δουλεύω / σπουδάζω / μαθαίνω"
         },
         {
           "code": "RU",
-          "word": "работать"
+          "word": "работать / учиться / изучать"
         }
       ],
       "items": [
@@ -1683,7 +1843,8 @@
           "example": "Children learn to swim."
         }
       ],
-      "say": "Work, study, learn: travailler, lavorare, δουλεύω, работать. They give a job, a place of work, a role, an employer, a field, study, learning, a purpose and a skill."
+      "say": "Work, study, learn: travailler, lavorare, δουλεύω, работать. They give a job, a place of work, a role, an employer, a field, study, learning, a purpose and a skill.",
+      "head": false
     },
     {
       "type": "paragraph",
@@ -1812,6 +1973,28 @@
       "text": "<section id=\"page-9\" class=\"gazette-page-spread\" aria-labelledby=\"page-9-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-9-heading\" class=\"editorial-heading\">Verb 8 — \"To Go / Be Going To\"</h2>"
     },
     {
+      "type": "verb-head",
+      "verb": "Go",
+      "translations": [
+        {
+          "code": "FR",
+          "word": "aller"
+        },
+        {
+          "code": "IT",
+          "word": "andare"
+        },
+        {
+          "code": "EL",
+          "word": "πηγαίνω"
+        },
+        {
+          "code": "RU",
+          "word": "идти"
+        }
+      ]
+    },
+    {
       "type": "verb-fan",
       "verb": "Go",
       "translations": [
@@ -1858,7 +2041,8 @@
           "example": "Let’s go out."
         }
       ],
-      "say": "Go: aller, andare, πηγαίνω, идти. It gives places, home, transport, activities, plans and invitations."
+      "say": "Go: aller, andare, πηγαίνω, идти. It gives places, home, transport, activities, plans and invitations.",
+      "head": false
     },
     {
       "type": "paragraph",
@@ -1999,6 +2183,28 @@
       "text": "<section id=\"page-10\" class=\"gazette-page-spread\" aria-labelledby=\"page-10-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-10-heading\" class=\"editorial-heading\">Verb 9 — \"To Can\" (Modal Verb)</h2>"
     },
     {
+      "type": "verb-head",
+      "verb": "Can",
+      "translations": [
+        {
+          "code": "FR",
+          "word": "pouvoir"
+        },
+        {
+          "code": "IT",
+          "word": "potere"
+        },
+        {
+          "code": "EL",
+          "word": "μπορώ"
+        },
+        {
+          "code": "RU",
+          "word": "мочь"
+        }
+      ]
+    },
+    {
       "type": "verb-fan",
       "verb": "Can",
       "translations": [
@@ -2041,7 +2247,8 @@
           "example": "Could you help me?"
         }
       ],
-      "say": "Can: pouvoir, potere, μπορώ, мочь. It gives ability, permission, requests, senses and a polite request."
+      "say": "Can: pouvoir, potere, μπορώ, мочь. It gives ability, permission, requests, senses and a polite request.",
+      "head": false
     },
     {
       "type": "paragraph",
@@ -2168,24 +2375,46 @@
       "text": "<section id=\"page-11\" class=\"gazette-page-spread\" aria-labelledby=\"page-11-heading\"><div class=\"print-running-header\">COSYMAGAZINE • Vol. 2027.01 — Special Edition</div><h2 id=\"page-11-heading\" class=\"editorial-heading\">Verb 10 — \"To Eat / Drink\"</h2>"
     },
     {
+      "type": "verb-head",
+      "verb": "Eat / Drink",
+      "translations": [
+        {
+          "code": "FR",
+          "word": "manger / boire"
+        },
+        {
+          "code": "IT",
+          "word": "mangiare / bere"
+        },
+        {
+          "code": "EL",
+          "word": "τρώω / πίνω"
+        },
+        {
+          "code": "RU",
+          "word": "есть / пить"
+        }
+      ]
+    },
+    {
       "type": "verb-fan",
       "verb": "Eat / Drink",
       "translations": [
         {
           "code": "FR",
-          "word": "manger"
+          "word": "manger / boire"
         },
         {
           "code": "IT",
-          "word": "mangiare"
+          "word": "mangiare / bere"
         },
         {
           "code": "EL",
-          "word": "τρώω"
+          "word": "τρώω / πίνω"
         },
         {
           "code": "RU",
-          "word": "есть"
+          "word": "есть / пить"
         }
       ],
       "items": [
@@ -2214,7 +2443,8 @@
           "example": "Enjoy your meal!"
         }
       ],
-      "say": "Eat and drink: manger, mangiare, τρώω, есть. They give food, drinks, meals, eating out, offers and a toast."
+      "say": "Eat and drink: manger, mangiare, τρώω, есть. They give food, drinks, meals, eating out, offers and a toast.",
+      "head": false
     },
     {
       "type": "paragraph",
