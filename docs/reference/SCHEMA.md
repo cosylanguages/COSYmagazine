@@ -101,7 +101,7 @@ In addition, **every block MAY include optional stage direction fields**:
     - `quiz` (`object`, optional): `{ question, options[], correctIndex, explanation }`, rendered as an interactive "Your turn".
     - `labels` (`object`, optional): Localised UI labels `{ wrong, right, why, rule, examples, turn }` (defaults are English).
 13. **`links`**
-    - `destination` (`string`): Ecosystem destination (`"cosydata"`, `"cosytools"`, `"events"`, `"practice"`).
+    - `destination` (`string`): Ecosystem destination (`"cosydictionary"`, `"cosytools"`, `"events"`, `"practice"`).
     - `url` (`string`): Target link URL.
     - `label` (`string`): Link anchor display label.
 14. **`recipe`** (Culinary Salon)
