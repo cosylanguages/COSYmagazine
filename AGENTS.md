@@ -10,7 +10,7 @@ directly, so generated output is committed (see the note at the bottom of
   `COSY Languages` or standalone `COSY` as the company name.
 - Ecosystem products keep their camel-case names: `COSYmagazine`,
   `COSYpractice`, `COSYtools`, `COSYtalks`, `COSYstudio`, `COSYevents`,
-  `COSYgames`, `COSYdata` and `COSYscience`.
+  `COSYgames`, `COSYdictionary` and `COSYscience`.
 - `COSY` remains only in established editorial and method terms such as
   `COSY rule`, `COSY journey`, `COSY Manner`, the desk `Grammar Made COSY`,
   and the artwork monogram. Do not mechanically expand those; they are not

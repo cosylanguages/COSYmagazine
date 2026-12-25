@@ -347,10 +347,10 @@ export class StageController {
 
   initReadingModeMagnifier() {
     // Clickable vocabulary word cards in reading mode
-    const clickableWords = document.querySelectorAll('.vocab-word, [data-cosydata-word]');
+    const clickableWords = document.querySelectorAll('.vocab-word, [data-cosydictionary-word]');
     clickableWords.forEach(wordEl => {
       wordEl.addEventListener('click', (e) => {
-        const word = wordEl.dataset.cosydataWord || wordEl.textContent.trim();
+        const word = wordEl.dataset.cosydictionaryWord || wordEl.textContent.trim();
         this.showMagnifiedWordModal(word);
       });
     });
@@ -368,9 +368,9 @@ export class StageController {
         <button class="magnifier-close">&times;</button>
         <span class="magnifier-kicker">VOCABULARY CARD</span>
         <h2 class="magnifier-word">${this.escapeHtml(word)}</h2>
-        <p class="magnifier-def">Explore canonical definitions, audio pronunciation, and example sentences in COSYdata.</p>
-        <a href="https://cosylanguages.github.io/COSYdata/vocabulary/en/index.html?word=${encodeURIComponent(word)}" target="_blank" rel="noopener" class="magnifier-link">
-          Open in COSYdata ↗
+        <p class="magnifier-def">Explore canonical definitions, audio pronunciation, and example sentences in COSYdictionary.</p>
+        <a href="https://cosylanguages.github.io/COSYdictionary/vocabulary/en/index.html?word=${encodeURIComponent(word)}" target="_blank" rel="noopener" class="magnifier-link">
+          Open in COSYdictionary ↗
         </a>
       </div>
     `;

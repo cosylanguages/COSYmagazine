@@ -107,7 +107,7 @@ Every block MAY include optional stage direction properties for automated audio 
 11. **`quote-wall`**: Multi-quote editorial grids.
     - `quotes` (array of `{ "quote": string, "author": string }`).
 12. **`links`**: Ecosystem navigation callouts.
-    - `destination` ("cosydata" | "cosytools" | "events" | "practice"), `url` (string), `label` (string).
+    - `destination` ("cosydictionary" | "cosytools" | "events" | "practice"), `url` (string), `label` (string).
 13. **`verb-fan`**: A verb at the top right with one curved wire per everyday job (Words Desk verb guides).
     - `verb` (string), `translations` (array of `{ code, word }`), `items` (array of `{ label, example }`).
 14. **`word-chain`**: One sequence of words in parallel languages, one row per language.
