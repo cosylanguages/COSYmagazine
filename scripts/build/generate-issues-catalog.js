@@ -378,11 +378,8 @@ ${renderList(featured)}${more}
   <link rel="stylesheet" href="css/newsstand.css">
   <link rel="stylesheet" href="css/dark-fixes.css">
   <link rel="stylesheet" href="css/issues-catalog.css">
-  <link rel="stylesheet" href="https://cosylanguages.github.io/COSYlanguages/css/ecosystem-strip.css?v=20261202-3" media="print" data-async-css>
-  <noscript><link rel="stylesheet" href="https://cosylanguages.github.io/COSYlanguages/css/ecosystem-strip.css?v=20261202-3"></noscript>
 </head>
 <body class="ns-page cat-page" data-product="editorial">
-  <div data-ecosystem-strip data-self="magazine"></div>
   <nav id="cosy-nav"></nav>
 
   <main class="ns" id="main">
@@ -411,7 +408,6 @@ ${body}
   <script src="js/cms-auth.js"></script>
   <script src="js/issue-download.js"></script>
   <script src="js/shell.js"></script>
-  <script src="https://cosylanguages.github.io/COSYlanguages/js/ecosystem-strip.js?v=20261202-3" defer></script>
 </body>
 </html>
 `;

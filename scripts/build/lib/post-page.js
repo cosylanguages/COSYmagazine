@@ -99,8 +99,6 @@ function renderPostPage(ctx) {
     <link rel="stylesheet" href="css/shell.css">
     <link rel="stylesheet" href="css/book.css">
     <link rel="stylesheet" href="css/notebook.css">
-    <link rel="stylesheet" href="https://cosylanguages.github.io/COSYlanguages/css/ecosystem-strip.css?v=20261202-3" media="print" data-async-css>
-  <noscript><link rel="stylesheet" href="https://cosylanguages.github.io/COSYlanguages/css/ecosystem-strip.css?v=20261202-3"></noscript>
 
     <style>
       :root {
@@ -116,7 +114,6 @@ function renderPostPage(ctx) {
 </head>
 <body class="blog-page gazette-body" data-issue="${issueKey(post)}" data-issue-volume="${escapeHtml(issueNum || '')}" data-issue-label="${escapeHtml(issueTitle)}" data-slug="${escapeHtml(post.slug)}" data-product="editorial">
 
-    <div data-ecosystem-strip data-self="magazine"></div>
     <nav id="cosy-nav"></nav>
 
     <!-- Interactive 16:9 Presentation Stage Root (Activated via ?stage=1 or ?script=1) -->
@@ -136,7 +133,6 @@ function renderPostPage(ctx) {
                 <div class="gazette-masthead-links">
                     <a href="?script=1" class="gazette-mode-link" title="Open Teleprompter Script View Mode" data-i18n="blog.script_mode">${escapeHtml(scriptModeText)}</a>
                     <a href="?stage=1" class="gazette-mode-link" title="Open 16:9 Stage View Mode" data-i18n="blog.stage_mode">${escapeHtml(stageModeText)}</a>
-                    <span class="gazette-eco" data-ecosystem-links></span>
                 </div>
             </div>
             <div class="gazette-masthead-meta">
@@ -242,7 +238,6 @@ function renderPostPage(ctx) {
         });
       });
     </script>
-    <script src="https://cosylanguages.github.io/COSYlanguages/js/ecosystem-strip.js?v=20261202-3" defer></script>
 </body>
 </html>
 `;

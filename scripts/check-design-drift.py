@@ -44,10 +44,7 @@ def css_files():
         for name in filenames:
             if not name.endswith(".css"):
                 continue
-            path = os.path.join(dirpath, name)
-            if "ecosystem-strip" in path:
-                continue
-            yield path
+            yield os.path.join(dirpath, name)
 
 
 def rel(path):

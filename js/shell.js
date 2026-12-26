@@ -90,7 +90,6 @@
       if (word) el.textContent = n + ' ' + word;
     });
     root.lang = uiLang();
-    refreshEcosystemChrome();
     syncNavHeight();
   }
 
@@ -103,19 +102,6 @@
     if (!host) return;
     var height = Math.round(host.getBoundingClientRect().height);
     if (height > 0) root.style.setProperty('--cosy-nav-h', height + 'px');
-  }
-
-  // The shared strip renders once with the document language. Listing pages can
-  // switch language without a reload, so update its trigger label and panel copy.
-  function refreshEcosystemChrome() {
-    var trigger = document.querySelector('[data-ecosystem-links] [data-ecosystem-trigger]');
-    if (trigger) {
-      var label = trigger.querySelector('.cosy-global-link-label');
-      if (label) label.textContent = dict['nav.ecosystem'] || 'Ecosystem';
-    }
-    if (window.COSY_EcosystemStrip && typeof window.COSY_EcosystemStrip.refresh === 'function') {
-      window.COSY_EcosystemStrip.refresh();
-    }
   }
 
   function loadDict(done) {
@@ -184,7 +170,6 @@
           '<a href="index.html"' + (isHome ? ' aria-current="page"' : '') + ' data-i18n="nav.stories">Stories</a>' +
           '<a href="issues-catalog.html"' + (isIssues ? ' aria-current="page"' : '') + ' data-i18n="nav.magazine">Magazine</a>' +
           '<a href="podcast.html"' + (isPodcast ? ' aria-current="page"' : '') + ' data-i18n="nav.podcast">Podcast</a>' +
-          (isArticle ? '' : '<span class="bn-eco" data-ecosystem-links></span>') +
         '</div>' +
         '<div class="bn-actions">' + langSelect + studioLink +
           '<button type="button" id="bn-theme" class="bn-icon" aria-label="Toggle dark mode" data-i18n-aria-label="nav.toggle_theme" aria-pressed="false">' + MOON_ICON + '</button>' +
@@ -201,31 +186,7 @@
     }
   }
 
-  // The ecosystem map stays out of the way until the reader reaches for the
-  // publication name, matching the other COSYlanguages product sites.
-  function bindEcosystemReveal() {
-    var host = document.querySelector('#cosy-nav.bn');
-    if (!host) return;
-    var brand = host.querySelector('.bn-brand');
-    var eco = host.querySelector('.bn-eco');
-    if (!brand || !eco) return;
-    function reveal() { host.classList.add('eco-open'); }
-    brand.addEventListener('mouseenter', reveal);
-    brand.addEventListener('focus', reveal);
-    brand.addEventListener('click', reveal);
-    host.addEventListener('mouseleave', function () {
-      if (!host.contains(document.activeElement)) host.classList.remove('eco-open');
-    });
-    host.addEventListener('focusout', function (e) {
-      if (!host.contains(e.relatedTarget)) host.classList.remove('eco-open');
-    });
-    document.addEventListener('click', function (e) {
-      if (!host.contains(e.target)) host.classList.remove('eco-open');
-    });
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape') host.classList.remove('eco-open');
-    });
-  }
+
 
   /* ── Footer ───────────────────────────────────────────────────── */
   function buildFooter() {
@@ -253,11 +214,9 @@
   }
 
   function init() {
-    buildNav(); buildFooter(); bindEcosystemReveal();
+    buildNav(); buildFooter();
     loadDict(function () { applyTranslations(); window.__cosyI18nReady = true; document.dispatchEvent(new Event('cosy:i18nready')); });
   }
-  // The nav and footer precede this script in every template. Building them now
-  // lets the deferred ecosystem strip see the top-bar trigger on first render.
   if (document.getElementById('cosy-nav') && document.getElementById('cosy-footer')) init();
   else if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
